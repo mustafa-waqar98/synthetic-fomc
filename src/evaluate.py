@@ -1,6 +1,7 @@
 """Score the simulated committee against what actually happened, against the market, and against
 simple baselines that any model has to beat to be worth anything.
 
+    python src/evaluate.py --engine mc5 --suffix _fused   # v5: 20-year model fused with the LLM (also _history, _llm)
     python src/evaluate.py --engine mc                 # v4: elicitation + Monte Carlo (outputs/mc_<asof>.json)
     python src/evaluate.py --engine chat --suffix _v3  # chat-style runs (outputs/sim_<asof>_v3.jsonl)
 
@@ -70,15 +71,16 @@ def load_chat(m, suffix):
             "exp_dis": sum(len(r["dissenters"]) for r in runs) / N}
 
 
-def load_mc(m, suffix):
-    f = ROOT / "outputs" / f"mc_{m}{suffix}.json"
+def load_mc(m, suffix, prefix="mc_"):
+    f = ROOT / "outputs" / f"{prefix}{m}{suffix}.json"
     if not f.exists():
         return None
     x = json.loads(f.read_text())
     r = x["result"]
     return {"probs": r["decision_probs"], "ci": r["decision_ci90"], "n": f"{r['draws']:,} draws",
             "rate": r["dissent_rate"], "exp_dis": r["expected_dissents"], "exp_ci": r["expected_dissents_ci90"],
-            "sens": x.get("sensitivity_beta", {}), "ev": x["meta"].get("evidence_verified_rate")}
+            "sens": x.get("sensitivity_beta", {}), "ev": x["meta"].get("evidence_verified_rate"),
+            "draws_label": r.get("draws")}
 
 
 def brier(rate, dis, members):
@@ -87,12 +89,15 @@ def brier(rate, dis, members):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--engine", choices=["mc", "chat"], default="mc")
+    ap.add_argument("--engine", choices=["mc5", "mc", "chat"], default="mc5",
+                    help="mc5 = 20-year model (+ LLM), use --suffix _fused / _history / _llm")
     ap.add_argument("--suffix", default="")
     ap.add_argument("--meetings", nargs="*", default=HOLDOUTS)
     args = ap.parse_args()
     mk = market_probs()
-    loader = load_mc if args.engine == "mc" else load_chat
+    if args.engine == "mc5" and not args.suffix:
+        args.suffix = "_fused"
+    loader = {"mc": load_mc, "chat": load_chat, "mc5": lambda m, sfx: load_mc(m, sfx, "mc5_")}[args.engine]
 
     L = ["# Holdout scorecard", ""]
     T = Counter()

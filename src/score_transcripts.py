@@ -11,8 +11,8 @@ last long turns) and the statement the Committee adopted, and returns
     quote        an exact sentence of theirs that shows it (checked word for word, as with the speeches)
 This is the piece no speech can give: members who disagreed in the room and still voted yes.
 
-Also labels the direction (hawk / dove) of any historical dissent the regex in
-ingest_history.py could not classify.
+Also labels the direction (hawk / dove) of every historical dissent from the statement and
+minutes text (the regex labels from ingest_history.py are only a first guess).
 
 Output: profiles/transcript_stances/<date>.json  and  corpus/history/votes_long.json (directions)
 """
@@ -105,7 +105,9 @@ def main():
                 if len(text.split()) >= 150:
                     jobs.append((d, who, text, statement, who in voters))
 
-    unclear = [(d, i) for d, v in votes.items() for i, x in enumerate(v["against"]) if x.get("direction") == "unclear"]
+    # the regex labels in ingest_history.py are unreliable (e.g. "maintain" vs "lower"), so every
+    # dissent is labelled by the model from the statement and minutes text
+    unclear = [(d, i) for d, v in votes.items() for i, x in enumerate(v["against"]) if x.get("direction_source") != "model"]
     words = sum(len(j[2].split()) + len(j[3].split()) for j in jobs)
     est = (words * 1.4 + len(jobs) * 500) / 1e6 * sim.PRICE_IN + len(jobs) * 150 / 1e6 * sim.PRICE_OUT
     ledger = guards.Ledger(ROOT)
