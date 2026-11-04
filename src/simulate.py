@@ -69,6 +69,20 @@ def roster(asof):
     return [n.split()[-1].lower() for n in names if n.split()[-1].lower() in FULL]
 
 
+def dissent_prior(asof):
+    """Historical dissent base rate from the corpus, using meetings before asof only."""
+    votes = json.loads((CORPUS / "votes.json").read_text())
+    ms = [d for d in sorted(votes) if d < asof]
+    total = sum(len(votes[d]["for"]) + len(votes[d]["against"]) for d in ms)
+    dis = sum(len(votes[d]["against"]) for d in ms)
+    if not ms or not total:
+        return ""
+    return (f"Background on dissent: over the previous {len(ms)} meetings, {dis} of {total} individual votes "
+            f"({dis / total:.0%}) were dissents, an average of {dis / len(ms):.1f} per meeting. Dissenting is a costly, "
+            f"public act. Members who would marginally prefer a different action usually vote with the Chair; they "
+            f"dissent when their disagreement is strong and persistent, as their own record shows. ")
+
+
 def last_before(folder, asof):
     files = sorted(f for f in (CORPUS / folder).glob("*.txt") if f.stem < asof)
     return files[-1] if files else None
@@ -163,7 +177,7 @@ def clean(opt):
     return opt if opt in ACTIONS else None
 
 
-def run_once(i, asof, members, ctx, cards, model, mock):
+def run_once(i, asof, members, ctx, cards, model, mock, prior=''):
     rng = random.Random(i)
     chair = "warsh" if "warsh" in members else members[0]
     # A. independent preferences
@@ -201,7 +215,7 @@ def run_once(i, asof, members, ctx, cards, model, mock):
             final[m] = proposal if A[m]["preferred"] == proposal or rng.random() < 0.8 else A[m]["preferred"]
             continue
         sysmsg = PERSONA.format(name=FULL[m], role=ROLES[m], asof=asof, card=cards[m][0])
-        res = api(sysmsg, ctx + f"\nThe Chair proposes: {proposal}.\nThis member's own earlier preferred action (forecast above): {A[m]['preferred']}.\n\n" + C_FORMAT, model)
+        res = api(sysmsg, ctx + f"\nThe Chair proposes: {proposal}.\nThis member's own earlier preferred action (forecast above): {A[m]['preferred']}.\n{prior}\n" + C_FORMAT, model)
         if not res:
             return None
         v = clean(res.get("preferred_if_dissent")) if res.get("vote") == "dissent" else None
@@ -226,6 +240,7 @@ def main():
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--mock", action="store_true")
+    ap.add_argument("--no-dissent-prior", action="store_true", help="ablation: do not tell the agents the dissent base rate")
     args = ap.parse_args()
 
     pack = args.pack or str(ROOT / "data" / "packs" / f"{args.asof}.md")
@@ -250,7 +265,9 @@ def main():
         if not os.getenv("ANTHROPIC_API_KEY"):
             sys.exit("No ANTHROPIC_API_KEY in .env")
 
-    out = ROOT / "outputs" / f"sim_{args.asof}{'_mock' if args.mock else ''}.jsonl"
+    prior = "" if args.no_dissent_prior else dissent_prior(args.asof)
+    tag = "_nopriors" if args.no_dissent_prior else ""
+    out = ROOT / "outputs" / f"sim_{args.asof}{tag}{'_mock' if args.mock else ''}.jsonl"
     out.parent.mkdir(exist_ok=True)
     done = set()
     if out.exists():
@@ -261,7 +278,7 @@ def main():
     def job(i):
         if spent["stop"]:
             return None
-        r = run_once(i, args.asof, members, ctx, cards, args.model, args.mock)
+        r = run_once(i, args.asof, members, ctx, cards, args.model, args.mock, prior)
         if r:
             with lock:
                 with out.open("a") as f:
