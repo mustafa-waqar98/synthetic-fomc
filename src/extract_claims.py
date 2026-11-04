@@ -135,7 +135,7 @@ def call_model(client, model, text, who, date, mock):
     user = f"Speaker: {who}. Document date: {date}.\n\nTEXT:\n{text}"
     for attempt in range(4):
         try:
-            r = client.messages.create(model=model, max_tokens=3000, temperature=0,
+            r = client.messages.create(model=model, max_tokens=3000,
                                        system=SYSTEM, messages=[{"role": "user", "content": user}])
             raw = r.content[0].text
             a, b = raw.find("{"), raw.rfind("}")
@@ -144,30 +144,36 @@ def call_model(client, model, text, who, date, mock):
             time.sleep(2 * (attempt + 1))
             err = e
     print("  failed:", who, date, str(err)[:100])
-    return {"claims": []}
+    return None
 
 
 def process(job, client, model, mock):
     who, date, path, kind = job
     docid = path.stem if kind == "speech" else f"pressconf-{date}"
     out = OUT / who / f"{date}-{docid}.json"
-    if out.exists():
+    if out.exists() and json.loads(out.read_text(encoding="utf-8")).get("complete"):
         return who, 0, 0, 0
     raw = path.read_text(encoding="utf-8")
     text = chair_only(raw) if kind == "pressconf" else raw
     src_norm = norm(text)
-    kept, dropped = [], 0
+    kept, dropped, failed = [], 0, False
     for ch in chunks(text):
         res = call_model(client, model, ch, who, date, mock)
+        if res is None:
+            failed = True
+            continue
         for c in res.get("claims", []):
             if isinstance(c, dict) and c.get("quote") and verify(c["quote"], src_norm):
                 c["stance"] = c["stance"] if isinstance(c.get("stance"), int) and -2 <= c["stance"] <= 2 else None
                 kept.append(c)
             else:
                 dropped += 1
+    if failed:
+        return who, 0, 0, 0   # write nothing, so the next run retries this document
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"member": who, "date": date, "source": str(path.relative_to(ROOT)),
-                               "claims": kept, "dropped_unverified": dropped}, indent=1), encoding="utf-8")
+                               "claims": kept, "dropped_unverified": dropped, "complete": True},
+                              indent=1), encoding="utf-8")
     return who, len(kept), dropped, 1
 
 
