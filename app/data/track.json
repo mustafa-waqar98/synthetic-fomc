@@ -32,5 +32,38 @@
    "williams": 0.1759
   },
   "note": "registered forecasts"
+ },
+ {
+  "date": "2026-11-04",
+  "v4": {
+   "cut_50": 0.0,
+   "cut_25": 0.0027,
+   "hold": 0.6171,
+   "hike_25": 0.3374,
+   "hike_50": 0.0428
+  },
+  "v5": {
+   "cut_50": 0.006958333333333334,
+   "cut_25": 0.029875,
+   "hold": 0.518875,
+   "hike_25": 0.37425,
+   "hike_50": 0.07004166666666667
+  },
+  "v4_dissents": 1.86565,
+  "v5_dissents": 0.938125,
+  "v4_dissent_rate": {
+   "warsh": 0.0,
+   "williams": 0.1759,
+   "barr": 0.10075,
+   "bowman": 0.1014,
+   "jefferson": 0.1112,
+   "kashkari": 0.26525,
+   "logan": 0.2657,
+   "paulson": 0.11745,
+   "powell": 0.05265,
+   "waller": 0.19285,
+   "cook": 0.2484,
+   "hammack": 0.2341
+  }
  }
 ]
