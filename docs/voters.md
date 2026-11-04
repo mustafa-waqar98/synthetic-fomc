@@ -1,26 +1,25 @@
-# Voter list (PROVISIONAL, verify before use)
+# Voter list
 
-Compiled from news coverage, not from the Fed. The authoritative list is the "Voting for / against" paragraph in each FOMC statement. Running `src/ingest_fed.py` parses that into `corpus/votes.json`. Compare the two and fix this file.
+Verified against the Fed's own minutes (the "Voting for / against this action" lines) for the Sep 16, 2026 meeting. Run `src/ingest_fed.py` to rebuild `corpus/votes.json`, which is the source of truth for every meeting.
 
-## 2026 voters as reported
+## 2026 voters (12), confirmed from the Sep 16 minutes
 
-Chair: Kevin Warsh (reported as chair since May 22, 2026)
+Chair: Kevin Warsh
 Vice Chair: John C. Williams (NY Fed)
-Governors: Michael Barr, Michelle Bowman, Lisa Cook, Philip Jefferson, Jerome Powell, Christopher Waller
-Rotating presidents: Beth Hammack (Cleveland), Neel Kashkari (Minneapolis), Lorie Logan (Dallas), Anna Paulson (Philadelphia)
+Governors: Michael S. Barr, Michelle W. Bowman, Lisa D. Cook, Philip N. Jefferson, Jerome H. Powell, Christopher J. Waller
+Rotating presidents: Beth M. Hammack (Cleveland), Neel Kashkari (Minneapolis), Lorie K. Logan (Dallas), Anna Paulson (Philadelphia)
 
-## Reported decisions and dissents (secondary sources, conflicting in places)
+Stephen Miran voted through April 2026 (dissenting for cuts) and is not in the June to October rosters.
 
-- Target range 3.75% to 4.00% after a 25bp hike at the Sep 16 meeting (reported as the first hike in three years)
-- Oct 28: hold, reported 10-2, with Hammack and Cook dissenting in favor of a 25bp hike (Fox Business)
-- Dec 8-9: next meeting; CME FedWatch about 73% for a hike as of Oct 27 (Kiplinger live blog)
-- One tracker (fattail.ai) reports earlier 2026 dissents by Miran (dovish), Waller (Jan, dovish), and Hammack, Kashkari, Logan (hawkish). It lists Sep as 12-0 and Powell as a voting governor. Miran is not in its voter list. These need checking against the statements.
+## Recent decisions from the primary texts
 
-## To verify against the Fed's own statements
+- Jun 17, 2026: hold at 3.50-3.75%, 12-0
+- Sep 16, 2026: hike 25bp to 3.75-4.00%, 12-0
+- Oct 28, 2026: hold at 3.75-4.00%, 10-2. Cook and Hammack dissented, preferring a 25bp hike
+- Next meeting: Dec 8-9, 2026
 
-1. Who actually voted at each meeting, and the Miran and Powell status
-2. Exact dissent direction and wording at Apr, Jul, Sep and Oct
-3. Whether Cook really dissented hawkishly in October (only one source so far)
-4. Whether Sep was unanimous
+## Things worth knowing
 
-Do not build agent profiles from this page. Build them from `corpus/votes.json` and the primary texts.
+- Warsh-era statements are about 160 to 200 words, versus 330 to 420 under Powell. Less text to read, more weight on the press conference and minutes.
+- The Oct 2026 minutes are not out yet (expected about three weeks after the meeting). The Oct vote roster is the Sep roster with the two dissenters marked.
+- The April 2026 meeting had both dovish (Miran) and hawkish (Hammack, Kashkari, Logan) dissents. Useful as a test of whether the agents can disagree in both directions.
