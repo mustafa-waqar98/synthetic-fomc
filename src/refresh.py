@@ -49,8 +49,13 @@ def main():
         run(["src/extract_claims.py", "--workers", "6"])
     run(["src/build_pack_numbers.py", "--meeting", LIVE, "--known-on", today])
     if not args.no_api:
-        run(["src/elicit.py", "--asof", LIVE, "--known-on", today, "--no-hedge", "--samples", "6",
-             "--budget", str(args.budget)])
+        ok = run(["src/elicit.py", "--asof", LIVE, "--known-on", today, "--no-hedge", "--samples", "6",
+                  "--budget", str(args.budget)])
+        fresh = [f for f in (ROOT / "outputs" / "elicit").glob(f"{LIVE}_nohedge__*.json")
+                 if json.loads(f.read_text())["meta"].get("cutoff") == today]
+        if not ok or not fresh:
+            sys.exit("elicitation produced no new file for today (bad API key or budget?). Stopping so a stale "
+                     "forecast is not published as new.")
     # the newest elicitation (today's fingerprint) is what committee_mc picks up
     run(["src/committee_mc.py", "--asof", LIVE, "--tag", "_nohedge"])
     run(["src/ideal_points.py", "--asof", LIVE, "--cutoff", today, "--iters", "3000", "--burn", "1000"])

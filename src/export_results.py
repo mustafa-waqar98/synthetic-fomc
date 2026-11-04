@@ -92,7 +92,13 @@ def main():
     for f in sorted((ROOT / "forecasts").glob("*.json")):
         forecasts[f.stem] = json.loads(f.read_text())
     (OUT / "forecasts.json").write_text(json.dumps(forecasts))
-    (OUT / "holdouts.json").write_text(json.dumps(holdouts()))
+    # the holdout runs live in outputs/ (not committed), so on a fresh checkout (GitHub Actions) they are
+    # missing; keep the committed file instead of overwriting it with empty results
+    hold = holdouts()
+    if any(r["engines"] for r in hold) or not (OUT / "holdouts.json").exists():
+        (OUT / "holdouts.json").write_text(json.dumps(hold))
+    else:
+        print("  holdout runs not found here; keeping the committed app/data/holdouts.json")
     mem, meta = members_live()
     (OUT / "members_live.json").write_text(json.dumps({"meta": meta, "members": mem}))
     summ = json.loads((ROOT / "outputs" / "ideal" / f"{LIVE}_summary.json").read_text())

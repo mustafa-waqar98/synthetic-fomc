@@ -265,8 +265,8 @@ with tabs[3]:
     st.caption("Lower is better for both. Log loss 0.69 is a coin flip between two outcomes.")
     fig = go.Figure()
     xs = [f"{h['meeting']}<br>actual: {LABEL[h['actual']]}" for h in hold]
-    fig.add_bar(x=xs, y=[h["engines"]["v4"]["probs"].get(h["actual"], 0) for h in hold], name="v4", marker_color=BLUE, marker_line_width=0)
-    fig.add_bar(x=xs, y=[h["engines"]["v5_fused"]["probs"].get(h["actual"], 0) for h in hold], name="v5 fused", marker_color=ORANGE, marker_line_width=0)
+    fig.add_bar(x=xs, y=[h["engines"].get("v4", {}).get("probs", {}).get(h["actual"], 0) for h in hold], name="v4", marker_color=BLUE, marker_line_width=0)
+    fig.add_bar(x=xs, y=[h["engines"].get("v5_fused", {}).get("probs", {}).get(h["actual"], 0) for h in hold], name="v5 fused", marker_color=ORANGE, marker_line_width=0)
     fig.add_bar(x=xs, y=[(h["market_hike"] if h["actual"].startswith("hike") else 1 - h["market_hike"]) for h in hold],
                 name="market", marker_color=AQUA, marker_line_width=0)
     fig.update_layout(barmode="group", bargap=0.35)
