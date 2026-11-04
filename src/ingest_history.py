@@ -133,10 +133,12 @@ def parse_votes(text):
 
 def direction(pref, explanation=""):
     t = (pref + " " + explanation).lower()
-    hawk = re.search(r"raise|increase the target|tighten|firming|higher|reduce (?:the pace of )?(?:asset )?purchases|"
-                     r"not (?:to )?(?:lower|reduce the target|ease)|inflation risk|end (?:the )?purchases|smaller|did not support (?:the )?(?:additional|further) accommodation", t)
-    dove = re.search(r"lower|reduce the target range|cut|ease|more accommodat|additional accommodat|"
-                     r"increase (?:the pace of )?(?:asset )?purchases|stronger commitment|maintain the target range for longer", t)
+    hawk = re.search(r"\braise\b|\bincrease (?:of|in) (?:\d+ basis points|the (?:federal funds )?(?:rate|target))|\bincrease the target|"
+                     r"\btighten|\bfirming|\bhigher\b|\breduce (?:the pace of )?(?:asset |securities )?purchases|"
+                     r"(?:risks?|costs?) of (?:additional|further) (?:securities|asset) purchases|\bmaintain the (?:existing )?target range\b(?! for longer)|"
+                     r"\bleave the target|\bkeep the target|\bend (?:the )?purchases|\binflation risks?", t)
+    dove = re.search(r"\blower\b|\breduce the target|\bcut\b|\bease\b|\beasing\b|more accommodat|additional accommodat|"
+                     r"\bincrease (?:the pace of )?(?:asset |securities )?purchases|stronger commitment|for longer", t)
     if hawk and not dove:
         return "hawk"
     if dove and not hawk:
@@ -151,6 +153,42 @@ def dissent_reasons(text):
     for m in re.finditer(r"(?:Mr\.|Ms\.|Mrs\.|President|Governor)\s+([A-Z][a-z'\-]+)\s+dissented (?:because|from|in)(.{0,600}?\.)", flat):
         out.setdefault(m.group(1).lower(), m.group(2))
     return out
+
+
+def votes_from_statement(text):
+    """Older minutes use layouts the parser misses; statements since 2002 list the vote, e.g.
+    'Voting for the FOMC monetary policy action were: Ben S. Bernanke, Chairman; ...; Voting against
+    the action was Jeffrey M. Lacker, who preferred ...'."""
+    flat = re.sub(r"\s+", " ", text)
+    m = re.search(r"Voting for (?:the FOMC monetary policy action|the action|this action)[^:]*?(?:were|was)\s*:?\s*(.*?)(?:\.\s+(?:Voting|In taking|Ms\.|Mr\.|In a related|The Committee|Implementation)|$)", flat)
+    if not m:
+        return None
+    voted_for = clean_names(m.group(1))
+    dissents = []
+    a = re.search(r"Voting against (?:the action|the FOMC monetary policy action|this action)?\s*(?:were|was)\s*:?\s*(.*?)(?:\.\s+(?:In a related|In taking|Implementation|The Committee|For release)|$)", flat)
+    if a and not a.group(1).lower().startswith("none"):
+        for piece in fed.split_clauses(a.group(1)):
+            piece = re.sub(r"^\s*and\s+", "", piece.strip())
+            mm = re.match(r"(.*?),? who ((?:preferred|supported|would have|wanted|favored|believed|did not) .*?)\.?$", piece)
+            who, pref = (mm.group(1), mm.group(2)) if mm else (piece, "")
+            for name in clean_names(who):
+                dissents.append({"name": name, "preferred": pref, "direction": direction(pref)})
+    if len(voted_for) < 4:
+        return None
+    return {"for": voted_for, "against": dissents, "source": "statement"}
+
+
+def fill_from_statements(votes):
+    added = 0
+    for f in sorted((HIST / "statements").glob("*.txt")):
+        d = f.stem
+        if d in votes:
+            continue
+        v = votes_from_statement(f.read_text(encoding="utf-8"))
+        if v:
+            votes[d] = v
+            added += 1
+    return added
 
 
 def split_turns(text):
@@ -171,7 +209,15 @@ def main():
     ap.add_argument("--to", dest="y1", type=int, default=2026)
     ap.add_argument("--skip-transcripts", action="store_true")
     ap.add_argument("--pause", type=float, default=0.7)
+    ap.add_argument("--offline", action="store_true", help="only re-parse saved statements into votes, no downloads")
     args = ap.parse_args()
+    if args.offline:
+        vpath = HIST / "votes_long.json"
+        votes = json.loads(vpath.read_text())
+        print("filled", fill_from_statements(votes), "meetings from statements")
+        vpath.write_text(json.dumps(dict(sorted(votes.items())), indent=1))
+        print(len(votes), "meetings,", min(votes), "to", max(votes))
+        return
 
     print("finding meetings ...")
     found = discover(args.y0, args.y1)
@@ -237,6 +283,9 @@ def main():
         vpath.parent.mkdir(parents=True, exist_ok=True)
         vpath.write_text(json.dumps(votes, indent=1))
 
+    added = fill_from_statements(votes)
+    vpath.write_text(json.dumps(dict(sorted(votes.items())), indent=1))
+    print(f"\nfilled {added} meetings from the statements (older minutes layouts)")
     n_dis = sum(len(v["against"]) for v in votes.values())
     print(f"\nvotes for {len(votes)} meetings, {n_dis} dissents in total")
     dirs = {}
