@@ -205,11 +205,19 @@ with desk:
             kpi(b, "v4", f"{eh_['v4']:+.2f}", "LLM per-voter + committee simulation", BLUE)
             kpi(c, "v5 fused", f"{eh_['v5_fused']:+.2f}", "LLM readings + 20-year model", AQUA)
             kpi(d, "20-year model alone", f"{eh_['v5_history_only']:+.2f}", "predicted a hike at every 2026 meeting, so it carries little signal", MUTED)
+            if dn.get("human"):
+                st.markdown(f"<div class='note'><b>{dn['human']['name']}'s own view</b> is {dn['human']['expected_hikes']:+.2f} 25bp hikes "
+                            f"(P(hike) {dn['human']['probs']['hike_25'] + dn['human']['probs']['hike_50']:.0%}), registered {dn['human']['registered']}. "
+                            "It is written separately and never fed into the engines, so the three views can be graded side by side on December 9.</div>",
+                            unsafe_allow_html=True)
         section("Model vs market", "Probability of each December outcome")
         fig = go.Figure()
         labels = [l for _, l in OUTS]
         fig.add_bar(name="v4", x=labels, y=[m4[o] for o, _ in OUTS], marker_color=BLUE, marker_line_width=0)
         fig.add_bar(name="v5 fused", x=labels, y=[m5[o] for o, _ in OUTS], marker_color=AQUA, marker_line_width=0)
+        hu = dn.get("human")
+        if hu:
+            fig.add_bar(name=hu["name"] + " (own view)", x=labels, y=[hu["probs"][o] for o, _ in OUTS], marker_color=YELLOW, marker_line_width=0)
         if mk:
             fig.add_bar(name="Market (WIRP)", x=labels, y=[mk[o] for o, _ in OUTS], marker_color=ORANGE, marker_line_width=0)
         fig.update_layout(barmode="group", bargap=0.35)

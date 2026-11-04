@@ -117,6 +117,13 @@ def build():
     note["expected_hikes"] = {"v4": eh(v4), "v5_fused": eh(v5), "v5_llm_only": eh(clean_probs(h5["llm"]["result"]["decision_probs"])),
                               "v5_history_only": eh(clean_probs(h5["history"]["result"]["decision_probs"])),
                               "market": eh(note["market"]) if note["market"] else None}
+    hv = ROOT / "data" / "human_view.json"
+    if hv.exists():                       # the analyst's own registered view, shown next to the engines (never fed into them)
+        h = json.loads(hv.read_text())
+        hp = clean_probs(h["probs"])
+        note["human"] = {"name": h.get("name", "Analyst"), "probs": hp, "registered": h.get("registered"), "source": h.get("source"),
+                         "expected_hikes": eh(hp)}
+        note["expected_hikes"]["human"] = eh(hp)
     if inp.get("vix") is not None:
         note["vix"] = inp["vix"]
     if inp.get("vix_percentile"):
