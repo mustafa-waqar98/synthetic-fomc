@@ -26,6 +26,8 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import requests
+
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS = ROOT / "corpus"
 OUT = ROOT / "profiles" / "claims"
@@ -133,18 +135,30 @@ def call_model(client, model, text, who, date, mock):
         first = re.split(r"(?<=[.!?])\s+", text.strip())[2] if len(text) > 200 else text[:60]
         return {"claims": [{"dimension": "other", "stance": None, "quote": first[:200], "note": "mock"}]}
     user = f"Speaker: {who}. Document date: {date}.\n\nTEXT:\n{text}"
+    # Plain HTTP call to the Messages API. This avoids SDK/dependency version problems.
+    err = None
     for attempt in range(4):
         try:
-            r = client.messages.create(model=model, max_tokens=3000,
-                                       system=SYSTEM, messages=[{"role": "user", "content": user}])
-            raw = r.content[0].text
+            r = requests.post(
+                "https://api.anthropic.com/v1/messages",
+                headers={"x-api-key": client, "anthropic-version": "2023-06-01",
+                         "content-type": "application/json"},
+                json={"model": model, "max_tokens": 3000, "system": SYSTEM,
+                      "messages": [{"role": "user", "content": user}]},
+                timeout=120)
+            if r.status_code != 200:
+                err = f"HTTP {r.status_code}: {r.text[:200]}"
+                if r.status_code in (400, 401, 403, 404):
+                    break          # retrying will not help
+                time.sleep(3 * (attempt + 1))
+                continue
+            raw = r.json()["content"][0]["text"]
             a, b = raw.find("{"), raw.rfind("}")
             return json.loads(raw[a:b + 1])
         except Exception as e:
+            err = repr(e)[:200]
             time.sleep(2 * (attempt + 1))
-            err = e
-    cause = repr(getattr(err, "__cause__", None))[:160]
-    print("  failed:", who, date, str(err)[:100], "| cause:", cause)
+    print("  failed:", who, date, err)
     return None
 
 
@@ -210,8 +224,7 @@ def main():
         load_dotenv(ROOT / ".env")
         if not os.getenv("ANTHROPIC_API_KEY"):
             sys.exit("No ANTHROPIC_API_KEY found in .env")
-        import anthropic
-        client = anthropic.Anthropic()
+        client = os.getenv("ANTHROPIC_API_KEY")   # passed through as the API key
 
     kept = dropped = done = 0
     with ThreadPoolExecutor(args.workers) as ex:
