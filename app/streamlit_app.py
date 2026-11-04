@@ -207,6 +207,15 @@ with desk:
         fig.update_layout(barmode="group", bargap=0.35)
         fig.update_yaxes(title="Probability", tickformat=".0%")
         show(fig, 320, legend=True)
+        if dn.get("vix") is not None:
+            section("Volatility backdrop", "Levels read intraday on the day the inputs were entered")
+            a, b, c, d = st.columns(4)
+            kpi(a, "VIX", f"{dn['vix']:.2f}", "30-day S&P implied vol", BLUE)
+            if dn.get("vix9d") is not None:
+                kpi(b, "VIX9D", f"{dn['vix9d']:.2f}", "9-day; December 9 enters its window about a week and a half before", AQUA)
+                kpi(c, "VIX9D minus VIX", f"{dn['vix9d'] - dn['vix']:+.2f}", "negative is normal; it flips when a near event is priced", YELLOW)
+            if dn.get("move_index") is not None:
+                kpi(d, "MOVE", f"{dn['move_index']:.1f}", "Treasury implied vol", ORANGE)
         section("Event volatility", "Is the meeting priced right? The extra variance in the SPX expiry after Dec 9, against what the model expects")
         ev_ = dn.get("event_vol")
         if ev_:
