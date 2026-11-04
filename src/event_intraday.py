@@ -114,20 +114,47 @@ def tests(df):
     return out
 
 
+CANDIDATES = {"12:30": 12 * 60 + 30, "14:00": 14 * 60, "14:15": 14 * 60 + 15}
+
+
+def spike_ratio(row, t):
+    """Volume in the busiest of the bars labelled t-1..t+2, divided by the median bar volume in the 35 minutes before. Volume only, no prices."""
+    spike = row.loc[t - 1: t + 2].max()
+    base = row.loc[t - 40: t - 5].median()
+    return float(spike / max(base, 1.0)) if pd.notna(spike) and pd.notna(base) else np.nan
+
+
 def check_times(n, cal, meetings_df):
-    bad = []
+    """For each meeting: which candidate release time (12:30, 14:00, 14:15) has the sharpest volume spike, versus the listed one.
+    status: confirmed (listed time is best, ratio >= 3), changed (another candidate is >= 3 and >= 1.5x the listed one), unclear (otherwise)."""
     cal = cal.set_index(pd.to_datetime(cal["decision_date"]))
+    rows = []
     for d in meetings_df["date"]:
         if d not in n.index or d not in cal.index:
             continue
-        r = int(cal.loc[d, "release_time"][:2]) * 60 + int(cal.loc[d, "release_time"][3:])
-        row = n.loc[d, r - 90: r + 90]
-        if row.notna().sum() < 20:
-            continue
-        spike = int(row.idxmax())
-        if not (r - 1 <= spike <= r + 3):
-            bad.append((d.date(), cal.loc[d, "release_time"], f"{spike // 60}:{spike % 60:02d}"))
-    return bad
+        listed = cal.loc[d, "release_time"]
+        ratios = {k: spike_ratio(n.loc[d], v) for k, v in CANDIDATES.items()}
+        best = max(ratios, key=lambda k: -1 if np.isnan(ratios[k]) else ratios[k])
+        rl, rb = ratios.get(listed, np.nan), ratios[best]
+        if best == listed and rb >= 3:
+            status = "confirmed"
+        elif best != listed and rb >= 3 and (np.isnan(rl) or rb >= 1.5 * rl):
+            status = "changed"
+        else:
+            status = "unclear"
+        rows.append({"decision_date": d.strftime("%Y-%m-%d"), "listed": listed, "best": best, "ratio_listed": rl, "ratio_best": rb, "status": status})
+    return pd.DataFrame(rows)
+
+
+def apply_checked(cal):
+    """Use the volume-checked release times if the file exists: 'changed' meetings take the detected time, 'unclear' ones are dropped."""
+    f = EV / "release_times_checked.csv"
+    if not f.exists():
+        return cal
+    c = pd.read_csv(f)
+    c = c[c["status"] != "unclear"].copy()
+    c["release_time"] = np.where(c["status"] == "changed", c["best"], c["listed"])
+    return c[["decision_date", "release_time"]]
 
 
 def main():
@@ -148,11 +175,16 @@ def main():
         pr = pd.read_csv(EV / "prices.csv", index_col=0, parse_dates=True)
         vix = pr["vix"]
     if a.check_times:
-        bad = check_times(n, cal, m)
-        print(f"{len(bad)} meetings where the trade-count spike is not within the minute before to 3 minutes after the listed release time:")
-        for b in bad:
-            print("  ", b[0], "listed", b[1], "busiest minute", b[2])
+        t = check_times(n, cal, m)
+        t.to_csv(EV / "release_times_checked.csv", index=False)
+        print(t["status"].value_counts().to_string(), "\n")
+        print("changed or unclear meetings (volume spike ratio at the listed time and at the best candidate):")
+        for _, r in t[t["status"] != "confirmed"].iterrows():
+            print(f"  {r['decision_date']}  listed {r['listed']} (x{r['ratio_listed']:.1f})  best {r['best']} (x{r['ratio_best']:.1f})  {r['status']}")
+        print("\nsaved data/events/release_times_checked.csv. The real test uses it automatically: 'changed' takes the detected time, 'unclear' is dropped.")
         return
+    if not a.synthetic:
+        cal = apply_checked(cal)
     df, dropped, short = build(px, m, cal, vix, iid)
     if a.synthetic:
         df["logvix"] = RNG.normal(3, 0.3, len(df))

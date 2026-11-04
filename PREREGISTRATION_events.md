@@ -105,3 +105,14 @@ Changes to Addendum 1, and nothing else:
   minute of peak ES volume (volume only, no returns). Any meeting where the two disagree by more than three minutes is reviewed against the Fed's own release timestamp
   and corrected or dropped. Corrections are made before the test is run and logged here.
 - SPY from WRDS is not used. The code for it stays in the repo, unused.
+
+### Addendum 3 (2026-11-03, written before the real intraday test has been run)
+
+The release-time check in Addendum 2 (compare the listed time with the minute of peak volume) was run once and is too crude: for 2013 onward the busiest
+minute near the release is usually the start of the press conference at 14:30, not the statement. It flagged 85 of about 130 meetings, mostly for that reason, so the
+flags carry no information about the listed times.
+
+Replacement, still using volume only and no returns: for each meeting, the volume spike (busiest of the bars labelled t-1 to t+2 divided by the median bar volume
+in the 35 minutes before) is computed at the three candidate times 12:30, 14:00 and 14:15. A meeting is confirmed if the listed time has the sharpest spike and the ratio is at least 3.
+It is changed if another candidate has a ratio of at least 3 and at least 1.5 times the listed one; the detected time is then used. Otherwise it is unclear and the meeting is dropped.
+The test code applies this automatically and reports how many meetings were confirmed, changed and dropped. Nothing else in the registered design changes.
