@@ -63,4 +63,29 @@ before the meeting, and on December 10 the realized outcome is recorded next to 
 
 ## Addenda
 
-(none yet)
+### Addendum 1 (2026-11-03, written before any intraday data has been pulled or looked at)
+
+Why: the daily test above (run once, as registered) found no link between dissents and the reaction. H1 to H3 all had Holm-adjusted p above 0.4, and
+the test could only detect about 1bp of 2-year yield move or 23bp of S&P move per dissent. Daily closes mix the 2pm news with five hours of other
+news, so the test was low-powered by construction. The result stands as the answer to H1 to H3 and is not re-run.
+
+New outcome, measured only after the release, so it does not overlap the FIN552 pre-announcement window:
+
+- Release time r: taken from the public meeting calendar (14:00 or 14:15 Eastern, depending on the year).
+- Instrument: SPY (WRDS TAQ), 1-minute prices. ES futures from Bloomberg as a cross-check where available.
+- R30 = |log return from r to r + 30 minutes|, in bp. RV30 = realized volatility from 1-minute returns over the same 30 minutes.
+- Excess = the outcome minus the average of the same clock-time window (r to r + 30 minutes) on the previous 60 ordinary trading days.
+  This removes time-of-day effects and the volatility regime.
+- Predictors and controls unchanged: dissents, size of the rate move, log VIX on the previous day.
+
+Hypotheses (one-sided, primary):
+
+- H4. More dissents mean a larger excess R30.
+- H5. More dissents mean a larger excess RV30.
+
+Secondary (exploratory, reported but not part of the Holm family): H6. The signed post-release return falls with the number of hawkish dissents and
+rises with the number of dovish ones. This uses signed returns only after the release; no pre-release window is touched.
+
+Same rules as above: OLS with HC1 errors, permutation test within VIX terciles (10,000 shuffles), Holm across H4 and H5, all results reported.
+The same pre-2020 and 2020 onward split is shown for stability only. Meetings without clean intraday data are dropped and counted, not imputed.
+The code is written and frozen before the data is loaded; the test is run once.
