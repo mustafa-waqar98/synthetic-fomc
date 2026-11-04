@@ -48,6 +48,7 @@ FULL = {"warsh": "Kevin Warsh", "williams": "John Williams", "barr": "Michael Ba
         "powell": "Jerome Powell", "waller": "Christopher Waller", "hammack": "Beth Hammack",
         "kashkari": "Neel Kashkari", "logan": "Lorie Logan", "paulson": "Anna Paulson"}
 
+HEDGE_NOTE = {"on": True}   # tell the model to be less certain when a record is thin or stale
 lock = threading.Lock()
 spent = {"in": 0, "out": 0, "stop": False}
 use_thinking_off = {"on": True}   # try to switch off hidden reasoning; fall back if the API rejects it
@@ -117,7 +118,7 @@ def short_card(member, asof):
     lines = [f"Evidence coverage: {len(claims)} verified claims from {len(docs)} documents; most recent dated "
              f"{latest or 'n/a'}" + (f" ({gap} days before this information cutoff)" if gap is not None else "") + "."
              + (" The record is THIN or STALE, so views may have shifted unobserved; keep the forecast less certain."
-                if thin else ""),
+                if thin and HEDGE_NOTE["on"] else ""),
              f"Voting record in the last two years: {p['votes']['meetings']} meetings, "
              f"{len(p['votes']['dissents'])} dissents."]
     for d in p["votes"]["dissents"]:

@@ -121,9 +121,12 @@ def main():
     ap.add_argument("--no-dissent-prior", action="store_true")
     ap.add_argument("--allow-dates", nargs="*", default=[], help="dates the leak scan should accept")
     ap.add_argument("--with-market", action="store_true", help="ablation only: allow market odds in the pack")
+    ap.add_argument("--no-hedge", action="store_true",
+                    help="keep the factual coverage line on each card but drop the 'be less certain' instruction")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--mock", action="store_true")
     args = ap.parse_args()
+    sim.HEDGE_NOTE["on"] = not args.no_hedge
 
     cutoff = args.known_on or (date.fromisoformat(args.asof) - timedelta(days=1)).isoformat()
     card_date = (date.fromisoformat(cutoff) + timedelta(days=1)).isoformat()   # claims dated <= cutoff
@@ -153,7 +156,7 @@ def main():
     print("leak scan: clean; market blinding: " + ("OFF (ablation)" if args.with_market else "clean"))
 
     fp = guards.fingerprint(args.model, sim.PERSONA, ELICIT, prior, ctx, *[cards[m][0] for m in members])
-    tag = ("_nopriors" if args.no_dissent_prior else "") + ("_withmarket" if args.with_market else "") + ("_mock" if args.mock else "")
+    tag = ("_nopriors" if args.no_dissent_prior else "") + ("_nohedge" if args.no_hedge else "") + ("_withmarket" if args.with_market else "") + ("_mock" if args.mock else "")
     out = ROOT / "outputs" / "elicit" / f"{args.asof}{tag}__{fp}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     store = json.loads(out.read_text()) if out.exists() else {
