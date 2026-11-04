@@ -50,6 +50,7 @@ FULL = {"warsh": "Kevin Warsh", "williams": "John Williams", "barr": "Michael Ba
 
 lock = threading.Lock()
 spent = {"in": 0, "out": 0, "stop": False}
+use_thinking_off = {"on": True}   # try to switch off hidden reasoning; fall back if the API rejects it
 
 
 def cost():
@@ -104,7 +105,7 @@ def short_card(member, asof):
     return "\n".join(lines), p
 
 
-def api(system, user, model, max_tokens=500):
+def api(system, user, model, max_tokens=2500):
     err = None
     for attempt in range(4):
         if spent["stop"]:
@@ -113,8 +114,13 @@ def api(system, user, model, max_tokens=500):
             r = requests.post("https://api.anthropic.com/v1/messages",
                               headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],
                                        "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                              json={"model": model, "max_tokens": max_tokens, "system": system,
-                                    "messages": [{"role": "user", "content": user}]}, timeout=120)
+                              json=dict({"model": model, "max_tokens": max_tokens, "system": system,
+                                         "messages": [{"role": "user", "content": user}]},
+                                        **({"thinking": {"type": "disabled"}} if use_thinking_off["on"] else {})),
+                              timeout=120)
+            if r.status_code == 400 and use_thinking_off["on"] and "thinking" in r.text.lower():
+                use_thinking_off["on"] = False      # this model does not accept that setting
+                continue
             if r.status_code != 200:
                 err = f"HTTP {r.status_code} {r.text[:150]}"
                 if r.status_code in (400, 401, 403, 404):
@@ -229,7 +235,7 @@ def main():
     toks_ctx = int(len(ctx.split()) * 1.4)
     toks_card = {m: int(len(cards[m][0].split()) * 1.4) for m in members}
     per_run_in = sum(2 * (toks_ctx + toks_card[m] + 350) for m in members) + 800 * len(members)
-    per_run_out = 24 * 130
+    per_run_out = 24 * 500
     est = args.runs * (per_run_in / 1e6 * PRICE_IN + per_run_out / 1e6 * PRICE_OUT)
     print(f"meeting {args.asof}: {len(members)} voters {members}")
     print(f"context {toks_ctx} tokens, cards avg {sum(toks_card.values()) // len(members)} tokens, pack: {'found' if Path(pack).exists() else 'MISSING'}")
