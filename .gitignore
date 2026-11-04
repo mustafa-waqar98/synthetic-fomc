@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+data/bloomberg_raw/*
+!data/bloomberg_raw/.gitkeep
+.streamlit/secrets.toml
