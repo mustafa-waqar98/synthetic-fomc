@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2019-03-25",
+ "source": "corpus/speeches/bowman/20190325a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "This educational disparity helps explain why the employment-to-population and labor force participation rates in rural areas are lower than in many urban areas.",
+   "note": "Sees rural labor participation gaps as a concern, tied to education."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Although the increase in problem loans associated with lower incomes has been modest, the Federal Reserve is monitoring the risk that has emerged in recent years.",
+   "note": "Monitors farm credit risk but calls the loan deterioration modest."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "One risk that we are actively monitoring is the recent and devastating flooding in the Midwest and its effect on both agriculture and rural communities across the region.",
+   "note": "Flagged Midwest flooding as an active risk to watch."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But let me be clear: I am optimistic about the future of rural America.",
+   "note": "General optimism about rural economic prospects."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

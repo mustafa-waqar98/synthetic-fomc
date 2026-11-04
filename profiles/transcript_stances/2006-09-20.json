@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So my recommendation then is no action today, and alternative B in the statement is amended by eliminating the phrase \u201con balance.\u201d",
+  "quote_ok": true,
+  "note": "Supported the hold; said inflation still too high but no deterioration, endorsed pausing.",
+  "voter": true,
+  "words": 2500
+ },
+ "mishkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So at this particular juncture I am very comfortable with B.",
+  "quote_ok": true,
+  "note": "Supports the hold; expresses inflation concern but favors statement-based signaling over tightening.",
+  "voter": true,
+  "words": 1054
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "But inflation remains uncomfortably high, and our forecast assumes only a very gradual moderation over the next two years.",
+  "quote_ok": true,
+  "note": "Leans hawkish: inflation risks predominant, wants more explicit disclosure; but comfortable with holding today under alternative B.",
+  "voter": true,
+  "words": 1718
+ },
+ "lacker": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I still think that the fed funds rate should be 5\u00bd percent to bring core inflation down rapidly enough.",
+  "quote_ok": true,
+  "note": "Dissented in favor of a 25bp hike; argued for tighter policy than adopted.",
+  "voter": true,
+  "words": 1697
+ },
+ "bies": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "First, I support no change today. I do not believe there has been enough information to change my mind from the last meeting.",
+  "quote_ok": true,
+  "note": "Supports the hold and alternative B; expresses worry about inflation but no serious disagreement.",
+  "voter": true,
+  "words": 1045
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Mr. Chairman. Since our last meeting, the data bearing on the near-term economic outlook suggest both slower economic growth and a bit less core price inflation going forward.",
+  "quote_ok": true,
+  "note": "Supports holding rates; favors alternative B with upward bias, consistent with the adopted hold and balanced statement.",
+  "voter": true,
+  "words": 1321
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Mr. Chairman. I favored a pause at the last meeting, and I haven't really heard or seen anything since then that would cause me to change that view.",
+  "quote_ok": true,
+  "note": "Supports the hold; but she also stresses inflation momentum must be checked before risks are balanced, a mild hawkish lean.",
+  "voter": true,
+  "words": 1250
+ },
+ "guynn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I don't know how we would rationalize or explain a departure today from the pause that we decided on at our last meeting.",
+  "quote_ok": true,
+  "note": "Guynn strongly favors another hold and says the medium-term forecast is not substantially altered, supporting the adopted action.",
+  "voter": true,
+  "words": 1212
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I\u2019m in favor of maintaining the current stance of policy.",
+  "quote_ok": true,
+  "note": "Supports holding rates unchanged, consistent with the adopted action; expresses no serious reservations.",
+  "voter": true,
+  "words": 1388
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am more concerned about the upside risks to inflation than downside risks to output and employment.",
+  "quote_ok": true,
+  "note": "Leans hawkish: worries about inflation upside risks, favors pause but sees markets too complacent; supports adopted action.",
+  "voter": true,
+  "words": 2080
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "From a prudent risk-management perspective, I think we made the appropriate decision to pause at the previous meeting, and again from a risk-management perspective, I think we should continue to pause at the moment.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; worries about upside inflation risk balanced by housing downside, and suggests minor wording tweaks only.",
+  "voter": true,
+  "words": 1792
+ }
+}

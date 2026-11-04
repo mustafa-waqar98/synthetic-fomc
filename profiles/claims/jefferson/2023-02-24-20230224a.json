@@ -1,0 +1,57 @@
+{
+ "member": "jefferson",
+ "date": "2023-02-24",
+ "source": "corpus/speeches/jefferson/20230224a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Fourth and most importantly, unlike in the late 1960s and 1970s, the Federal Reserve is addressing the outbreak in inflation promptly and forcefully to maintain that credibility and to preserve the \"well anchored\" property of long-term inflation expectations.",
+   "note": "Endorses prompt, forceful action to bring inflation down"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "The ongoing imbalance between the supply and demand for labor, combined with the large share of labor costs in the services sector, suggests that high inflation may come down only slowly.",
+   "note": "Inflation seen as persistent, not quickly fading"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "An important source of inflation pressures in this category has likely been the shortage of workers, which has pushed up labor costs at rates above those consistent with 2 percent inflation.",
+   "note": "Sees tight labor market as driving inflation, not as a weakness concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Central bankers are constantly warning of combatting inflationary shocks before those forces become embedded in inflation expectations.",
+   "note": "Favors responding to inflationary shocks before expectations drift"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "This is relevant as my colleagues on the FOMC and I strive to bring down actual inflation promptly in order to preserve the \"well anchored\" longer-term inflation expectations we see in the data.",
+   "note": "Implies continued tightening to bring inflation down; direction inferred, not explicit"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "but I do not attribute the persistence in inflation to a lack of Fed credibility.",
+   "note": "Rejects credibility gap as cause of persistent inflation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Third, the credibility of the central bank is higher now than it was in the 1960s and 1970s.",
+   "note": "Views Fed credibility as stronger than in the 1970s"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But current inflation dynamics are being driven by some pandemic-specific factors not seen in the historical data.",
+   "note": "Argues pandemic-specific factors limit model and history usefulness"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

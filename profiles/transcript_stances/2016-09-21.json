@@ -1,0 +1,110 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I recommend that we hold off raising the funds rate for the moment for two reasons.",
+  "quote_ok": true,
+  "note": "Favors waiting but signals a likely December hike; leans hawkish relative to adopted action with no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written, although I do have some unease about how forward leaning it is in terms of December, because I think the market is going to take it as making December highly likely.",
+  "quote_ok": true,
+  "note": "Speaker's remarks reflect Dudley, not the 'Dudley' in question wrongly; supported adopted action, with unease about forward guidance tilt.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "For today, I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supported adopted hold but favored moving in December; hawkish lean, no serious reservations about today's action.",
+  "voter": true,
+  "words": 1997
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I support alternative C. With unemployment and inflation at or near their longer-run levels, removing some accommodation is warranted.",
+  "quote_ok": true,
+  "note": "Speaker is George; the second passage is hers. Argued for an immediate rate hike, dissenting against the adopted hold.",
+  "voter": true,
+  "words": 1356
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "To me, it seems, therefore, appropriate to continue a fairly cautious approach and wait to see confirmation of further progress on inflation and tightening of resource constraints before removing further accommodation.",
+  "quote_ok": true,
+  "note": "Leans hawkish-cautious on removing accommodation, but supports the hold; signals comfort with the adopted action's wait-and-see stance.",
+  "voter": true,
+  "words": 2392
+ },
+ "williams": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I favor alternative C. We're at full employment, the labor market is robust, and inflation is on a path to meet our 2 percent target over the medium term.",
+  "quote_ok": true,
+  "note": "Speaker is Bullard, not Williams; content argues for a rate hike, so the transcript excerpt is Bullard's remarks.",
+  "voter": false,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "Thus, I am arguing for tightening now out of a concern that not doing so today will put the recovery at greater risk.",
+  "quote_ok": true,
+  "note": "Dissented in favor of a rate hike; argued economic progress and overshoot risks justify tightening now.",
+  "voter": true,
+  "words": 1268
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I would like to see more evidence that inflation would be moving toward the 2 percent target on a sustainable basis.",
+  "quote_ok": true,
+  "note": "Favors B (hold) but voices reservations: wants more inflation evidence before tightening; uneasy with forward-leaning language and characterization of balanced risks.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do not think there's a strong case for waiting, which means that I support alternative B and expect that if the economy continues on its current course, we should raise the federal funds rate at our December meeting.",
+  "quote_ok": true,
+  "note": "Adopted action held rates and said case for hike strengthened but wait for evidence; he favors earlier hike, supports the hold without dissent.",
+  "voter": true,
+  "words": 2499
+ },
+ "mester": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "In my view, there's a strong case for raising the funds rate target range 25 basis points today, and that's what I feel compelled to support.",
+  "quote_ok": true,
+  "note": "Argued for a 25bp hike, voted against the adopted hold; clearly tighter policy.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I prefer alternative A because I would like to see evidence of rising inflationary pressure before tightening.",
+  "quote_ok": true,
+  "note": "Leaned dovish, preferring to hold rates; the adopted action (hold) matches, but he favored a more patient stance.",
+  "voter": false,
+  "words": 995
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "For me, that argues for a more gradual path of increases but not a change in the direction of travel.",
+  "quote_ok": true,
+  "note": "Supports the hold with gradual future hikes; no dissent, consistent with adopted statement.",
+  "voter": true,
+  "words": 1542
+ }
+}

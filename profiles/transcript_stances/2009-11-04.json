@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Well, most people supported the actions in alternative B. That is my preference as well.",
+  "quote_ok": true,
+  "note": "Speaker is the Chairman; he states his preference for the adopted alternative B action and supports the statement's language.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Like everybody, I think, I support the policy actions set forth in alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted action; reservations concern only the 'including' phrase in the statement, not the policy action itself.",
+  "voter": true,
+  "words": 1247
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it does make sense in this environment to look ahead, though, and to think about potential sequences of events and actions and see if we can't take them on board in crafting our statement today.",
+  "quote_ok": true,
+  "note": "Leans hawkish on exit: favors asset sales first and wants exit conditions discussed; supports adopted action with reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think the changes themselves are pretty innocuous, and my view would be that there is a little risk there.",
+  "quote_ok": true,
+  "note": "Supported adopted statement; discussed language changes and agency debt purchases, endorsing the $175 billion figure.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I don't see a percentage in a lot of forward guidance at this point, and I would prefer simply to stick with the language that we used in September.",
+  "quote_ok": true,
+  "note": "Supports adopted stay-the-course action; wants September extended-period language kept, no tightening signal yet.",
+  "voter": true,
+  "words": 1571
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor the language of alternative B.",
+  "quote_ok": true,
+  "note": "Speaker is Kohn, but the transcript's policy remarks mix several speakers; Kohn's policy-stance passage supports the adopted action without serious reservations.",
+  "voter": true,
+  "words": 2455
+ },
+ "warsh": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think that the additions and the \"including\" phrase are actually quite useful.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans dovish on growth worries but endorses ending purchases on schedule and the forward guidance.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I don't see how our economy fully recovers without the true resolution of Fannie and Freddie and clarity in the role of government in housing finance and the structure of private-label loan securitizations.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B); reservations concern housing finance reform, not the policy itself.",
+  "voter": true,
+  "words": 1546
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B.",
+  "quote_ok": true,
+  "note": "Speaker endorsed alternative B, which matches the adopted action; remarks on policy communication and asset sales, no dissent.",
+  "voter": true,
+  "words": 2132
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree with alternative B.",
+  "quote_ok": true,
+  "note": "Evans supported the adopted action's language; his remarks focused on economic outlook and statement wording, not policy disagreement.",
+  "voter": true,
+  "words": 1179
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2021-10-19",
+ "source": "corpus/speeches/bowman/20211019a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Therefore, I see a risk that lack of childcare availability will continue to hold women back from participating in the labor force, which could be a drag on the economy.",
+   "note": "Sees childcare gaps as a modest risk to labor force recovery and growth."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The loss of these workers will limit the productive capacity of the economy, and may make it harder, or even impossible in the near term, to return to the high level of employment achieved before the pandemic.",
+   "note": "Worries that older worker exits may hinder a return to pre-pandemic employment."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "As the job market strengthens, many women, particularly minority women, say they are considering returning to the labor force.",
+   "note": "Describes the job market as strengthening, suggesting labor slack is easing."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

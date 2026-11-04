@@ -1,0 +1,57 @@
+{
+ "member": "warsh",
+ "date": "2010-06-28",
+ "source": "corpus/speeches/warsh/20100628a.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "In my view, any judgment to expand the balance sheet further should be subject to strict scrutiny.",
+   "note": "Opposes further balance sheet expansion absent clear, significant benefits."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "we should consider a gradual, prospective exit--communicated well-in-advance--from our portfolio of mortgage-backed securities.",
+   "note": "Favors gradual, telegraphed shrinking of MBS holdings."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "In my view, the macroeconomic effects of these extraordinary holdings are less significant",
+   "note": "Argues large holdings matter less for the economy than the policy rate."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Any sale of assets need not signal that policy rates are soon moving higher.",
+   "note": "Does not expect near-term rate hikes; comfortable with low rates for now."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Meanwhile, most broad measures of inflation remain subdued.",
+   "note": "Sees inflation as subdued, not a current worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "employers appear quite reluctant to add to payrolls.",
+   "note": "Concerned about weak hiring, though recovery is proceeding."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "a deliberate, well-communicated strategy that clearly differentiates the path of the Fed's policy rate from the size and composition of its balance sheet.",
+   "note": "Favors clear, explicit communication of policy tool strategy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "facts, not force, should be the predominant policy response",
+   "note": "Opposes overreacting to market stress with forceful interventions."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,15 @@
+{
+ "member": "waller",
+ "date": "2024-08-19",
+ "source": "corpus/speeches/waller/20240819a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Financial stability vulnerabilities, such as run risk, excessive leverage, and bubbly valuations, could amplify the effect of adverse shocks, potentially resulting in big economic losses and a slowdown in economic activity.",
+   "note": "Flags financial stability vulnerabilities as a key risk; no monetary policy stance expressed."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

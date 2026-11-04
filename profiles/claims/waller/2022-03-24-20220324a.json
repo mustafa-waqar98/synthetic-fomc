@@ -1,0 +1,39 @@
+{
+ "member": "waller",
+ "date": "2022-03-24",
+ "source": "corpus/speeches/waller/20220324a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "Second, earlier this month, we raised the target range for the federal funds rate above the effective lower bound and signaled that more policy tightening is likely appropriate in coming months.",
+   "note": "Backs further tightening after the March hike; hawkish direction"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Based on various measures of asking rents, some recent research suggests that the rate of rent inflation in the CPI will double in 2022.",
+   "note": "Expects rent inflation to accelerate, adding to inflation worries"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "with the economy already at maximum employment and experiencing a shortage of skilled workers, labor supply will likely continue to hold back the pace of new construction.",
+   "note": "Views labor market as at maximum employment, not a weakness concern"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "First, we acted by reducing and then stopping our asset purchases.",
+   "note": "Describes ending asset purchases as part of the tightening sequence"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "With housing costs gaining an ever-larger weight in the inflation Americans experience, I will be looking even more closely at real estate to judge the appropriate stance of monetary policy.",
+   "note": "Signals housing will shape his future policy stance judgments"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

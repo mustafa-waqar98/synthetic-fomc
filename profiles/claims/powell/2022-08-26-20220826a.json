@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2022-08-26",
+ "source": "corpus/speeches/powell/20220826a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The Federal Open Market Committee's (FOMC) overarching focus right now is to bring inflation back down to our 2 percent goal.",
+   "note": "Inflation reduction is the overriding priority; strongly concerned."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is running well above 2 percent, and high inflation has continued to spread through the economy.",
+   "note": "Describes inflation as far above target and spreading."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market is particularly strong, but it is clearly out of balance, with demand for workers substantially exceeding the supply of available workers.",
+   "note": "Sees labor market as strong, though accepts it must cool."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "We are moving our policy stance purposefully to a level that will be sufficiently restrictive to return inflation to 2 percent.",
+   "note": "Policy is moving toward restrictive territory, not yet there."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "In current circumstances, with inflation running far above 2 percent and the labor market extremely tight, estimates of longer-run neutral are not a place to stop or pause.",
+   "note": "Strongly favors continued rate increases; no pause."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "At some point, as the stance of monetary policy tightens further, it likely will become appropriate to slow the pace of increases.",
+   "note": "Expects eventually slowing hikes, but not yet."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "It is also true, in my view, that the current high inflation in the United States is the product of strong demand and constrained supply, and that the Fed's tools work principally on aggregate demand.",
+   "note": "Attributes inflation mainly to demand, which policy can address."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Restoring price stability will likely require maintaining a restrictive policy stance for some time.",
+   "note": "Signals a sustained restrictive path, with decision data-dependent."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The historical record cautions strongly against prematurely loosening policy.",
+   "note": "Opposes premature easing; wants to avoid repeating 1970s errors."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "We will keep at it until we are confident the job is done.",
+   "note": "Firm commitment to persist until inflation is clearly defeated."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

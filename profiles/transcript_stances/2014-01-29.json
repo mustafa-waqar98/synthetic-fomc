@@ -1,0 +1,101 @@
+{
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B at this meeting.",
+  "quote_ok": true,
+  "note": "Supports the adopted taper of $10 billion; some forward-guidance reservations, but no disagreement with the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I do think that, although our guidance is not the most beautiful thing in the world aesthetically, it is working pretty well.",
+  "quote_ok": true,
+  "note": "Speaker discusses guidance and labor market but gives no explicit view on the adopted taper; mostly supportive, no reservations voiced.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted $10B per-meeting taper; leans hawkish on labor wage pressures and downside risks but no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I also support alternative B, basically for all the reasons that people have articulated.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted action (alternative B taper pace); no reservations about the taper itself.",
+  "voter": true,
+  "words": 1843
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I have no significant disagreements with the baseline forecast.",
+  "quote_ok": true,
+  "note": "Supports adopted taper; leans hawkish, citing asset-price bubble risk and questioning low-rate guidance; no formal dissent.",
+  "voter": true,
+  "words": 2152
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the challenge is going to be, at least, that there is a reasonable likelihood that our 6\u00bd percent threshold will probably be met sooner than we originally anticipated.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors faster tapering and earlier tightening if the economy improves; supports the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "So the lessons of 2013 have convinced me\u2014anew, I would say\u2014that effective monetary policy at the zero lower bound really requires a quantitative approach to forward guidance.",
+  "quote_ok": true,
+  "note": "Argued for tighter-leaning forward guidance and reduced dovishness, but voted for alternative B; asset-purchase cut is hawkish-adjacent, support with reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "As to the options before us, I support option B.",
+  "quote_ok": true,
+  "note": "Supported adopted taper, but wanted to have done more last time and keep the book open for more easing.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think it's appropriate to reduce the pace of purchases by another $10 billion today.",
+  "quote_ok": true,
+  "note": "Supports the adopted $10 billion taper; flagged forward-guidance concerns but no dissent on the action.",
+  "voter": true,
+  "words": 1598
+ },
+ "williams": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B. In December, we took our first step on the road toward ending our purchase program, and alternative B continues on this road at a steady pace consistent with the improving economy.",
+  "quote_ok": true,
+  "note": "Williams is the second speaker in this excerpt; the remarks shown are from Williams, who supports B with mild dovish cautions about labor-market language and forward guidance.",
+  "voter": false,
+  "words": 1822
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Compared with a year ago, the number of contacts reporting that they expect to expand employment during the next 12 months increased substantially.",
+  "quote_ok": true,
+  "note": "Supports the taper and sees a stronger economy; leans hawkish on labor market outlook but no reservations expressed.",
+  "voter": true,
+  "words": 1026
+ }
+}

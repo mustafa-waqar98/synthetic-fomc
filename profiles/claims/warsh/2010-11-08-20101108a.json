@@ -1,0 +1,57 @@
+{
+ "member": "warsh",
+ "date": "2010-11-08",
+ "source": "corpus/speeches/warsh/20101108a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I am less optimistic than some that additional asset purchases will have significant, durable benefits for the real economy.",
+   "note": "Skeptical of further easing via asset purchases, leaning against more accommodation."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "In my view, these risks increase with the size of the Federal Reserve's balance sheet. As a result, we cannot and should not be as aggressive as conventional policy rules--cultivated in more benign environments--might judge appropriate.",
+   "note": "Wants restraint on balance sheet expansion due to rising risks."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "If the recent weakness in the dollar, run-up in commodity prices, and other forward-looking indicators are sustained and passed along into final prices, the Fed's price stability objective might no longer be a compelling policy rationale.",
+   "note": "Concerned about inflation risks from dollar and commodity moves, conditional on persistence."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "high levels of unemployment, stagnant wages",
+   "note": "Views unemployment as high and real, though not a case for more monetary easing."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Monetary policy can surely have great influence--most notably by establishing stable prices and appropriate financial conditions--on the real economy.",
+   "note": "Frames policy as having influence but reserves the view that tools are limited; mild signal only."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "The FOMC did not make an unconditional or open-ended commitment. And I consider the FOMC's action as necessarily limited, circumscribed, and subject to regular review.",
+   "note": "Favors conditional, reviewable commitments rather than open-ended ones."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Extraordinary measures tend to beget extraordinary countermeasures. Second-order effects can have first-order consequences.",
+   "note": "Worried about spillovers and second-order effects of policy and currency shifts."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed can lose its hard-earned credibility--and monetary policy can lose its considerable sway--if its policies overpromise or underdeliver.",
+   "note": "Emphasizes credibility and avoiding overpromising as constraints on policy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

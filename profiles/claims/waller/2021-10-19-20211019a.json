@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2021-10-19",
+ "source": "corpus/speeches/waller/20211019a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Hence, I believe that we should soon commence tapering our asset purchases.",
+   "note": "Favors starting tapering now; leans toward less accommodation."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "I support the FOMC beginning to reduce asset purchases following our meeting in November.",
+   "note": "Supports reducing asset purchases, a step toward a smaller balance sheet."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I believe we have now met that criterion despite the disappointing jobs reports for August and September.",
+   "note": "Views employment progress as substantial; labor concern is modest."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "That said, I am still greatly concerned about the upside risk that elevated inflation will not prove temporary.",
+   "note": "Strong concern that high inflation may persist."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "if my upside risk for inflation comes to pass, with inflation considerably above 2 percent well into 2022, then I will favor liftoff sooner than I now anticipate.",
+   "note": "Conditional preference for earlier rate hikes if inflation persists."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Bottlenecks have been worse and are lasting longer than I and most forecasters expected, and an important question that no one knows the answer to is how long these supply problems will persist.",
+   "note": "Concerned supply bottlenecks are persistent, though still expects them to fade."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Importantly, this action should not tighten financial conditions, since a later 2021 tapering has already been priced in by most participants.",
+   "note": "Sees tapering as not meaningfully tightening; policy still accommodative."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I do not expect liftoff to occur soon after tapering is completed. The two policy actions are distinct.",
+   "note": "Gives explicit view on the path of rate liftoff relative to tapering."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I have said in the past that I favor a pace of tapering that would result in the end of asset purchases by the middle of 2022.",
+   "note": "Specifies preferred tapering pace ending mid-2022."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

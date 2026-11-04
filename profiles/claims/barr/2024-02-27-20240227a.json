@@ -1,0 +1,39 @@
+{
+ "member": "barr",
+ "date": "2024-02-27",
+ "source": "corpus/speeches/barr/20240227a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Margining practices should be conservative and appropriately risk-sensitive because financial markets can change rapidly.",
+   "note": "Supervisory view: margins should be conservative and responsive to market changes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Waiting to increase margins until markets become volatile and the risks apparent can, ironically, create additional risk.",
+   "note": "Argues against reactive margin increases; favors anticipatory risk-sensitive margining."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Importantly, weakening standards on margin or terms and conditions should not be a negotiation point to win business.",
+   "note": "Opposes loosening margin standards to win competitive business."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "liquidation of leveraged Treasury positions by hedge funds appears to have contributed to the Treasury market stress in March 2020.",
+   "note": "Views leveraged hedge fund Treasury unwinds as a contributor to market stress."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As we noted, the exploratory analysis will not affect bank capital requirements.",
+   "note": "States that the counterparty exploratory analysis is supervisory, not a capital tool."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

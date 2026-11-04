@@ -1,0 +1,75 @@
+{
+ "member": "waller",
+ "date": "2023-07-13",
+ "source": "corpus/speeches/waller/20230713a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "fighting inflation remains my top priority, and I believe we will get there.",
+   "note": "Inflation fighting is top priority; strong concern about inflation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I see two more 25-basis-point hikes in the target range over the four remaining meetings this year as necessary to keep inflation moving toward our target.",
+   "note": "Favors two more hikes in 2023, a clearly hawkish direction."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I see no reason why the first of those two hikes should not occur at our meeting later this month.",
+   "note": "Explicitly wants a hike at the July meeting."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I believe we will need to keep policy restrictive for some time in order to have inflation settle down around our 2% target.",
+   "note": "Views policy as needing to stay restrictive for an extended period."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "However, despite these welcome signs of softening, the labor market is still very robust.",
+   "note": "Sees labor market as robust, not a concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "wage growth continues to be above what would support returning inflation to 2 percent.",
+   "note": "Wage growth too high for inflation target, a hawkish labor view."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": null,
+   "quote": "The robust strength of the labor market and the solid overall performance of the U.S. economy gives us room to tighten policy further.",
+   "note": "Economy strong enough to support further tightening."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "the policy tightening we have conducted this year has been appropriate and also that more policy tightening will be needed to bring inflation back to our 2 percent target.",
+   "note": "Views past tightening as appropriate, more needed."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "we usually specify our policy intentions well ahead of time through the use of forward guidance.",
+   "note": "Values forward guidance as a tool signaling future policy."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "This is welcome news, but one data point does not make a trend.",
+   "note": "Welcomes June CPI but wants sustained improvement before confidence."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "With the banking sector sound and resilient, fighting inflation remains my top priority",
+   "note": "Banking stress seen as contained, freeing focus on inflation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

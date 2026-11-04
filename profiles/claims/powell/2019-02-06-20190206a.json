@@ -1,0 +1,15 @@
+{
+ "member": "powell",
+ "date": "2019-02-06",
+ "source": "corpus/speeches/powell/20190206a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Monetary policy can be a powerful tool to achieve these ends, but, in truth, its powers are dwarfed by larger forces, such as the productivity of the American people and the strength of their finances.",
+   "note": "Modest view of monetary policy's power relative to broader economic fundamentals; no rate direction stated."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

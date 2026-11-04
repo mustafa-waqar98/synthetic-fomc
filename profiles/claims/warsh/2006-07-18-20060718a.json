@@ -1,0 +1,39 @@
+{
+ "member": "warsh",
+ "date": "2006-07-18",
+ "source": "corpus/speeches/warsh/20060718a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will not be addressing the immediate economic outlook or the recent conduct of monetary policy.",
+   "note": "Speaker explicitly declines to signal views on the outlook or policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "will not, in my view, put at risk their strong balance sheets or impede the solid expansion of business spending.",
+   "note": "Sees corporate cash drawdown as not threatening balance sheets or investment."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Debt ratios may rise from their current low levels, and a modest slippage in corporate credit quality may result.",
+   "note": "Expects modest deterioration in corporate credit quality as cash falls."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "should some emerging trends, such as lower required interest coverage ratios, gain traction, they might induce a more pronounced deterioration in credit quality than is currently expected.",
+   "note": "Flags loosening lending standards as a risk to credit quality."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Based on the evidence available to date, I believe that the uncertainty resulting from the regulatory and legal environment has had meaningful economic implications for business investment and cash holdings.",
+   "note": "Believes regulatory uncertainty has meaningfully weighed on business investment."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

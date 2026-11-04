@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2017-03-03",
+ "source": "corpus/speeches/powell/20170303a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should have serious reservations about our ability to keep a generally circulating digital currency safe and secure over the long run.",
+   "note": "Skeptical that a central bank digital currency could be kept secure long-term."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A central bank issued digital currency would compete with these and other innovative private-sector products and may stifle innovation over the long run.",
+   "note": "Opposes central bank digital currency as likely to stifle private innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To my mind, they should also consider whether the private sector can substantially meet the same needs.",
+   "note": "Prefers private-sector solutions over central bank digital currency."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the near term, this approach seems more likely than fully open systems to provide the needed governance and management to address operational, security, and financial risks.",
+   "note": "Favors permissioned DLT systems for near-term risk management."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I strongly encourage the industry and other stakeholders to continue the work of bringing ubiquitous real-time payments systems and services to the U.S. market.",
+   "note": "Strongly supports industry-led real-time payments development."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

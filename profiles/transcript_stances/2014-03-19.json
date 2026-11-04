@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree that this is something we ought to do today.",
+  "quote_ok": true,
+  "note": "Yellen, as Chair, backed the revised forward guidance; she favored keeping paragraph 6 and urged the Committee to adopt the statement.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I suspect we might be needing to raise the federal funds rate sooner than the Tealbook does.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors earlier rate hikes and more symmetric guidance, while supporting the adopted taper and statement.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I continue to support the easy part, as President Pianalto mentioned, which is the reduction in LSAPs.",
+  "quote_ok": true,
+  "note": "Supports the adopted taper but flags hawkish concern about asset-market excess and urges tiptoeing; no outright dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "I am dissenting because the new forward guidance weakens the credibility of the commitment to return inflation to the 2 percent target from below, and because it fosters policy uncertainty that hinders economic activity.",
+  "quote_ok": true,
+  "note": "Dissented; leaned dovish, wanting quantitative guidance tied to lower unemployment and inflation thresholds, plus stronger inflation-catch-up commitment.",
+  "voter": true,
+  "words": 2348
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B, although the SEP results do give me some pause, as they did President Evans.",
+  "quote_ok": true,
+  "note": "Supports the adopted action (alternative B); raises some caution about SEP results but no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I still expect the economy to rebound to about a 3 percent growth trajectory over the remainder of the year as the fiscal drag abates and consumer spending and business fixed investment are supported by buoyant financial conditions.",
+  "quote_ok": true,
+  "note": "Leans hawkish: more optimistic on growth, sees inflation drifting up, but supports the adopted action; no stated reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I strongly support alternative B.",
+  "quote_ok": true,
+  "note": "Speaker is Williams, but the quote is from a different remark; Williams' own remarks here cover economic outlook and housing, not an explicit policy vote. Adopted action supported, no reservations expressed.",
+  "voter": false,
+  "words": 1742
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I preferred providing more, rather than less, clarity in our guidance.",
+  "quote_ok": true,
+  "note": "Leaned hawkish: preferred inflation-floor guidance; supports adopted alternative B, favoring clarity over flexibility.",
+  "voter": true,
+  "words": 987
+ },
+ "stein": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports adopted action; mainly financial-stability and forward-guidance remarks, no clear hawkish or dovish lean on purchases.",
+  "voter": true,
+  "words": 2148
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think a dovish dissent at this meeting does increase the risk of a perception in the market that this is a hawkish surprise.",
+  "quote_ok": true,
+  "note": "Supports the action; leans hawkish on normalization caution, but endorses the statement and taper continuation.",
+  "voter": true,
+  "words": 2500
+ }
+}

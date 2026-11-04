@@ -1,0 +1,57 @@
+{
+ "member": "cook",
+ "date": "2023-01-06",
+ "source": "corpus/speeches/cook/20230106a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation remains far too high, despite some encouraging signs lately, and is therefore of great concern.",
+   "note": "Explicitly calls inflation far too high and of great concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Crucially, we must be vigilant to ensure that pandemic-era cost pressures and disruptions do not have lasting effects on inflation.",
+   "note": "Emphasizes vigilance against persistence of inflation pressures."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Any de-anchoring of expectations would be a major concern, as it could cause the high inflation that we have been experiencing to prove more persistent.",
+   "note": "Treats de-anchoring of expectations as a major concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "an important source of inflation pressures in this category is the shortage of workers, which has pushed up labor costs at rates above those consistent with 2 percent inflation.",
+   "note": "Sees tight labor market as a driver of inflation, not weakness."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "If cost shocks and supply disruptions keep inflation elevated for a long enough period, households' and firms' inflation expectations could move higher",
+   "note": "Worries repeated supply shocks could unanchor expectations, favoring a response."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I will monitor these comparisons to ensure that inflation expectations remain well anchored.",
+   "note": "Active monitoring of expectations to guard against persistence."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think it is quite possible that the organization of production and supply chains will look different in the coming years from the way they did before the pandemic",
+   "note": "Expects more frequent supply disruptions to shape future inflation."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": null,
+   "quote": "I would caution against putting too much weight on the past few favorable monthly data reports.",
+   "note": "Signals data-dependent caution rather than declaring a policy path."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

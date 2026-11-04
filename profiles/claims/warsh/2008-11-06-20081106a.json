@@ -1,0 +1,57 @@
+{
+ "member": "warsh",
+ "date": "2008-11-06",
+ "source": "corpus/speeches/warsh/20081106a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Indications of economic activity in the United States have turned decidedly negative. The economy contracted slightly in the third quarter, and the recent data on sales and production suggest that the fourth quarter will be weak.",
+   "note": "Sees economy weakening sharply; implies growth concern rather than inflation concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Indications of economic activity in the United States have turned decidedly negative.",
+   "note": "Frames downturn as a significant growth risk, not a tight market"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "The economy contracted slightly in the third quarter, and the recent data on sales and production suggest that the fourth quarter will be weak.",
+   "note": "Focus on contraction and weak demand; no inflation worry expressed"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Still, the depth and duration of this period of weak economic activity remain highly uncertain.",
+   "note": "Weak activity outlook suggests leaning toward accommodation, though not explicit"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "But stability in and of itself should not be the be-all and end-all of policy. Rather, actions fostering financial stability should be temporary, providing a bridge to a new, more effective financial architecture.",
+   "note": "Wants emergency financial support to be temporary, not open-ended"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "When appropriate, and after due consideration, the Fed has chosen to employ its balance sheet, authority, and credibility to lessen the harm to the real economy.",
+   "note": "Accepts balance sheet use in crisis, but cautions against overreach"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "But we should resist the temptation to play a larger role than statutorily mandated or economically prudent.",
+   "note": "Warns against expanding the Fed's crisis role beyond mandate"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Financial stability, moreover, should not be equated with an absence of volatility.",
+   "note": "Views financial stability as distinct from calm markets; a conceptual stance"
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

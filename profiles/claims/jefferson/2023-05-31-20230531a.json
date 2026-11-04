@@ -1,0 +1,57 @@
+{
+ "member": "jefferson",
+ "date": "2023-05-31",
+ "source": "corpus/speeches/jefferson/20230531a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has come down substantially since last summer, but it is still too high, and by some measures progress has been decelerating recently, particularly in the core services sector.",
+   "note": "Inflation down but still too high; moderate concern, not alarm"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "A decision to hold our policy rate constant at a coming meeting should not be interpreted to mean that we have reached the peak rate for this cycle.",
+   "note": "Favors further firming; a pause does not signal peak rates"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "skipping a rate hike at a coming meeting would allow the Committee to see more data before making decisions about the extent of additional policy firming.",
+   "note": "Open to skipping a hike to gather more data"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Since late last year, the Federal Open Market Committee has slowed the pace of rate hikes as we have approached a stance of monetary policy that will be sufficiently restrictive to return inflation to 2 percent over time.",
+   "note": "Policy is approaching sufficiently restrictive, not yet there"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "History shows that monetary policy works with long and variable lags, and that a year is not a long enough period for demand to feel the full effect of higher interest rates.",
+   "note": "Argues restrictive effects from past hikes are still to come"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While my base case forecast for the U.S. economy is not a recession, higher interest rates and lower earnings could test the ability of businesses to service debt.",
+   "note": "Base case is no recession, but downside risks to firms are noted"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I expect spending and economic growth to remain quite slow over the rest of 2023, due to tight financial conditions, low consumer sentiment, heightened uncertainty, and a decline in household savings",
+   "note": "Expects slow growth through 2023 from several headwinds"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I expect those strains to lead to a further tightening in credit supply from banks that will weigh on economic activity.",
+   "note": "Expects bank credit tightening to weigh on activity"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

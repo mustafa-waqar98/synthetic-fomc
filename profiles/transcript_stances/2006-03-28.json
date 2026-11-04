@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So my recommendation to the Committee is that we raise the federal funds rate target 25 basis points today.",
+  "quote_ok": true,
+  "note": "Argued for a 25bp hike, the adopted action, with flexibility to pause in May; mild hawkish lean on inflation risk, no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree with President Stern that an orderly cooling of these markets with moderate effects on growth is the most likely outcome, but we just do not know yet.",
+  "quote_ok": true,
+  "note": "Speaker discusses economic outlook, not explicitly the rate decision; implicitly the 'some further policy firming' view is not endorsed or rejected, so stance is neutral.",
+  "voter": true,
+  "words": 1412
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The initial response to last fall's shocks embodied expectations of a lower path for the funds rate and a greater rise in inflation.",
+  "quote_ok": true,
+  "note": "Supports the hike; leans hawkish, citing tighter resource utilization and inflation risks, with no stated reservations.",
+  "voter": true,
+  "words": 1097
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I'm optimistic about inflation because I see us ending 2006 at roughly full employment, with the unemployment rate in the vicinity of its current level.",
+  "quote_ok": true,
+  "note": "Supports the hike but signals hawkish concern; wants to avoid market expectations of a higher endpoint.",
+  "voter": true,
+  "words": 2500
+ },
+ "guynn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Mr. Chairman. I like what we did\u2014there's a lot to like about the last two days.",
+  "quote_ok": true,
+  "note": "Remarks concern meeting format, not policy; no stance on the rate action expressed.",
+  "voter": true,
+  "words": 2069
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Overall, I really am not seeing a lot in the way of warning signs that inflationary pressures are building.",
+  "quote_ok": true,
+  "note": "Speaker discusses outlook and risks but never explicitly endorses or opposes the adopted 25bp hike; reads as neutral-to-supportive, leaning cautious on inflation.",
+  "voter": true,
+  "words": 946
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I\u2019d rather take the risk at the margin that we\u2019re pushing it up a bit than the risk that we end up pushing it down.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike and the B-type statement, leaning toward firmer policy; no serious reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "bies": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I'm in support of a 25 basis point increase today.",
+  "quote_ok": true,
+  "note": "Supports the adopted hike; flags liquidity as inflation risk and doubts whether tightening should stop yet, a hawkish lean.",
+  "voter": true,
+  "words": 1857
+ },
+ "olson": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Notably there is a significant absence of concern expressed about inflationary pressure: None of the three CEOs expressed concern that they are feeling the effect of inflation.",
+  "quote_ok": true,
+  "note": "Speaker reports bank CEO contacts and meeting process; no explicit view on the rate decision itself.",
+  "voter": true,
+  "words": 849
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I, too, support the 25 basis point increase in the federal funds rate and would just like to make a couple of points about the market and market expectations.",
+  "quote_ok": true,
+  "note": "Supports the hike; leans hawkish on inflation expectations and wants vigilance, though no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kroszner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Raising interest rates in the short-term may have a damping effect rather than an increasing effect on longer rates.",
+  "quote_ok": true,
+  "note": "Supported the 25bp hike; emphasized inflation vigilance and credibility, hawkish-leaning, no reservations.",
+  "voter": true,
+  "words": 1892
+ }
+}

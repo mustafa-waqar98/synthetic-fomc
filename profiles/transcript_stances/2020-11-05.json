@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think that our current policy stance is appropriate.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; leaves asset purchases unchanged, mild reservations about downside risks only.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I believe that our current highly accommodative policy is appropriate in these circumstances and is consistent with our revised monetary policy strategy.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold and accommodative stance; flags stale asset-purchase language, a process concern rather than dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "daly": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So if the modal outcome for the virus goes forward and we have continued steady growth, as many of us think, next year, then we're going to face the situation of unemployment coming down only gradually, inflation moving up only gradually, and us feeling impatient that we might have used all of our tools and we can't really do more.",
+  "quote_ok": true,
+  "note": "Supports adopted alternative B; urges more forceful forward guidance and says policy should not be withdrawn, leaning dovish.",
+  "voter": true,
+  "words": 2500
+ },
+ "kaplan": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree with alternative B as written.",
+  "quote_ok": true,
+  "note": "Explicitly endorsed the adopted action; supported keeping current stance and asset purchases, with no hawkish or dovish reservations stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Accordingly, it will remain appropriate to maintain a highly accommodative monetary policy stance for quite some time as we seek to eliminate shortfalls from maximum employment and achieve inflation that runs moderately above the 2 percent longer-run goal for some time.",
+  "quote_ok": true,
+  "note": "Speaker explicitly supports alternative B, the adopted action, with no reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Clarida supports the adopted statement; discusses forward guidance and asset purchases, no reservations voiced.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Further targeted fiscal support will be needed, alongside monetary accommodation, to turn this K-shaped recovery into a broad-based and strong recovery.",
+  "quote_ok": false,
+  "note": "Supports the adopted action; leans dovish, urging more accommodation and fiscal support, with no stated disagreement.",
+  "voter": true,
+  "words": 2500
+ },
+ "harker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written, but I still have a few concerns.",
+  "quote_ok": true,
+  "note": "Supports adopted action; reservations concern forward guidance wording for future meetings, not the action itself.",
+  "voter": true,
+  "words": 2483
+ },
+ "bowman": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "But, at some point in the not-too-distant future, I hope conditions will allow us to begin gently guiding expectations toward a gradual reduction in the pace of our purchases.",
+  "quote_ok": true,
+  "note": "Leans hawkish on asset purchases: wants to begin guiding toward tapering, but explicitly not scaling back now; supports adopted action.",
+  "voter": true,
+  "words": 2478
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I'd be comfortable using what Governor Clarida called a status quo bias and taking some additional time to be sure that we're implementing the right changes in that communication and doing so at an appropriate time.",
+  "quote_ok": true,
+  "note": "Speaker is Quarles, but the passage quoted is from Bowman; Quarles's remarks here are on financial stability, not policy. Ambiguous; scored neutral.",
+  "voter": true,
+  "words": 2500
+ }
+}

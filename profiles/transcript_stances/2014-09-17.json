@@ -1,0 +1,101 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I would like to encourage everybody to provide as many concrete suggestions, any ideas you have about forward guidance, as soon as possible.",
+  "quote_ok": true,
+  "note": "Speaker is the Chair, not a policy voter arguing a position; remarks concern process and wording, not a clear stance on the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "So, Madam Chair, with great reluctance\u2014and I signaled this to you earlier\u2014I will not support alternative B.",
+  "quote_ok": true,
+  "note": "Argued for earlier tightening, dissented; wanted removal of 'considerable time' guidance and emphasized financial excess.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I have to say, I increasingly find some attraction in the first formulation, because if you leave in the reference to the end of the asset purchase program, then it says six months from the end of October, which means around the end of April, and then you don't have to change.",
+  "quote_ok": true,
+  "note": "Powell's remarks focus on forward guidance wording and monetary control; he leans toward keeping the guidance language, consistent with the adopted statement.",
+  "voter": true,
+  "words": 1692
+ },
+ "kocherlakota": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "I think this lack of transparency about our collective outlook is robbing the economy of useful near-term stimulus, and, Madam Chair, I hope that we can find a way to fix this gap in our communications in the near future.",
+  "quote_ok": true,
+  "note": "Argues for more accommodation: wants statement to signal unemployment falling below natural rate; supports patience on liftoff; adopted action not opposed.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly supports alternative B, consistent with the adopted steady-course action; no substantive reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Backs the adopted action and forward guidance; no reservations about the policy stance expressed.",
+  "voter": false,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "For today, Madam Chair, I, at least, am fine with ratifying the resolution that has been put in front of us.",
+  "quote_ok": true,
+  "note": "Speaker supports the adopted action; remarks focus on testing and communications, not the rate or asset-purchase decision itself.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In my view, the forward guidance that liftoff will be a \"considerable time after the asset purchase program ends\" is nearly obsolete.",
+  "quote_ok": true,
+  "note": "Supports adopted taper; urges earlier, hawkish-leaning change to forward guidance on liftoff timing.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I hope we've learned the lesson from the 1990s and from 2003 onward that you have to think about how much you raise the interest rate and what might happen if you raise it more than you should.",
+  "quote_ok": true,
+  "note": "Supports the statement but leans hawkish on normalization timing and notice; no serious reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think that \"significant\" is a problem.",
+  "quote_ok": true,
+  "note": "Opposes time-dependent guidance, prefers state-dependent language; objects to the forward guidance, signaling hawkish reservations and dissent on the statement.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supported the adopted action, with no reservations; emphasized continuity and deferring a commitment on liftoff.",
+  "voter": true,
+  "words": 1925
+ }
+}

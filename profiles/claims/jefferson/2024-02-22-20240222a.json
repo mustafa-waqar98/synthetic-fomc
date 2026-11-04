@@ -1,0 +1,69 @@
+{
+ "member": "jefferson",
+ "date": "2024-02-22",
+ "source": "corpus/speeches/jefferson/20240222a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "Our strong actions have moved our policy rate well into restrictive territory, and our restrictive stance of monetary policy is putting downward pressure on economic activity and inflation.",
+   "note": "Sees current policy as well into restrictive territory."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "If the economy evolves broadly as expected, it will likely be appropriate to begin dialing back our policy restraint later this year.",
+   "note": "Expects rate cuts to begin later in 2024, leaning toward easing."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I remain cautiously optimistic about our progress on inflation",
+   "note": "Cautiously optimistic that disinflation is on track."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "That disappointing CPI reading highlights that the disinflation process is likely to be bumpy.",
+   "note": "Concerned the disinflation path will be uneven after a weak CPI print."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "In addition, we always need to keep in mind the danger of easing too much in response to improvements in the inflation picture.",
+   "note": "Warns against premature easing that could stall disinflation."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "First, as I mentioned at the beginning, consumer spending could be even more resilient than I currently expect it to be, which could cause progress on inflation to stall.",
+   "note": "Sees resilient spending as a key upside risk to inflation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the labor market remains tight and job openings remain about 20 percent above their pre-pandemic level",
+   "note": "Views labor market as still tight, not a major worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The fact that the unemployment rate and layoffs have remained low in the U.S. economy over the past year amid disinflation suggests that there is a path to restoring price stability",
+   "note": "Sees a path to disinflation without large unemployment rises."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Third, geopolitical risks could remain elevated, and a widening of the conflict in the Middle East could have greater effects on commodity prices, such as oil, and on global financial markets.",
+   "note": "Flags oil and geopolitical shocks as a key risk to watch."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I will be reviewing the totality of incoming data in assessing the economic outlook and the risks surrounding the outlook and in judging the appropriate future course of monetary policy.",
+   "note": "Emphasizes data dependence rather than explicit guidance on the path."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

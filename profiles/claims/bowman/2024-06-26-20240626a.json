@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-06-26",
+ "source": "corpus/speeches/bowman/20240626a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "However, with average core CPI inflation this year through May running at an annualized rate of 3.8 percent, notably above average inflation in the second half of last year, I expect inflation to remain elevated for some time.",
+   "note": "Expects inflation to stay elevated; concerned but not alarmed"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to raise the target range for the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled or reversed.",
+   "note": "Open to hikes if inflation progress stalls"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I will remain cautious in my approach to considering future changes in the stance of policy.",
+   "note": "Favors holding rates for now, no cut urgency"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "At its current setting, our monetary policy stance appears to be restrictive",
+   "note": "Sees current policy as restrictive"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Despite some further rebalancing between supply and demand, the labor market remains tight.",
+   "note": "Sees labor market as tight, not a worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Geopolitical developments could also pose upside risks to inflation, including the risk that spillovers from regional conflicts could disrupt global supply chains, putting additional upward pressure on food, energy, and commodity prices.",
+   "note": "Worried about geopolitical supply shocks feeding inflation"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a preset course.",
+   "note": "Prefers data dependence over explicit guidance on the path"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "In my view, the concerns are well-founded.",
+   "note": "Strongly opposes the Basel III endgame proposal as drafted"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2021-02-16",
+ "source": "corpus/speeches/bowman/20210216a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The challenge is doing neither too little to be effective to achieve the public benefit of government oversight, nor too much to prevent the regulated businesses from meeting their customers' needs.",
+   "note": "Stresses balance: regulation can be too light or too heavy; no monetary stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Some regulation is appropriate and necessary but striking the right balance means that at some point regulation can go too far and end up reducing the public's welfare.",
+   "note": "Views excessive regulation as a welfare cost, a concern about burden."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is necessary that a full and careful practical analysis of costs and benefits be a part of every rulemaking.",
+   "note": "Wants formal cost-benefit analysis before any rule is adopted."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the Volcker rule was aimed at curbing proprietary trading by large banks, but it ended up creating significant compliance costs for community banks, which are not involved in this type of trading.",
+   "note": "Criticizes one-size-fits-all rules that burden small banks unnecessarily."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We have also considered the impact of our actions, seeking to revise rules that impose significant costs to community banks but provide limited benefit to safety and soundness, consumer protection, or financial stability.",
+   "note": "Favors revising rules with high cost and low benefit for community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Many of the most important improvements to the Federal Reserve's regulatory framework involve tailoring rules to fit to the size, business model, and risk profiles of community banks.",
+   "note": "Champions tailoring of rules by bank size and risk profile."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "rules and supervisory judgments must have a legitimate prudential purpose, and in the majority of cases must not be solely punitive.",
+   "note": "Supervision should be remedial and prudential, not punitive."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe we should consider revisions to that framework that would better reflect the competition that smaller banks face in an industry quickly being transformed by technology and non-bank financial companies.",
+   "note": "Wants merger antitrust framework revised to favor small bank competition."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am concerned about inflation expectations and the general psychology.",
+  "quote_ok": true,
+  "note": "Supports the 75bp cut but voices hawkish inflation-expectations concerns and dollar worries; no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "geithner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I fully support the language and the action in alternative A.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted 75bp cut and statement; reservations only on wording and public dispersion of views.",
+  "voter": true,
+  "words": 2276
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I will support alternative A, as the Chairman recommends, and I take particular comfort in the narrative and language in A as being a very important next step for us to guard against risks on the currency front and on the inflation front.",
+  "quote_ok": true,
+  "note": "Supports adopted 75bp cut; says 50 vs 75 bp was a hard call but not consequential.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I think 75 basis points, Mr. Chairman, is way too much.",
+  "quote_ok": true,
+  "note": "Opposed the 75bp cut, arguing it was excessive and that the policy action was inefficacious; dissented in favor of less easing.",
+  "voter": true,
+  "words": 2360
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I also support your proposal, both the action and the language of alternative A.",
+  "quote_ok": true,
+  "note": "Explicitly supported the adopted 75bp cut and statement language; mild inflation caveats, no serious reservations.",
+  "voter": true,
+  "words": 1568
+ },
+ "stern": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I strongly support the recommendation and the language that goes with it.",
+  "quote_ok": true,
+  "note": "Stern explicitly supported the 75bp cut and statement language; no hawkish or dovish dissent expressed.",
+  "voter": true,
+  "words": 1063
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Nevertheless, as I assess the economic environment this morning relative to where I was in January, particularly given the prospects of yet larger wealth losses stemming from the real estate market and certainly the chance for even greater impairment to the functioning of our credit markets, I think the downside risks to economic growth continue to outweigh the upside risks to inflation.",
+  "quote_ok": true,
+  "note": "Speaker expresses downside growth risks dominating, but says nothing explicit on the 75bp cut or whether she supported it.",
+  "voter": true,
+  "words": 822
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I believe that the recent increases in inflation expectations mean that the real funds rate has already fallen either below zero or close to zero depending on how we measure it.",
+  "quote_ok": true,
+  "note": "Opposed the 75bp cut, preferring a pause; argued real rates already too low and inflation expectations fragile.",
+  "voter": true,
+  "words": 2451
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think the fire is a bit hotter than I had expected in my earlier discussions, and it comes particularly through capital pressures in the financial institutions.",
+  "quote_ok": true,
+  "note": "Speaker discusses financial stress and credit conditions at length, but never explicitly endorses or rejects the 75bp cut; no clear policy position.",
+  "voter": true,
+  "words": 2076
+ },
+ "mishkin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do support alternative A, but I would like to give some perspective on that because I may have a different take than others on this.",
+  "quote_ok": true,
+  "note": "Supports the 75bp cut but says it takes out too little insurance, leaning hawkish on inflation risks while backing the action.",
+  "voter": true,
+  "words": 2500
+ }
+}

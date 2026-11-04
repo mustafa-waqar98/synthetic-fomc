@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So understanding that more stimulus would be good, as suggested by the Taylor rule, for example, I think that it would be better to stand pat on the purchases this time.",
+  "quote_ok": true,
+  "note": "Supports the adopted action of standing pat on purchases, citing watchful waiting and exit-strategy understanding; no serious reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I think it would be more confusing than illuminating to the markets.",
+  "quote_ok": true,
+  "note": "Speaker favored B alternatives on statement wording and questioned added detail, supporting the adopted statement's approach; some reservations about balance sheet costs and risks.",
+  "voter": true,
+  "words": 1608
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think we're really groping in the dark here. I think we need to recognize that.",
+  "quote_ok": true,
+  "note": "Supports adopted action but with hawkish reservations about reserves, crowding out, and inflation risk; on policy, leans toward less accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I do think a slow, gradual recovery is the most likely outcome.",
+  "quote_ok": true,
+  "note": "Speaker discusses outlook and inflation, not explicit support or opposition to the adopted action; reads as broadly consistent with the statement.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I am particularly concerned about the labor market, where the data are appalling.",
+  "quote_ok": true,
+  "note": "Leans dovish: sees weak outlook and downside risks, but supports the adopted hold-and-purchases action without stating serious objection.",
+  "voter": true,
+  "words": 1923
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I favor alternative B, which I interpret as no change in our policy.",
+  "quote_ok": true,
+  "note": "Supported adopted action (no change beyond the existing program); worried about meandering policy, but no serious reservation.",
+  "voter": true,
+  "words": 2300
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I strongly support the alternative B language that says that the Committee is prepared to make further adjustments in timing and overall amounts \"as appropriate, in view of the evolving economic outlook and conditions in financial markets.\"",
+  "quote_ok": true,
+  "note": "Supports adopted action; ambivalence noted, but favors wait-and-see and clearer conditionality language rather than more or less accommodation.",
+  "voter": true,
+  "words": 1120
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I was extremely uncomfortable with the Treasury purchases when we last met. I continue to be extremely uncomfortable with them.",
+  "quote_ok": true,
+  "note": "Opposed expanding Treasury purchases; favored patience and less lurchy policy, but accepted alternative B framing.",
+  "voter": true,
+  "words": 2174
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I am going to support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; expresses reservations about program effectiveness and purchase-size uncertainty but no serious objection.",
+  "voter": true,
+  "words": 1770
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "On the merits, I think that President Yellen stated the economic conditions better than I could, and I subscribe to her analysis.",
+  "quote_ok": true,
+  "note": "Favors alternative B with minimal change from March statement; supports adopted action, though wants to avoid signaling more.",
+  "voter": true,
+  "words": 1482
+ }
+}

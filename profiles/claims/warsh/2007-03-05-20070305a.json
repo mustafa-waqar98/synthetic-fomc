@@ -1,0 +1,747 @@
+{
+ "member": "warsh",
+ "date": "2007-03-05",
+ "source": "corpus/speeches/warsh/20070305a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests current policy may not be as tight as liquidity signals imply"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance on inflation expectations, mildly concerned"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible source of inflationary pressure"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts yield curve inversion as a recession signal"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames policy priority as balancing the dual mandate"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "markets are functioning well amid higher volatility, market discipline appears effective as investors are reviewing their positions, and overall liquidity does not appear to be in short supply.",
+   "note": "Judges current market functioning as healthy despite volatility"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Liquidity-driven low risk premiums mean policy may look less restrictive than it is."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Hedged concern that excess liquidity could fuel inflation pressure."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "there are compelling reasons to suspect that level of liquidity is affecting the slope of the yield curve, and lessening its predictive power.",
+   "note": "Views the flat or inverted yield curve as a weaker recession signal now."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Risk spreads, however, appear less exceptional given the remarkable strength of the corporate sector.",
+   "note": "Sees corporate credit spreads as justified, not a clear sign of excess risk-taking."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames policy priority as macroeconomic stability under the dual mandate."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Doubts policy is restrictive; suggests it may be looser than it appears"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible inflation risk, though framed hypothetically"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance on anchored inflation expectations"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The U.S. economy continues to demonstrate extraordinary resilience, no doubt supported by the ability of financial markets to absorb substantial shocks.",
+   "note": "Views the real economy as resilient, not a labor-market worry"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the inverted yield curve as a recession signal"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Prioritizes balanced macro stabilization over a specific directional call"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible source of inflationary pressure, not a current certainty."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy is not as tight as market liquidity signals would imply."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "No explicit directional call; emphasizes balanced policy over a specific move."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the yield curve's recession signal because liquidity compresses term premiums."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We policymakers must ask whether liquidity conditions are obscuring signals from financial asset prices that we would otherwise use to gauge the performance of the real economy.",
+   "note": "Views market prices as harder to read for the real economy under high liquidity."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I take some comfort from these implied forward spreads to suggest that investors may not be unduly sanguine about potential credit losses beyond the near-term.",
+   "note": "Reads forward credit spreads as not signaling excessive complacency about longer-run losses."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Stresses vigilance on anchored inflation expectations, a mild concern rather than alarm."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Flags excess liquidity as a possible inflation risk, hedged with 'in theory'."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Doubts policy is restrictive given loose liquidity conditions; not clearly too loose."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But, there are compelling reasons to suspect that level of liquidity is affecting the slope of the yield curve, and lessening its predictive power.",
+   "note": "Discounts the yield curve's recession signal because liquidity distorts term premiums."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Risk spreads, however, appear less exceptional given the remarkable strength of the corporate sector.",
+   "note": "Sees corporate spreads as justified by fundamentals, not evidence of excess liquidity."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames policy priority as macroeconomic stability under the dual mandate."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible source of inflation pressure, though framed as theoretical."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Stresses vigilance to keep inflation expectations anchored."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Doubts policy is restrictive, given low risk premiums and high liquidity."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Risk spreads, however, appear less exceptional given the remarkable strength of the corporate sector.",
+   "note": "Does not see corporate spreads as a clear sign of excessive risk-taking."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the yield curve's recession signal because liquidity distorts it."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance on anchored inflation expectations, a mild hawkish signal."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees loose liquidity as a possible source of inflation pressure."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy may be less tight than market-based signals imply."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Downplays the yield curve as a recession signal, so less worried about weakness."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "This possibility cannot be ruled out.",
+   "note": "Takes seriously the risk of investor overconfidence and excessive risk-taking."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Doubts policy is restrictive once liquidity and risk premiums are considered"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible source of inflation pressure, though framed as theoretical"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Stresses vigilance on inflation expectations, without signaling urgency"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Priority is balanced macro stability under the dual mandate, not a specific rate move"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance on anchored inflation expectations, a mild hawkish lean."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible inflation risk, though framed as theoretical."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy may not be as tight as market signals imply."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the yield curve as a recession signal, so less worried about weakness."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Risk spreads, however, appear less exceptional given the remarkable strength of the corporate sector.",
+   "note": "Does not see corporate spreads as evidence of dangerous reach for yield."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames policy priority as balanced stabilization under the dual mandate."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy may not be as tight as market conditions alone imply"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Hedged concern that liquidity could fuel inflation"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance on anchored inflation expectations"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But, there are compelling reasons to suspect that level of liquidity is affecting the slope of the yield curve, and lessening its predictive power.",
+   "note": "Discounts yield curve inversion as a recession signal"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Risk spreads, however, appear less exceptional given the remarkable strength of the corporate sector.",
+   "note": "Sees credit spreads as consistent with strong fundamentals, not excess risk-taking"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy is not clearly restrictive once liquidity is considered"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees excess liquidity as a possible source of inflation pressure"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance to keep inflation expectations anchored"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We policymakers must ask whether liquidity conditions are obscuring signals from financial asset prices that we would otherwise use to gauge the performance of the real economy.",
+   "note": "Flags that liquidity may distort market signals used for policy"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Stresses vigilance on inflation expectations, a mild hawkish concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible source of inflationary pressure"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Doubts policy is restrictive given loose financial conditions"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the yield curve's recession signal due to liquidity"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames the policy objective as overall macroeconomic stability"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Doubts policy is restrictive given current liquidity and risk premiums."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible source of inflation pressure, though framed as theoretical."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance on anchored inflation expectations."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The U.S. economy continues to demonstrate extraordinary resilience, no doubt supported by the ability of financial markets to absorb substantial shocks.",
+   "note": "Views the economy as resilient, not weak."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the yield curve as a recession signal, implying limited growth worry."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "there are compelling reasons to suspect that level of liquidity is affecting the slope of the yield curve, and lessening its predictive power.",
+   "note": "Argues liquidity distorts yield curve signals, so markets may be misread."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible source of inflation pressure, though hedged as theoretical."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance to keep inflation expectations anchored."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy may not be restrictive enough given liquidity-based evidence."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The U.S. economy continues to demonstrate extraordinary resilience, no doubt supported by the ability of financial markets to absorb substantial shocks.",
+   "note": "Describes the economy as resilient, not showing weakness."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the inverted yield curve as a recession signal."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Other observers note the rise in the second half of last year in the share of new bond issuance that is rated highly speculative, and an increase in purchase and debt-multiples for leveraged buy-outs, suggesting some pick-up in risk-taking that may be indicative of overconfidence. This possibility cannot be ruled out.",
+   "note": "Takes seriously the risk that investor overconfidence is building."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames the policy priority as macroeconomic stability over financial conditions."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In addition, policymakers need to encourage sound risk management by private participants as the first line of defense against financial instability.",
+   "note": "Prefers private risk management as first line of defense over policy action."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees excess liquidity as a conditional risk of inflationary pressure."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance to keep inflation expectations anchored."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy may not be as restrictive as market signals imply."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames policy priority as macroeconomic stability under the dual mandate."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Risk spreads, however, appear less exceptional given the remarkable strength of the corporate sector.",
+   "note": "Doubts that low corporate spreads signal excessive risk-taking."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts yield curve inversion as a recession signal given liquidity effects."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees liquidity as a possible source of inflationary pressure, though framed as theoretical."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests market-based signals understate how loose policy may be."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The U.S. economy continues to demonstrate extraordinary resilience, no doubt supported by the ability of financial markets to absorb substantial shocks.",
+   "note": "Views the economy as resilient, not showing labor-market weakness."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Stresses vigilance on anchored inflation expectations."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "there are compelling reasons to suspect that level of liquidity is affecting the slope of the yield curve, and lessening its predictive power.",
+   "note": "Yield curve inversion may overstate recession risk due to liquidity effects."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests current policy may be less restrictive than liquidity-distorted markets imply"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees excess liquidity as a possible source of inflation pressure, a modest concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance on anchored inflation expectations"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames policy goal as balancing the dual mandate, not a single objective"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Stresses vigilance on inflation expectations, a moderate concern rather than alarm."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Sees excess liquidity as a possible but unconfirmed inflation risk."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy may not be as restrictive as market signals imply."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames policy goal as balancing the dual mandate, no explicit direction."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The U.S. economy continues to demonstrate extraordinary resilience, no doubt supported by the ability of financial markets to absorb substantial shocks.",
+   "note": "Views the US economy as resilient, implying little need for easing."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the yield curve recession signal due to liquidity-driven term premiums."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests current policy may not be as restrictive as market signals imply."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Flags excess liquidity as a possible source of inflation pressure, though hedged as theoretical."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance on anchored inflation expectations."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "there are compelling reasons to suspect that level of liquidity is affecting the slope of the yield curve, and lessening its predictive power.",
+   "note": "Yield curve inversion less reliable as recession signal due to liquidity-driven term premiums."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Risk spreads, however, appear less exceptional given the remarkable strength of the corporate sector.",
+   "note": "Corporate spreads not seen as signaling excessive risk-taking."
+  },
+  {
+   "dimension": "other",
+   "stance": 0,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Priority is balanced macro stabilization under the dual mandate, no clear directional bias."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy may not be clearly restrictive, though other factors also matter"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Mild concern that excess liquidity could fuel inflation, stated as a theoretical risk"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Surely, policymakers must be vigilant to maintain output stability and low and anchored inflation expectations.",
+   "note": "Emphasizes vigilance on anchored inflation expectations"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The U.S. economy continues to demonstrate extraordinary resilience, no doubt supported by the ability of financial markets to absorb substantial shocks.",
+   "note": "Views the economy as resilient, not a near-term weakness concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Yield curve inversion less likely to signal weakness due to lower term premium"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "Frames policy priority as macroeconomic stability under the dual mandate"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Liquidity conditions could, in theory, lead to lower-than-justified risk premiums that stimulate aggregate demand or otherwise generate excessive inflationary pressures.",
+   "note": "Flags inflation risk from excess liquidity, but only hypothetically ('in theory')."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Implies policy is not very restrictive once liquidity and risk premiums are considered."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the yield curve's recession signal as distorted by liquidity-driven term premiums."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Risk spreads, however, appear less exceptional given the remarkable strength of the corporate sector.",
+   "note": "Sees corporate spreads as justified by fundamentals, not a clear excess-liquidity signal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I take some comfort from these implied forward spreads to suggest that investors may not be unduly sanguine about potential credit losses beyond the near-term.",
+   "note": "Forward spreads suggest markets are not complacent about longer-term credit losses."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hence, job number one for the Federal Open Market Committee is to choose a course for policy to best keep the macroeconomy on an even keel.",
+   "note": "States the priority of stabilizing the macroeconomy over reacting to liquidity signals."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "If liquidity conditions and risk premiums of the last several quarters were the sole basis by which to judge the stance of monetary policy, it would be hard to conclude that monetary policy has been restrictive.",
+   "note": "Suggests policy may be less tight than liquidity and risk premiums imply."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Thus, to the extent that low long-term Treasury yields and the negative slope of the yield curve reflects a lower term premium, rather than a lower expected short rate, it is less likely to signal future economic weakness.",
+   "note": "Discounts the yield curve inversion as a recession signal, a benign read on growth."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I take some comfort from these implied forward spreads to suggest that investors may not be unduly sanguine about potential credit losses beyond the near-term.",
+   "note": "Sees some caution in longer-dated credit pricing, a modest concern about credit risk."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "suggesting some pick-up in risk-taking that may be indicative of overconfidence. This possibility cannot be ruled out.",
+   "note": "Takes seriously that investor overconfidence and excess risk-taking may be building."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "There may be good fundamental reasons for risk and risk premiums to be relatively low and for liquidity and confidence to be reasonably strong.",
+   "note": "Leans toward the view that current low risk premiums may be fundamentally justified."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "An empirical link, however, between financial market volatility and output and inflation volatility is less established.",
+   "note": "Doubts that low financial volatility reliably signals macroeconomic risk; no policy direction stated."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In addition, the level of far-forward credit spreads is broadly consistent with risk premiums evident in U.S. equity markets.",
+   "note": "Sees credit and equity risk premiums as broadly normal, not signaling stretched markets."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

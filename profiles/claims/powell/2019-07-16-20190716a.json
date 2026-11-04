@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2019-07-16",
+ "source": "corpus/speeches/powell/20190716a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "A strong labor market with plentiful job openings has supported labor force participation.",
+   "note": "Sees the labor market as strong, not a worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Despite low unemployment and solid overall growth, inflation pressures remain muted.",
+   "note": "Inflation is running below target and is not a concern."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "We are carefully monitoring these developments and assessing their implications for the U.S economic outlook and inflation, and will act as appropriate to sustain the expansion, with a strong labor market and inflation near its symmetric 2 percent objective.",
+   "note": "Signals readiness to ease policy to support the expansion and inflation."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "Broadly across different economies, so-called unconventional monetary policies have generally been successful at lowering interest rates and supporting economic recovery",
+   "note": "Views unconventional tools, including asset purchases, as having worked well."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "clear, transparent communication about the economy, the risks, and our policy responses is critical for the effectiveness of our tools and for our accountability to the public in a democratic society.",
+   "note": "Values clear, transparent communication as key to policy effectiveness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the neutral rate of interest will remain low, and policymakers will continue to operate in an environment in which the risk of hitting the effective lower bound is much higher than before the crisis.",
+   "note": "Expects low neutral rate and frequent effective lower bound constraints."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

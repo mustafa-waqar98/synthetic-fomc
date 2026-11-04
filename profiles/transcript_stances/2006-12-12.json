@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I also take the position I do because I believe that our reference to policy firming is simply not credible.",
+  "quote_ok": true,
+  "note": "Supported the hold but wanted to drop the firming bias; leans hawkish-leaning on the wording, not on the rate, and is not dissenting.",
+  "voter": true,
+  "words": 2500
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "My outlook for the economy hasn't changed much since our last meeting, but I have become more concerned about the risk to the outlook for real growth.",
+  "quote_ok": true,
+  "note": "Supports the hold; growth-risk concern is dovish-leaning but she gives no explicit view on the rate action; I score her neutral to the hold.",
+  "voter": true,
+  "words": 872
+ },
+ "geithner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I would be comfortable with \"recent indicators have been mixed.\"",
+  "quote_ok": true,
+  "note": "Supports holding rates; endorses softened statement language, no reservations about the adopted action.",
+  "voter": true,
+  "words": 642
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the pause initiated back in August is paying dividends.",
+  "quote_ok": true,
+  "note": "Supports holding rate; leans hawkish, citing upside inflation risks as predominant over downside growth risks.",
+  "voter": true,
+  "words": 1635
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "In past meetings I have expressed my misgivings about whether our strategy is going to bring inflation down fast enough.",
+  "quote_ok": true,
+  "note": "Favored alternative C with hawkish inflation concerns; did not support a hike but signaled serious reservations about the adopted hold.",
+  "voter": true,
+  "words": 1109
+ },
+ "poole": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "My own assessment is that outcomes above or below the forecast on both output and inflation have roughly equal probabilities; they've cut it right down the middle.",
+  "quote_ok": true,
+  "note": "Speaker supports the Greenbook forecast as sensible; no explicit policy action position, so scored as neutral.",
+  "voter": true,
+  "words": 1101
+ },
+ "bies": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support leaving the rate unchanged today because I still believe that the risks are to the upside on inflation and so we need to persevere at this level for a while.",
+  "quote_ok": true,
+  "note": "Supports the hold, leaning hawkish on inflation risks; objects to weighting statement language toward weakness.",
+  "voter": true,
+  "words": 233
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "No one should be or can be expected to repudiate his or her past positions\u2014say, on comfort zones\u2014but we can think about not elevating the topic, not bringing it up so much ourselves, not pushing it further in public while the Committee is deliberating.",
+  "quote_ok": true,
+  "note": "Remarks concern communication norms, not the policy action; no stance on the rate decision expressed.",
+  "voter": true,
+  "words": 597
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I, too, favor no change in the federal funds rate today and agree on the risk assessment in section 4.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; focuses on wording and market communication, not a clear tilt toward tighter or looser policy.",
+  "voter": true,
+  "words": 300
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think it is important to acknowledge in section 2 some of the slowing that we've seen.",
+  "quote_ok": true,
+  "note": "Remarks concern statement wording on slowing growth and housing; no explicit policy-rate position stated.",
+  "voter": true,
+  "words": 260
+ },
+ "mishkin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I am comfortable keeping it this way.",
+  "quote_ok": true,
+  "note": "Supports hold; leans hawkish, wants real rates to rise and keeps the tightening-bias risk language unchanged.",
+  "voter": true,
+  "words": 665
+ }
+}

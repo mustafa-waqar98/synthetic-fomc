@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2019-02-28",
+ "source": "corpus/speeches/powell/20190228b.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Signs of upward pressure on inflation appear muted despite the strong labor market.",
+   "note": "Sees inflation pressures as muted, not a current worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "core inflation, which excludes volatile food and energy prices and often provides a better signal of where inflation is heading, is currently running just a touch below our 2 percent objective.",
+   "note": "Core inflation slightly below target, not a concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Nearly all job market indicators are better than a few years ago, and many are at their most favorable levels in decades.",
+   "note": "Labor market viewed as very strong"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Among prime-age men, participation has been falling for more than 60 years, with the decline averaging about 1.5 percentage points per decade",
+   "note": "Concerned about long-run decline in prime-age participation"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "the Federal Open Market Committee (FOMC) will be patient as we determine what future adjustments to the target range for the federal funds rate may be appropriate",
+   "note": "Signals patience and a hold on rates for now"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This common-sense risk-management approach has served the Committee well in the past.",
+   "note": "Endorses patient, risk-management approach to policy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the Fed has neither the tools nor the mandate to directly address the forces that are holding back labor force participation.",
+   "note": "Views labor participation as outside Fed's remit"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

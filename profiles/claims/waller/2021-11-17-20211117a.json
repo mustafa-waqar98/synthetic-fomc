@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2021-11-17",
+ "source": "corpus/speeches/waller/20211117a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My skepticism about the need for a CBDC, which I still hold, comes in part from the real and rapid innovation taking place in payments.",
+   "note": "Skeptical of a retail CBDC; favors private payments innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I believe that we are a long way from a monopoly in stablecoin issuance; I see a lot of interest in offering this type of payments competition and ensuring that there are relatively few barriers to entry.",
+   "note": "Strongly favors competition and low entry barriers for stablecoins."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I disagree with the notion that stablecoin issuance can or should only be conducted by banks, simply because of the nature of the liability.",
+   "note": "Opposes restricting stablecoin issuance to banks; wants a level playing field."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "having stablecoins scale rapidly is not a concern as long as there is sufficient competition within the stablecoin industry and from the existing banking system.",
+   "note": "Rapid stablecoin scaling acceptable given competition."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "But it does not necessarily mean imposing the full banking rulebook, which is geared in part toward lending activities, not payments.",
+   "note": "Favors narrow, payments-focused regulation rather than full bank rules."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "there is no need to apply restrictions on commercial companies from owning or controlling intermediaries in these arrangements.",
+   "note": "Opposes separation of banking and commerce for stablecoin intermediaries."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The first is the risk of a destabilizing run.",
+   "note": "Identifies run risk as a key concern for stablecoins lacking oversight."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Today stablecoins lack that oversight, and its absence does create risks.",
+   "note": "Views current stablecoin oversight gap as a genuine risk."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

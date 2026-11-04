@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The purpose of the second of these changes was to bring the language of the directive in line with the more accurate language that has been used for several years now in your postmeeting statements.",
+  "quote_ok": true,
+  "note": "Remarks are staff briefing on alternatives and housekeeping changes; no personal policy position stated; voted with the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I don't think it's appropriate policy to raise rates today.",
+  "quote_ok": true,
+  "note": "Opposed the rate hike; dissented in substance but reluctantly went along with the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I can support alternative B today, in large part because of its important state-dependent characterization of our gradual adjustment path.",
+  "quote_ok": true,
+  "note": "Supports the adopted hike, but with dovish reservations: risk-management case for delay remained strong.",
+  "voter": true,
+  "words": 1859
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Madam Chair. I unequivocally support alternative B as written.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted action; remarks on the Fed funds rate hike and gradual path are consistent with the statement, no reservations.",
+  "voter": true,
+  "words": 1958
+ },
+ "lacker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I continue to see a rate increase as well justified, and I support alternative B.",
+  "quote_ok": true,
+  "note": "Lacker's remarks refer to the Fifth District and a rate increase he supports; the quoted sentence is from Lockhart? No\u2014quote is from the speaker's remarks on rate increase support.",
+  "voter": true,
+  "words": 1652
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B, and I'm satisfied that the statement as written will serve as effective communication of the Committee's momentous decision in alternative B.",
+  "quote_ok": true,
+  "note": "Lockhart's remarks shown are his, supporting the liftoff; hawkish-leaning mainly by favoring liftoff, with cautionary reservations on inflation expectations.",
+  "voter": true,
+  "words": 1249
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "For these reasons, I place a lot of weight on the message that the pace of normalization is likely to be gradual, albeit data dependent.",
+  "quote_ok": false,
+  "note": "Dissented on liftoff timing, preferring to wait; her remarks lean hawkish-reserved while favoring a gradual path.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe the considered answer to that question is \u201cyes,\u201d which we\u2019ll talk about tomorrow.",
+  "quote_ok": true,
+  "note": "Supports the hike; also sees upside risks to growth, a mildly hawkish tilt. No serious reservations voiced.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I will support alternative B today.",
+  "quote_ok": true,
+  "note": "Supports adopted action; reservations are about inflation test being a closer call, but no dissent.",
+  "voter": true,
+  "words": 1434
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports the hike; leans hawkish by calling for normalization now, though signals a shallow path and caution.",
+  "voter": true,
+  "words": 2500
+ }
+}

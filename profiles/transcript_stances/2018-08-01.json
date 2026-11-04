@@ -1,0 +1,83 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If things do turn out roughly as expected, I would likely see it as appropriate to raise the target range for the federal funds rate another notch at that meeting.",
+  "quote_ok": true,
+  "note": "Supported holding rates; leaned toward future tightening, no serious reservations about the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted hold, but leans hawkish-leaning concern about moving to restrictive; cites possible September hike, dropping accommodative language.",
+  "voter": false,
+  "words": 2289
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Barring any dramatic change in the outlook, I fully expect that a rate increase will be appropriate at our next meeting.",
+  "quote_ok": true,
+  "note": "Leans hawkish: expects further hikes and removal of accommodative language; supports adopted hold.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I accept alternative B and the associated statement language. But if the economy continues to perform as anticipated, I will support increasing the funds rate at our next meeting, with further increases later this year and next year.",
+  "quote_ok": true,
+  "note": "Accepted the hold but argued for a hike at the next meeting and more later; hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "barkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B. The economy's performance continues to merit our persistence on the gradual path we've outlined.",
+  "quote_ok": true,
+  "note": "Supports holding rates at the adopted action; favors continuing the gradual path, no reservations about the decision.",
+  "voter": true,
+  "words": 1769
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Holding the policy rate unchanged at this meeting is consistent with the gradual pace of tightening that I feel is appropriate.",
+  "quote_ok": true,
+  "note": "Supports holding rates unchanged, consistent with adopted action; some hawkish-leaning emphasis on gradual tightening.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Under the current outlook, I anticipate that it will be appropriate to next adjust the stance of policy at the September meeting.",
+  "quote_ok": true,
+  "note": "Speaker is Esther George, but her remarks are the final section; she supports holding rates and leans hawkish, favoring further hikes soon.",
+  "voter": true,
+  "words": 1627
+ },
+ "bostic": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the policy action in alternative B and have no comment on the proposed statement language.",
+  "quote_ok": true,
+  "note": "Speaker is Bostic (not Bullard in the speech above); this Bostic remark supports the adopted hold action.",
+  "voter": true,
+  "words": 1897
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "With strong momentum in underlying demand and fiscal stimulus in the pipeline, continued increases in the federal funds rate are likely to be appropriate to sustain full employment and inflation around 2 percent.",
+  "quote_ok": true,
+  "note": "Supports the hold but leans hawkish, expecting continued rate hikes; supported alternative B.",
+  "voter": true,
+  "words": 2500
+ }
+}

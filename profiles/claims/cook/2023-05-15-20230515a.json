@@ -1,0 +1,15 @@
+{
+ "member": "cook",
+ "date": "2023-05-15",
+ "source": "corpus/speeches/cook/20230515a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Too many old models are, well, creaky and not serving us as well as they used to right now.",
+   "note": "Views on macro models, not policy stance; speech contains no rate or inflation views."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

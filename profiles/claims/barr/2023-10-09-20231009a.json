@@ -1,0 +1,51 @@
+{
+ "member": "barr",
+ "date": "2023-10-09",
+ "source": "corpus/speeches/barr/20231009a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I can try to provide more background on why I believe the benefits of the proposal would outweigh the costs.",
+   "note": "Strongly supports the capital proposal on net benefit grounds"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "The private costs of capital must be weighed against the social benefits of higher capital in creating a healthier, more resilient financial system, and reducing the likelihood of financial crises.",
+   "note": "Views social benefits of higher bank capital as outweighing private costs"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "This is not to dismiss arguments that higher capital could harm the economy\u2014just to note that similar warnings were not borne out in recent experience.",
+   "note": "Dismisses industry warnings that higher capital harms lending"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "In the agencies' experience, the subjective choices made for internal models have produced unwarranted variability across banking organizations in requirements for exposures with similar risks.",
+   "note": "Favors removing internal models for credit risk capital"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The estimated increase in capital required for lending activities on average\u2014inclusive of both credit risk and operational risk requirements\u2014is limited.",
+   "note": "Downplays the lending-related capital cost of the proposal"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "the current framework could result in capital requirements increasing during stress, rather than requiring firms to hold sufficient capital in advance of the stress",
+   "note": "Supports building capital ahead of stress, not during it"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "We welcome all comments that provide the agencies with additional data and perspectives to help ensure the rules accurately reflect risk.",
+   "note": "Open to revising rules through public comment on risk calibration"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

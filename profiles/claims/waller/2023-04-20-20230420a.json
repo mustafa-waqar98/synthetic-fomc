@@ -1,0 +1,21 @@
+{
+ "member": "waller",
+ "date": "2023-04-20",
+ "source": "corpus/speeches/waller/20230420a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "All of these innovations will have their champions, who make claims about how their innovation will change the world; and I think it's important to view such claims critically.",
+   "note": "Speech is on innovation and regulation, not monetary policy; no policy stance expressed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "but I also said that banks and other intermediaries choosing to engage in crypto-asset-related activities must do so in a safe and sound manner.",
+   "note": "Supervisory position on bank crypto activity; not informative for rate or balance sheet votes."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

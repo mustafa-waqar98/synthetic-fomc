@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2022-10-12",
+ "source": "corpus/speeches/bowman/20221012a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is much too high, and I strongly believe that bringing inflation back to our target is a necessary condition for meeting the goals mandated by Congress of price stability and maximum employment on a sustainable basis.",
+   "note": "Strongly views inflation as far too high and priority number one."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "If we do not see signs that inflation is moving down, my view continues to be that sizable increases in the target range for the federal funds rate should remain on the table.",
+   "note": "Favors sizable further hikes absent clear disinflation."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "To bring inflation down in a consistent and lasting way, the federal funds rate will need to move up to a restrictive level and remain there for some time.",
+   "note": "Sees policy needing to reach and hold a restrictive level."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "My own view is that discussions about the use of explicit forward guidance as a policy tool should be limited.",
+   "note": "Strongly skeptical of explicit forward guidance today."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "Under current circumstances, however, the best we can do on the public communications front is, first, to continue to stress our unwavering resolve to do what is needed to restore price stability.",
+   "note": "Prefers meeting-by-meeting decisions over specific guidance."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "The second is that the outlook for inflation and economic activity is especially uncertain, with significant two-sided risks.",
+   "note": "Emphasizes two-sided uncertainty rather than shock-specific stance."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "press reports of an overheating labor market often featured alongside discussions of high or rising recession risks.",
+   "note": "Describes labor market as overheating, concern about tightness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Committee's experience in the second half of last year illustrates this point.",
+   "note": "Argues explicit guidance kept policy too accommodative for too long."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "Outside of such periods, our focus should be on changes in the target range for the federal funds rate",
+   "note": "Prefers rate changes over balance sheet tools outside the lower bound."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

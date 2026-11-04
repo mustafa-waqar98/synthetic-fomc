@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2023-05-12",
+ "source": "corpus/speeches/bowman/20230512a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "In my view, our policy stance is now restrictive, but whether it is sufficiently restrictive to bring inflation down remains uncertain.",
+   "note": "Sees policy as restrictive but not yet clearly enough so"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But inflation remains much too high, and measures of core inflation have remained persistently elevated, with declining unemployment and ongoing wage growth.",
+   "note": "Describes inflation as much too high and persistent"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Should inflation remain high and the labor market remain tight, additional monetary policy tightening will likely be appropriate to attain a sufficiently restrictive stance of monetary policy to lower inflation over time.",
+   "note": "Conditional preference for further rate hikes"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "In my view, the most recent CPI and employment reports have not provided consistent evidence that inflation is on a downward path, and I will continue to closely monitor the incoming data",
+   "note": "Inflation not yet clearly falling; wants more evidence"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Should inflation remain high and the labor market remain tight, additional monetary policy tightening will likely be appropriate",
+   "note": "Labor market seen as tight, not a worry"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I also expect that our policy rate will need to remain sufficiently restrictive for some time to bring inflation down and create conditions that will support a sustainably strong labor market.",
+   "note": "Expects restrictive policy to persist for some time"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Of course, the economic outlook is uncertain and our policy actions are not on a preset course.",
+   "note": "Prefers data dependence over explicit forward guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Calls for radical reform of the bank regulatory framework\u2014as opposed to targeted changes to address identified root causes of banking system stress\u2014are incompatible with the fundamental strength of the banking system.",
+   "note": "Opposes broad regulatory overhaul; favors targeted fixes"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

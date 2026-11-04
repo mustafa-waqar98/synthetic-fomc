@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I would propose not to take new action today.",
+  "quote_ok": true,
+  "note": "Bernanke backs no new action and alternative B, consistent with the adopted statement; he leaves open the case for further action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I did not support the extension to mid-2013. I voted against it.",
+  "quote_ok": true,
+  "note": "Opposed extending the mid-2013 guidance and Operation Twist; still backed statement B, dissenting on tighter-leaning grounds.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So with considerable reluctance, I can support alternative B today.",
+  "quote_ok": true,
+  "note": "Favors MBS purchases now but supports adopted action with reservations; leans hawkish relative to his stated view.",
+  "voter": true,
+  "words": 2480
+ },
+ "raskin": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "The lack of any meaningful increase in real incomes for the vast majority of households suggests that many are feeling pretty strapped, even those who have jobs and are not under water.",
+  "quote_ok": true,
+  "note": "Speaker favors more accommodation, prefers stronger forward guidance and commitment strategies, but accepts the adopted action; no explicit objection.",
+  "voter": true,
+  "words": 1808
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I just don't see any evidence that the downside risks have declined significantly\u2014in fact, at all.",
+  "quote_ok": true,
+  "note": "Opposed dropping 'significant' from downside-risk language; preferred Treasuries-to-MBS escalation; leaned hawkish-to-neutral on the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Taking a dateless reaction function approach to thinking about policy would argue for doing the same, having the same level of accommodation.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B) but argues the date-based guidance reduces accommodation; hawkish-leaning reservation about drift.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I am hard pressed to figure out a justification for further accommodation at this point.",
+  "quote_ok": true,
+  "note": "Opposed further easing and favored tighter, more systematic policy; supported adopted action reluctantly, citing costs and credibility concerns.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "In my assessment, there are significant benefits to credibly solidifying expectations that policy will continue to be extraordinarily accommodative as long as conditions warrant.",
+  "quote_ok": true,
+  "note": "Evans argued for more accommodation, favoring alt A1 with trigger language and dissenting from the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly supports alternative B, consistent with the adopted action; no hawkish or dovish reservations voiced.",
+  "voter": false,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Even so, absent further accommodation, the outlook is unacceptably weak.",
+  "quote_ok": true,
+  "note": "Argues the adopted action is insufficient and favors more accommodation, but prefers statement B over additional easing now, so she leans dovish yet supports the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B with the language \"at least through mid-2013,\" not because I think that's optimal, but because, as I said yesterday, if we made a change to it this time, it might be considered, given all the discussion about communication in the intermeeting period, our final choice, and I don't think we've made a final choice.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B), with reservations about the date language, not the policy stance itself.",
+  "voter": true,
+  "words": 2500
+ }
+}

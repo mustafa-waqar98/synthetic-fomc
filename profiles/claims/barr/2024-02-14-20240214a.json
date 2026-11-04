@@ -1,0 +1,57 @@
+{
+ "member": "barr",
+ "date": "2024-02-14",
+ "source": "corpus/speeches/barr/20240214a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I fully support what he called a careful approach to considering policy normalization given current conditions.",
+   "note": "Supports holding and a patient, careful approach to rate cuts."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "my FOMC colleagues and I are confident we are on a path to 2 percent inflation, but we need to see continued good data before we can begin the process of reducing the federal funds rate.",
+   "note": "Confident on inflation path; cuts conditional on more good data, so leans slightly dovish."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "the path back to 2 percent inflation may be a bumpy one.",
+   "note": "Acknowledges meaningful risk that disinflation stalls or is uneven."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "and inflation came down significantly.",
+   "note": "Views the large disinflation achieved so far as a clear success."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Economic activity expanded at a solid pace, the labor market remained strong, and inflation came down significantly.",
+   "note": "Labor market characterized as strong, not a current worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Higher interest rates have helped to restrain demand, giving supply the opportunity to catch up.",
+   "note": "Sees current rates as restraining demand, i.e. restrictive."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "compared to pandemic-era constraints, we are in a much better position.",
+   "note": "Supply chain constraints have eased substantially; not a major concern now."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "we have yet another reason to proceed carefully, as we have been doing.",
+   "note": "Emphasizes data-driven, cautious decisions over explicit commitments on the path."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

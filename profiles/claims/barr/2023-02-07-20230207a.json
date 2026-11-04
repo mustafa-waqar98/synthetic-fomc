@@ -1,0 +1,51 @@
+{
+ "member": "barr",
+ "date": "2023-02-07",
+ "source": "corpus/speeches/barr/20230207a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "First: Eradicate discrimination in lending and other financial services, and protect consumers from other unfair, abusive, or illegal practices.",
+   "note": "Prioritizes eradicating lending discrimination and consumer protection as a regulatory goal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve and our fellow regulators have a clear responsibility to use our supervisory and enforcement tools.",
+   "note": "Commits regulators to using supervision and enforcement against discrimination and consumer harm."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I support the overall objectives of the proposal, and I am pleased that all three agencies are working together to have unified regulations.",
+   "note": "Supports the interagency CRA modernization proposal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "to the extent that a bank uses AI or other algorithmic systems in making lending decisions, they should review the underlying models",
+   "note": "Calls for scrutiny of algorithmic lending models for bias."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We plan to change our approach to computing the public welfare investment caps for state member banks using New Markets Tax Credits, and similar credits",
+   "note": "Plans to loosen safety-and-soundness caps to ease LMI community investment."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "banks should ensure that their overdraft policies frame financial decisions in a transparent and fair way and avoid unexpected and hefty fees.",
+   "note": "Supports fairer, more transparent overdraft practices."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Diversity in the workforce of financial institutions also matters for financial inclusion.",
+   "note": "Views workforce diversity as relevant to credit access for minorities."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

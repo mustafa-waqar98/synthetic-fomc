@@ -1,0 +1,81 @@
+{
+ "member": "bowman",
+ "date": "2024-10-02",
+ "source": "corpus/speeches/bowman/20241002a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Over time, these fixed thresholds fail to take into account growth attributable to broader economic growth and inflation.",
+   "note": "Fixed asset thresholds erode over time; regulatory thresholds should be periodically revisited."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Where we have established fixed-dollar asset thresholds, we must commit to revisit and adjust them as needed.",
+   "note": "Commits to revising regulatory thresholds as conditions change."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulators should always ask (1) what problem does this new regulation solve, (2) what are costs of this approach, and (3) are there alternative approaches?",
+   "note": "Favors cost-benefit scrutiny and alternatives before new rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But this approach ignores the additional cost of cumulative burdens, a concern that is particularly acute among community banks faced with an onslaught of changes.",
+   "note": "Concerned that incremental analysis ignores cumulative regulatory burden."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If we ignore cumulative burdens, we risk more rapid and pronounced swings in the regulatory pendulum.",
+   "note": "Values gradual regulatory change over abrupt swings."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulatory reform should not be a \"shock\" to the banking system, and meaningful discussion and consensus act as a check on dramatic swings of the regulatory pendulum.",
+   "note": "Prefers incremental, consensus-based regulatory reform."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we should not expect every firm to follow the same standards and must be careful to prevent forcing uniformity through \"grading on a curve.\"",
+   "note": "Opposes uniform supervisory standards applied across diverse banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Tailoring helps us calibrate regulation and supervision to the activities and risks at every tier within our oversight framework",
+   "note": "Strongly supports tailoring regulation to bank size and risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "in my view the 2023 CRA reforms represent a missed opportunity to rationalize and right-size CRA requirements for community banks.",
+   "note": "Criticizes the CRA rule for applying uniform requirements to community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the end result requires reviewing and incorporating ever-increasing guidance into their risk management activities.",
+   "note": "Concerned that accumulating supervisory guidance burdens community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the lack of tailoring poses a longer-term threat to the viability of community and smaller banks.",
+   "note": "Views insufficient tailoring as a threat to small bank viability."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A community banking regulatory framework that enables small banks to thrive must prioritize tailoring.",
+   "note": "States tailoring as a top priority for community bank regulation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

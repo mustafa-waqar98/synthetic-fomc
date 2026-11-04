@@ -1,0 +1,15 @@
+{
+ "member": "bowman",
+ "date": "2022-03-18",
+ "source": "corpus/speeches/bowman/20220318a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Rising productivity allows living standards to rise without contributing to inflation.",
+   "note": "Links productivity gains to non-inflationary growth; no explicit policy stance, mostly generic."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

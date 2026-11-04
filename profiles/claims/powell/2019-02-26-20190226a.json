@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2019-02-26",
+ "source": "corpus/speeches/powell/20190226a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The job market remains strong.",
+   "note": "Labor market described as strong, so no labor-weakness worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Recent declines in energy prices will likely push headline inflation further below the Federal Open Market Committee's (FOMC) longer-run goal of 2 percent for a time, but aside from those transitory effects, we expect that inflation will run close to 2 percent.",
+   "note": "Expects inflation near 2 percent; not worried, treats energy dip as transitory."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Recent declines in energy prices will likely push headline inflation further below the Federal Open Market Committee's (FOMC) longer-run goal of 2 percent for a time, but aside from those transitory effects, we expect that inflation will run close to 2 percent.",
+   "note": "Looks through energy price declines as temporary rather than reacting to them."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "In January, with inflation pressures muted, the FOMC determined that the cumulative effects of these developments, along with ongoing government policy uncertainty, warranted taking a patient approach with regard to future policy changes.",
+   "note": "Patient stance after past hikes; leans toward holding or easing, not hiking."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Specifically, at our September and December meetings we decided to raise the target range for the federal funds rate by 1/4 percentage point at each, putting the current range at 2-1/4 to 2-1/2 percent.",
+   "note": "Rates described as moving toward normal levels, not clearly restrictive."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Going forward, our policy decisions will continue to be data dependent and will take into account new information as economic conditions and the outlook evolve.",
+   "note": "Emphasizes data dependence over explicit commitments on the rate path."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "We have also continued to gradually shrink the size of our balance sheet by reducing our holdings of Treasury and agency securities.",
+   "note": "Supports continued balance sheet runoff, favoring a smaller balance sheet."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

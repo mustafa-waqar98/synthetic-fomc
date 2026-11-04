@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2023-04-18",
+ "source": "corpus/speeches/bowman/20230418a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "it is difficult to imagine a world where the tradeoffs between benefits and unintended consequences could justify a direct access CBDC for uses beyond interbank and wholesale transactions.",
+   "note": "Opposes a retail direct-access CBDC; open only to wholesale uses"
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "It would be irresponsible to undermine the traditional banking system by introducing a CBDC without appropriate guardrails to mitigate these potential impacts on the banking sector and the financial system.",
+   "note": "Strongly cautious about CBDC harm to banking system without guardrails"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A CBDC that permitted this type of control not only has the potential to allow the government to limit certain types of private spending or limit access to banking accounts, it could also threaten the Federal Reserve's independence.",
+   "note": "Sees government-controlled CBDC features as threatening Fed independence"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "First, in my view safeguarding privacy is a top concern and is also often identified as a top concern of consumers and other stakeholders.",
+   "note": "Privacy is a top priority in any CBDC design"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Because the Federal Reserve is committed to ensuring the continued safety and availability of cash, a CBDC could be considered as a means to expand safe payment options, not to reduce or replace them.",
+   "note": "Frames any CBDC as complement to cash, not replacement"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Consider the consequences of a CBDC that pays interest at comparable or better rates than commercial bank deposits and other low-risk assets.",
+   "note": "Concern that interest-bearing CBDC would drain bank deposits and lending"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "stablecoins are less secure, less stable, and less regulated than traditional forms of money.",
+   "note": "Views stablecoins as riskier than traditional money"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

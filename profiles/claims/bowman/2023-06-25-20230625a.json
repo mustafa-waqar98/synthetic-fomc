@@ -1,0 +1,75 @@
+{
+ "member": "bowman",
+ "date": "2023-06-25",
+ "source": "corpus/speeches/bowman/20230625a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "The regulatory landscape has become more restrictive, with large increases in capital and liquidity requirements, and other post-crisis reforms to improve bank resiliency.",
+   "note": "Views post-crisis regulation as having become too restrictive on banks."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I am concerned that new capital requirements could unnecessarily hinder bank lending and diminish competition.",
+   "note": "Opposes higher capital requirements in the Basel implementation."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "The underlying strength and resilience of the banking system also begs the question\u2014what are the justifications for higher capital requirements?",
+   "note": "Sees banks as strong; questions need for more capital."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "I expect that we will find improvements to supervision, revisions to liquidity requirements, or improvements to bank preparedness to access liquidity are more effective than increases in capital for a broad set of banks, especially during a time of economic uncertainty.",
+   "note": "Prefers liquidity and supervision fixes over higher capital."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "Increasing capital requirements simply does not get at this underlying concern about the effectiveness of supervision.",
+   "note": "Argues capital increases are the wrong tool for supervisory problems."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I am concerned about the adoption of reforms that attempt to steer banks toward or away from business activities.",
+   "note": "Opposes regulation directing bank business strategy and lending choices."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Gold-plating U.S. standards could further exacerbate the existing differences in international capital standards.",
+   "note": "Opposes U.S. gold-plating of Basel standards beyond international baseline."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "There is room to improve bank supervision for large banks, particularly those in Category IV of the U.S. tailoring framework",
+   "note": "Acknowledges some supervisory improvements needed, though not capital-driven."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "The strong foundation of the banking system results in banks that are well prepared to continue lending to their communities and supporting the broader economy even in stressful economic times.",
+   "note": "Banking system strong and resilient, not requiring tighter standards."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "[O]ne size fits all regulatory expectations for banks, including small banks, and failing to appropriately consider and mitigate the compliance and implementation burden imposed on these small banks, signals a concerning trend in our regulatory approach.",
+   "note": "Regulatory view on small-bank burden; no monetary policy stance expressed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To be clear, I do not consider transparency to mean leniency.",
+   "note": "Supervisory philosophy on transparency and rigor; not a monetary policy signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

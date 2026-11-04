@@ -1,0 +1,33 @@
+{
+ "member": "barr",
+ "date": "2023-10-27",
+ "source": "corpus/speeches/barr/20231027a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Stablecoins, as I have said in other remarks, need to be regulated.",
+   "note": "Supports regulating stablecoins under federal prudential oversight; not a monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "So, the Federal Reserve has a strong interest in ensuring that any stablecoin offerings operate within an appropriate federal prudential oversight framework, so they do not threaten financial stability or payments system integrity.",
+   "note": "Stresses financial stability and payments integrity as grounds for stablecoin oversight."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the Fed has made no decision on issuing a CBDC and, as Chair Powell has emphasized, would only proceed with clear support from the executive branch and authorizing legislation from Congress.",
+   "note": "Cautious on CBDC; would proceed only with executive and congressional backing."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Payments innovation should support and promote broad access and financial inclusion.",
+   "note": "Prioritizes financial inclusion and affordable access in payments innovation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

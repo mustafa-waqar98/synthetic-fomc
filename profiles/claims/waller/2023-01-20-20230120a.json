@@ -1,0 +1,51 @@
+{
+ "member": "waller",
+ "date": "2023-01-20",
+ "source": "corpus/speeches/waller/20230120a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I am cautious about these latest results and why I am not ready yet to substantially alter my outlook for inflation.",
+   "note": "Cautious despite falling headline inflation; not ready to ease outlook"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "by early December I believed the policy stance was slightly restrictive, and I supported a decision by the Committee to hike by a still considerable 50 basis points.",
+   "note": "Views policy as only slightly restrictive, implying more tightening needed"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "While the labor market is strong, it is also tight.",
+   "note": "Sees labor market as strong and tight, not a worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Core inflation was 6 percent year over year (YOY) in January 2022 and was 5.7 percent YOY last month. Thus, it basically moved sideways all year.",
+   "note": "Core inflation stuck at high levels; a source of concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": null,
+   "quote": "A potential downside of a tight labor market is if labor costs, which heavily influence inflation, grow so fast that they slow progress toward the FOMC's 2 percent objective.",
+   "note": "Watches wage growth as key inflation risk"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "The shorter the trend, the larger the grain of salt when swallowing a story about the future. Back in 2021, we saw three consecutive months of relatively low readings of core inflation before it jumped back up.",
+   "note": "Skeptical of short data trends; data-driven rather than guidance-heavy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Those longer-range expectations have been fairly stable through this period of very high inflation, and we want it to stay that way because escalating expectations could drive inflation higher.",
+   "note": "Emphasizes anchoring long-range inflation expectations"
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

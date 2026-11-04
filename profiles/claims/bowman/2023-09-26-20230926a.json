@@ -1,0 +1,21 @@
+{
+ "member": "bowman",
+ "date": "2023-09-26",
+ "source": "corpus/speeches/bowman/20230926a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "These increased cost pressures underscore the importance of the Federal Reserve's efforts to fight inflation, which can complement efforts to address other factors affecting rent prices, including increasing the supply of rental housing.",
+   "note": "Backs Fed inflation-fighting as important, though framed around rent costs, not a policy stance"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "More recently, renters and their families have struggled with inflation.",
+   "note": "Describes inflation as a real hardship for renters, a mild concern signal"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

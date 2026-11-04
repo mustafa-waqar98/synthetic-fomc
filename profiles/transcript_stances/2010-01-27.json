@@ -1,0 +1,92 @@
+{
+ "kohn": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am most comfortable doing this with the \u201cextended period\u201d language still in the directive\u2014I will give you a little preview of what I will be arguing for tomorrow\u2014just so it is clear that it is not a rate signal",
+  "quote_ok": true,
+  "note": "Kohn's remarks concern discount rate increase and exit sequencing; he supports keeping extended-period language, leaning toward earlier tightening.",
+  "voter": true,
+  "words": 2500
+ },
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I think that alternative B still se ems very, very right.",
+  "quote_ok": true,
+  "note": "Supports alternative B, consistent with the adopted action; argues against foreshadowing tightening and against contradicting market expectations.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Consumption growth is likely to remain subdued as real disposable income rises only slowly and households respond to high debt burdens and lower net ratios of worth to income by continuing to save a higher proportion of their incomes.",
+  "quote_ok": false,
+  "note": "Speaker discusses economic outlook and exit strategy, not the adopted rate or purchase action directly; no clear policy lean stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we should do more in future statements to reflect the outcome of that discussion, and that is something we should work on at the next meeting and going forward, because that needs to be communicated accurately to financial markets.",
+  "quote_ok": true,
+  "note": "Supports adopted action but wants more active balance-sheet adjustment, leaning toward less accommodation; no serious reservations stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If policy rates were to stay as accommodative as the Greenbook suggests, given these policy uncertainties, I would be surprised if inflation and inflation expectations stayed at levels consistent with price stability in the forecast period.",
+  "quote_ok": true,
+  "note": "Warsh argues for less accommodation than the Greenbook implies; no explicit dissent from the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think that we will have to begin tightening policy some time much sooner than forecast in the Greenbook, and indeed, I suspect it will be by late spring or early summer.",
+  "quote_ok": false,
+  "note": "Leans hawkish, expecting earlier tightening, but voted with the adopted action and expressed no stated reservation about it.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So with that, I think returning the primary credit rate to normal and the communication strategy that has been outlined is the way to go.",
+  "quote_ok": true,
+  "note": "Remarks concern liquidity facilities, primary credit rate, and balance sheet strategy; no clear stance on the adopted rate or purchase action, so scored as support.",
+  "voter": true,
+  "words": 792
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I guess I'm not looking to indicate that we are gradually moving toward the exit if that means tightening.",
+  "quote_ok": true,
+  "note": "Tarullo favors alternative B and the adopted action, but leans hawkish on eventual tightening and balks at signaling exit.",
+  "voter": true,
+  "words": 2042
+ },
+ "hoenig": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "We should allow ourselves the flexibility to begin to raise rates modestly, not just let liquidity facilities rescind as the economy improves, assuming that it does continue to improve, and, if it doesn't, then we don't move.",
+  "quote_ok": false,
+  "note": "Hoenig argues for removing the extended-period language and raising rates; clear tightening stance, dissented in the vote.",
+  "voter": true,
+  "words": 1198
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "On the sequencing question, I favor the ex ante strategy\u2014that is, I recommend using these tools prior to an increase in the interest rate on excess reserves.",
+  "quote_ok": true,
+  "note": "Speaker is Warsh, not Pianalto; the transcript lacks Pianalto's remarks, so this scores Warsh's hawkish-leaning exit views instead.",
+  "voter": true,
+  "words": 2500
+ }
+}

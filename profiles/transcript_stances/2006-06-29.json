@@ -1,0 +1,74 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I certainly can't rule out the possibility that the increase in core inflation in the second quarter is the leading edge of a developing trend.",
+  "quote_ok": true,
+  "note": "Supported the 25bp hike but flagged inflation risks and hawkish concern; no outright dissent.",
+  "voter": true,
+  "words": 1070
+ },
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Having said that, I think we need to do what we say we're going to do.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike; leans hawkish on inflation credibility, but signals balance and openness to slower moves.",
+  "voter": true,
+  "words": 1307
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "To me this forecast is unacceptable.",
+  "quote_ok": true,
+  "note": "Supports the hike but signals hawkish concern over inflation persistence; no dissent, though urges tougher policy path.",
+  "voter": true,
+  "words": 1514
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Despite what I am hearing from my business contacts, the data tell a different story, and they have affected my thinking since our last meeting.",
+  "quote_ok": true,
+  "note": "Supports the hike, citing drifting core inflation and a Greenbook-like outlook; hawkish lean, no reservations about the action.",
+  "voter": true,
+  "words": 410
+ },
+ "guynn": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Of greater concern to me, however, is the inflation outlook.",
+  "quote_ok": true,
+  "note": "Hawkish concern about core inflation trend; supports the hike but defers policy views to tomorrow's discussion, no stated objection.",
+  "voter": true,
+  "words": 1221
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So, on balance, Mr. Chairman, I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike on the merits; mild wording quibbles about 'some' and 'contained' but no serious reservations.",
+  "voter": true,
+  "words": 977
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we need to send a signal that we want the fed funds rate to have a positive slope going forward.",
+  "quote_ok": true,
+  "note": "Supported the 25bp hike, leaning hawkish; wanted to signal further tightening and argued the rate may need to go higher.",
+  "voter": true,
+  "words": 1012
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Most people wanted to start with the numerical definition of price stability, both because it would influence a lot of what else would happen and because it reflects on the discussion we've just been having.",
+  "quote_ok": true,
+  "note": "Remarks concern communication and scheduling of a future price-stability discussion, not the rate action; no policy position stated.",
+  "voter": true,
+  "words": 593
+ }
+}

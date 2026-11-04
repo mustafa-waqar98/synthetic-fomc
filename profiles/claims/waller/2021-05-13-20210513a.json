@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2021-05-13",
+ "source": "corpus/speeches/waller/20210513a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "in my view, this development is largely due to a set of transitory factors that are occurring all at once.",
+   "note": "Sees current inflation overshoot as mostly temporary, not a durable threat."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I expect that all of these factors will cause inflation to overshoot our 2 percent longer-run goal in 2021. But they will not lead to sustained, high rates of inflation.",
+   "note": "Expects overshoot this year and next but no sustained high inflation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Employment, as I said, is still below where it was in February 2020, by 8 million jobs. The unemployment rate is still 2.5 percentage points higher than it was in February 2020",
+   "note": "Labor market still far from full strength, justifying continued accommodation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "I believe this mismatch is temporary.",
+   "note": "Views the labor supply shortage as temporary rather than a structural problem."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "In light of that fact, I expect the FOMC to maintain an accommodative policy for some time.",
+   "note": "Strongly favors keeping policy accommodative, opposing near-term tightening."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Highly accommodative monetary policy, in conjunction with unprecedented fiscal support, has supported a rapid recovery from a uniquely sharp, pandemic-caused recession.",
+   "note": "Views policy as highly accommodative, consistent with being supportive."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "the factors putting upward pressure on inflation are temporary, and an accommodative monetary policy continues to have an important role to play in supporting the recovery.",
+   "note": "Looks through supply bottlenecks and energy price rises as temporary."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "we need to see more data confirming the economy has made substantial further progress before we adjust our policy stance",
+   "note": "Outcome-based approach; wants data evidence before any policy change."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Now is the time we need to be patient, steely-eyed central bankers, and not be head-faked by temporary data surprises.",
+   "note": "Advocates patience and not overreacting to single data surprises."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

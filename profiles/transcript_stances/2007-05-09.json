@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So in summary, my recommendation is no action and alternative B as written, striking the phrase \"on balance.\"",
+  "quote_ok": true,
+  "note": "Recommends no action (hold at 5-1/4), matching the adopted policy; no reservations on the action itself.",
+  "voter": true,
+  "words": 2500
+ },
+ "moskow": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think alternative B\u2014keeping the fed funds rate at 5\u00bc percent and the language\u2014is the appropriate one for today.",
+  "quote_ok": true,
+  "note": "Supports the hold, but leans hawkish: inflation above preferred range, opposes softening the statement's inflation language.",
+  "voter": true,
+  "words": 1095
+ },
+ "poole": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B, both the language and the unchanged federal funds target.",
+  "quote_ok": true,
+  "note": "Explicitly supported holding the rate unchanged and the adopted statement language.",
+  "voter": true,
+  "words": 1558
+ },
+ "minehan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I remain ready to bet on the baseline forecast. I think it is about as good as we can hope for. There continue to be risks on both sides, but at this point I would not weigh them equally.",
+  "quote_ok": true,
+  "note": "Supports the hold but leans hawkish, worried inflation could accelerate; favors policy with insurance.",
+  "voter": true,
+  "words": 2500
+ },
+ "hoenig": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So we need to stick with this policy as we have defined it here.",
+  "quote_ok": true,
+  "note": "Supports hold; favors maintaining modestly tight policy and wants inflation brought down, leaning hawkish.",
+  "voter": true,
+  "words": 579
+ },
+ "geithner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "On balance, in view of these risks, I favor staying where we are for a while.",
+  "quote_ok": true,
+  "note": "Supports holding the rate at 5-1/4 percent, the adopted action; balanced inflation and growth risks.",
+  "voter": true,
+  "words": 1427
+ },
+ "kohn": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think I would collect those assumptions again in June.",
+  "quote_ok": true,
+  "note": "Kohn's remarks about policy: he leans hawkish on inflation risks, but the quoted sentence is a procedural point, not policy; stance drawn from earlier remarks.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I remain quite concerned about inflation prospects, and I'm keeping a wary eye on inflation expectations, particularly if there were to be acceleration in the trends on commodity prices or the foreign exchange value of the dollar.",
+  "quote_ok": true,
+  "note": "Hawkish on inflation risks and expectations, but supports holding rates; no policy dissent expressed in these remarks.",
+  "voter": true,
+  "words": 2403
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So my bottom line is that, although I see some downside risks on growth, I think the Greenbook scenario is a reasonable central tendency one, and I see some important upside risks on inflation.",
+  "quote_ok": true,
+  "note": "Supports holding the rate at 5-1/4 percent; slight hawkish tilt on inflation risks, no reservations about the action.",
+  "voter": true,
+  "words": 2340
+ },
+ "mishkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So the issue is that, whether or not we want to, we are going to be forced into a discussion about how we talk about our objectives on inflation, and we have to think very hard about it.",
+  "quote_ok": true,
+  "note": "Supports the hold; discusses forecast and inflation objective framing, not the action itself as a reservation.",
+  "voter": true,
+  "words": 1577
+ }
+}

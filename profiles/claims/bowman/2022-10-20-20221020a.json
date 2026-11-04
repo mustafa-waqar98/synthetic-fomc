@@ -1,0 +1,21 @@
+{
+ "member": "bowman",
+ "date": "2022-10-20",
+ "source": "corpus/speeches/bowman/20221020a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The disruption of education throughout the pandemic undoubtedly led to an absence of workers in the labor force, creating a shortage that held back the early economic recovery.",
+   "note": "Views pandemic-era education disruption as a labor supply shortfall, not a monetary policy input."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In order to have the strongest possible labor force in the future, it is critical to understand and act immediately to address the educational losses experienced during the pandemic.",
+   "note": "Calls for immediate action on education losses; no monetary policy stance expressed."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

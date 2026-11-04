@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2024-07-18",
+ "source": "corpus/speeches/bowman/20240718a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Looking at this guidance through the lens of prioritization, one could reasonably conclude that climate change is not currently a financial risk to the banking system and does not justify a shift in prioritization.",
+   "note": "Opposes climate guidance as diverting supervisory focus from core financial risks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It seems prudent to address this known leverage rule constraint before future stresses emerge that would likely disrupt market functioning.",
+   "note": "Favors near-term easing of the eSLR to protect Treasury market intermediation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If the issue is that the window does not operate in an effective manner, requirements to use it will not succeed.",
+   "note": "Opposes mandating discount window collateral prepositioning; wants operational fixes first."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Making regulatory changes to liquidity requirements while the FHFA is shifting FHLB funding prioritization for its members leads to several questions that would need to be answered before engaging in prudent policy-making.",
+   "note": "Cautions against liquidity rule changes without assessing interactions with FHLB funding."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think we should approach this process through the most stringent and conservative lens, particularly when it comes to some of the most consequential rulemakings of the last decade.",
+   "note": "Favors strict procedural scrutiny of major rulemakings and skepticism of reform."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "And yet, the discussions of costs and benefits of reform tend to disregard the aggregate impact across rules, even when related reforms are proposed at the same time and the aggregate impacts can be identified and assessed.",
+   "note": "Argues cumulative effects of overlapping capital and liquidity rules are underweighted."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Supervision that is not focused on core risks erodes the resiliency in the banking system.",
+   "note": "Emphasizes supervision focused on core financial risks such as interest rate and liquidity risk."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

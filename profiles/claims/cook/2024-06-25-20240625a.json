@@ -1,0 +1,57 @@
+{
+ "member": "cook",
+ "date": "2024-06-25",
+ "source": "corpus/speeches/cook/20240625a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I believe our current monetary policy stance is restrictive, putting downward pressure on aggregate demand in the economy.",
+   "note": "Sees current policy as clearly restrictive, pressing on demand."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "However, after rapid disinflation in the second half of last year, progress has slowed this year. My focus remains on making sure inflation is on a path to return sustainably to 2 percent.",
+   "note": "Notes stalled progress but focus remains on returning to target."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "With significant progress on inflation and the labor market cooling gradually, at some point it will be appropriate to reduce the level of policy restriction to maintain a healthy balance in the economy.",
+   "note": "Signals future easing once data allow, not imminent."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "In that case, monetary policy would need to respond to such a threat to the employment side of the dual mandate.",
+   "note": "Weaker-than-expected labor market would require a policy response."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "While this appears less likely than a year or two ago, I am very attentive to the evolution of inflation expectations.",
+   "note": "Watches inflation expectations closely as key upside risk."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Given our data dependence, we will closely monitor incoming information to determine the future path of policy.",
+   "note": "Emphasizes data dependence over explicit guidance on the path."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Food and energy price increases moderated significantly over the past two years as global commodity supplies recovered from the shock of Russia's February 2022 invasion of Ukraine.",
+   "note": "Frames supply-driven inflation as having eased; no forceful response needed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Productivity growth is volatile and difficult to measure, but if it remains strong, then a faster pace of economic growth might not be inflationary.",
+   "note": "Optimistic on productivity, which could ease inflation pressure."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

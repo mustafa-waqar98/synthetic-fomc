@@ -1,0 +1,101 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I see it as appropriate to make a 25 basis point cut at this meeting while signaling that we view the current stance of monetary policy as likely to remain appropriate as long as the economy performs broadly in line with our expectations.",
+  "quote_ok": true,
+  "note": "Supports the cut but signals a pause; leans hawkish by implying the stance is largely sufficient going forward.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I see little advantage to following a strategy where we will routinely face challenges keeping the funds rate within our target range.",
+  "quote_ok": true,
+  "note": "Speaker's remarks here focus on repo operations and reserves; policy stance inferred from the voting record (dissent for holding rates), and the quoted line addresses operating framework rather than rates directly.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "I think we should be using forward guidance now to try to avoid getting back to the lower bound.",
+  "quote_ok": true,
+  "note": "Speaker is Kashkari (not Kashkari's remarks in this excerpt specifically, but the quoted remarks are from a participant arguing for more accommodation).",
+  "voter": false,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support the 25 basis point rate cut in alternative B, setting the target funds rate range at 1\u00bd to 1\u00be percent.",
+  "quote_ok": true,
+  "note": "Supported the cut but called it a close call, with dovish reservations about inflation running too low.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written and the policy decision to lower the funds rate target range by 25 basis points.",
+  "quote_ok": true,
+  "note": "Clarida's remarks on policy are the quoted passage; he explicitly supports the adopted cut and the statement language.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Based on the data today and my outlook, I don't currently see the need for additional cuts.",
+  "quote_ok": true,
+  "note": "Supported the cut on risk-management grounds but signaled reservations and opposed further easing; leans hawkish.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "Consistent with alternative C, I would prefer to maintain the current federal funds rate target while waiting for clearer signs that weakness in business spending and exports is spilling over to the service sector and consumer spending.",
+  "quote_ok": false,
+  "note": "Speaker is George; she opposed the cut and preferred holding rates, matching the recorded dissent.",
+  "voter": true,
+  "words": 2432
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I see no benefits to negative interest rates and high potential costs.",
+  "quote_ok": true,
+  "note": "Remarks cover forward guidance, balance sheet, and repo operations, not the rate decision; no clear stance on the adopted cut.",
+  "voter": true,
+  "words": 2144
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports the adopted rate cut; also says further cuts not needed absent data deterioration, but no reservations on this action.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Five-year TIPS break even at about 1.56, which seems crazy low to me.",
+  "quote_ok": true,
+  "note": "Supported the cut but argued for insurance and more accommodation; said pausing could follow; leaned dovish overall.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written, and I want to make a couple of quick comments in response to the go-round on this.",
+  "quote_ok": true,
+  "note": "Speaker supported the adopted action; wants steady, data-dependent communication and a relatively high bar for another December cut.",
+  "voter": true,
+  "words": 2500
+ }
+}

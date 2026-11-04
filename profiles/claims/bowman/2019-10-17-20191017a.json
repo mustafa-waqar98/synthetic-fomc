@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2019-10-17",
+ "source": "corpus/speeches/bowman/20191017a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "For that reason, our policy communications are an important part of the Fed's toolkit for influencing the direction of the economy.",
+   "note": "Sees communication about rate path as a meaningful policy tool"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed's movement toward greater transparency and public engagement is well underway, and advancing that effort is one of my top priorities.",
+   "note": "Transparency and public engagement are a top personal priority"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is our responsibility as a public institution to be accountable to the public.",
+   "note": "Emphasizes Fed accountability to the public"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The two goals for monetary policy\u2014maximum employment and stable prices\u2014are determined by the Congress and are not subject to our framework review.",
+   "note": "Treats dual mandate as fixed; review concerns means, not ends"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

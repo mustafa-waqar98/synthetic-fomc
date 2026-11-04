@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2017-04-20",
+ "source": "corpus/speeches/powell/20170420a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "And with unemployment at 4.5 percent, we are at or close to full employment.",
+   "note": "Sees labor market at or near full employment, so not a worry."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should protect these core reforms and avoid a return to the highly vulnerable system that existed before the crisis.",
+   "note": "Wants to keep post-crisis financial reforms in place."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In too many cases new regulation has been inappropriately applied to small and medium-sized institutions.",
+   "note": "Favors reducing regulatory burden on smaller firms."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Some aspects of the new regulatory program are proving unnecessarily burdensome and should be better tailored to meet our objectives.",
+   "note": "Supports tailoring and simplifying post-crisis rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We need a national focus on increasing the sustainable growth rate of our economy.",
+   "note": "Prioritizes productivity and growth; says these policies lie outside the Fed."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2023-11-16",
+ "source": "corpus/speeches/cook/20231116a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "With inflation unacceptably high, monetary policy turned toward tightening.",
+   "note": "Calls inflation unacceptably high, a clear concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "In setting monetary policy, we need to seek a policy stance that is sufficiently restrictive to bring inflation back to 2 percent over time.",
+   "note": "Wants policy restrictive enough to restore 2% inflation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "There is a risk that such continued momentum in demand could keep the economy and labor market tight and slow the pace of disinflation.",
+   "note": "Worries strong demand could slow disinflation, a hawkish tilt."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I see risks as two sided, requiring us to balance the risk of not tightening enough against the risk of tightening too much.",
+   "note": "Balanced two-sided risks, suggesting a hold-leaning stance."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But I am also attuned to the risk of an unnecessarily sharp decline in economic activity and employment.",
+   "note": "Concerned about overtightening and labor market weakness."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I am considering whether small businesses, the housing sector, and low- and moderate-income households could be warning of broader stress ahead.",
+   "note": "Sees stress in parts of the economy as possible warning signs."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I believe that a soft landing is possible, with continued disinflation and a strong labor market, but it is not assured.",
+   "note": "Views a strong labor market as compatible with disinflation."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I am also encouraged by the strong growth in labor productivity over the past two quarters, which, if sustained, could contribute to further progress toward price stability.",
+   "note": "Productivity gains encouraging for disinflation."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Amid highly elevated geopolitical tensions, however, the risk of a sharp rise in global energy prices remains salient.",
+   "note": "Watches energy price shock risk closely."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I believe the Federal Reserve's actions contributed to this fall in inflation both by restraining aggregate demand and by keeping longer-term inflation expectations well anchored.",
+   "note": "Credits tight policy with restraining demand and anchoring expectations."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

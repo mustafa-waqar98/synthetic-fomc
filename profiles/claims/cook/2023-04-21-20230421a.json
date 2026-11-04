@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2023-04-21",
+ "source": "corpus/speeches/cook/20230421a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The big question, however, is whether, and how quickly, inflation will continue its downward path toward our target of 2 percent. Much of the decline so far has been driven by the moderation in energy prices, and there is evidence that the path back to our low and stable inflation goal could be long and is likely to be uneven and bumpy.",
+   "note": "Sees disinflation as slow and bumpy; still clearly concerned about inflation"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "All of these measures have come off their peaks but remain elevated, suggesting that inflation has become broad based in the economy.",
+   "note": "Underlying inflation measures elevated and broad based"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "By many measures, the U.S. labor market is very strong. Payroll employment growth was robust in the first three months of this year, unemployment is near record lows, and job openings remain very high.",
+   "note": "Labor market viewed as very strong, not a worry"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Nonetheless, there are some signs that this strong labor market is softening at the margin.",
+   "note": "Notes softening at the margin, but balanced assessment"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Currently, with the federal funds rate target near 5 percent, I am looking at what rate will be sufficiently restrictive to bring inflation down to 2 percent, over time.",
+   "note": "Still seeking sufficiently restrictive rate; leans toward further tightening"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "But if data show continued strength in the economy and slower disinflation, we may have more work to do.",
+   "note": "Conditional openness to additional tightening"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "If tighter financing conditions are a significant headwind on the economy, the appropriate path of the federal funds rate may be lower than it would be in their absence.",
+   "note": "Banking stress could justify a lower rate path; weighs both sides"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Currently, with the federal funds rate target near 5 percent, I am looking at what rate will be sufficiently restrictive to bring inflation down to 2 percent, over time.",
+   "note": "Has not yet judged current policy as sufficiently restrictive"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The big question, however, is whether, and how quickly, inflation will continue its downward path toward our target of 2 percent.",
+   "note": "Emphasizes energy and supply shock effects but focuses on persistence"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Since my first Federal Open Market Committee (FOMC) meeting last June, my approach has been one of data dependence.",
+   "note": "Emphasizes data dependence over explicit forward guidance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

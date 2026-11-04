@@ -1,0 +1,69 @@
+{
+ "member": "waller",
+ "date": "2022-05-30",
+ "source": "corpus/speeches/waller/20220530a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "We also face the common challenge of excessive inflation, which is no coincidence, since Germany and other countries are dealing with many of the same forces driving up inflation in the United States.",
+   "note": "Describes inflation as excessive and a common priority requiring a forceful response."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "It is the FOMC's job to meet our price stability mandate and get inflation down, and we are determined to do so.",
+   "note": "Strong determination to bring inflation down."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I support tightening policy by another 50 basis points for several meetings.",
+   "note": "Explicitly favors further large rate hikes."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "by the end of this year, I support having the policy rate at a level above neutral so that it is reducing demand for products and labor",
+   "note": "Wants policy above neutral, restrictive to cool demand."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I am not taking 50 basis-point hikes off the table until I see inflation coming down closer to our 2 percent target.",
+   "note": "Signals conditional path guidance on hike sizes."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Unemployment is near a 50-year low, and both the low numbers of people filing for unemployment benefits and the high number of job openings indicate that the slowdown in the economy from the fast pace of last year isn't yet weighing on the job market.",
+   "note": "Views labor market as very strong, not a worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The forces driving inflation today are the same ones that emerged a year ago. The combination of strong consumer demand and supply constraints",
+   "note": "Attributes inflation partly to supply constraints, but emphasizes demand-side response."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "What I care about is getting inflation down so that we avoid a lasting escalation in the public's expectations of future inflation.",
+   "note": "Priority on anchoring inflation expectations."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "By allowing securities to mature without reinvesting them, the Fed's balance sheet will shrink.",
+   "note": "Supports balance sheet runoff and reduction of holdings."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "If the data suggest that inflation is stubbornly high, I am prepared to do more.",
+   "note": "Willing to tighten further if inflation persists."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

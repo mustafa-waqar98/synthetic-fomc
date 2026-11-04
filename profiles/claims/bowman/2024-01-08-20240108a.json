@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-01-08",
+ "source": "corpus/speeches/bowman/20240108a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "And important upside inflation risks remain.",
+   "note": "Sees progress on inflation but significant upside risks remain"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to raise the federal funds rate further at a future meeting should the incoming data indicate that progress on inflation has stalled or reversed.",
+   "note": "Holds rates but openly open to hiking if inflation stalls"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "While the current stance of monetary policy appears to be sufficiently restrictive to bring inflation down to 2 percent over time",
+   "note": "Views current policy as sufficiently restrictive, not yet too loose"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a preset course.",
+   "note": "Prefers meeting-by-meeting, data-dependent decisions over explicit path guidance"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Finally, there is a risk that continued labor market tightness could lead to persistently high core services inflation.",
+   "note": "Sees labor tightness as an inflation risk, not a weakness concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "To the extent that both food and energy markets remain exposed to geopolitical influences, they present upside risks to inflation.",
+   "note": "Treats food and energy shocks as genuine upside inflation risks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "this guidance mandates a diversion of limited supervisory resources away from critical, near-term safety and soundness risks.",
+   "note": "Opposes climate guidance as diverting supervisory resources from core risks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "At the same time, the capital proposal would substantially increase regulatory capital buffer and minimum requirements for the covered firms.",
+   "note": "Critical of Basel capital proposal's substantial capital increases"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

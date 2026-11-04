@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2024-11-14",
+ "source": "corpus/speeches/powell/20241114a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Inflation is running much closer to our 2 percent longer-run goal, but it is not there yet. We are committed to finishing the job.",
+   "note": "Inflation progress acknowledged but still a remaining task; moderate concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "The labor market remains in solid condition, having cooled off from the significantly overheated conditions of a couple of years ago, and is now by many metrics back to more normal levels",
+   "note": "Labor market seen as solid and near normal, not a major worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "We are moving policy over time to a more neutral setting. But the path for getting there is not preset.",
+   "note": "Policy still somewhat restrictive, moving toward neutral gradually."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "The economy is not sending any signals that we need to be in a hurry to lower rates.",
+   "note": "Favors continued gradual easing but without urgency."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "In considering additional adjustments to the target range for the federal funds rate, we will carefully assess incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Data-dependent approach; avoids committing to a preset path."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "We see the risks to achieving our employment and inflation goals as being roughly in balance, and we are attentive to the risks to both sides.",
+   "note": "Risks seen as balanced between inflation and employment."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Improving supply conditions have supported this strong performance of the economy.",
+   "note": "Supply conditions favorable; no concern about shocks stated here."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

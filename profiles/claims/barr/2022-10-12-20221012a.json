@@ -1,0 +1,51 @@
+{
+ "member": "barr",
+ "date": "2022-10-12",
+ "source": "corpus/speeches/barr/20221012a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Because crypto-assets have proved to be so volatile, they are unlikely to grow into money substitutes and become a viable means to pay for transactions.",
+   "note": "Skeptical that crypto-assets will function as viable money substitutes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Congress should take action to provide a strong federal framework for prudential oversight, and regulators must also use existing authorities.",
+   "note": "Favors strong federal prudential regulation of stablecoins, using existing authority meanwhile."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We continue to work on this issue from the overriding principle that the same type of activity should be regulated in the same way.",
+   "note": "Core principle: same activity, same regulation, regardless of technology."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Given these open questions, banks looking to experiment with these new technologies should do so only in a controlled and limited manner.",
+   "note": "Cautious stance on bank tokenized liability experiments."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve has not made any decisions about whether to issue a CBDC, and if we believe it makes sense to do so, we would want the support of Congress and the Administration.",
+   "note": "Undecided on CBDC; would require congressional and administration support."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This effort is not intended to discourage banks from providing access to banking products and services to businesses associated with crypto-assets.",
+   "note": "Supervision aims at managing crypto risks, not excluding crypto-linked businesses."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The goal of this effort is to advance consumer autonomy, enhance competition for financial services, and to provide easier portability of account information from bank to bank as well as nonbank providers.",
+   "note": "Supports CFPB open banking data rule for consumer autonomy and competition."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

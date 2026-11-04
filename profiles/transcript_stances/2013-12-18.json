@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think I would prefer to keep it as it is.",
+  "quote_ok": true,
+  "note": "Bernanke's remarks support the adopted taper and statement language; no dissent expressed, and quote is not verbatim of a single sentence but close\u2014see note.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Tomorrow I'm going to talk about how I'll put all of this together for monetary policy. Putting it all together, balancing everything very carefully, the bottom line is that I do think it's time to start the taper.",
+  "quote_ok": true,
+  "note": "Supports the adopted taper, though with some hawkish tilt; worried about inflation being too low, but favors tapering now.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think it's appropriate to wait to raise the funds rate target well past the time that unemployment declines below 6\u00bd percent.",
+  "quote_ok": true,
+  "note": "Supports the adopted taper and forward guidance; Yellen's remarks cover only Yellen's views, not the statement wording directly.",
+  "voter": true,
+  "words": 2396
+ },
+ "evans": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "For me, the largest risk today is not some unforeseen outburst in inflation, but that we fail to provide enough accommodation to support continued improvement in the economy and to get inflation moving more assuredly toward our long-run objective of 2 percent.",
+  "quote_ok": true,
+  "note": "Leans hawkish on the taper versus dovish concern, but supports adopted $10B reduction conditionally, with reservations about tightening perception.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do favor alternative B but, as with many of you, for a somewhat complicated set of reasons that I'll now try to explain.",
+  "quote_ok": true,
+  "note": "Supports adopted taper; leans hawkish on timing, noting data helped and the program's end is near.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "My strong preference is to do nothing at this meeting.",
+  "quote_ok": true,
+  "note": "Rosengren opposed the taper; argued for no reduction in purchases, citing low inflation and elevated unemployment.",
+  "voter": true,
+  "words": 1556
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I will argue tomorrow that one way to do this is to taper slightly at this meeting, but to simultaneously keep our options open during the first half of 2014, possibly pausing in any wind-down of asset purchases if inflation does not show signs of returning toward target.",
+  "quote_ok": true,
+  "note": "Bullard supports the modest taper, with hawkish-leaning emphasis on labor gains but dovish caveats on low inflation.",
+  "voter": true,
+  "words": 2468
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Indeed, to be consistent with this point, I would actually omit the word \"further\" in the second sentence of paragraph 4.",
+  "quote_ok": true,
+  "note": "Supports the taper but wants more optionality and language flexibility; no serious reservations about the adopted action.",
+  "voter": false,
+  "words": 2080
+ },
+ "george": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Given ongoing improvement in the economy and the labor market, I support a reduction in the pace of asset purchases at this meeting.",
+  "quote_ok": true,
+  "note": "Supports the taper; prefers alternative C size but accepts B, and opposes the 'well past' forward guidance language.",
+  "voter": true,
+  "words": 1333
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B. As a couple of other people have noted, I think just purely in terms of messaging, I think it's an opportune time to taper.",
+  "quote_ok": true,
+  "note": "Supports the taper; leans hawkish by favoring a reduction in purchases now rather than waiting, though guidance views are mixed.",
+  "voter": true,
+  "words": 2437
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do see a substantial improvement in the labor market since September 2012, and so it does seem to me that labor market conditions are supportive of a decision to gradually reduce purchases beginning tomorrow.",
+  "quote_ok": true,
+  "note": "Supports the taper; hawkish on purchases and labor market, but voices inflation caution and no serious reservation.",
+  "voter": true,
+  "words": 1744
+ }
+}

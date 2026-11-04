@@ -1,0 +1,21 @@
+{
+ "member": "bowman",
+ "date": "2020-08-19",
+ "source": "corpus/speeches/bowman/20200819a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I approach our monetary policy deliberations in a similar way. Our actions in response to the recent pandemic have clearly benefited from this perspective, as we understand how the varying state and local approaches have affected economic conditions across the nation.",
+   "note": "Says Fed pandemic actions were beneficial; values state and local economic perspective. No stance on rates."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I strongly believe that our economic and financial system is strengthened when we consider the implications of our regulatory decisions for bankers on Main Street as well as on Wall Street.",
+   "note": "Emphasizes community banking and Main Street concerns in regulatory decisions; not a monetary policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

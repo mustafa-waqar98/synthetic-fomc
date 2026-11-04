@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2021-09-09",
+ "source": "corpus/speeches/bowman/20210909a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The cost of conducting due diligence on prospective partners can be high for community banks already facing capacity constraints.",
+   "note": "Sees due-diligence costs as a real burden on community banks; no monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This guidance should reduce unnecessary burden by eliminating variation in supervisory views.",
+   "note": "Favors consistent, less burdensome interagency supervisory guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This optional and customizable resource does not establish new regulatory expectations but it can serve as a starting point for banks in their due diligence process.",
+   "note": "Prefers voluntary resources over new regulatory expectations."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,21 @@
+{
+ "member": "powell",
+ "date": "2022-06-17",
+ "source": "corpus/speeches/powell/20220617a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "To that end, my colleagues and I are acutely focused on returning inflation to our 2 percent objective.",
+   "note": "Speaker stresses urgency of bringing inflation back to target."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed's commitment to both our dual mandate and financial stability encourages the international community to hold and use dollars.",
+   "note": "Emphasizes dual mandate credibility; no policy direction signaled."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

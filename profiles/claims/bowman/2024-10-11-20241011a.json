@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2024-10-11",
+ "source": "corpus/speeches/bowman/20241011a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A core concept in financial regulation is to impose the same regulation\u2014and I suggest we expand this to include the same regulation, guidance, and supervisory expectations\u2014on entities that are engaged in the same activities.",
+   "note": "Favors identical rules for bank and nonbank firms doing the same activities; regulatory, not monetary."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulators have, at times, exacerbated these challenges through policy choices.",
+   "note": "Argues regulatory policy choices have added burden on community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "First, we need to revisit size thresholds over time as inflation and economic growth slowly erode our regulatory categories.",
+   "note": "Wants asset-size regulatory thresholds revisited to reflect inflation and growth."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We simply cannot ignore the \"cumulative\" or \"compounding\" effect of increasing the complexity of the regulatory framework and we must make room in our reform agenda for the unglamorous work of \"maintenance\" in promoting an efficient framework.",
+   "note": "Concerned about cumulative regulatory complexity; favors streamlining maintenance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We need to have a regulatory system in which M&A transactions and de novo bank formations are possible for banks, not one in which regulatory approval requirements are used to impose additional (and extra-regulatory) requirements on firms.",
+   "note": "Opposes using merger and charter approvals to impose extra requirements on banks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,69 @@
+{
+ "member": "waller",
+ "date": "2021-11-19",
+ "source": "corpus/speeches/waller/20211119a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "It is very concerning to me that households and markets are no longer expecting us to keep inflation near our 2 percent target over the next three to five years.",
+   "note": "Strong worry about de-anchoring inflation expectations"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Despite the highest wage gains in years, inflation this year has wiped out any real wage increase for the average worker.",
+   "note": "Describes high inflation as painful and a major problem"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 2,
+   "quote": "To me, the inflation data are starting to look a lot more like a big snowfall that will stay on the ground for a while, and that development is affecting my expectations of the level of monetary accommodation that is needed going forward.",
+   "note": "Rejects looking through persistent supply-driven inflation"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "In light of these data, in my view, the labor market is rapidly approaching maximum employment.",
+   "note": "Sees labor market as very strong, near maximum employment"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "the rapid improvement in the labor market and the deteriorating inflation data have pushed me towards favoring a faster pace of tapering and a more rapid removal of accommodation in 2022.",
+   "note": "Favors faster taper and earlier removal of accommodation"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I believe the condition for inflation has been met and we are making great strides towards achieving the employment leg of our mandate.",
+   "note": "Believes liftoff conditions are close to being met, supporting earlier hikes"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "monetary policy will still be providing an extraordinary extent of support for the economy\u2014short-term interest rates will still be very low",
+   "note": "Views current policy as still highly accommodative"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "an effective way to gradually reduce the balance sheet to a more efficient level is to change that reinvestment policy to limit, or cease, reinvestment.",
+   "note": "Favors shrinking the balance sheet via runoff"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "The Committee has been very clear, in the months leading up to our decision, and in making that decision, that the pace of reducing asset purchases would depend on progress toward our dual mandate goals.",
+   "note": "Supports conditional guidance tied to data on taper pace"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Due to a combining of those supply constraints with strong demand, inflation pressures are becoming more widespread and may last longer into 2022 than I thought they would.",
+   "note": "Concerned that supply-driven inflation is broadening and persisting"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

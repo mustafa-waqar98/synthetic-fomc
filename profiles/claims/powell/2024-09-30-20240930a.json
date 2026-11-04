@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2024-09-30",
+ "source": "corpus/speeches/powell/20240930a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation has eased, and my Federal Open Market Committee colleagues and I have greater confidence that it is on a sustainable path to 2 percent.",
+   "note": "Confident inflation is returning to target; concern has faded"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Labor market conditions are solid, having cooled from their previously overheated state.",
+   "note": "Labor market described as solid but cooled; balanced view"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Still, labor market conditions have clearly cooled over the past year.",
+   "note": "Acknowledges meaningful labor cooling, raising some weakness concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "At our meeting earlier this month, we reduced the level of policy restraint by lowering the target range of the federal funds rate by 1/2 percentage point.",
+   "note": "Supports a larger rate cut, shifting toward easing"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "By keeping monetary policy restrictive, we helped restore the balance between overall supply and demand in the economy.",
+   "note": "Policy was restrictive; now recalibrating toward neutral"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Looking forward, if the economy evolves broadly as expected, policy will move over time toward a more neutral stance.",
+   "note": "Expects policy to move toward neutral, not further restriction"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "But we are not on any preset course. The risks are two-sided, and we will continue to make our decisions meeting by meeting.",
+   "note": "Explicitly rejects preset path; strictly meeting-by-meeting"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Core goods prices have fallen 0.5 percent over the past year, close to their pre-pandemic pace, as supply bottlenecks have eased.",
+   "note": "Supply-side easing has helped disinflation, not a current shock concern"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Today, we see the risks to achieving our employment and inflation goals as roughly in balance.",
+   "note": "Risks to both mandates seen as balanced"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

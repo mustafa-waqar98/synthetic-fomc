@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2020-06-19",
+ "source": "corpus/speeches/powell/20200619a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "While we are all affected, the burden has fallen disproportionately on those least able to bear it.",
+   "note": "Concern about uneven pandemic hardship falling on vulnerable workers and communities."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The path ahead is likely to be challenging.",
+   "note": "Expects a difficult economic recovery ahead."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We will make our way back from this, but it will take time and work.",
+   "note": "Expects a slow, gradual recovery from the pandemic downturn."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

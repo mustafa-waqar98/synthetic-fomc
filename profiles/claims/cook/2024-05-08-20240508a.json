@@ -1,0 +1,51 @@
+{
+ "member": "cook",
+ "date": "2024-05-08",
+ "source": "corpus/speeches/cook/20240508a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Currently, these firms appear well positioned to absorb a shock.",
+   "note": "Large banks' capital and liquidity seen as strong, so resilient to shocks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "All told, I view CRE risks currently as sizable but manageable, and I will be paying close attention to the sector in the short and medium run.",
+   "note": "Commercial real estate risk is sizable but manageable; will monitor closely"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Overall, I think that the growth of private credit likely has not materially adversely affected the financial system's resilience.",
+   "note": "Private credit growth seen as not materially harmful, though monitored"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am watching closely the rising delinquency rates on auto loans and credit card debt",
+   "note": "Concern about rising household borrower stress, especially lower-income households"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The stronger underwriting standards that have prevailed since the post-crisis reforms went into place and stronger household balance sheets mean that post-stress delinquency rates should be lower the next time we experience a housing shock.",
+   "note": "Household sector seen as more resilient to a housing shock than in 2006"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Hedge fund leverage is hard to measure, but available data suggest that these funds' leverage is near the high end of its range.",
+   "note": "Hedge fund leverage viewed as elevated, a vulnerability"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "my view is that financial resilience can also play a crucial role in mitigating the adverse effects of cyberattacks.",
+   "note": "Views capital and liquidity buffers as key defense against cyber shocks"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

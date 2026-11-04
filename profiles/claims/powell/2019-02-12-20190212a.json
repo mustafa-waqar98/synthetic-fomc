@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2019-02-12",
+ "source": "corpus/speeches/powell/20190212a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Unemployment is near a half-century low, and economic output is growing at a solid pace.",
+   "note": "Describes the national labor market as very strong, not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "data at the national level show a strong economy",
+   "note": "Views the aggregate economy as strong, though gains are uneven across areas."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve can help by carrying out our monetary policy mission of supporting maximum employment and price stability.",
+   "note": "States the dual mandate but gives no rate-path signal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "At the Fed, we have renewed our efforts to avoid unnecessary regulatory burden on community banks, which provide essential credit in their local communities.",
+   "note": "Supervisory priority on easing burden for community banks, not a monetary view."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

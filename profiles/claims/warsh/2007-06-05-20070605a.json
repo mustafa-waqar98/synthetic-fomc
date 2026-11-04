@@ -1,0 +1,51 @@
+{
+ "member": "warsh",
+ "date": "2007-06-05",
+ "source": "corpus/speeches/warsh/20070605a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Even so, over the long-term, I remain a watchful optimist: Reductions in liquidity are unlikely to turn back the clock on financial innovation.",
+   "note": "Long-run optimism about financial innovation despite liquidity risks"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Greater liquidity or confidence does little to mitigate these problems; indeed, it could exacerbate them if confidence begets complacency.",
+   "note": "Concern that high liquidity fosters complacency and weaker screening"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Some highly-leveraged private pools of capital may be unable to ride out bouts of very high turbulence if they are compelled to sell assets to meet margin calls or withdrawals",
+   "note": "Worry that leveraged funds could amplify a liquidity shock"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "corporate bonds appear to be nearly \u201cpriced for perfection,\u201d and stock prices are setting new records.",
+   "note": "Sees asset valuations as stretched in current markets"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "or, far less auspiciously, they may be indicative of investor overconfidence.",
+   "note": "Views high prices as possibly reflecting investor overconfidence"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Perhaps because of more complete markets, shocks to liquidity are less likely to become self-fulfilling and less likely to impose more lasting damage.",
+   "note": "Hopeful that more complete markets dampen liquidity shocks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Rather, we should strive to develop common, principles-based, risk-focused approaches that can adapt as intermediaries makes choices about whether to be originators, distributors or owners of risk (or all of the above).",
+   "note": "Favors principles-based, risk-focused regulation over product-specific rules"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

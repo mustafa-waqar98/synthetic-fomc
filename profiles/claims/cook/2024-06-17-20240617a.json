@@ -1,0 +1,15 @@
+{
+ "member": "cook",
+ "date": "2024-06-17",
+ "source": "corpus/speeches/cook/20240617a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We know economic shocks tend to reverberate around the world, so having clear and open communication with my fellow central bankers plays a valuable part in assuring financial stability.",
+   "note": "Speech is ceremonial; only a general view on international shocks and central bank communication."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

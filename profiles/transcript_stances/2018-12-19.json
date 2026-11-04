@@ -1,0 +1,101 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So let\u2019s say we are raising rates, and we\u2019re doing so because the data are strong and the outlook is strong, and we have some confidence in that.",
+  "quote_ok": true,
+  "note": "Supports the hike but warns that added qualifiers would sound more dovish; hawkish-leaning, no serious objection.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "But for today, while a case can be made for pausing to assess economic and financial conditions and the risks to the forecast, I think there's also a case for moving the funds rate up today and explaining that we will be assessing conditions as we go forward.",
+  "quote_ok": true,
+  "note": "Supported the hike, which is the adopted action; the hawkish lean is mild and she voiced no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "bostic": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support a 25 basis point increase in the target range of the federal funds rate.",
+  "quote_ok": true,
+  "note": "Supports the hike, but with hawkish-leaning caution; mainly argues about statement tone and uncertainty, not reversal.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Speaking for myself and under a favorable set of initial conditions\u2014inflation very close to target and unemployment close to, if not through, full employment\u2014and conditional on the outlook and the risks to the outlook I discussed yesterday, I believe that we can afford to be patient in 2019 as we assess both the pace and destination for any future rate moves that we might consider.",
+  "quote_ok": true,
+  "note": "Supports the hike but signals patience and hawkish-leaning caution on future moves; no serious reservations.",
+  "voter": true,
+  "words": 2000
+ },
+ "barkin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "To my mind, the risk of overheating is still elevated relative to the risk of excessive restraint.",
+  "quote_ok": true,
+  "note": "Supports the hike and continued path, leaning hawkish; focuses on balance sheet, no dissent.",
+  "voter": true,
+  "words": 1809
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support today's proposed increase. I'm comfortable with the language in alternative B, including the new language on risks.",
+  "quote_ok": true,
+  "note": "Supports the hike, with hawkish lean: front-loading a hike and continued gradual hikes through 2020.",
+  "voter": true,
+  "words": 2295
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "I argued at the previous meeting that we should pause rate increases. The intermeeting data, for me, leave me increasingly convinced that that's the right approach today. Therefore, I favor alternative A.",
+  "quote_ok": true,
+  "note": "Favored pausing hikes, opposing the adopted 25bp increase; dovish case on slack and softening inflation.",
+  "voter": false,
+  "words": 2226
+ },
+ "daly": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Overall, it reinforces my view that further significant increases in participation are highly unlikely.",
+  "quote_ok": true,
+  "note": "Remarks in this excerpt are mostly economic outlook and labor participation; no explicit policy action position stated, so stance 0 and no disagreement.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Overall, the data have continued to suggest there's strong underlying momentum in domestic demand.",
+  "quote_ok": true,
+  "note": "Speech is mostly on balance sheet and communications; the policy-rate discussion is hawkish-leaning on momentum but cautious on risks, with no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I now see core inflation picking up\u2014edging up to 2 percent next year, and peaking at 2.1 percent in 2020.",
+  "quote_ok": true,
+  "note": "Supports the hike and tighter path, though lowered growth and inflation projections; no serious reservations, mild hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Consequently, in my view, it may be an opportune time, as well as prudent, to consider observing the effect of the Committee's cycle of tightening on the overall economy.",
+  "quote_ok": true,
+  "note": "Supports the hike but leans hawkish-cautious: favors pausing to observe effects, citing neutral-rate proximity and risks.",
+  "voter": true,
+  "words": 1304
+ }
+}

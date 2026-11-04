@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Well, let me first congratulate and compliment the staff for a really thorough piece of work, both the presenters and all the other people whom Brian mentioned.",
+  "quote_ok": true,
+  "note": "Remarks concern monetary policy implementation options, not the adopted rate cut; no stance on the 25bp decrease.",
+  "voter": true,
+  "words": 2500
+ },
+ "geithner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "We should try for an outcome tomorrow in our action and in our statement that is pretty close to market neutral.",
+  "quote_ok": true,
+  "note": "Supports the 25bp cut as near market-neutral; remarks largely on inflation, dollar, and facilities; no clear dissent from the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I am in favor of a pause. I think that is pretty clear.",
+  "quote_ok": true,
+  "note": "Opposed the 25bp cut, arguing for no change and citing inflation risks; expressed serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think that 25 basis points probably won't buy us much, if any, insurance, but it will get policy calibrated a little better to the situation that we are facing today.",
+  "quote_ok": true,
+  "note": "Speaker is Kohn; the excerpt is from the April 2008 meeting transcript, where Kohn supported the 25bp cut, but the speaker here is actually not Kohn's remarks alone.",
+  "voter": true,
+  "words": 2500
+ },
+ "stern": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "On balance, I come out in favor of alternative B, for the following reasons.",
+  "quote_ok": true,
+  "note": "Supported the adopted cut with hawkish inflation reservations; said the pause is not far off.",
+  "voter": true,
+  "words": 1018
+ },
+ "plosser": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "For today, I think we should take the opportunity that the economy and the markets have afforded us to pause.",
+  "quote_ok": true,
+  "note": "Plosser dissented, arguing for no rate cut; wanted a pause, arguing policy was already too accommodative.",
+  "voter": true,
+  "words": 2500
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "But in taking such a step, I am inclined to judge that the downside risks we face in the real economy will be roughly in balance with the upside risks that we face from a rising inflation trend.",
+  "quote_ok": true,
+  "note": "Supported the cut as insurance but leaned hawkish, citing rising commodity-driven inflation risks; no serious reservations stated.",
+  "voter": true,
+  "words": 1064
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I can support alternative B, but I must admit I can't do it with the conviction that I would prefer to have.",
+  "quote_ok": true,
+  "note": "Supported the 25bp cut with hawkish reservations about inflation, dollar risks, and the need to hold at 2 percent.",
+  "voter": true,
+  "words": 1847
+ },
+ "kroszner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "But the tightening credit conditions are going to make it very difficult for the markets to repair and recover as rapidly as perhaps they do in the Greenbook.",
+  "quote_ok": true,
+  "note": "Speaker's remarks on the 25bp cut are mixed; the sole direct policy remark is the April 29 discussion favoring a cut, but the dovish-leaning and hawkish-inflation caveats are in the broader record.",
+  "voter": true,
+  "words": 2382
+ },
+ "mishkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I'm willing to support B. It looks as though that is the consensus, and my view today is that I'm going to go with whatever the consensus is.",
+  "quote_ok": true,
+  "note": "Speaker supported adopted 25bp cut (alternative B), though voiced discomfort, sitting on the fence between B and C; reservations are notable.",
+  "voter": true,
+  "words": 2500
+ }
+}

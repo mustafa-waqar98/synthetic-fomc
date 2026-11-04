@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Financial markets have been volatile in recent weeks, credit conditions have become tighter for some households and businesses, and the housing correction is ongoing.",
+  "quote_ok": false,
+  "note": "Leans hawkish on inflation risk; flags softer growth but notes upside inflation risks; no explicit dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "moskow": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I certainly don't want to recommend a change in the fed funds target at this point, Mr. Chairman, so I agree with alternative B in terms of the fed funds rate portion.",
+  "quote_ok": true,
+  "note": "Supports the hold, but leans hawkish on inflation risks; reservation about the 2 percent guideline noted.",
+  "voter": true,
+  "words": 1226
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Like the others, I think keeping the federal funds rate where it is is the right thing to do.",
+  "quote_ok": true,
+  "note": "Supports holding the rate at 5-1/4 percent; only minor wording suggestion on the statement, no dissent.",
+  "voter": true,
+  "words": 2302
+ },
+ "poole": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I haven't heard anyone suggesting that we should be changing the fed funds rate, and I believe we should keep it steady.",
+  "quote_ok": true,
+  "note": "Speaker says hold the rate steady, consistent with adopted action; no disagreement, but wants language avoiding hints.",
+  "voter": true,
+  "words": 1698
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Given the greater downside risk, I would prefer language in the assessment of risk paragraph from alternative A, though I do like the modification to alternative B that was made, and I am worried about an interpretation of a Fed put for financial markets.",
+  "quote_ok": true,
+  "note": "Supported holding rates but preferred more downside-risk language; wanted removal of 'predominant' as second choice, signaling hawkish-leaning reservation about the inflation emphasis.",
+  "voter": true,
+  "words": 1064
+ },
+ "hoenig": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I am satisfied with the current policy.",
+  "quote_ok": true,
+  "note": "Supported holding rates; leaned slightly hawkish on inflation concerns but no serious reservations expressed.",
+  "voter": true,
+  "words": 914
+ },
+ "mishkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Explicitly supported the adopted action (hold at 5-1/4), though with reservations about the statement's wording and inflation framing.",
+  "voter": true,
+  "words": 2422
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So even if financial market conditions stabilize and credit markets, particularly the mortgage markets, find equilibrium relatively soon and start to open up again, the growth risks have shifted a bit more to the downside around the lower expected path.",
+  "quote_ok": true,
+  "note": "Adopted statement held rates; he wanted a softened inflation-risk asymmetry and a downward-sloping path, a hawkish-leaning but still accommodative-tilted view; he could live with the draft.",
+  "voter": true,
+  "words": 2009
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think we probably have the right construct here in alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; expresses concern about growth risks but backs keeping the statement language.",
+  "voter": true,
+  "words": 2500
+ },
+ "kroszner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Basically, I would start taking my first steps, but just very first steps, a little more toward a balance of risk because of the greater downside to growth.",
+  "quote_ok": true,
+  "note": "Leans hawkish: still predominant inflation concern, but favors first small step toward balanced risks; supports unchanged rate.",
+  "voter": true,
+  "words": 2341
+ }
+}

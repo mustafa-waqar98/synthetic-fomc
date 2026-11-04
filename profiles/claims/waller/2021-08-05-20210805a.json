@@ -1,0 +1,81 @@
+{
+ "member": "waller",
+ "date": "2021-08-05",
+ "source": "corpus/speeches/waller/20210805a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am highly skeptical.",
+   "note": "Speaker is highly skeptical of the need for a Fed CBDC."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "After careful consideration, I am not convinced as of yet that a CBDC would solve any existing problem that is not being addressed more promptly and efficiently by other initiatives.",
+   "note": "No identified problem that a CBDC uniquely solves."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In general, the government should compete with the private sector only to address market failures.",
+   "note": "Speaker's principle: government intervention only for market failures."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it seems unlikely that the Federal Reserve would be able to process CBDC payments at a materially lower marginal cost than existing private-sector payment services.",
+   "note": "Doubts the Fed could offer cheaper payment processing than private firms."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To the contrary, it seems to me that private-sector innovation is occurring quite rapidly\u2014in fact, faster than regulators can process.",
+   "note": "Sees private payment innovation as already fast; no need for CBDC to spur it."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It seems to me, however, that private-sector innovations might reduce the markup charged by banks more effectively than a CBDC would.",
+   "note": "Prefers private stablecoin and nonbank competition over a CBDC to cut fees."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Depending on its design, CBDC accounts could give the Federal Reserve access to a vast amount of information regarding the financial transactions and trading patterns of CBDC accountholders.",
+   "note": "Privacy and surveillance concerns about CBDC design."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I, for one, do not think so.",
+   "note": "Rejects creating a CBDC to enable government monitoring of citizens."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I see no reason to expect that the world will flock to a Chinese CBDC or any other.",
+   "note": "Doubts foreign CBDCs threaten dollar reserve currency status."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The competition of a Fed CBDC could disintermediate commercial banks and threaten a division of labor in the financial system that works well.",
+   "note": "Views CBDC as a risk to the banking system's role."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is implausible to me that developing a CBDC is the simplest, least costly way to reach this 1 percent of households.",
+   "note": "Dismisses financial inclusion as a justification for a CBDC."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I remain skeptical that a Federal Reserve CBDC would solve any major problem confronting the U.S. payment system.",
+   "note": "Summary: remains skeptical of a Fed CBDC."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

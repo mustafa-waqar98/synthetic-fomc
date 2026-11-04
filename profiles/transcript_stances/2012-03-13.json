@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I favor alternative B, without a change to the rate guidance, for a couple of reasons.",
+  "quote_ok": true,
+  "note": "Speaker here is Bernanke, not Lacker; he favored alternative B with no guidance change, a neutral-to-cautious stance, not a dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I don't think this is a curiosity. I think that this is relevant to policy-setting.",
+  "quote_ok": true,
+  "note": "Lacker dissented against the late-2014 guidance, arguing conditions won't warrant exceptionally low rates that long; hawkish dissent, so stance +1.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B); urges minimal language changes and opposes moving the date guidance forward.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Williams supported alternative B; the adopted action matched it, though he wanted liftoff wording tweaked (\"until\" not \"through\").",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "So even though performance and outlook may be improving, we heard that this may not translate into new hiring in the near term for many firms.",
+  "quote_ok": true,
+  "note": "Speaker saw upside risks to growth and inflation, leaning toward earlier tightening; said late-2014 guidance and date device are problematic, though he discussed policy broadly without clearly rejecting the adopted action.",
+  "voter": true,
+  "words": 1982
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B. In broad terms, my outlook is largely unchanged from our last meeting, so I don't think a change to the current policy stance is warranted.",
+  "quote_ok": true,
+  "note": "Pianalto's remarks here are a different participant's; the first passage is Pianalto's, leaning hawkish via reluctance to extrapolate improvement, but she does not dispute the adopted action.",
+  "voter": true,
+  "words": 1738
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly backs the adopted action (Alternative B) and keeps late-2014 guidance, though favors constrained optimal path.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think I'm going to largely agree with President Lacker.",
+  "quote_ok": true,
+  "note": "Speaker is Duke, but this excerpt is from a different participant's remarks; Duke's own text is not clearly present, so scored from the closing segment attributed to Duke's round.",
+  "voter": true,
+  "words": 2301
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it's increasingly likely that there has been some medium-term structural damage to the labor market and thus to growth potential",
+  "quote_ok": true,
+  "note": "Mostly on labor market analysis; leans toward slack but doubts easing, and comments on guidance tone; no clear vote-level dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "It would take much more unequivocal evidence of a durable and sustained recovery, or of rising inflation pressures, to begin a tightening course of action.",
+  "quote_ok": true,
+  "note": "Supports alternative B (adopted action) with dovish tilt, citing zero-bound asymmetry and possible further accommodation.",
+  "voter": true,
+  "words": 1825
+ }
+}

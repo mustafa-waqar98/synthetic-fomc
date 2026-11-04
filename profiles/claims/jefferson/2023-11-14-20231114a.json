@@ -1,0 +1,39 @@
+{
+ "member": "jefferson",
+ "date": "2023-11-14",
+ "source": "corpus/speeches/jefferson/20231114a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "with inflation uncertainty becoming the dominant source of aggregate economic uncertainty, especially since the Russian invasion of Ukraine.",
+   "note": "Inflation uncertainty is the main driver of elevated economic uncertainty."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "both the Bayesian and ambiguity aversion approaches tend to lead to policy that is stronger than the certainty equivalent case to forestall the possibility of inflationary forces becoming embedded in inflation expectations.",
+   "note": "Favors stronger policy to prevent inflation persistence, a case of perennial concern."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "this prospect serves as a reason for central banks to strive for predictability and transparency in policy actions and communications while avoiding the hubris of overrepresenting the state of our knowledge.",
+   "note": "Supports predictable, transparent policy communication, while cautioning against overstating knowledge."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Monetary policymakers need to consider what they don't know in their decisionmaking, along with what they do know.",
+   "note": "Emphasizes explicitly weighing unknowns when making policy decisions."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In practice, however, the best response to uncertainty can be context specific and can vary over time.",
+   "note": "Rejects a single rule for responding to uncertainty; judgment depends on context."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

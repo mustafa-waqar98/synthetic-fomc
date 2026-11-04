@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "Not responding in any way not only raises a question of whether we're following our mandate, but it also makes the markets uncertain because they don't know what we're doing.",
+  "quote_ok": true,
+  "note": "Bernanke argued for a substantive policy response, opposing the adopted no-action statement, and proposed alternative A-style easing.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I am not willing to vote in favor of doing more.",
+  "quote_ok": true,
+  "note": "Fisher opposed further easing and the mid-2013 date, favoring tighter-leaning, more restrained policy; he dissented against the adopted action.",
+  "voter": true,
+  "words": 2106
+ },
+ "dudley": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "Second, I think that what you proposed is the absolute minimum of what we need to do today.",
+  "quote_ok": false,
+  "note": "Dudley argued for more easing than adopted; said he'd do more, and called the language about rates empty.",
+  "voter": true,
+  "words": 1593
+ },
+ "kocherlakota": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I don't see adopting more accommodation at this August 9, 2011 118 of 162 stage as being consistent with our public commitment to keep inflation at 2 percent or a bit under.",
+  "quote_ok": false,
+  "note": "Opposed the adopted extended-period language, arguing data favored less accommodation; dissented in favor of removing it.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I recommend taking no action today, as proposed in alternative B.",
+  "quote_ok": true,
+  "note": "Opposed further easing and wanted language less dovish; voted against adopted action preferring no extended-period guidance change.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "Given that the \"steady growth\" position has been thoroughly controverted and the \"slow but halting growth\" position seriously undermined, it seems to me that the cost\u2013benefit analysis of additional monetary policy measures must have changed significantly.",
+  "quote_ok": true,
+  "note": "Argues the situation is perilous and urges considering further measures; supports the adopted action on the record, not explicitly opposed.",
+  "voter": true,
+  "words": 1868
+ },
+ "evans": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "Our objective can be 2 percent. We should average that, but it shouldn't be our ceiling.",
+  "quote_ok": true,
+  "note": "Argued for clearly more accommodation: larger easing, tolerating inflation above 2 percent, stronger forward guidance.",
+  "voter": true,
+  "words": 1739
+ },
+ "williams": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "I support incorporating the more explicit forward-looking policy guidance as you suggested.",
+  "quote_ok": true,
+  "note": "Speaker is Williams, but the transcript passage is from another participant (Evans); scored literally as the remarks shown, which argue for clearly more accommodation.",
+  "voter": false,
+  "words": 1188
+ },
+ "yellen": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "In my view, these circumstances clearly call for additional monetary policy accommodation, a point to which I will return in the policy go-round.",
+  "quote_ok": true,
+  "note": "Speaker argued for clearly more accommodation than adopted, though the speaker is Yellen's Fed-era colleague text; the quoted remarks are from the speaker's comments on the economy and policy.",
+  "voter": true,
+  "words": 2301
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I don't see the change in our guidance as high risk.",
+  "quote_ok": true,
+  "note": "Supported adopted extended-guidance action; only tentative reservations about the clarification, no dissent.",
+  "voter": true,
+  "words": 1346
+ },
+ "raskin": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "So I think we should consider sending a stronger signal with our language about how long we are prepared to keep rates low.",
+  "quote_ok": true,
+  "note": "Argued for stronger forward guidance on low rates; supported dovish clarification beyond adopted action.",
+  "voter": true,
+  "words": 1437
+ }
+}

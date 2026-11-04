@@ -1,0 +1,33 @@
+{
+ "member": "waller",
+ "date": "2022-10-14",
+ "source": "corpus/speeches/waller/20221014a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am highly skeptical of whether there is a compelling need for the Fed to create a digital currency.",
+   "note": "Skeptical that the Fed needs to create a CBDC; no policy scale applies."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I don't believe that to be the case, and it should be noted that nearly all the major stablecoins to date are denominated in dollars, and therefore U.S. monetary policy should affect the decision to hold stablecoins similar to the decision to hold currency.",
+   "note": "Rejects the view that stablecoins undermine monetary policy effectiveness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the introduction of a U.S. CBDC would come with a number of costs and risks, including cyber risk and the threat of disintermediating commercial banks",
+   "note": "Cites cyber risk and bank disintermediation as reasons against a U.S. CBDC."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Also, because stablecoins are pegged to the dollar, they may increase rather than reduce the primacy of the dollar abroad, since demand for stablecoins increases demand for dollar-denominated reserve assets held by the stablecoin issuer.",
+   "note": "Sees dollar stablecoins as possibly reinforcing dollar dominance abroad."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,57 @@
+{
+ "member": "warsh",
+ "date": "2007-11-07",
+ "source": "corpus/speeches/warsh/20071107a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "There are also important reasons to be concerned about the outlook for inflation. Although recent readings on core inflation have been favorable, prices of crude oil and other commodities have increased.",
+   "note": "Expresses inflation concern despite favorable core readings"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "These changes most likely will put upward pressure on overall inflation in the short run. Moreover, the decline in the foreign exchange value of the dollar could lead to higher prices for imported goods.",
+   "note": "Worried about commodity and import price pass-through"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "the FOMC cut its target for the federal funds rate 50 basis points at its September meeting.",
+   "note": "Supported recent rate cuts as a risk-management response"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "the FOMC judged that the cumulative policy easing of 75 basis points reduced the downside risks to growth, and that these risks were now roughly balanced by the upside risks to inflation.",
+   "note": "Sees risks roughly balanced, signaling a pause near hold"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Subsequent economic information received suggests that activity in the third quarter expanded at a solid pace, even though housing activity subtracted about 1 percentage point from real activity.",
+   "note": "Growth softness and housing drag noted, but activity solid"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Should incoming data materially change our forecast, or risks to our forecast, for growth and inflation, so too would our view on the appropriate stance of monetary policy.",
+   "note": "Conditional, data-dependent stance with no explicit path"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "The stresses led to greater financial restraint on economic growth. Impaired price discovery impeded the flow of capital.",
+   "note": "Financial stress acting as tightening, justifying easing"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "From a risk-management perspective, these circumstances warranted a strong policy action. By doing more and sooner, the FOMC intended its policy action to counterbalance the tighter financial conditions",
+   "note": "Favors front-loaded, forceful easing as insurance against downside"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

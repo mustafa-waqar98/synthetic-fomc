@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2020-02-10",
+ "source": "corpus/speeches/bowman/20200210a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "with the unemployment rate\u2014which is the lowest it has been in 50 years\u2014remaining low",
+   "note": "Sees the labor market as very strong, not a concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I also see inflation gradually rising to the Committee's 2 percent objective.",
+   "note": "Expects inflation to rise gradually toward target; not worried"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "we decided to keep our target range for the federal funds rate unchanged at 1-1/2 to 1-3/4 percent",
+   "note": "Supports holding rates steady at the recent meeting"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "This policy setting should help support the economic expansion",
+   "note": "Sees current policy as supportive of growth, not overly tight"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that the banking agencies should all have consistent expectations for third-party relationships, and that the Federal Reserve should, as a starting point, move toward adopting the Office of the Comptroller of the Currency's (OCC) guidance.",
+   "note": "Favors consistent cross-agency third-party guidance based on OCC approach"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we should explore the possibility of publishing the list of service providers subject to supervision by the agencies.",
+   "note": "Supports greater transparency about supervised service providers"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I have encouraged Federal Reserve staff to consider options for further tailoring our expectations for community banks with assets under $1 billion in this area.",
+   "note": "Favors tailoring third-party monitoring burden for small banks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I agree that the cost of complying with some of our regulations and expectations for third-party relationships can pose an outsized and undue burden on smaller banks.",
+   "note": "Views compliance costs as unduly burdensome for small banks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If several banks use the same third-party service provider and are open to collaborating, they should be allowed to pool resources instead of duplicating one another's work.",
+   "note": "Supports shared due diligence across banks"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

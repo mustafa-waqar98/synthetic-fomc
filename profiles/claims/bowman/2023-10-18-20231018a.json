@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2023-10-18",
+ "source": "corpus/speeches/bowman/20231018a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has come down, but we know that it is still too high, and it can be especially difficult for those least able to manage the higher costs of essentials like food, housing, and transportation.",
+   "note": "Inflation has eased but remains too high; moderate concern, not alarm."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "My colleagues and I are highly focused on returning inflation to 2 percent.",
+   "note": "Strong commitment to the 2 percent goal, without signaling a specific policy action."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our ability to deliver on that goal depends importantly on being able to separate the short-term effects of temporary events from longer-term structural shifts in the economy.",
+   "note": "Emphasizes distinguishing temporary shocks from structural change when judging inflation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "What has been somewhat surprising, however, is that the relative strength in goods spending has persisted, rather than reverting to its pre-pandemic trends.",
+   "note": "Notes persistent goods strength as an unexpected, possibly structural shift."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

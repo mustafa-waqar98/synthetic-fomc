@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-05-10",
+ "source": "corpus/speeches/bowman/20240510a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "It is of utmost importance that we maintain credibility in pursuing our fight against inflation by proceeding carefully and deliberately to achieve our 2 percent goal.",
+   "note": "Stresses inflation fight credibility but favors a careful, deliberate pace"
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "In my view, it would be better to fix the roof now, while the sun is shining, by addressing over-calibrated leverage ratio requirements and moderating capital increases for the Basel III proposal.",
+   "note": "Wants leverage ratio eased and Basel III capital increases moderated"
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "one does not need to look any further than the proposed Basel III endgame capital rules to find reforms that are excessively calibrated and disproportionate to risk.",
+   "note": "Views Basel III endgame as excessively calibrated, opposes it"
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "This could include amending the leverage ratio and G-SIB surcharge for the largest U.S. banks.",
+   "note": "Supports easing leverage ratio and G-SIB surcharge for large banks"
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "Driving risk out of the regulated banking system could lead to marginal improvements in bank safety and soundness, but the consequences for financial stability could be severely adverse.",
+   "note": "Opposes overregulation pushing activity out of banks"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Where we can take proactive regulatory measures to ensure that primary dealers have adequate balance sheet capacity to intermediate Treasury markets in times of stress, we should do so.",
+   "note": "Supports easing bank balance sheet constraints for Treasury market making"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Firms are already required to manage all material risks, and prioritizing climate risk in this way could lead to the misallocation of risk-management resources.",
+   "note": "Critical of Fed climate risk focus as a distraction from core risks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The same activity presenting the same risk should receive the same regulation. Same activity, same risk, same regulation.",
+   "note": "Principle of regulatory parity across banks and nonbanks"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

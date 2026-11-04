@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2023-02-15",
+ "source": "corpus/speeches/bowman/20230215a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As a result, we should consider the appropriateness of shifting the regulatory burden from community banks to more efficiently focus directly on service providers.",
+   "note": "Favors shifting cyber regulatory burden onto third-party service providers; not a monetary policy view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This rule is also a good example of efficient regulation, since bank service providers are often best positioned to identify computer-security incidents.",
+   "note": "Endorses the computer-security notification rule as efficient regulation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Therefore, regulators should carefully consider the appropriate entity for the focus of regulatory attention.",
+   "note": "Argues regulatory focus should match where risk can be best addressed"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2015-01-20",
+ "source": "corpus/speeches/powell/20150120a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Proper market functioning is really a public good that relies on confidence and trust among market participants and the public.",
+   "note": "Views market functioning as a public good needing trust; no monetary policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In my view, the reforms are both essential and generally on target.",
+   "note": "Supports post-crisis compensation reforms and their deferral and forfeiture changes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Markets need to be fair, effective, and also safe",
+   "note": "Frames fair, effective, and safe markets as the core regulatory goal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the incentives to manipulate it still remain in place",
+   "note": "Argues LIBOR's size keeps manipulation risk high, supporting alternatives."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Bad conduct, weak internal firm governance, misaligned incentives, and flawed market structure can all place this trust at risk.",
+   "note": "Identifies governance, incentives, and market structure as sources of misconduct risk."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

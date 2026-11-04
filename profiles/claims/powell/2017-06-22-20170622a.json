@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2017-06-22",
+ "source": "corpus/speeches/powell/20170622a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our objective should be to set capital and other prudential requirements for large banking firms at a level that protects financial stability and maximizes long-term, through-the-cycle credit availability and economic growth.",
+   "note": "Frames capital rules as a balance between stability and growth; no monetary stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "First, we should protect the core elements of the reforms for our largest banking firms in capital regulation, stress testing, liquidity regulation, and resolvability.",
+   "note": "Wants core post-crisis safeguards kept for the largest banks while other rules are trimmed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In our view, there is room for eliminating or relaxing aspects of the implementing regulation that do not directly bear on the Volcker rule's main policy goals.",
+   "note": "Supports easing Volcker rule implementation to reduce burden."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Evidence overwhelmingly shows that financial crises can cause severe and lasting damage to the economy's productive capacity and growth potential.",
+   "note": "Stresses the large growth cost of financial crises, justifying strong prudential rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We believe that the leverage ratio is an important backstop to the risk-based capital framework, but that it is important to get the relative calibrations of the leverage ratio and the risk-based capital requirements right.",
+   "note": "Views leverage ratio as a backstop but supports recalibrating it."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

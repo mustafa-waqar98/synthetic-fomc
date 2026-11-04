@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I would agree with the majority of the participants in proposing that we go with the revised version of alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly endorses the adopted action (revised alternative B); no reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So alternative B, the revised version.",
+  "quote_ok": true,
+  "note": "Supported the adopted action, favoring a wait-and-see approach; mild reservation about the Treasury tapering language.",
+  "voter": true,
+  "words": 1590
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I would expect the overall core inflation rate to come down.",
+  "quote_ok": true,
+  "note": "Supports adopted action; mentions dovish inflation outlook and steady-as-she-goes policy, no reservations.",
+  "voter": true,
+  "words": 1888
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it is time to stop looking around for credit spreads to fix.",
+  "quote_ok": true,
+  "note": "Supports adopted action but leans hawkish: wants to wind down interventions and reduce stimulus, plus concerns about balance sheet and MBS.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I do want to emphasize, though, that I believe a strong case exists for further monetary stimulus.",
+  "quote_ok": true,
+  "note": "Favors more easing than adopted, but opposes expanding Treasury purchases; mixed, leans hawkish on asset purchases.",
+  "voter": true,
+  "words": 1930
+ },
+ "kohn": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think the risk is that greater uncertainty about jobs and reduced access to credit will spark greater saving out of current income.",
+  "quote_ok": true,
+  "note": "Argued the recovery will be damped and inflation subdued; supported the adopted action, keeping options open, with dovish lean.",
+  "voter": true,
+  "words": 2101
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do think the benefits have been outweighed by the costs, but we do have an opportunity to end it in way that lives up to the commitment that we made some months ago but doesn't go beyond that.",
+  "quote_ok": false,
+  "note": "Supports the adopted action but leans hawkish, favoring ending Treasury purchases and reviewing MBS purchases.",
+  "voter": true,
+  "words": 2002
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the policy described in alternative B, much for the reasons laid out in the Bluebook and as Brian just explained in his lead-in.",
+  "quote_ok": false,
+  "note": "Supports adopted action (alternative B); calls reduction in stimulus premature, but supports the adopted language and TALF extension.",
+  "voter": true,
+  "words": 1253
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "If this is a reasonable way of looking at things, our best-advised posture for at least a few more, and maybe more than a few more, meetings may be the somewhat unsatisfactory and awkward one of neither lifting another implement out of our toolbox nor closing the box up and declaring the job finished.",
+  "quote_ok": true,
+  "note": "Supports holding current policy and not adding tools; no dissent, consistent with adopted action.",
+  "voter": true,
+  "words": 1200
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So although we have talked about a lot of market improvement, the only mortgage market now and for the foreseeable future is the government-supported market.",
+  "quote_ok": true,
+  "note": "Supported adopted action; hawkish-leaning only by noting future MBS support may need extension, not withdrawal.",
+  "voter": true,
+  "words": 1562
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "member": "barr",
+ "date": "2022-09-07",
+ "source": "corpus/speeches/barr/20220907a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Nothing is more basic to the safety and soundness of banks and the stability of the financial system than capital.",
+   "note": "Strong emphasis on capital as core safeguard, favoring robust bank capital."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I am also committed to implementing enhanced regulatory capital requirements that align with the final set of \"Basel III\" standards or the so-called the \"Basel endgame.\"",
+   "note": "Commits to enhanced capital requirements via Basel endgame, a tightening direction."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "This means that firms face higher costs through more stringent regulations as they grow in complexity, size, and interconnectedness.",
+   "note": "Supports tiered rules imposing stricter requirements on larger, more complex firms."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I believe Congress should work expeditiously to pass much-needed legislation to bring stablecoins, particularly those designed to serve as a means of payment, inside the prudential regulatory perimeter.",
+   "note": "Wants prompt stablecoin legislation and tighter prudential oversight of private money."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Crypto-asset related activity, both outside and inside supervised banks, requires oversight so that people are fully aware of the risks they face.",
+   "note": "Favors active oversight of crypto activity, seeing risks as serious."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "ensuring that large financial firms\u2014not taxpayers\u2014bear any costs",
+   "note": "Supports resolution frameworks that make large firms, not taxpayers, bear failure costs."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "The Federal Reserve's mandate in this area is important, but narrow, focused on our supervisory responsibilities and our role in promoting a safe and stable financial system.",
+   "note": "Sees the Fed's climate-risk mandate as narrow, limiting how far it should go."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

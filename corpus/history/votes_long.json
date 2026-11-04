@@ -1,0 +1,3389 @@
+{
+ "2006-01-31": {
+  "for": [
+   "Alan Greenspan",
+   "Timothy F. Geithner",
+   "Susan S. Bies",
+   "Roger W. Ferguson",
+   "Jr",
+   "Jack Guynn",
+   "Donald L. Kohn",
+   "Jeffrey M. Lacker",
+   "Mark W. Olson",
+   "Sandra Pianalto",
+   "Janet L. Yellen"
+  ],
+  "against": [],
+  "source": "statement"
+ },
+ "2006-03-28": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Susan S. Bies",
+   "Jack Guynn",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Jeffrey M. Lacker",
+   "Mark W. Olson",
+   "Sandra Pianalto",
+   "Kevin M. Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [],
+  "source": "statement"
+ },
+ "2006-05-10": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Susan S. Bies",
+   "Jack Guynn",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Jeffrey M. Lacker",
+   "Mark W. Olson",
+   "Sandra Pianalto",
+   "Kevin M. Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [],
+  "source": "statement"
+ },
+ "2006-06-29": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Susan S. Bies",
+   "Jack Guynn",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Jeffrey M. Lacker",
+   "Sandra Pianalto",
+   "Kevin M. Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [],
+  "source": "statement"
+ },
+ "2006-08-08": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Susan S. Bies",
+   "Jack Guynn",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Sandra Pianalto",
+   "Kevin M. Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "preferred an increase of 25 basis points in the federal funds rate target at this meeting",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "source": "statement"
+ },
+ "2006-09-20": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Susan S. Bies",
+   "Jack Guynn",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Frederic S. Mishkin",
+   "Sandra Pianalto",
+   "Kevin M. Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "preferred an increase of 25 basis points in the federal funds rate target at this meeting",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "source": "statement"
+ },
+ "2006-10-25": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Susan S. Bies",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Frederic S. Mishkin",
+   "Sandra Pianalto",
+   "William Poole",
+   "Kevin M. Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "preferred an increase of 25 basis points in the federal funds rate target at this meeting",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "source": "statement"
+ },
+ "2006-12-12": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Susan S. Bies",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Frederic S. Mishkin",
+   "Sandra Pianalto",
+   "William Poole",
+   "Kevin M. Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "preferred an increase of 25 basis points in the federal funds rate target at this meeting",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "source": "statement"
+ },
+ "2007-01-31": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Susan S. Bies",
+   "Thomas M. Hoenig",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Cathy E. Minehan",
+   "Frederic S. Mishkin",
+   "Michael H. Moskow",
+   "William Poole",
+   "Kevin M. Warsh"
+  ],
+  "against": [],
+  "source": "statement"
+ },
+ "2007-03-21": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Thomas M. Hoenig",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Cathy E. Minehan",
+   "Frederic S. Mishkin",
+   "Michael H. Moskow",
+   "William Poole",
+   "Kevin M. Warsh"
+  ],
+  "against": [],
+  "source": "statement"
+ },
+ "2007-05-09": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Thomas M. Hoenig",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Cathy E. Minehan",
+   "Frederic S. Mishkin",
+   "Michael H. Moskow",
+   "William Poole",
+   "Kevin M. Warsh"
+  ],
+  "against": [],
+  "source": "statement"
+ },
+ "2007-08-07": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Thomas M. Hoenig",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Frederic S. Mishkin",
+   "Michael H. Moskow",
+   "William Poole",
+   "Eric Rosengren",
+   "Kevin M. Warsh"
+  ],
+  "against": [],
+  "source": "statement"
+ },
+ "2007-09-18": {
+  "for": [
+   "Ben S. Bernanke",
+   "Timothy F. Geithner",
+   "Charles L. Evans",
+   "Thomas M. Hoenig",
+   "Donald L. Kohn",
+   "Randall S. Kroszner",
+   "Frederic S. Mishkin",
+   "William Poole",
+   "Eric Rosengren",
+   "Kevin M. Warsh"
+  ],
+  "against": [],
+  "source": "statement"
+ },
+ "2007-10-31": {
+  "for": [
+   "Bernanke",
+   "Geithner",
+   "Evans",
+   "Kohn",
+   "Kroszner",
+   "Mishkin",
+   "Poole",
+   "Rosengren",
+   "Warsh"
+  ],
+  "against": [
+   {
+    "name": "Hoenig",
+    "preferred": "",
+    "explanation": " he believed that policy should remain unchanged at this meeting.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2007-12-11": {
+  "for": [
+   "Bernanke",
+   "Geithner",
+   "Evans",
+   "Hoenig",
+   "Kohn",
+   "Kroszner",
+   "Mishkin",
+   "Poole",
+   "Warsh. Votes against this action: Mr. Rosengren"
+  ],
+  "against": [
+   {
+    "name": "Rosengren",
+    "preferred": "",
+    "explanation": " he regarded the weakness in the incoming economic data and in the outlook for the economy as warranting a more aggressive policy response.",
+    "direction": "dove",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2008-01-30": {
+  "for": [
+   "Bernanke",
+   "Geithner",
+   "Evans",
+   "Hoenig",
+   "Kohn",
+   "Kroszner",
+   "Rosengren",
+   "Warsh"
+  ],
+  "against": [
+   {
+    "name": "Poole",
+    "preferred": "",
+    "explanation": " he did not believe that current conditions justified policy action before the regularly scheduled meeting the following week.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 2
+ },
+ "2008-03-18": {
+  "for": [
+   "Bernanke",
+   "Geithner",
+   "Kohn",
+   "Kroszner",
+   "Mishkin",
+   "Pianalto",
+   "Stern",
+   "Warsh"
+  ],
+  "against": [
+   {
+    "name": "Fisher",
+    "preferred": "",
+    "explanation": "",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Plosser",
+    "preferred": "",
+    "explanation": "",
+    "direction": "unclear"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2008-04-30": {
+  "for": [
+   "Bernanke",
+   "Geithner",
+   "Kohn",
+   "Kroszner",
+   "Mishkin",
+   "Pianalto",
+   "Stern",
+   "Warsh"
+  ],
+  "against": [
+   {
+    "name": "Fisher",
+    "preferred": "",
+    "explanation": "",
+    "direction": "unclear"
+   },
+   {
+    "name": "Plosser",
+    "preferred": "",
+    "explanation": "",
+    "direction": "unclear"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2008-06-25": {
+  "for": [
+   "Bernanke",
+   "Geithner"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2008-08-05": {
+  "for": [
+   "Bernanke",
+   "Geithner",
+   "Duke",
+   "Kohn",
+   "Kroszner",
+   "Mishkin",
+   "Pianalto",
+   "Plosser",
+   "Stern",
+   "Warsh"
+  ],
+  "against": [
+   {
+    "name": "Fisher",
+    "preferred": "",
+    "explanation": " he favored an increase in the target federal funds rate to help restrain inflation and inflation expectations, which were at risk of drifting higher.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2008-09-16": {
+  "for": [
+   "Bernanke",
+   "Cumming",
+   "Duke",
+   "Fisher",
+   "Kohn",
+   "Kroszner",
+   "Pianalto",
+   "Plosser",
+   "Stern",
+   "Warsh"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2008-10-29": {
+  "for": [
+   "Bernanke",
+   "Geithner",
+   "Duke",
+   "Fisher",
+   "Kohn",
+   "Kroszner",
+   "Pianalto",
+   "Plosser",
+   "Stern",
+   "Warsh"
+  ],
+  "against": [],
+  "n_vote_blocks": 2
+ },
+ "2008-12-16": {
+  "for": [
+   "Bernanke",
+   "Cumming",
+   "Duke",
+   "Fisher",
+   "Kohn",
+   "Kroszner",
+   "Pianalto",
+   "Plosser",
+   "Stern",
+   "Warsh"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2009-01-28": {
+  "for": [
+   "Bernanke",
+   "Dudley",
+   "Duke",
+   "Evans",
+   "Kohn",
+   "Lockhart",
+   "Warsh",
+   "Yellen"
+  ],
+  "against": [
+   {
+    "name": "Lacker",
+    "preferred": "",
+    "explanation": " he preferred to expand the monetary base by purchasing U.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2009-03-18": {
+  "for": [
+   "Bernanke",
+   "Dudley",
+   "Duke",
+   "Evans",
+   "Kohn",
+   "Lacker",
+   "Lockhart",
+   "Tarullo",
+   "Warsh",
+   "Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2009-04-29": {
+  "for": [
+   "Bernanke",
+   "Dudley",
+   "Duke",
+   "Evans",
+   "Kohn",
+   "Lacker",
+   "Lockhart",
+   "Tarullo",
+   "Warsh",
+   "Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2009-06-24": {
+  "for": [
+   "Bernanke",
+   "Dudley",
+   "Duke",
+   "Evans",
+   "Kohn",
+   "Lacker",
+   "Lockhart",
+   "Tarullo",
+   "Warsh",
+   "Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2009-08-12": {
+  "for": [
+   "Bernanke",
+   "Dudley",
+   "Duke",
+   "Evans",
+   "Kohn",
+   "Lacker",
+   "Lockhart",
+   "Tarullo",
+   "Warsh",
+   "Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2009-09-23": {
+  "for": [
+   "Bernanke",
+   "Dudley",
+   "Duke",
+   "Evans",
+   "Kohn",
+   "Lacker",
+   "Lockhart",
+   "Tarullo",
+   "Warsh",
+   "Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2009-11-04": {
+  "for": [
+   "Bernanke",
+   "Dudley",
+   "Duke",
+   "Evans",
+   "Kohn",
+   "Lacker",
+   "Lockhart",
+   "Tarullo",
+   "Warsh",
+   "Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2009-12-16": {
+  "for": [
+   "Bernanke",
+   "Dudley",
+   "Duke",
+   "Evans",
+   "Kohn",
+   "Lacker",
+   "Lockhart",
+   "Tarullo",
+   "Warsh",
+   "Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2010-01-27": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Donald L. Kohn",
+   "Sandra Pianalto",
+   "Eric Rosengren",
+   "Daniel K. Tarullo",
+   "Kevin Warsh"
+  ],
+  "against": [
+   {
+    "name": "Thomas M. Hoenig",
+    "preferred": "",
+    "explanation": " he believed it was no longer advisable to indicate that economic and financial conditions were likely to \"warrant exceptionally low levels of the federal funds rate for an extended period.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2010-03-16": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Donald L. Kohn",
+   "Sandra Pianalto",
+   "Eric Rosengren",
+   "Daniel K. Tarullo",
+   "Kevin Warsh"
+  ],
+  "against": [
+   {
+    "name": "Thomas M. Hoenig",
+    "preferred": "",
+    "explanation": " he believed it was no longer advisable to indicate that economic and financial conditions were likely to warrant \"exceptionally low levels of the federal funds rate for an extended period.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2010-04-28": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Donald L. Kohn",
+   "Sandra Pianalto",
+   "Eric Rosengren",
+   "Daniel K. Tarullo",
+   "Kevin Warsh"
+  ],
+  "against": [
+   {
+    "name": "Thomas M. Hoenig",
+    "preferred": "",
+    "explanation": " he believed it was no longer advisable to indicate that economic and financial conditions were likely to warrant \"exceptionally low levels of the federal funds rate for an extended period.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2010-06-23": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Donald L. Kohn",
+   "Sandra Pianalto",
+   "Eric Rosengren",
+   "Daniel K. Tarullo",
+   "Kevin Warsh"
+  ],
+  "against": [
+   {
+    "name": "Thomas M. Hoenig",
+    "preferred": "",
+    "explanation": " he believed that, as the economy completed its first year of modest recovery, it was no longer advisable to indicate that economic and financial conditions were likely to warrant \"exceptionally low levels of the federal funds rate for an extended period.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2010-08-10": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Donald L. Kohn",
+   "Sandra Pianalto",
+   "Eric Rosengren",
+   "Daniel K. Tarullo",
+   "Kevin Warsh"
+  ],
+  "against": [
+   {
+    "name": "Thomas M. Hoenig",
+    "preferred": "",
+    "explanation": " he thought it was not appropriate to indicate that economic and financial conditions were \"likely to warrant exceptionally low levels of the federal funds rate for an extended period\" or to reinvest principal payments from agency debt and agency mortgage-backed securities in longer-term Treasury securities.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2010-09-21": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Sandra Pianalto",
+   "Eric Rosengren",
+   "Daniel K. Tarullo",
+   "Kevin Warsh"
+  ],
+  "against": [
+   {
+    "name": "Thomas M. Hoenig",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2010-11-03": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Sandra Pianalto",
+   "Sarah Bloom Raskin",
+   "Eric Rosengren",
+   "Daniel K. Tarullo",
+   "Kevin Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Thomas M. Hoenig",
+    "preferred": "",
+    "explanation": " he judged that additional accommodation would do little to accelerate the economy's continuing, gradual recovery.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2010-12-14": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Sandra Pianalto",
+   "Sarah Bloom Raskin",
+   "Eric Rosengren",
+   "Daniel K. Tarullo",
+   "Kevin Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Thomas M. Hoenig",
+    "preferred": "",
+    "explanation": " he judged that economic conditions were improving, and that the current highly accommodative stance of monetary policy was inconsistent with the Committee's long-run mandate.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2011-01-26": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Charles I. Plosser",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "Kevin Warsh",
+   "Janet L. Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2011-03-15": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Charles I. Plosser",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2011-04-27": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Charles I. Plosser",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2011-06-22": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Charles I. Plosser",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2011-08-09": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Richard W. Fisher",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Narayana Kocherlakota",
+    "preferred": "",
+    "explanation": "",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Charles I. Plosser",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2011-09-21": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Richard W. Fisher",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Narayana Kocherlakota",
+    "preferred": "",
+    "explanation": "",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Charles I. Plosser",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2011-11-02": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Charles I. Plosser",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Charles L. Evans",
+    "preferred": "",
+    "explanation": " he saw the high unemployment rate and the outlook for only weak economic growth as calling for additional policy accommodation at this meeting.",
+    "direction": "dove",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2011-12-13": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " of his opposition to arrangements that support Federal Reserve lending in foreign currencies, which he viewed as amounting to fiscal policy.",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 2
+ },
+ "2012-01-25": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Dennis P. Lockhart",
+   "Sandra Pianalto",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "John C. Williams",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " the votes on the Authorization for Foreign Currency Operations and the Foreign Currency Directive to indicate his opposition to foreign currency intervention by the Federal Reserve.",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2012-03-13": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Dennis P. Lockhart",
+   "Sandra Pianalto",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "John C. Williams",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " he did not agree that economic conditions were likely to warrant exceptionally low levels of the federal funds rate at least through late 2014.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2012-04-25": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Dennis P. Lockhart",
+   "Sandra Pianalto",
+   "Sarah Bloom Raskin",
+   "Daniel K. Tarullo",
+   "John C. Williams",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " of his opposition, as indicated at the January meeting, to foreign exchange market intervention by the Federal Reserve, which such swap arrangements might facilitate, and because of his opposition to direct lending to foreign central banks.",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2012-06-20": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Dennis P. Lockhart",
+   "Sandra Pianalto",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "John C. Williams",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " he opposed continuation of the maturity extension program.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2012-08-01": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Dennis P. Lockhart",
+   "Sandra Pianalto",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "John C. Williams",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " he did not believe that exceptionally low levels for the federal funds rate were likely to be warranted for the length of time specified in the Committee's statement.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2012-09-13": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Dennis P. Lockhart",
+   "Sandra Pianalto",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "John C. Williams",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " he believed that additional monetary stimulus at this time was unlikely to result in a discernible improvement in economic growth without also causing an unwanted increase in inflation.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2012-10-23": {
+  "for": [
+   "Ben Bernanke",
+   "William C"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2012-10-24": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Dennis P. Lockhart",
+   "Sandra Pianalto",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "John C. Williams",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2012-12-12": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Dennis P. Lockhart",
+   "Sandra Pianalto",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "John C. Williams",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " of his opposition to arrangements that support Federal Reserve lending in foreign currencies, which he viewed as amounting to fiscal policy.",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2013-01-30": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Eric Rosengren",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2013-03-20": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Eric Rosengren",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she continued to view monetary policy as too accommodative and therefore as posing risks to the achievement of the Committee's economic objectives in the long run.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2013-05-01": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Eric Rosengren",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she continued to view monetary policy as overly accommodative and therefore as posing risks to the long-term sustainable growth of the economy.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2013-06-19": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Eric Rosengren",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "James Bullard",
+    "preferred": "",
+    "explanation": " he believed that, in light of recent low readings on inflation, the Committee should signal more strongly its willingness to defend its goal of 2 percent inflation.",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she viewed the ongoing improvement in labor market conditions and in the outlook as warranting a deliberate statement from the Committee at this meeting that the pace of its asset purchases would be reduced in the very near future.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2013-07-31": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Elizabeth Duke",
+   "Charles L. Evans",
+   "Jerome H. Powell",
+   "Sarah Bloom Raskin",
+   "Eric Rosengren",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she favored including in the policy statement a more explicit signal that the pace of the Committee's asset purchases would be reduced in the near term.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2013-09-18": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Charles L. Evans",
+   "Jerome H. Powell",
+   "Eric Rosengren",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she saw recent information on the economy as sufficiently positive to warrant a reduction in the pace of the Committee's asset purchases at this meeting.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2013-10-30": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Charles L. Evans",
+   "Jerome H. Powell",
+   "Eric Rosengren",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she did not see the continued aggressive easing of monetary policy as warranted in the face of both actual and forecasted improvements in the economy.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2013-12-18": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "James Bullard",
+   "Charles L. Evans",
+   "Esther L. George",
+   "Jerome H. Powell",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [
+   {
+    "name": "Eric Rosengren",
+    "preferred": "",
+    "explanation": " he viewed the decision to slow the pace of asset purchases at this meeting as premature.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2014-01-29": {
+  "for": [
+   "Ben Bernanke",
+   "William C. Dudley",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Sandra Pianalto",
+   "Charles I. Plosser",
+   "Jerome H. Powell",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo",
+   "Janet L. Yellen"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2014-03-19": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Richard W. Fisher",
+   "Sandra Pianalto",
+   "Charles I. Plosser",
+   "Jerome H. Powell",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Narayana Kocherlakota",
+    "preferred": "",
+    "explanation": ", in his view, the new forward guidance in the fifth paragraph of the statement would weaken the credibility of the Committee's commitment to its inflation goal by failing to communicate purposeful steps to more rapidly increase inflation to the 2 percent target and by suggesting that the Committee views inflation persistently below 2 percent as an acceptable outcome.",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2014-04-30": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Sandra Pianalto",
+   "Charles I. Plosser",
+   "Jerome H. Powell",
+   "Jeremy C. Stein",
+   "Daniel K. Tarullo"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2014-06-18": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Stanley Fischer",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Loretta J. Mester",
+   "Charles I. Plosser",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2014-07-30": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Stanley Fischer",
+   "Richard W. Fisher",
+   "Narayana Kocherlakota",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Charles I. Plosser",
+    "preferred": "",
+    "explanation": " he objected to the statement's guidance indicating that it likely will be appropriate to maintain the current target range for the federal funds rate for \"a considerable time after the asset purchase program ends.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2014-09-17": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Stanley Fischer",
+   "Narayana Kocherlakota",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Richard W. Fisher",
+    "preferred": "",
+    "explanation": " he believed that the continued strengthening of the real economy, the improved outlook for labor utilization and for general price stability, and continued signs of financial market excess will likely warrant an earlier reduction in monetary accommodation than is suggested by the Committee's stated forward guidance.",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Charles I. Plosser",
+    "preferred": "",
+    "explanation": " he objected to the statement's guidance indicating that it likely will be appropriate to maintain the current target range for the federal funds rate for \"a considerable time after the asset purchase program ends.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2014-10-29": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Stanley Fischer",
+   "Richard W. Fisher",
+   "Loretta J. Mester",
+   "Charles I. Plosser",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Narayana Kocherlakota",
+    "preferred": "",
+    "explanation": " he believed that, in light of continued sluggishness in the inflation outlook and the recent slide in market-based measures of longer-term inflation expectations, the Committee should commit to maintaining the current target range for the federal funds rate at least until projected inflation one to two years ahead has returned to 2 percent and should continue the asset purchase program at its current pace.",
+    "direction": "dove",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2014-12-17": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Stanley Fischer",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Richard W. Fisher",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Narayana Kocherlakota",
+    "preferred": "",
+    "explanation": " he believed that the Committee's decision and statement did not respond to ongoing below-target inflation and falling market-based measures of longer-term inflation expectations.",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Charles I. Plosser",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2015-01-28": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Jeffrey M. Lacker",
+   "Dennis P. Lockhart",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2015-03-18": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Jeffrey M. Lacker",
+   "Dennis P. Lockhart",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2015-04-29": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Jeffrey M. Lacker",
+   "Dennis P. Lockhart",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2015-06-17": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Jeffrey M. Lacker",
+   "Dennis P. Lockhart",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2015-07-29": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Jeffrey M. Lacker",
+   "Dennis P. Lockhart",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2015-09-17": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Dennis P. Lockhart",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo",
+   "John C. Williams"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " he believed that maintaining exceptionally low real interest rates was not appropriate for an economy with persistently strong consumption growth and tightening labor markets.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2015-10-28": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Dennis P. Lockhart",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo",
+   "John C. Williams"
+  ],
+  "against": [
+   {
+    "name": "Jeffrey M. Lacker",
+    "preferred": "",
+    "explanation": " he continued to believe that maintaining exceptionally low real interest rates was not appropriate for an economy with persistently strong consumption growth and tightening labor markets.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2015-12-16": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Jeffrey M. Lacker",
+   "Dennis P. Lockhart",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2016-01-27": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "James Bullard",
+   "Stanley Fischer",
+   "Esther L. George",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Eric Rosengren",
+   "Daniel K. Tarullo"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2016-03-16": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "James Bullard",
+   "Stanley Fischer",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Eric Rosengren",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she believed that a 25 basis point increase in the target range for the federal funds rate was warranted at this meeting.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2016-04-27": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "James Bullard",
+   "Stanley Fischer",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Eric Rosengren",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she believed that a 25 basis point increase in the target range for the federal funds rate was appropriate at this meeting.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2016-06-15": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "James Bullard",
+   "Stanley Fischer",
+   "Esther L. George",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Eric Rosengren",
+   "Daniel K. Tarullo"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2016-07-27": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "James Bullard",
+   "Stanley Fischer",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Eric Rosengren",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she believed that a 25 basis point increase in the target range for the federal funds rate was appropriate at this meeting.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2016-09-21": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "James Bullard",
+   "Stanley Fischer",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Loretta J. Mester",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Eric Rosengren",
+    "preferred": "",
+    "explanation": " they preferred to increase the target range for the federal funds rate by 25 basis points at this meeting.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2016-11-02": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "James Bullard",
+   "Stanley Fischer",
+   "Jerome H. Powell",
+   "Eric Rosengren",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Loretta J. Mester",
+    "preferred": "",
+    "explanation": "",
+    "direction": "unclear"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2016-12-14": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "James Bullard",
+   "Stanley Fischer",
+   "Esther L. George",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Eric Rosengren",
+   "Daniel K. Tarullo"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2017-02-01": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2017-03-15": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Jerome H. Powell",
+   "Daniel K. Tarullo"
+  ],
+  "against": [
+   {
+    "name": "Neel Kashkari",
+    "preferred": "",
+    "explanation": " he preferred to maintain the existing target range for the federal funds rate at this meeting.",
+    "direction": "dove",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2017-05-03": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Jerome H. Powell"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2017-06-14": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Jerome H. Powell"
+  ],
+  "against": [
+   {
+    "name": "Neel Kashkari",
+    "preferred": "",
+    "explanation": " he preferred to maintain the existing target range for the federal funds rate at this meeting.",
+    "direction": "dove",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2017-07-26": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Jerome H. Powell"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2017-09-20": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Stanley Fischer",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Jerome H. Powell"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2017-11-01": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Charles L. Evans",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Jerome H. Powell",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2017-12-13": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Lael Brainard",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Jerome H. Powell",
+   "Randal K. Quarles"
+  ],
+  "against": [
+   {
+    "name": "Charles L. Evans",
+    "preferred": "",
+    "explanation": "",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Neel Kashkari",
+    "preferred": "",
+    "explanation": "",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2018-01-31": {
+  "for": [
+   "Janet L. Yellen",
+   "William C. Dudley",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Lael Brainard",
+   "Loretta J. Mester",
+   "Jerome H. Powell",
+   "Randal K. Quarles",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2018-03-21": {
+  "for": [
+   "Jerome H. Powell",
+   "William C. Dudley",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Lael Brainard",
+   "Loretta J. Mester",
+   "Randal K. Quarles",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2018-05-02": {
+  "for": [
+   "Jerome H. Powell",
+   "William C. Dudley",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Lael Brainard",
+   "Loretta J. Mester",
+   "Randal K. Quarles",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2018-06-13": {
+  "for": [
+   "Jerome H. Powell",
+   "William C. Dudley",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Lael Brainard",
+   "Loretta J. Mester",
+   "Randal K. Quarles",
+   "John C. Williams"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2018-08-01": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Lael Brainard",
+   "Esther L. George",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2018-09-26": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Esther L. George",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2018-11-08": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2018-12-19": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2019-01-30": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Richard H. Clarida",
+   "Charles L. Evans",
+   "Esther L. George",
+   "Randal K. Quarles",
+   "Eric Rosengren"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2019-03-20": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Richard H. Clarida",
+   "Charles L. Evans",
+   "Esther L. George",
+   "Randal K. Quarles",
+   "Eric Rosengren"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2019-05-01": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Richard H. Clarida",
+   "Charles L. Evans",
+   "Esther L. George",
+   "Randal K. Quarles",
+   "Eric Rosengren"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2019-06-19": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Charles L. Evans",
+   "Esther L. George",
+   "Randal K. Quarles",
+   "Eric Rosengren"
+  ],
+  "against": [
+   {
+    "name": "James Bullard",
+    "preferred": "",
+    "explanation": " he believed that the current stance of monetary policy could be better positioned to foster progress toward the Committee's statutory objectives of maximum employment and stable prices.",
+    "direction": "dove",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2019-07-31": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Richard H. Clarida",
+   "Charles L. Evans",
+   "Randal K. Quarles"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she believed that an unchanged setting of policy was appropriate based on the incoming data and the outlook for economic activity over the medium term.",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Eric Rosengren",
+    "preferred": "",
+    "explanation": " he did not see a clear and compelling case for additional accommodation at this time given that the unemployment rate stood near 50-year lows, inflation seemed likely to rise toward the Committee's 2 percent target, and financial stability concerns were elevated, as indicated by near-record equity prices and corporate leverage.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2019-09-18": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Charles L. Evans",
+   "Randal K. Quarles"
+  ],
+  "against": [
+   {
+    "name": "James Bullard",
+    "preferred": "",
+    "explanation": " he believed that lowering the target range for the federal funds rate by 50 basis points at this time would provide insurance against further declines in expected inflation and a slowing economy subject to elevated downside risks.",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she believed that an unchanged setting of policy was appropriate based on incoming data and the outlook for economic activity over the medium term.",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Eric Rosengren",
+    "preferred": "",
+    "explanation": " he judged that monetary policy was already accommodative.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2019-10-30": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Richard H. Clarida",
+   "Charles L. Evans",
+   "Randal K. Quarles"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Eric Rosengren",
+    "preferred": "",
+    "explanation": " he judged that monetary policy was already accommodative and that additional accommodation was not needed for an economy in which labor markets are very tight.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2019-12-11": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Richard H. Clarida",
+   "Charles L. Evans",
+   "Esther L. George",
+   "Randal K. Quarles",
+   "Eric S. Rosengren"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2020-01-29": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2020-03-15": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 2
+ },
+ "2020-04-29": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2020-06-10": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2020-07-29": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2020-09-16": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Patrick Harker",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [
+   {
+    "name": "Robert S. Kaplan",
+    "preferred": "",
+    "explanation": " he expects that it will be appropriate to maintain the current target range until the Committee is confident that the economy has weathered recent events and is on track to achieve its maximum employment and price stability goals as articulated in its new policy strategy statement, but prefers that the Committee retain greater policy rate flexibility beyond that point.",
+    "direction": "other",
+    "direction_source": "model"
+   },
+   {
+    "name": "Neel Kashkari",
+    "preferred": "",
+    "explanation": " he prefers that the Committee indicate that it expects to maintain the current target range until core inflation has reached 2 percent on a sustained basis.",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2020-11-05": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2020-12-16": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Patrick Harker",
+   "Robert S. Kaplan",
+   "Neel Kashkari",
+   "Loretta J. Mester",
+   "Randal K. Quarles"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2021-01-27": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Charles L. Evans",
+   "Randal K. Quarles",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2021-03-17": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Charles L. Evans",
+   "Randal K. Quarles",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2021-04-28": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Charles L. Evans",
+   "Randal K. Quarles",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2021-06-16": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Charles L. Evans",
+   "Randal K. Quarles",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2021-07-28": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Charles L. Evans",
+   "Randal K. Quarles",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2021-09-22": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Charles L. Evans",
+   "Randal K. Quarles",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2021-11-03": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Charles L. Evans",
+   "Randal K. Quarles",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2021-12-15": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Richard H. Clarida",
+   "Mary C. Daly",
+   "Charles L. Evans",
+   "Randal K. Quarles",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2022-01-26": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Esther L. George",
+   "Patrick Harker",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2022-03-16": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Esther L. George",
+   "Patrick Harker",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "James Bullard",
+    "preferred": "",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2022-05-04": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Esther L. George",
+   "Patrick Harker",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2022-06-15": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Lisa D. Cook",
+   "Patrick Harker",
+   "Philip N. Jefferson",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "Esther L. George",
+    "preferred": "",
+    "explanation": " she judged that a large increase in the target range for the federal funds rate would add to uncertainty about policy concurrent with the beginning of balance sheet runoff in ways that could unsettle households and businesses and could also adversely affect the ability of small banks to meet the credit needs of their communities.",
+    "direction": "dove",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2022-07-27": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Esther L. George",
+   "Philip N. Jefferson",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2022-09-21": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Esther L. George",
+   "Philip N. Jefferson",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2022-11-02": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Esther L. George",
+   "Philip N. Jefferson",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2022-12-14": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "James Bullard",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Esther L. George",
+   "Philip N. Jefferson",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2023-02-01": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lael Brainard",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Patrick Harker",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Lorie K. Logan",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2023-03-22": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Patrick Harker",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Lorie K. Logan",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2023-05-03": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Patrick Harker",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Lorie K. Logan",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2023-06-14": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Patrick Harker",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Lorie K. Logan",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2023-07-26": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Patrick Harker",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Lorie K. Logan",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2023-09-20": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Patrick Harker",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Adriana D. Kugler",
+   "Lorie K. Logan",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2023-11-01": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Patrick Harker",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Adriana D. Kugler",
+   "Lorie K. Logan",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2023-12-13": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Patrick Harker",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Adriana D. Kugler",
+   "Lorie K. Logan",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2024-01-31": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Michael S. Barr",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Mary C. Daly",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2024-03-20": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Michael S. Barr",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Mary C. Daly",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2024-05-01": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Michael S. Barr",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Mary C. Daly",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2024-06-12": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Michael S. Barr",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Mary C. Daly",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Loretta J. Mester",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2024-07-31": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Michael S. Barr",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Mary C. Daly",
+   "Austan D. Goolsbee",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2024-09-18": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Michael S. Barr",
+   "Raphael W. Bostic",
+   "Lisa D. Cook",
+   "Mary C. Daly",
+   "Beth M. Hammack",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "Michelle W. Bowman",
+    "preferred": "",
+    "explanation": "",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2024-11-07": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Michael S. Barr",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Mary C. Daly",
+   "Beth M. Hammack",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2024-12-18": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Thomas I. Barkin",
+   "Michael S. Barr",
+   "Raphael W. Bostic",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Mary C. Daly",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "Beth M. Hammack",
+    "preferred": "",
+    "explanation": " she preferred to maintain the target range for the federal funds rate at 4-1/2 to 4-3/4 percent, in light of uneven progress in returning inflation to 2 percent, the strength of the economy and the labor market, and the state of financial conditions.",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2025-01-29": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Alberto G. Musalem",
+   "Jeffrey R. Schmid",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2025-03-19": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Alberto G. Musalem",
+   "Jeffrey R. Schmid"
+  ],
+  "against": [
+   {
+    "name": "Christopher J. Waller",
+    "preferred": "",
+    "explanation": "",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2025-05-07": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Adriana D. Kugler",
+   "Alberto G. Musalem",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2025-06-18": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Philip N. Jefferson",
+   "Adriana D. Kugler",
+   "Alberto G. Musalem",
+   "Jeffrey R. Schmid",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2025-07-30": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Philip N. Jefferson",
+   "Alberto G. Musalem",
+   "Jeffrey R. Schmid"
+  ],
+  "against": [
+   {
+    "name": "Michelle W. Bowman",
+    "preferred": "",
+    "explanation": "",
+    "direction": "other",
+    "direction_source": "model"
+   },
+   {
+    "name": "Christopher J. Waller",
+    "preferred": "",
+    "explanation": "",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2025-09-17": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Philip N. Jefferson",
+   "Alberto G. Musalem",
+   "Jeffrey R. Schmid",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "Stephen I. Miran",
+    "preferred": "",
+    "explanation": "",
+    "direction": "dove",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2025-10-29": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Austan D. Goolsbee",
+   "Philip N. Jefferson",
+   "Alberto G. Musalem",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "Stephen I. Miran",
+    "preferred": "preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting",
+    "explanation": "",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Jeffrey R. Schmid",
+    "preferred": "preferred no change to the target range for the federal funds rate at this meeting",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2025-12-10": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Susan M. Collins",
+   "Lisa D. Cook",
+   "Philip N. Jefferson",
+   "Alberto G. Musalem",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "Stephen I. Miran",
+    "preferred": "preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting",
+    "explanation": "",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Austan D. Goolsbee",
+    "preferred": "preferred no change to the target range for the federal funds rate at this meeting",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Jeffrey R. Schmid",
+    "preferred": "preferred no change to the target range for the federal funds rate at this meeting",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2026-01-28": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Beth M. Hammack",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Lorie K. Logan",
+   "Anna Paulson"
+  ],
+  "against": [
+   {
+    "name": "Stephen I. Miran",
+    "preferred": "",
+    "explanation": "",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Christopher J. Waller",
+    "preferred": "",
+    "explanation": "",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2026-03-18": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Beth M. Hammack",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Lorie K. Logan",
+   "Anna Paulson",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "Stephen I. Miran",
+    "preferred": "",
+    "explanation": "",
+    "direction": "unclear"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2026-04-29": {
+  "for": [
+   "Jerome H. Powell",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Philip N. Jefferson",
+   "Anna Paulson",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "Stephen I. Miran",
+    "preferred": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting",
+    "explanation": "",
+    "direction": "dove",
+    "direction_source": "model"
+   },
+   {
+    "name": "Beth M. Hammack",
+    "preferred": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Neel Kashkari",
+    "preferred": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time",
+    "explanation": "",
+    "direction": "other",
+    "direction_source": "model"
+   },
+   {
+    "name": "Lorie K. Logan",
+    "preferred": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time",
+    "explanation": "",
+    "direction": "other",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2026-06-17": {
+  "for": [
+   "Kevin Warsh",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Beth M. Hammack",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Lorie K. Logan",
+   "Anna Paulson",
+   "Jerome H. Powell",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ },
+ "2026-07-29": {
+  "for": [
+   "Kevin Warsh",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Philip N. Jefferson",
+   "Anna Paulson",
+   "Jerome H. Powell",
+   "Christopher J. Waller"
+  ],
+  "against": [
+   {
+    "name": "Beth M. Hammack",
+    "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Neel Kashkari",
+    "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   },
+   {
+    "name": "Lorie K. Logan",
+    "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+    "explanation": "",
+    "direction": "hawk",
+    "direction_source": "model"
+   }
+  ],
+  "n_vote_blocks": 1
+ },
+ "2026-09-16": {
+  "for": [
+   "Kevin Warsh",
+   "John C. Williams",
+   "Michael S. Barr",
+   "Michelle W. Bowman",
+   "Lisa D. Cook",
+   "Beth M. Hammack",
+   "Philip N. Jefferson",
+   "Neel Kashkari",
+   "Lorie K. Logan",
+   "Anna Paulson",
+   "Jerome H. Powell",
+   "Christopher J. Waller"
+  ],
+  "against": [],
+  "n_vote_blocks": 1
+ }
+}

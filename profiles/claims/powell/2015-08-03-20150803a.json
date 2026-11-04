@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2015-08-03",
+ "source": "corpus/speeches/powell/20150803a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "their basic goals--to make the core of the financial system safer and reduce systemic risk--are appropriate, and we should be prepared to accept some increase in the cost of market making in order to meet those goals.",
+   "note": "Accepts higher market-making costs as a price for post-crisis financial stability"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulation is only one of the factors--and clearly not the dominant one--behind the evolution in market making.",
+   "note": "Downplays post-crisis regulation as the main driver of dealer retreat"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We can complain about certain trading practices in this new environment, but if the market is structured to incentivize those practices, then why should we be surprised if they occur?",
+   "note": "Views market rules and incentives as shaping trading behavior"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "one can certainly question how socially useful it is to build optic fiber or microwave networks just to trade at microseconds or nanoseconds rather than milliseconds.",
+   "note": "Skeptical of the social value of the speed arms race"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To be clear, I am not embracing any particular one of these ideas.",
+   "note": "Open-minded, not committed to specific market-structure reforms"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that markets will adapt to them over time.",
+   "note": "Expects markets to adapt to structural changes; sees need for incentive oversight meanwhile"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

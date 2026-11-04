@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2015-10-20",
+ "source": "corpus/speeches/powell/20151020a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, we should be prepared to accept some increase in the cost of market making in order to improve our overall financial stability.",
+   "note": "Accepts higher market-making costs as a trade-off for financial stability."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that greater clearing in Treasury repo markets could be beneficial.",
+   "note": "Supports expanded central clearing in Treasury repo markets."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulatory requirements for Treasury markets may need to change over time to reflect a rapidly evolving market environment.",
+   "note": "Open to revising Treasury market regulation as conditions change."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Treasury markets need to be as safe as the securities that trade on them.",
+   "note": "Views market functioning and confidence as central to Treasury safety."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

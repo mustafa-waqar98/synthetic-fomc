@@ -1,0 +1,57 @@
+{
+ "member": "warsh",
+ "date": "2010-03-26",
+ "source": "corpus/speeches/warsh/20100326a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "Unemployment remains high, and stubbornly so.",
+   "note": "Describes unemployment as high and persistent, a clear labor-market worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Central banks that desire just a little more inflation may well end up with a lot more.",
+   "note": "Opposes raising the inflation target; warns of inflation overshoot risk."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Higher expected inflation would lead to higher nominal interest rates, increasing the financing needs of the government yet further.",
+   "note": "Argues higher expected inflation is costly; inflation expectations matter to him."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "We do not understand sufficiently the determinants of inflation expectations to be confident that a regime change can be controlled.",
+   "note": "Stresses inflation expectations risk; opposes changing the price stability goal."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Central banks must take their own counsel when deciding upon the timing and force in removing monetary policy accommodation.",
+   "note": "Implies eventual withdrawal of accommodation; leans toward eventual tightening, conditionally."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed, as first-responder, must strongly resist the temptation to be the ultimate rescuer.",
+   "note": "Favors strict limits on the Fed's crisis lending and capital provision role."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed's greatest asset is its institutional credibility.",
+   "note": "Core view that central bank credibility and independence must be protected."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed is not independent from government.",
+   "note": "Holds that Fed independence is granted by Congress and revocable."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

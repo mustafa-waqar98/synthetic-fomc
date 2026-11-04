@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The Committee's decisions will depend on the incoming data.",
+  "quote_ok": false,
+  "note": "Speaker's remarks concern communications and normalization framing; no clear stance on the adopted hold action.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B today.",
+  "quote_ok": false,
+  "note": "Speaker is Evans; he supports the adopted policy but with reservations about inflation outlook and wording, which are dovish-leaning concerns.",
+  "voter": true,
+  "words": 2298
+ },
+ "tarullo": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I support alternative B, and, while I remain open to increasing the funds rate in September, as things currently stand and as I expect them to develop in the next seven weeks, that would not be my preferred policy option.",
+  "quote_ok": true,
+  "note": "Adopted action held rates at zero; he prefers waiting, so this is dovish, not hawkish. Corrected below.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I still believe that pressure on resources does matter in terms of affecting the inflation outlook.",
+  "quote_ok": false,
+  "note": "Speaker discusses economy and inflation but the remarks are not explicitly about the adopted statement; no clear reservation, so treated as supportive.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written, and I agree with President Rosengren about the use of the word \"some.\"",
+  "quote_ok": true,
+  "note": "Williams backed the adopted action (hold at 0-1/4%); remarks are largely about future statement language and labor market, with mild hawkish lean on timing of liftoff.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The criteria for beginning normalization have very nearly been met, and we need to be willing to move.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors beginning normalization soon, though supports the adopted hold and stresses data dependence.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I prefer to wait on ceasing or tapering until it becomes clear that the headwinds that have limited economic growth to quite moderate levels despite extremely accommodative monetary policy have subsided.",
+  "quote_ok": true,
+  "note": "Brainard's remarks on reinvestment policy favor delay in ceasing reinvestments; the quote supports a more accommodative stance than the adopted reinvestment language.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it makes more sense to compare scenarios in which we are under the sort of complete-offset assumption.",
+  "quote_ok": true,
+  "note": "Lacker favored ending reinvestment sooner and rate hikes soon; he never addressed the adopted statement's wording on policy directly, though he nudged toward tightening.",
+  "voter": true,
+  "words": 2354
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the policy decision in alternative B. I also support the alternative B statement as presented.",
+  "quote_ok": true,
+  "note": "Lockhart supported the adopted action (July 2015 hold, alternative B statement), with no reservations.",
+  "voter": true,
+  "words": 1947
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B today.",
+  "quote_ok": true,
+  "note": "Powell's remarks here address the statement's balance sheet and rate guidance; he expresses support for alternative B, consistent with the adopted action.",
+  "voter": true,
+  "words": 2500
+ }
+}

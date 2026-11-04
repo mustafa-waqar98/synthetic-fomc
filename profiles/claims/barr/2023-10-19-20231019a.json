@@ -1,0 +1,39 @@
+{
+ "member": "barr",
+ "date": "2023-10-19",
+ "source": "corpus/speeches/barr/20231019a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Introducing multiple exploratory scenarios\u2014both for the broader macroeconomic scenario and the global market shock for trading banks\u2014would be beneficial for supervising potential risks on bank balance sheets.",
+   "note": "Core advocacy for adding exploratory stress scenarios; supervisory, not monetary policy."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "For example, instead of the usual demand-driven recession, a scenario could explore the impact of an inflationary shock to supply.",
+   "note": "Favors stress-testing supply-driven inflation risks; mild concern about supply shocks, applied to scenario design."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A single scenario cannot cover the range of plausible risks faced by all large banks.",
+   "note": "Views the current single-scenario design as inadequate for capturing risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The fact that significant banking stress emerged in very different conditions underscores the limitations of our current stress testing processes.",
+   "note": "Notes banking stress arose outside the recession-based scenario, showing design gaps."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Since the stress test is used to set each firm's stress capital buffer requirement, there is a benefit to predictability so that firms are better able to conduct capital and business planning.",
+   "note": "Values predictability of the binding scenario for firms' planning."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

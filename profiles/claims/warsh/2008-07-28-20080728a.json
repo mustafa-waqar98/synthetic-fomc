@@ -1,0 +1,33 @@
+{
+ "member": "warsh",
+ "date": "2008-07-28",
+ "source": "corpus/speeches/warsh/20080728a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The real economy is underperforming in terms of growth and job creation, a result in part of financial strains.",
+   "note": "Sees real economy and job creation weakening, partly from financial strains"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Policymakers and market participants alike should recognize that innovation--in our product markets, labor markets, and yes, our financial markets--is likely to prove a necessary net contributor to economic growth in the coming period.",
+   "note": "Strongly favors innovation as a needed driver of growth"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should also be reminded that financial innovation need not be equated with product complexity.",
+   "note": "Argues innovation is distinct from complexity; supportive of new products"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve seeks to encourage new and innovative sources of funding, and will continue to work with other policymakers and market participants to accomplish this important objective.",
+   "note": "Explicit Fed commitment to encouraging innovative funding sources"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

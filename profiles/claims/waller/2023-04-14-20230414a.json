@@ -1,0 +1,51 @@
+{
+ "member": "waller",
+ "date": "2023-04-14",
+ "source": "corpus/speeches/waller/20230414a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Whether you measure inflation using the CPI or the Fed's preferred measure of personal consumption expenditures, it is still much too high and so my job is not done.",
+   "note": "Inflation 'much too high'; work not done."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "Because financial conditions have not significantly tightened, the labor market continues to be strong and quite tight, and inflation is far above target, so monetary policy needs to be tightened further.",
+   "note": "Explicitly wants further tightening beyond March hike."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "monetary policy will need to remain tight for a substantial period of time, and longer than markets anticipate.",
+   "note": "Sees policy as restrictive and staying so for a long time."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The jobs report for March showed, once again, that we have a strong labor market, with 236,000 jobs created and the unemployment rate falling to 3.5 percent.",
+   "note": "Views labor market as strong and tight, not a worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Overall CPI inflation rose very little with only a 0.05 percent increase from the previous month, due to sharp declines in food and energy prices",
+   "note": "Discounts headline moves from food and energy; focuses on core."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "as of now, monetary policy will need to remain tight for a substantial period of time, and longer than markets anticipate.",
+   "note": "Gives explicit though conditional guidance on policy path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I stand ready to adjust my stance based on what we learn about the economy, including about lending conditions.",
+   "note": "Conditional openness to adjusting based on incoming data."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

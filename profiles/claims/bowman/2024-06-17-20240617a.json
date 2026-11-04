@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2024-06-17",
+ "source": "corpus/speeches/bowman/20240617a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The most unfortunate approach to innovation would be to simply prohibit it, or to impose such onerous standards that effectively discourage innovation or prevent it from developing and flourishing.",
+   "note": "Opposes prohibitive or onerous rules that would stifle fintech innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But it is incumbent on regulators to fight the temptation to say \"no\" and resist new technology and instead focus on solutions",
+   "note": "Favors openness to new technology over reflexive regulatory rejection."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The rapid shift of such activity out of banks and into nonbank mortgage companies should surprise no one, as this was a predictable result of post-2008 regulatory reforms that made it more costly for these activities to be conducted by banks.",
+   "note": "Argues stricter bank rules push activity to less-regulated nonbanks, shifting risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Policy reforms in the United States, at times and to varying degrees, have arguably suffered from a lack of appropriate prioritization and focus.",
+   "note": "Criticizes the volume and prioritization of current US financial reforms."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

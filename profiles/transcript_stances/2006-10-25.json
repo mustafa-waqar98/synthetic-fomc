@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Let me just add a couple of comments. I'm looking forward to the discussion.",
+  "quote_ok": false,
+  "note": "Speaker discussed communications framework, not policy action; no stance on the rate decision expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "On the wording, I guess I lean slightly toward B+ over B, but it's not a matter that I feel strongly about, and I could certainly accept either alternative.",
+  "quote_ok": true,
+  "note": "Supported holding rates; leaned hawkish on wording (B+ implies upward bias), not a serious reservation.",
+  "voter": true,
+  "words": 2500
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So today I support no change in the fed funds rate, and I support the language in alternative B.",
+  "quote_ok": true,
+  "note": "Supports hold, but says inflation risk remains higher than desired; leans hawkish, no serious reservations.",
+  "voter": true,
+  "words": 1927
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think that people do understand what we mean by our risk assessment language now.",
+  "quote_ok": true,
+  "note": "Supports adopted statement's wording; prefers stable risk language, mild preference on energy wording, no clear policy-direction stance.",
+  "voter": true,
+  "words": 2500
+ },
+ "poole": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I take that as a hunch, not by any means as a certainty; but I think we ought to be open to that possibility.",
+  "quote_ok": true,
+  "note": "Poole's remarks on the adopted hold lean hawkish, and he supports the hold while favoring symmetric guidance and inflation vigilance.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "So I favor alternative C.",
+  "quote_ok": false,
+  "note": "Argued for tighter policy, a 25bp hike, and voted against the adopted hold; clear dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the range of plausible outcomes for monetary policy is likely above the path that\u2019s now priced into the markets, maybe somewhat above the assumption that underpins the Greenbook.",
+  "quote_ok": true,
+  "note": "Leaned hawkish, seeing inflation risk as predominant; but this excerpt is about future policy, and the speaker's own vote on the hold is not stated here, so stance is leaned rather than explicit dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "bies": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I am very worried about inflation.",
+  "quote_ok": true,
+  "note": "Bies, on policy, says she is 'very worried about inflation' and more concerned about persistence than growth risks; supports hold, but leans hawkish.",
+  "voter": true,
+  "words": 2333
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "My view is that expectations of inflation relevant for price setting may have deteriorated much more substantially than the TIPS markets and the survey measures suggest.",
+  "quote_ok": true,
+  "note": "Hawkish on inflation: sees expectations and labor tightness as upside risks; supports holding rate, no reservation expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support no change at this time.",
+  "quote_ok": true,
+  "note": "Supported holding the rate at 5-1/4 percent; no reservations about the adopted action, though discussed inflation uncertainty.",
+  "voter": true,
+  "words": 2500
+ },
+ "mishkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So here is what I would suggest.",
+  "quote_ok": true,
+  "note": "Remarks concern communication and inflation-goal procedure, not the rate decision; no stance on the hold.",
+  "voter": true,
+  "words": 2500
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2024-03-27",
+ "source": "corpus/speeches/waller/20240327a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But the data we have received so far this year has made me uncertain about the speed of continued progress.",
+   "note": "Worried inflation progress has slowed; wants more evidence before easing."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But, more recently, the 3-month core CPI, which was running at a 3.3 percent rate in December, rose to 4.2 percent in February.",
+   "note": "Highlights sharp rise in short-run core inflation measures as a concern."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I continue to believe that further progress will make it appropriate for the FOMC to begin reducing the target range for the federal funds rate this year. But until that progress materializes, I am not ready to take that step.",
+   "note": "Holds policy steady for now; cuts conditional on further progress."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "it is prudent to hold this rate at its current restrictive stance perhaps for longer than previously thought to help keep inflation on a sustainable trajectory toward 2 percent.",
+   "note": "Sees current policy rate as restrictive and useful for reducing inflation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "As a result, in the absence of an unexpected and material deterioration in the economy, I am going to need to see at least a couple months of better inflation data before I have enough confidence that beginning to cut rates will keep the economy on a path to 2 percent inflation.",
+   "note": "Requires at least a couple months of better inflation data before cutting."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I see economic output and the labor market showing continued strength, while progress in reducing inflation has slowed.",
+   "note": "Sees labor market as strong; inflation is the main concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The risk of waiting a little longer to cut rates is significantly lower than acting too soon.",
+   "note": "Asymmetric risk view: prefers waiting over cutting too soon."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I interpret this as showing that the Committee is not over-reacting to the recent data but is not discounting it either.",
+   "note": "Data-driven approach to outlook; signals weight on incoming data rather than fixed path."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

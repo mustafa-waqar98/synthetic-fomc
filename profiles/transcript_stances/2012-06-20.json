@@ -1,0 +1,110 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I would push back just a little on the idea that this is an action that has essentially no consequences.",
+  "quote_ok": true,
+  "note": "Bernanke, adopted action is the MEP extension; he argued it's meaningful but mostly tactical, favoring it while preferring more easing later if needed.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I still think there is a good case for moving more forcefully now.",
+  "quote_ok": false,
+  "note": "Dudley wanted more forceful action but supported the adopted alternative B, with stated hawkish-to-dovish tilt noted as dovish-leaning reservations",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "If further easing is warranted, an extension of the maturity extension program would not be my preferred tool.",
+  "quote_ok": true,
+  "note": "Opposed extending MEP; leaned hawkish, saw no need for further easing now.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I will support alternative B. As I said yesterday, my own outlook is more optimistic over the forecast horizon than that in the Tealbook.",
+  "quote_ok": true,
+  "note": "Supports the adopted action (continuing MEP, accommodative posture); mild hawkish tilt on outlook but no serious reservations.",
+  "voter": true,
+  "words": 1979
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Maturity extension is directionally correct. It helps support low long rates, as we've already seen.",
+  "quote_ok": true,
+  "note": "Supports adopted maturity extension, but favors B(3) and suggests statement rationale edits; not opposed.",
+  "voter": true,
+  "words": 2391
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "With the benefit of hindsight, our decision in April not to move forward the liftoff date language for the fed funds rate was a prudent one.",
+  "quote_ok": true,
+  "note": "Pianalto? No\u2014this is Pianalto's text only if she spoke; she preferred no action and cited costs, ending by supporting B.",
+  "voter": true,
+  "words": 1922
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I'm in favor of alternative B. I think it's the right move, but try as hard as I can, I still can't say that I'm proud of it.",
+  "quote_ok": true,
+  "note": "Supports adopted action (MEP continuation); worries about limited remaining options, no formal dissent.",
+  "voter": true,
+  "words": 1963
+ },
+ "tarullo": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think right now there is real force to those kinds of concerns, and that they're having a real effect on decisions right now.",
+  "quote_ok": false,
+  "note": "Leaned dovish: backs further accommodation, sees downside risks; supported the adopted action without expressed reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I do see some limited policy space worth exploring regarding the forward guidance, not simply with the date, as we've discussed in the past, but with the language immediately surrounding the date.",
+  "quote_ok": false,
+  "note": "Leans dovish: wants more accommodative forward guidance; supports adopted action (alternative B) as defensible, not dissenting.",
+  "voter": true,
+  "words": 2183
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I can support an extension of the MEP today, forgoing stronger actions for the time being, on the grounds that it makes sense to avoid a rush to judgment that might entail an overreaction to the spate of weak data we have seen.",
+  "quote_ok": true,
+  "note": "Supports adopted MEP extension but argues an extension alone is too modest and favors further easing if needed.",
+  "voter": true,
+  "words": 1951
+ },
+ "stein": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supported adopted action (continuing maturity extension) with dovish reservations, favoring more accommodation but wary of bond-purchase costs.",
+  "voter": true,
+  "words": 2021
+ },
+ "powell": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I am simply not persuaded that the slowdown will carry into 2013.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; leans dovish in backing it, noting a substantial output gap and seeing financial conditions as needing easing.",
+  "voter": true,
+  "words": 1354
+ }
+}

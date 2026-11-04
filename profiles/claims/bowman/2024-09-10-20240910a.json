@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2024-09-10",
+ "source": "corpus/speeches/bowman/20240910a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "In my view, an up-calibration of capital requirements through an expanded scenario-testing regime would not be supportable based on the underlying risks.",
+   "note": "Opposes raising capital requirements via expanded stress testing; favors looser capital."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "there are strong indications that as currently formulated, the combination of these requirements would result in an excessive calibration of risk-weighted assets for market making and trading activities.",
+   "note": "Sees market risk and stress test overlap as overcalibrating capital; wants relief."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Firms should not be forced to comply with higher capital requirements after only a few months' notice but should have a reasonable time frame for compliance.",
+   "note": "Wants longer compliance runway, reducing near-term capital pressure on banks."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "we need to address the excessive year-over-year volatility, which flows through to the calculation of stress capital buffers.",
+   "note": "Strong concern that stress capital buffer volatility is excessive and needs reform."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I firmly believe that stress testing is and will remain a valuable mechanism that provides insights that can inform supervision and can inform the public",
+   "note": "Supports stress testing as a valuable tool, though wants reform."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "the high failure rate of such requests over time shows the need for rethinking and revisiting the process.",
+   "note": "Criticizes reconsideration process and wants clearer standards."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "In my view, disclosure of these models\u2014and even subjecting the models to appropriate notice and comment processes and public feedback\u2014would not undermine the goal of the stress tests",
+   "note": "Strongly favors public disclosure and notice-and-comment on stress test models."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

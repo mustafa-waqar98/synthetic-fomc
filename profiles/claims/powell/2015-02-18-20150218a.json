@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2015-02-18",
+ "source": "corpus/speeches/powell/20150218a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will argue that the standard for regulatory intervention in the credit markets should be higher than for the other three areas.",
+   "note": "Sets a higher bar for credit-market intervention than for other financial-stability areas."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe there should be a high bar for \"leaning against the credit cycle\" in the absence of credible threats to the core or the reemergence of run-prone funding structures.",
+   "note": "Opposes leaning against credit cycles absent specific financial-stability threats."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the meantime, unless there is a plausible threat to the core of the system or potential for damaging fire sales, I would set a high bar for supervisory interventions to lean against the credit cycle.",
+   "note": "Reluctant to use supervisory tools against credit booms without clear threats."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Such interventions would almost surely interfere with the traditional function of capital markets in allocating capital to productive uses and dispersing risk to the investors who willingly choose to bear it.",
+   "note": "Views credit-cycle interventions as likely to impair market capital allocation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If deterioration in one or more of the key credit markets would credibly raise such threats, the Fed and the other supervisors should react preemptively.",
+   "note": "Supports preemptive action when credit deterioration threatens core institutions."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Supervisors should be highly alert to the reemergence in the markets",
+   "note": "Stresses vigilance against run-prone structures outside bank balance sheets."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Given these changes, banks at the core of our financial system seem less likely to experience stress should conditions in leveraged lending deteriorate.",
+   "note": "Judges that bank exposure to leveraged lending is now lower than before the crisis."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Pre-crisis conditions in leveraged finance markets were, with the benefit of hindsight, clearly in bubble territory.",
+   "note": "Views pre-crisis leveraged lending as a bubble, supporting caution now."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The risk is that, in the event of a shock or a panic, investors will demand all of their money back at the exact time when the liquidity of the already illiquid underlying assets deteriorates even further.",
+   "note": "Identifies liquidity transformation in bond and loan funds as a key run risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Basel proposal can both \"lean against the cycle\" and create a capital cushion to absorb losses from the likely increase in defaults.",
+   "note": "Endorses countercyclical capital buffers as a macroprudential tool; not a monetary policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

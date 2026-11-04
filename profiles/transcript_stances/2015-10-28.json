@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think today's statement means that, although no decision has been made on December, it very well may be appropriate to move at our next meeting if nothing new and unexpected happens to alter the outlook and the incoming data support our expectation that the economy is growing above trend and will continue to do so, with the labor market continuing to improve at an acceptable pace.",
+  "quote_ok": true,
+  "note": "Speaker is Chair Yellen, who presided over the adopted action; remarks are procedural and wording-focused, supporting the statement's hold with a hawkish-leaning December signal.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I continue to see a rate increase as warranted, and I support alternative C, although I suspect we will not adopt that alternative today.",
+  "quote_ok": true,
+  "note": "Lacker is the speaker here; he argued for a hike and dissented against the hold, not Lacker's statements elsewhere in the transcript.",
+  "voter": true,
+  "words": 2029
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So my bottom line is that I have difficulty feeling confident that inflation is headed back to 2 percent any time soon.",
+  "quote_ok": true,
+  "note": "Evans leans dovish on inflation, but endorses the adopted hold and the statement's symmetric-inflation framing; no stated opposition.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think what I need to see is economic data that make me comfortable that the economy is likely to continue to grow at an above-trend pace in 2016, that core inflation is flat or rising, and that inflation expectations are well anchored.",
+  "quote_ok": true,
+  "note": "Leans hawkish: conditions liftoff on strong data; expresses concern about falling inflation compensation but supports the hold while deferring liftoff.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I support alternative B, and, in a moment, I'll refer to the language issues that have been raised.",
+  "quote_ok": true,
+  "note": "Supports adopted action but with hawkish-leaning reservations about moving too readily and language on timing.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think an appropriate communication would have public expectations centered on a roughly 50\u201350 probability of liftoff by the time of the December meeting.",
+  "quote_ok": true,
+  "note": "Supports adopted hold but wants stronger signal toward December liftoff; leans hawkish, no dissent.",
+  "voter": true,
+  "words": 2183
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Indeed, most standard policy rules suggested raising rates some time ago.",
+  "quote_ok": true,
+  "note": "Speaker favored liftoff; adopted action held rates, so leaned hawkish, though accepted delay and supported alternative B.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe that the test that we've articulated will be met if we get one more cycle of solid data.",
+  "quote_ok": true,
+  "note": "Leans toward tighter policy: favors liftoff in December; supports the adopted hold with hawkish lean.",
+  "voter": true,
+  "words": 2482
+ },
+ "brainard": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I\u2019m not yet reasonably confident that inflation will return to 2 percent over the medium term, and I think it\u2019s appropriate to keep the federal funds rate in its current target range while we receive more information on the resilience of the underlying momentum in the economy.",
+  "quote_ok": true,
+  "note": "Brainard's remarks are not about the policy action adopted; the excerpt is about the rate decision itself. Note: this speaker was Brainard, who here argued for holding.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "We should consider moving to an expansionary monetary policy, one that will involve at least some of the measures that might be expansionary: first, forward guidance regarding the path of the federal funds rate, provided that guidance is real or else carefully and expertly qualified.",
+  "quote_ok": true,
+  "note": "Argues for clearly more accommodation: forward guidance, extending portfolio maturity, lowering IOER; opposes the hold-as-normalization stance, implying serious reservations.",
+  "voter": true,
+  "words": 2500
+ }
+}

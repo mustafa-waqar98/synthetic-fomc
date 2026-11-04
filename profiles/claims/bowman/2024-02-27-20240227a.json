@@ -1,0 +1,81 @@
+{
+ "member": "bowman",
+ "date": "2024-02-27",
+ "source": "corpus/speeches/bowman/20240227a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to raise the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled or reversed.",
+   "note": "Holds rates but open to hiking if disinflation stalls."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Reducing our policy rate too soon could result in requiring further future policy rate increases to return inflation to 2 percent in the longer run.",
+   "note": "Argues against near-term rate cuts; leans toward keeping rates high."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "At its current setting, our monetary policy stance is restrictive and appears to be appropriately calibrated to reduce inflationary pressures.",
+   "note": "Sees current policy as restrictive and about right."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "There is also the risk that a loosening in financial conditions and additional fiscal stimulus could add momentum to demand, stalling any further progress or even causing inflation to reaccelerate.",
+   "note": "Concerned about upside inflation risks from loose conditions and fiscal stimulus."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Restoring price stability is essential for achieving maximum employment and stable prices over the longer run.",
+   "note": "Emphasizes restoring price stability as a priority."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "recent strong jobs reports\u2014including upward revisions to employment growth\u2014show a continued tight labor market.",
+   "note": "Sees labor market as tight, not a source of weakness."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "These include risks from geopolitical developments, including the risk of spillovers from geopolitical conflicts and the extent to which food and energy markets and supply chains remain exposed to these influences.",
+   "note": "Flags geopolitical and energy supply shocks as inflation risks."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a preset course.",
+   "note": "Prefers meeting-by-meeting, data-dependent decisions over explicit guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Unfortunately, I was not able to support the final rule.",
+   "note": "Opposes the final Community Reinvestment Act rule."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My hope is that policymakers will take this opportunity to make significant revisions to the proposal to address the concerns raised by the public",
+   "note": "Wants major changes to the Basel capital proposal before supporting it."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I remain concerned about the unintended consequences of this proposal.",
+   "note": "Skeptical of the proposed debit interchange fee cap cut."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Your engagement identifies and clarifies the real-world consequences of these far-reaching proposals, enabling us to pursue data-driven reforms, those directed at the most salient risks and issues facing the banking system.",
+   "note": "Favors data-driven, targeted bank regulatory reform over far-reaching proposals; not monetary policy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

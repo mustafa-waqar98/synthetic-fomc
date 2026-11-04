@@ -1,0 +1,51 @@
+{
+ "member": "waller",
+ "date": "2022-06-18",
+ "source": "corpus/speeches/waller/20220618a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "In my view, and I speak only for myself, if the data comes in as I expect I will support a similar-sized move at our July meeting.",
+   "note": "Supports another 75bp hike in July; strongly hawkish near-term."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The Fed is \"all in\" on re-establishing price stability, and part of that effort involves understanding the forces that have boosted inflation",
+   "note": "Commitment to restoring price stability is a top priority."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "But the policy rate in 2019 was well above zero and close to its neutral value. Consequently, if the state of the economy is telling you to be at neutral and you are at zero, then any Taylor rule would say the policy rate needs to rise much faster",
+   "note": "Argues policy must rise substantially to reach neutral; current stance not yet restrictive."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Perhaps another lesson is that giving forward guidance about liftoff should also include forward guidance about the possible path of the policy rate after liftoff.",
+   "note": "Favors more explicit forward guidance on the rate path."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "then gradually and passively reduce our balance sheet by redeeming maturing securities.",
+   "note": "Describes the passive, gradual balance sheet runoff approach as the sound sequence."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My takeaway is that a less restrictive tapering criteria would have allowed more flexibility to taper \"sooner and gradually,' as opposed to the relatively \"later and faster\" approach that occurred.",
+   "note": "Regrets late, fast tapering; favors earlier, gradual normalization in future."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Given continued improvement in the labor market and the high inflation readings, the Committee began raising interest rates in March",
+   "note": "Sees the labor market as strong, supporting tightening."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

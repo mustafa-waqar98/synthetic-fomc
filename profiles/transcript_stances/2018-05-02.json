@@ -1,0 +1,83 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I continue to see our gradual approach to removing accommodation as the appropriate way to balance the risk of overheating against the risk that we might move too fast and fail to bring inflation up to 2 percent on a sustained and symmetric basis.",
+  "quote_ok": true,
+  "note": "Supports holding rates at the adopted action while signaling a likely June hike; no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports adopted statement; leans hawkish, stressing gradual removal of accommodation and inflation near target.",
+  "voter": true,
+  "words": 2500
+ },
+ "bostic": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support the decision to maintain the current target of the federal funds rate at this meeting and the language in alternative B.",
+  "quote_ok": true,
+  "note": "Supports hold; argues policy still accommodative and further hikes in order, a hawkish lean.",
+  "voter": true,
+  "words": 1580
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Although intermeeting indicators of real economic activity have been somewhat on the soft side and financial conditions have tightened a bit, my outlook for the remainder of the year remains broadly unchanged.",
+  "quote_ok": true,
+  "note": "Supports hold; but says it would be mistaken to shift the rate path up now, while flagging fiscal and inflation risks.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as written and as amended. I continue to believe that a policy of gradual tightening is most consistent with meeting both objectives of our dual mandate.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish, favoring gradual tightening path, no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I can support no change in rates today. If the economy continues to perform as expected between now and our June meeting and there's no material deterioration in the medium-run outlook, I will favor an increase in the funds rate in June.",
+  "quote_ok": true,
+  "note": "Supported holding rates today, but leaned toward tightening sooner; supports statement with suggested edits.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The language in alternative B allows us to hold rates fixed today but also validates expectations for an increase in the target range in June, barring any earth-shattering surprises before that meeting.",
+  "quote_ok": true,
+  "note": "Supports adopted hold, leaning hawkish: sees four hikes this year and language changes ahead.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we've made important progress in getting inflation back to target. I hope this rise will prove to be persistent. I'll feel more confident if we see more evidence that wage growth increases.",
+  "quote_ok": true,
+  "note": "Kashkari's remarks are about a June adjustment and labor slack, leaning hawkish on the outlook but ultimately a dovish view of wage growth and slack.",
+  "voter": false,
+  "words": 2002
+ },
+ "barkin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I'm comfortable supporting alternative B today. The data over the past several months have been, by and large, consistent with the path we've articulated, and I see no reason to vary from that path.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish on strong growth, tight labor, and input cost pressures, but no serious reservations.",
+  "voter": true,
+  "words": 1079
+ }
+}

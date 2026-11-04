@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2024-08-10",
+ "source": "corpus/speeches/bowman/20240810a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I continue to view inflation as somewhat elevated.",
+   "note": "Sees inflation as still above goal, though not alarming"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I am not confident that inflation will decline in the same way as in the second half of last year.",
+   "note": "Doubts that disinflation will continue on its own"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I will remain cautious in my approach to considering adjustments to the current stance of policy.",
+   "note": "Leans toward holding rates for now, no clear easing push"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "it will become appropriate to gradually lower the federal funds rate to prevent monetary policy from becoming overly restrictive on economic activity and employment.",
+   "note": "Implies current policy is restrictive and cuts will be needed later"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "while watching for risks of a material weakening in the labor market.",
+   "note": "Labor risks noted but not her main worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Geopolitical developments could also pose upside risks to inflation, as the recent surge in container shipping costs originating in Asia suggest that global supply chains remain susceptible to disruptions",
+   "note": "Treats supply disruptions as a real inflation risk"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "monetary policy is not on a preset course.",
+   "note": "Prefers data-dependent decisions over explicit guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My view continues to be that restoring price stability is essential for achieving maximum employment over the longer run.",
+   "note": "Prioritizes price stability as the basis for employment goals"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "expressing concern about the potential accelerated imposition of regulatory standards on a firm that would not otherwise apply by operation of existing applicability thresholds",
+   "note": "Cited 2022 statement: opposes premature regulatory standards; not a monetary policy view."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2014-09-04",
+ "source": "corpus/speeches/powell/20140904a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But LIBOR's credibility was badly undermined by the scandal that erupted when some of the banks that help produce the rate attempted to manipulate it by contributing inaccurate estimates of their borrowing costs.",
+   "note": "Views manipulation scandal as having badly undermined LIBOR's credibility."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "LIBOR has spread well beyond its intended uses and become an important pillar of the global financial system--perhaps too important.",
+   "note": "Sees LIBOR's systemic role as possibly excessive, a concern about concentration."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Clearly not. The risks to market functioning are simply too great.",
+   "note": "Judges reliance on LIBOR, built on a declining market, to be unwise."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is important that financial contracts address the need for a backup plan if a reference rate does cease to function.",
+   "note": "Wants contracts to include fallback provisions for discontinued reference rates."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "However, I see nothing wrong with a reference rate that more accurately reflects the volatility of the market it represents.",
+   "note": "Accepts that a transactions-based LIBOR may be more volatile, and sees that as acceptable."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the incentive to manipulate LIBOR would be substantially reduced if a smaller share of the multi-hundred-trillion-dollar derivatives market was referencing it.",
+   "note": "Supports moving derivatives to alternative rates to reduce manipulation incentives."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We are strongly committed that at least one such rate be developed and actively used as soon as practicable.",
+   "note": "Strong commitment to developing and adopting an alternative risk-free rate quickly."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve is not seeking to dictate the particular rate that financial markets adopt.",
+   "note": "Prefers market-led choice of alternative rates over Fed-mandated selection."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "And the markets that reference dollar LIBOR are so enormous that there will surely be more than enough liquidity to support both a new risk free rate as well as LIBOR itself.",
+   "note": "Confident the markets can sustain both LIBOR and a new risk-free rate."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

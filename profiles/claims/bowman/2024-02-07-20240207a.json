@@ -1,0 +1,21 @@
+{
+ "member": "bowman",
+ "date": "2024-02-07",
+ "source": "corpus/speeches/bowman/20240207a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As policymakers consider making changes to existing rules and expectations that may impact a business's access to funding sources, we need to identify and understand any potential unintended consequences",
+   "note": "Signals concern about unintended effects of regulatory changes on small business credit; no monetary stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "New businesses have also been responsible for a surprising amount of job growth, with an average of nearly one million jobs created each quarter",
+   "note": "Cites strong startup job creation; not a clear view on overall labor market tightness."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

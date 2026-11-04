@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2019-10-04",
+ "source": "corpus/speeches/powell/20191004a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Unemployment is near a half-century low, and inflation is running close to, but a bit below, our 2 percent objective.",
+   "note": "Describes the labor market as very strong, not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "One clear takeaway of the sessions so far is the importance of sustaining our historically strong job market.",
+   "note": "Emphasizes the job market as historically strong and worth sustaining."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Low can be good, but when inflation\u2014and, consequently, interest rates\u2014are too low, the Fed and other central banks have less room to cut rates to support the economy during downturns.",
+   "note": "Worried about inflation running too low, not too high."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Doing so would help prevent inflation expectations among consumers, businesses, and investors from slipping too low, as they appear to have done in several advanced economies.",
+   "note": "Concern centers on expectations drifting down, not upward inflation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we are examining strategies that might better allow us to symmetrically and sustainably achieve 2 percent inflation.",
+   "note": "Supports symmetric 2 percent target, a review focus on undershoots."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We are also looking at whether our existing monetary policy tools will be adequate when the next downturn comes.",
+   "note": "Signals concern that current tools may be insufficient in a downturn."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

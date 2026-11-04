@@ -1,0 +1,69 @@
+{
+ "member": "bowman",
+ "date": "2024-09-30",
+ "source": "corpus/speeches/bowman/20240930a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I continue to see greater risks to price stability, especially while the labor market continues to be near estimates of full employment.",
+   "note": "Sees price-stability risks as the main concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "core inflation is still uncomfortably above the Committee's 2 percent goal.",
+   "note": "Core inflation seen as still too high"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Global supply chains continue to be susceptible to labor strikes and increased geopolitical tensions, which could result in inflationary effects on food, energy, and other commodity markets.",
+   "note": "Worries about supply shocks feeding inflation"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I preferred a smaller initial cut in the policy rate while the U.S. economy remains strong and inflation remains a concern, despite recent progress.",
+   "note": "Favored a smaller cut, leaning against easing"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Therefore, I think we are much closer to neutral than would have been the case under pre-pandemic conditions",
+   "note": "Sees policy as already near neutral, not very restrictive"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Therefore, I am taking less signal from the recent labor market data until there are clear trends indicating that both spending growth and the labor market have materially weakened.",
+   "note": "Discounts labor data signals of weakness for now"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "should the data evolve in a way that points to a material weakening in the labor market, I would support taking action and adjust monetary policy as needed while taking into account our inflation mandate.",
+   "note": "Would act if labor market clearly weakens"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "monetary policy is not on a preset course.",
+   "note": "Prefers decisions meeting by meeting, not explicit path guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I see the risk that the Committee's larger policy action could be interpreted as a premature declaration of victory on our price-stability mandate.",
+   "note": "Opposes signaling that inflation fight is won"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My estimate of the neutral rate is much higher than it was before the pandemic.",
+   "note": "Higher neutral rate estimate shapes her view of policy stance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

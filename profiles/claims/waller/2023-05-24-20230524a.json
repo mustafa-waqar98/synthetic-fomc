@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2023-05-24",
+ "source": "corpus/speeches/waller/20230524a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Fighting inflation continues to be my priority.",
+   "note": "Inflation fight is his top priority; strongly concerned."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I am concerned about the lack of progress in any and all of these measures",
+   "note": "Sees almost no progress on any inflation measure; very worried."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I am concerned that inflation won't be coming down very much unless average hourly earnings decelerate from the most recent level of 4.4 percent to a pace a lot closer to 3 percent.",
+   "note": "Wage growth must slow substantially for inflation to fall."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "a rebound in the housing market is raising questions about how sustained those lower rent increases will be",
+   "note": "Worried the rent disinflation may not last."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I do not support stopping rate hikes unless we get clear evidence that inflation is moving down towards our 2 percent objective.",
+   "note": "Leans toward continuing hikes; opposes a pause without clear evidence."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If banking conditions do not appear to have tightened excessively, then hiking in July could well be the appropriate policy.",
+   "note": "Conditional lean toward a July hike."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Despite this slowing in activity from last year, we have a very tight labor market and high inflation.",
+   "note": "Views labor market as very tight, not a worry on weakness."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Between now and then, we need to maintain flexibility on the best decision to take in June.",
+   "note": "Prefers keeping flexibility and decisions tied to incoming data."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2019-11-25",
+ "source": "corpus/speeches/powell/20191125a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "We see the current stance of monetary policy as likely to remain appropriate as long as incoming information about the economy remains broadly consistent with our outlook of moderate economic growth, a strong labor market, and inflation near our symmetric 2 percent objective.",
+   "note": "Signals a hold at the current rate as the appropriate baseline."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "That is why it is essential that we at the Fed use our tools to make sure that we do not permit an unhealthy downward drift in inflation expectations and inflation.",
+   "note": "Worried about inflation running persistently below target; wants action against it."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Some of the softness in overall inflation is the result of a fall in oil prices and should not affect inflation going forward.",
+   "note": "Looks through the oil-driven drop in headline inflation."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Policy is not on a preset course.",
+   "note": "Prefers data-dependent policy over explicit forward guidance on the path."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "more than a decade of steady advances has pushed the jobless rate near a 50-year low, where it has remained for well over a year.",
+   "note": "Sees the labor market as strong, not a source of worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "they provided another reason why a somewhat lower setting of our policy interest rate might be appropriate.",
+   "note": "Revised r* and u* estimates argue for a lower policy rate."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "we progressively eased the stance of monetary policy over the course of the year.",
+   "note": "Endorses the 2019 cuts as insurance against global risks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

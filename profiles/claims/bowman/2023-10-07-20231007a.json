@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2023-10-07",
+ "source": "corpus/speeches/bowman/20231007a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I expect it will likely be appropriate for the Committee to raise rates further and hold them at a restrictive level for some time to return inflation to our 2 percent goal in a timely way.",
+   "note": "Explicitly favors further rate hikes and sustained restrictive policy."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation continues to be too high, and I expect it will likely be appropriate for the Committee to raise rates further",
+   "note": "Describes inflation as too high and demands further tightening."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I see a continued risk that high energy prices could reverse some of the progress we have seen on inflation in recent months.",
+   "note": "Worried oil-driven price rises could undo disinflation progress."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "progress on inflation is likely to be slow given the current level of monetary policy restraint, suggests that further policy tightening will be needed",
+   "note": "Views current policy as restrictive but insufficient, needing more tightening."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The most recent employment report showed a labor market with solid job gains.",
+   "note": "Sees labor market as solid, not a current worry."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a pre-set course. My colleagues and I will make our decisions based on the incoming data",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I remain willing to support raising the federal funds rate at a future meeting if the incoming data indicates that progress on inflation has stalled or is too slow",
+   "note": "Ready to support a hike if disinflation stalls."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

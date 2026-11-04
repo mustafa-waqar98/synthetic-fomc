@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2018-12-06",
+ "source": "corpus/speeches/powell/20181206a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "In fact, by many national-level measures, our labor market is very strong.",
+   "note": "Describes the national labor market as very strong, not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I am happy to report that our economy is currently performing very well overall, with strong job creation and gradually rising wages.",
+   "note": "Positive overall economic assessment, with rural pockets of weakness acknowledged."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We also recognize that significant changes in the financial services industry since then have hindered the law's effectiveness, especially in rural communities, and that an update of the implementing regulations is appropriate.",
+   "note": "Supports updating CRA regulations; no monetary policy stance expressed."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

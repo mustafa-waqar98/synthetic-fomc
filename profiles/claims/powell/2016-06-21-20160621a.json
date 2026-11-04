@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2016-06-21",
+ "source": "corpus/speeches/powell/20160621a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we need end users to begin to think more seriously about how they use benchmarks and the risks they are taking on by relying so heavily on a reference rate--in this case U.S. dollar LIBOR--that is less resilient than it needs to be.",
+   "note": "Views LIBOR as less resilient than needed; urges users to reduce reliance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That basic fact poses the risk that LIBOR could eventually be forced to stop publication entirely.",
+   "note": "Sees real risk LIBOR ceases publication due to thin underlying transactions"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The sudden cessation of a benchmark as heavily used as LIBOR would present significant systemic risks.",
+   "note": "Regards abrupt LIBOR cessation as a serious systemic threat"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "continued reliance on U.S. dollar LIBOR on the current scale could entail much higher costs if unsecured short-term borrowing declines further",
+   "note": "Believes status quo carries growing costs; supports transition to ARRC alternative"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

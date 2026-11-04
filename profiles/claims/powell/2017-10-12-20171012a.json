@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2017-10-12",
+ "source": "corpus/speeches/powell/20171012a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "U.S. monetary policy normalization has been and should continue to be gradual, as long as the U.S. economy evolves roughly as expected.",
+   "note": "Supports continued gradual rate increases if the economy evolves as expected."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "the shrinkage of the Fed's balance sheet is also expected to proceed quite gradually, with slowly phased-in increases in caps on the monthly reductions in the Federal Reserve's security holdings.",
+   "note": "Endorses the gradual balance sheet runoff, i.e. a smaller balance sheet over time."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "this value would still leave long-term U.S. interest rates (shown in slide 11 ) well below their pre-GFC averages.",
+   "note": "Sees long-term rates as still low, so policy is not yet tight."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "as the Federal Reserve and other advanced-economy central banks continue to stress clear communication and transparency.",
+   "note": "Values clear communication and transparency of policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the best thing the Federal Reserve can do--not just for the United States, but for the global economy at large--is to keep our house in order through the continued pursuit of our dual mandate.",
+   "note": "Frames the dual mandate as the Fed's primary contribution."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The situation is not alarming, but risks are significant and bear close watching, especially in China.",
+   "note": "Judges EME corporate debt a moderate, watch-worthy vulnerability, not an alarm."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

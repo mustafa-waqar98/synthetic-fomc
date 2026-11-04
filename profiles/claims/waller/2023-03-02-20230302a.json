@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2023-03-02",
+ "source": "corpus/speeches/waller/20230302a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation has been elevated for nearly two years due to an excess of aggregate demand relative to supply.",
+   "note": "Strong concern that inflation remains elevated and must be fought."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "After seeing promising signs of progress, we cannot risk a revival of inflation.",
+   "note": "Explicit worry about inflation revival; wants policy to stay firm."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "the labor market remains very tight and aggregate demand has proved resilient to considerable increases in interest rates.",
+   "note": "Sees labor market as very tight, not weak; labor is not a worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "then I would endorse raising the target range for the federal funds rate a couple more times, to a projected terminal rate between 5.1 and 5.4 percent.",
+   "note": "Favors further rate hikes under the hot-data scenario, pointing toward a higher path."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "if those data reports continue to come in too hot, the policy target range will have to be raised this year even more to ensure that we do not lose the momentum",
+   "note": "Would hike even more if data stay hot; hawkish on near-term path."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "aggregate demand has proved resilient to considerable increases in interest rates.",
+   "note": "Suggests policy has not yet been restrictive enough to cool demand."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Policymakers must remain data dependent, so my view will depend on what the data say.",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Even though the fiscal stimulus and goods supply constraints that contributed to that imbalance have mostly unwound",
+   "note": "Notes supply and fiscal factors largely unwound; focuses on demand and labor instead."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It could be that progress has stalled, or it is possible that the numbers released last month were a blip, perhaps associated with unusually favorable weather",
+   "note": "Acknowledges uncertainty; January data may be a temporary blip."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

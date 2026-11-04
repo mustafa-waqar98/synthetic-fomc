@@ -1,0 +1,74 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If deflation risks were more significant than I currently judge, my own assessment towards balance sheet expansion would be materially different.",
+  "quote_ok": true,
+  "note": "Argues against further balance sheet expansion now, though supports the adopted hold with openness to action; mild hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The critical question is whether these markets are increasingly integrated or whether these markets are, indeed, separate.",
+  "quote_ok": true,
+  "note": "Leans hawkish: doubts LSAP substitution premise, implying less need for further asset purchases; no outright opposition.",
+  "voter": true,
+  "words": 933
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B for today. I do not think the macroeconomic situation has changed sufficiently to warrant further policy action at this juncture.",
+  "quote_ok": true,
+  "note": "Bullard, speaking as an FOMC participant, favored alternative B over more action, though he wanted softer forward guidance on balance sheet expansion.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "However, if fiscal stimulus is not forthcoming, and if we are not making significant progress towards both elements of our policy mandate, then monetary policy should not remain on the sidelines.",
+  "quote_ok": true,
+  "note": "Rosengren favors further easing given weak growth and low inflation, but the speech leaves room for the adopted action; leans toward accommodation, not clearly hawkish.",
+  "voter": true,
+  "words": 965
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I continue to see the risks for both output and inflation as tilted to the downside.",
+  "quote_ok": true,
+  "note": "Leans toward more accommodation given downside risks, but supports the adopted action; no stated objection.",
+  "voter": true,
+  "words": 738
+ },
+ "hoenig": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I judge that it is not appropriate to indicate that the economic and financial conditions warrant basically a zero interest rate and to guarantee that the fed funds rate will be zero for an extended period of time.",
+  "quote_ok": false,
+  "note": "Opposed extended-period language and balance-sheet reinvestment; favored removing extended-period guidance and letting securities run off, the tighter direction.",
+  "voter": true,
+  "words": 1365
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I favor alternative B.",
+  "quote_ok": true,
+  "note": "Favored alternative B (further purchases), which the adopted action matched; reservations concern communication, not the action itself.",
+  "voter": true,
+  "words": 960
+ },
+ "dudley": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I believe we should provide additional monetary policy accommodation.",
+  "quote_ok": true,
+  "note": "Leans toward more accommodation; supports alternative B, the adopted action, while preferring A in November.",
+  "voter": true,
+  "words": 1116
+ }
+}

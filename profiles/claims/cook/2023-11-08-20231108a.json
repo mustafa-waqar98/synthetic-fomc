@@ -1,0 +1,39 @@
+{
+ "member": "cook",
+ "date": "2023-11-08",
+ "source": "corpus/speeches/cook/20231108a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Internationally, inflationary pressures persist in advanced foreign economies and could pose risks to the global financial system.",
+   "note": "Sees persistent inflation abroad as a risk, mildly concerned"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Energy prices have increased notably in recent months, potentially forcing businesses to pass on renewed cost pressures to customers.",
+   "note": "Treats renewed energy price rises as a real cost-pressure risk"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is crucial for relevant authorities to implement stronger oversight and appropriate prudential requirements for nonbanks.",
+   "note": "Strongly supports tighter oversight of nonbank financial institutions"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I also support seeking public comment on federal banking agencies' Basel III endgame proposal on bank capital requirements.",
+   "note": "Supports the Basel III endgame capital proposal going to comment"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think the Securities and Exchange Commission's recent reform on money market funds and proposal for open-end funds are encouraging steps toward mitigating funding risks arising from nonbanks.",
+   "note": "Favors SEC liquidity reforms for money market and open-end funds"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

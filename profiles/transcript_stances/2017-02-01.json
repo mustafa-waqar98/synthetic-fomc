@@ -1,0 +1,101 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "For this meeting, I think it's appropriate to leave the target range for the federal funds rate unchanged.",
+  "quote_ok": true,
+  "note": "Supports the hold but leans hawkish, favoring a March hike if data firm; no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Provided that the economy develops approximately as forecast, we should continue normalizing monetary policy with respect to both the interest rate and then, possibly a bit later, the beginning of balance sheet reduction.",
+  "quote_ok": true,
+  "note": "Supported holding rates; leans hawkish, favoring continued normalization and balance sheet reduction. Mostly on fiscal/regulatory risks, not clearly on this action.",
+  "voter": true,
+  "words": 1630
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "On net, it should reinforce our inclination toward a relatively patient, measured approach to increasing the federal funds rate.",
+  "quote_ok": true,
+  "note": "Supports the hold; leans hawkish by favoring gradual hikes, but raised no reservations about the action.",
+  "voter": true,
+  "words": 1943
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The Committee has been quite patient, and that has served us well, but the risks are now two sided, and the pace of tightening will need to react more sensitively to incoming data.",
+  "quote_ok": false,
+  "note": "Leans hawkish: sees two-sided risks and favors tightening pace responsive to data; supports the hold without stated reservations.",
+  "voter": true,
+  "words": 1373
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do think that there is a reasonable case for at least considering another round of tightening in March.",
+  "quote_ok": true,
+  "note": "Supports the hold, but leans hawkish, favoring a March hike and earlier balance sheet tapering; no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In conclusion, I think we continue to make some progress toward our goals, but in my mind it's too soon to declare victory.",
+  "quote_ok": true,
+  "note": "Supports adopted hold, leaning hawkish: says it's too soon to declare victory, unemployment and inflation not yet at target.",
+  "voter": true,
+  "words": 1017
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "For the present, I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted action (alternative B, hold rates); favors gradual removal of accommodation later, but no serious reservations.",
+  "voter": true,
+  "words": 2059
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In light of this, I believe we should be taking steps to remove accommodation in the months ahead.",
+  "quote_ok": true,
+  "note": "Supports holding today but argues for removing accommodation, likely at March; hawkish lean, no serious objection.",
+  "voter": true,
+  "words": 2100
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Accordingly, there's no reason to change our guidance regarding appropriate policy, in my opinion.",
+  "quote_ok": true,
+  "note": "Supports adopted hold and gradual path, but leans dovish: worries inflation stays below target, risk of being near lower bound.",
+  "voter": true,
+  "words": 1125
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports adopted action; favors a March hike and signals leaning toward less accommodation, no serious reservations.",
+  "voter": false,
+  "words": 1705
+ },
+ "harker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I can support alternative B at this meeting.",
+  "quote_ok": true,
+  "note": "Supported the hold; leaned hawkish, citing inflation risks, urging faster tightening and replacing 'gradual' guidance.",
+  "voter": true,
+  "words": 836
+ }
+}

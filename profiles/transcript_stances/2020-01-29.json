@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I see it as appropriate to stand pat at this meeting, while signaling that future decisions remain, as always, data dependent.",
+  "quote_ok": true,
+  "note": "Supports holding rates unchanged, matching the adopted action; no hawkish or dovish reservations stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I do believe that our current target range for the funds rate is delivering a somewhat accommodative policy, and that our well-timed, 75-basis-point adjustment in the policy rate last year should be sufficient under my baseline outlook to provide, over time, the policy support needed to offset muted global inflation pressures and return core inflation to 2 percent.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold, but signals rates on hold for a long time with an overshoot; still aligned with the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B with the change, as well as the proposed changes to the Desk directive, extending repurchase operations through April and raising the administered rates by 5 basis points in order to move the federal funds rate closer to the middle of its target range.",
+  "quote_ok": true,
+  "note": "Supports adopted hold and technical actions; some hawkish-leaning financial stability caveats, but no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do see some troubling signs in the data. I have doubts about how much the risks regarding trade have actually declined, and as a consequence, I'm comfortable with the current stance of policy.",
+  "quote_ok": true,
+  "note": "Supports the hold; leans hawkish on financial conditions and optimism, but comfortable with the stance.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; mostly on uncertainty, global risks, and the balance sheet, with downside risks leaning slightly dovish but no reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So based on my assessment of incoming economic information, my outlook, and the risks associated with the outlook, I support \"no change\" in the funds rate at this meeting and the statement as written in alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; signals a flatter-than-rule path and opportunistic approach, a mildly dovish tilt but no reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kaplan": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I do believe monetary policy today is accommodative.",
+  "quote_ok": true,
+  "note": "Kaplan says policy is accommodative and notes a high bar for removal, but backs holding rates; no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "harker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "As usual, I have little disagreement with the staff forecast.",
+  "quote_ok": true,
+  "note": "Speaker supports alternative B and the hold; no reservations about the adopted action expressed.",
+  "voter": true,
+  "words": 1467
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Therefore, in practice, I would be less inclined to cut short a monetary easing cycle solely because of financial-stability concerns.",
+  "quote_ok": true,
+  "note": "Speaker addresses financial stability and inflation communication, not the adopted hold; supports a balanced, accommodative-leaning stance without explicitly endorsing the hold.",
+  "voter": true,
+  "words": 1948
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I prefer alternative A in this meeting but will support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the hold but leans hawkish; prefers A, favoring a pause with reservations about insufficient accommodation.",
+  "voter": true,
+  "words": 1723
+ }
+}

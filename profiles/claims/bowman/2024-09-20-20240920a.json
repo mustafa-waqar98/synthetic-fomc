@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2024-09-20",
+ "source": "corpus/speeches/bowman/20240920a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "In my view, however, a smaller first move in this process would have been a preferable action.",
+   "note": "Preferred a 25bp cut over 50bp; leans toward cutting but gradually"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation remains above our 2 percent goal, as core personal consumption expenditures prices are still rising faster than 2.5 percent from 12 months earlier.",
+   "note": "Sees inflation still above target, a concern but not alarm"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I see the risk that the Committee's larger policy action could be interpreted as a premature declaration of victory on our price stability mandate.",
+   "note": "Worried that a big cut signals inflation is already beaten"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The U.S. Economy Remains Strong The U.S. economy remains strong, with solid underlying growth in economic activity and a labor market near full employment.",
+   "note": "Describes labor market as near full employment, not a worry"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I believe that moving at a measured pace toward a more neutral policy stance will ensure further progress in bringing inflation down to our 2 percent target.",
+   "note": "Implies current policy still restrictive, needing gradual easing"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "This approach would also avoid unnecessarily stoking demand.",
+   "note": "Warns faster cuts would overstimulate demand, suggesting policy not too tight"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My reading of labor market data has become more uncertain due to increased measurement challenges and the inherent difficulty in assessing the effects of recent immigration flows.",
+   "note": "Expresses uncertainty about labor data reliability"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

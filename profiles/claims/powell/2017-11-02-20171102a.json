@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2017-11-02",
+ "source": "corpus/speeches/powell/20171102a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In our view, it would not be feasible to produce a robust, transaction-based rate constructed from the activity in wholesale unsecured funding markets.",
+   "note": "Believes unsecured funding markets are too thin to support a robust LIBOR replacement rate."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Users of LIBOR must now take in to account the risk that it may not always be published.",
+   "note": "Sees a real risk that LIBOR may cease publication, so users must plan for it."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The alternative reference rate needs to be able to stand the weight of having trillions of dollars written on it, and the ARRC has definitely met this standard in choosing SOFR.",
+   "note": "Strongly endorses SOFR as the robust alternative to LIBOR."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We have never told anyone that they cannot use LIBOR.",
+   "note": "Frames the LIBOR transition as voluntary, not mandated by the Fed."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

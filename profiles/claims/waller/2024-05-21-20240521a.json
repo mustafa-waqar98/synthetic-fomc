@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2024-05-21",
+ "source": "corpus/speeches/waller/20240521a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I believe that further increases in the policy rate are probably unnecessary.",
+   "note": "Rejects further hikes; leans toward holding rates steady."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Like the CPI inflation numbers, this is not where I want to see inflation.",
+   "note": "Inflation still too high, but progress is resuming."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "data on spending and the labor market suggest to me that monetary policy is at an appropriate setting to put downward pressure on inflation.",
+   "note": "Sees policy as appropriately restrictive, not clearly too tight."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market is still relatively strong and supporting a solid pace of job creation",
+   "note": "Labor market strong; not a current worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Nevertheless, in the absence of a significant weakening in the labor market, I need to see several more months of good inflation data before I would be comfortable supporting an easing in the stance of monetary policy.",
+   "note": "Wants several good inflation months before any easing; cuts not yet warranted."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I will keep that to myself for now but let's say that I look forward to the day when I don't have to go out two or three decimal places in the monthly inflation data to find the good news.",
+   "note": "Declines to specify criteria; emphasizes data-driven judgment over explicit guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "You neither want to overreact to incoming data nor do you want to ignore it.",
+   "note": "Favors gradual, measured data-dependent policy adjustment."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": null,
+   "quote": "Nevertheless, there are several reasons why I do expect some moderation in economic activity.",
+   "note": "Expects demand moderation from restrictive policy, not focused on supply shocks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

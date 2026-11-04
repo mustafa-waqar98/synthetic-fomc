@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2018-04-06",
+ "source": "corpus/speeches/powell/20180406a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The labor market has been strong, and my colleagues and I on the Federal Open Market Committee (FOMC) expect it to remain strong.",
+   "note": "Sees labor market as strong, not a worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation has continued to run below the FOMC's 2 percent objective but we expect it to move up in coming months and to stabilize around 2 percent over the medium term.",
+   "note": "Inflation below target; expects it to rise gradually, not alarming"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "The 2017 shortfall from our 2 percent goal appears to reflect, at least partly, some unusual price declines, such as for mobile phone plans, that occurred nearly a year ago.",
+   "note": "Views low inflation as transitory and idiosyncratic"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "As I mentioned, my FOMC colleagues and I believe that, as long as the economy continues broadly on its current path, further gradual increases in the federal funds rate will best promote these goals.",
+   "note": "Favors continued gradual rate hikes"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Reducing our securities holdings is another way to move the stance of monetary policy toward neutral.",
+   "note": "Policy still accommodative, moving toward neutral"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Much of the shortfall in inflation in recent years is well explained by high unemployment during the early years of the recovery and by falling energy prices and the rise in the dollar in 2015 and 2016.",
+   "note": "Attributes inflation swings to transitory energy and dollar factors"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "Over the next few years, the size of our balance sheet is expected to shrink significantly.",
+   "note": "Supports continued balance sheet runoff"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Of course, our views about appropriate monetary policy in the months and years ahead will be informed by incoming economic data and the evolving outlook.",
+   "note": "Data-dependent but with a signaled gradual path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "raising rates too slowly would make it necessary for monetary policy to tighten abruptly down the road, which could jeopardize the economic expansion. But raising rates too quickly would increase the risk that inflation would remain persistently below our 2 percent objective.",
+   "note": "Balances risks of moving too fast or too slow"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

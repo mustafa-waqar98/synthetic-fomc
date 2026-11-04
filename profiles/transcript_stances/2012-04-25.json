@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I do think that maintaining the \"late 2014\" language is still appropriate.",
+  "quote_ok": true,
+  "note": "Bernanke's remarks on the adopted action: supports maintaining late-2014 guidance, broad support for alternative B; no reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "The thing that particularly bothers me about the Taylor rule is, who would want to use it with the equilibrium real rate of 2\u00bc percent as part of their rule, as the Tealbook does?",
+  "quote_ok": true,
+  "note": "Argues policy should be easier than Taylor rule implies; supports adopted action and favors MEP over LSAP as a future option.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "The longer we hold on to late 2014 and then the larger the adjustment we would make when the time comes, say, to late 2013 or to early 2014 rather than mid-2014, then the larger the reaction will be.",
+  "quote_ok": true,
+  "note": "Lacker expects liftoff mid-2013, opposes late-2014 guidance, and dissented; he argues for earlier tightening.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I do think that the European situation is going to drag on.",
+  "quote_ok": true,
+  "note": "Leans dovish: sees a large resource gap and tepid growth, but supports alternative B-type policy without stated dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If economic performance does appear to be faltering or if another shock knocks it off course, I would favor additional balance sheet measures rather than moving out the date in the statement.",
+  "quote_ok": true,
+  "note": "Leans hawkish: sees building momentum allowing liftoff before late 2014, but supports current language for now.",
+  "voter": true,
+  "words": 1821
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Even with the conditionality of the guidance emphasized, I'm seeing the \"late 2014\" language as increasingly untenable.",
+  "quote_ok": true,
+  "note": "Speaker is Lockhart, but this quote is from the other unnamed speaker; Lockhart's own remarks are about MEP, fiscal drag, and business contacts, with no clear policy-position statement.",
+  "voter": true,
+  "words": 1585
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; reservations are about calibrating guidance, not the action itself.",
+  "voter": true,
+  "words": 1474
+ },
+ "williams": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "With that somewhat loose definition in mind, I find that I do support alternative B in the statement as is.",
+  "quote_ok": true,
+  "note": "Supports adopted statement, including late-2014 language; leans dovish, citing downside risks and a Taylor-rule liftoff in Q3 2014.",
+  "voter": true,
+  "words": 1817
+ },
+ "yellen": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I have argued that it is appropriate to leave policy unchanged.",
+  "quote_ok": true,
+  "note": "Speaker is Yellen; this excerpt is partly Lacker-style? No\u2014Yellen's remarks favor holding policy and an accommodative lower-for-longer path, leaning dovish, supporting the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Accordingly, the policy action in this recovery sits squarely on our shoulders. We have done quite a bit, but the economy continues its slow slog.",
+  "quote_ok": true,
+  "note": "Supports the hold but leans dovish: wants more accommodation, worries inaction signals satisfaction.",
+  "voter": true,
+  "words": 1230
+ }
+}

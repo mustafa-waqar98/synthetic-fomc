@@ -1,0 +1,63 @@
+{
+ "member": "barr",
+ "date": "2023-07-10",
+ "source": "corpus/speeches/barr/20230710a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "For the reasons I have outlined today, we need to strengthen capital standards for large banks.",
+   "note": "Strong preference for tighter bank capital requirements, especially for large banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "capital is and has always been the foundation of a bank's safety and soundness.",
+   "note": "Views capital as the core of bank resilience, over supervision alone."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that the existing approach to capital requirements is sound.",
+   "note": "Sees the overall capital framework as fundamentally sound, with targeted changes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that the stress capital buffer framework is sound.",
+   "note": "Endorses the existing stress capital buffer framework."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "stress tests need to be stressful to adequately prepare banks for unanticipated events.",
+   "note": "Wants more demanding stress tests that capture unanticipated risks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I support applying a long-term debt requirement to all institutions with $100 billion or more in assets.",
+   "note": "Supports new long-term debt requirement for large banks to aid resolution."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am not recommending changes to the calibration at this time.",
+   "note": "Leaves the eSLR calibration unchanged for now."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I do not plan to recommend to the Board that we adjust the CCyB framework.",
+   "note": "No change to the countercyclical capital buffer framework planned."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The answer, however, is not lower capital requirements for banks, but more attention to those nonbank risks.",
+   "note": "Opposes lowering bank capital in response to nonbank activity concerns."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

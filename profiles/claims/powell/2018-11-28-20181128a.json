@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2018-11-28",
+ "source": "corpus/speeches/powell/20181128a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The unemployment rate is 3.7 percent, a 49-year low, and many other measures of labor market strength are at or near historic bests.",
+   "note": "Labor market seen as very strong, no concern about weakness"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Our path of gradual increases has been designed to balance these two risks, both of which we must take seriously.",
+   "note": "Takes higher inflation risk seriously but not alarmed"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Interest rates are still low by historical standards, and they remain just below the broad range of estimates of the level that would be neutral for the economy",
+   "note": "Policy still below neutral, so not yet tight"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "We know that moving too fast would risk shortening the expansion. We also know that moving too slowly--keeping interest rates too low for too long--could risk other distortions in the form of higher inflation or destabilizing financial imbalances.",
+   "note": "Favors continued gradual hikes, wary of staying too low"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "While FOMC participants' projections are based on our best assessments of the outlook, there is no preset policy path.",
+   "note": "Rejects a preset policy path; decisions data-driven"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The unsettled state of trade negotiations, Brexit negotiations, budget discussions between Italy and the European Union, and cyber-related disruptions.",
+   "note": "Watches trade and other triggers as risks to monitor"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My own assessment is that, while risks are above normal in some areas and below normal in others, overall financial stability vulnerabilities are at a moderate level.",
+   "note": "Views financial stability risks as moderate overall"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

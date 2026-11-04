@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2022-08-17",
+ "source": "corpus/speeches/bowman/20220817a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think it is critically important for banking regulators to support innovation in banking.",
+   "note": "Strong stated support for banking innovation; regulatory, not monetary, view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "And, frankly, there is greater risk in standing still\u2014in not recognizing the need to move forward.",
+   "note": "Views failure to innovate as a real risk to banks"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "before a bank begins to engage in or offer crypto-asset-related services, it must seriously and carefully consider the risks involved\u2014both to the bank and its customers.",
+   "note": "Cautious about banks engaging in crypto-asset activities"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "My expectation is that FedNow addresses the issues that some have raised about the need for a CBDC.",
+   "note": "Skeptical that a central bank digital currency is needed"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "In the meantime, there is a risk that the guidelines could establish false expectations regarding the timeline for evaluating and acting on these requests.",
+   "note": "Cautious about rapid expansion of Reserve Bank account access for novel charters"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "requests for accounts and services from non-federally insured institutions would generally be subject to a higher standard of review.",
+   "note": "Favors tighter scrutiny of Fed account access for uninsured institutions"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "One of the most important tools that we have as a regulator is the ability to clearly articulate our supervisory expectations.",
+   "note": "Favors clear supervisory expectations; refers to bank supervision, not monetary policy"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

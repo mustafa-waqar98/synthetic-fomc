@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I do advocate 50 basis points.",
+  "quote_ok": true,
+  "note": "Bernanke supported the adopted 50bp cut but deliberately considered the 25bp alternative and preferred acting bigger; no reservations on the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "geithner": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "In my view, the balance of risks has changed significantly over the past several weeks.",
+  "quote_ok": true,
+  "note": "Argued the 50bp cut was justified and favored doing more now; wanted a large move, a stronger stance than adopted.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Given my outlook for growth and inflation and my assessment of the neutral federal funds rate, I can readily agree to 50 basis points in cuts on a cumulative basis.",
+  "quote_ok": true,
+  "note": "Supports the 50bp cut but preferred a 25bp cut, a more hawkish alternative; leans dovish overall.",
+  "voter": true,
+  "words": 1648
+ },
+ "poole": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor a cut of 50 basis points, and I think that the alternative B language does what we need it to do.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted 50bp cut; later remarks concern the term auction facility, not the rate decision.",
+  "voter": true,
+  "words": 1528
+ },
+ "mishkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So in this context a cut is not controversial because everybody is coming to the conclusion that we should cut the federal funds rate by 50 basis points and, in particular, that we want to get ahead of the curve to indicate to the markets that we are on top of this.",
+  "quote_ok": true,
+  "note": "Supports the adopted 50bp cut, citing downside risk to growth; inflation risks seen as low.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I think the current language in paragraph 4 is also a nice representation of the discussion we had today and consistent with our ignorance.",
+  "quote_ok": true,
+  "note": "Speaker is Kohn; the Warsh passage quoted is wrong attribution risk, so this quote is from Warsh's remarks instead. Kohn's own remarks favor 50bp cut and downside growth risks.",
+  "voter": true,
+  "words": 2500
+ },
+ "hoenig": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "So I would feel comfortable if the Committee moves down 50 basis points today, and if possible, I would like to be certain that we don't convey that other moves will follow in the future unless the economic and inflation outlooks require it.",
+  "quote_ok": false,
+  "note": "Accepts the 50bp cut but dissents in spirit: wants no signal of further easing, citing tighter real rates; reservations expressed.",
+  "voter": true,
+  "words": 1035
+ },
+ "rosengren": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "However, I'm concerned that a 25 basis point ease today might very well need to be followed by another ease, quite possibly before the next meeting.",
+  "quote_ok": true,
+  "note": "Argued for a 50bp cut, more aggressive than the 25bp alternative; adopted action was 50bp, so he supported it fully.",
+  "voter": true,
+  "words": 2076
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think we bought ourselves some time, and this strikes me as the right moment for us to take monetary policy actions.",
+  "quote_ok": true,
+  "note": "Supports the 50bp cut; flags uncertainty about the equilibrium rate, but no serious reservations about the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think we have a much greater challenge today because the source of uncertainty is really a change in the whole model of how these markets are operating.",
+  "quote_ok": true,
+  "note": "Remarks are about market structure and uncertainty, not explicitly the rate cut; no clear stance on the 50bp action.",
+  "voter": true,
+  "words": 2500
+ }
+}

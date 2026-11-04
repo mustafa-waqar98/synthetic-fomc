@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2024-03-05",
+ "source": "corpus/speeches/bowman/20240305a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I have long been a proponent of tailoring and continue to consider it a strong foundational principle upon which to apply bank regulation and supervision.",
+   "note": "Strong support for risk-based tailoring as a core regulatory principle."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I have expressed concern with both of these proposals on the merits, in terms of striking the right balance between safety and soundness and efficiency and fairness",
+   "note": "Opposes Basel III endgame and long-term debt proposals on merits and unintended effects."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the motivation behind the principles is neither prudential considerations nor to further regulatory tailoring",
+   "note": "Views climate-risk supervisory principles as outside core prudential mandate."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I find little evidence to support this claim.",
+   "note": "Rejects the view that tailoring caused the 2023 bank failures."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To be clear, tailoring is not a pretext for deregulation but rather a principle that allows regulators to pursue required statutory objectives in the most efficient and effective way.",
+   "note": "Frames tailoring as statutory efficiency, not a deregulatory agenda."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

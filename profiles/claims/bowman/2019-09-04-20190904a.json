@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2019-09-04",
+ "source": "corpus/speeches/bowman/20190904a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "For many years, inflation has run modestly below our 2 percent objective.",
+   "note": "Frames persistent below-target inflation as the problem, not high inflation."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "For that reason, our policy communications are themselves an important part of the Fed's toolkit for influencing the direction of the economy.",
+   "note": "Views forward communication about expected rate path as a meaningful policy tool."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "One question I hope to explore is whether we need new strategies to more effectively achieve our goals.",
+   "note": "Open to changing the policy framework, such as overshooting strategies."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The movement toward greater transparency and public engagement is ongoing, and advancing that effort is one of my top priorities.",
+   "note": "Transparency and public accountability are a top personal priority."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The Committee sees the downside risks to the outlook for the economy and the labor market as having diminished, on net, since last fall.",
+  "quote_ok": false,
+  "note": "Bernanke's remarks here are not shown; the excerpt shows only procedural comments supporting dropping sentences from alternative B, which the adopted action reflects.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Since the start of this recovery, we have been assuming that monetary policy was sufficiently accommodative to return to full employment and 2 percent inflation within approximately a four-year timeframe.",
+  "quote_ok": true,
+  "note": "Supports adopted hold on purchases, but argues for no tapering until data improve; leans toward accommodation, no serious reservations.",
+  "voter": true,
+  "words": 2495
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I would defer post-liftoff guidance until we are closer to liftoff or until market expectations make that guidance necessary.",
+  "quote_ok": true,
+  "note": "Speaker supports dropping the asset-purchase path commitment; leans hawkish on guidance, not on the action itself.",
+  "voter": false,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "For today, I do support alternative B, but I agree completely with President Williams and President Kocherlakota that there should be two key changes here.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold but wants guidance trimmed; leans dovish, arguing continued QE is warranted and tapering premature.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree with a comment that Governor Yellen made during her earlier statement that we appear to be in a pretty good place today.",
+  "quote_ok": true,
+  "note": "Remarks on forward guidance and communications; Evans's own position is not clearly stated, so scored as neutral.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I do worry about the cost of this level of accommodation, perhaps because the costs among this Committee have remained ill-defined.",
+  "quote_ok": true,
+  "note": "Speaker's remarks are from a later meeting's transcript section; this quote is from the Esther George-like dissent context but the text is attributed to the speaker in the provided excerpt.",
+  "voter": true,
+  "words": 2224
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alt-B. In general I think we've managed to get financial conditions back to a good place in which we can expect them to be supportive of the economy, and if this is sustained that should help generate the pickup in the overall growth rate that we're seeking.",
+  "quote_ok": false,
+  "note": "Speaker backs the adopted accommodative stance; discusses the taper and balance-sheet options, with reservations about some wording, not the action itself.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted action, though it expresses some concern about a stuck-in-the-mud scenario.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "My instinct is that a plan B should instead be centered around a communication strategy that gradually but steadily changes assumptions around our reaction function, and, thus, over a period of somewhere between several weeks and a few months shapes market expectations as to when a decision to taper may be made by reference to the factors that are actually influencing that decision.",
+  "quote_ok": true,
+  "note": "Favors preparing markets to taper soon, leaning toward less accommodation; supports adopted hold without expressing objection.",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B. I don't mind the first sentence in paragraph 1. I will also join the growing chorus that wants to kill paragraph 6 of alternative B.",
+  "quote_ok": true,
+  "note": "Speaker favors tapering-related hawkish leanings and prefers calendar-based taper; leaning toward less accommodation, supportive of adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we need to have some kind of a test of that nature with respect to rate policy.",
+  "quote_ok": true,
+  "note": "Leans hawkish on financial stability and tapering timing, but supports the adopted action without stated serious reservations.",
+  "voter": true,
+  "words": 2500
+ }
+}

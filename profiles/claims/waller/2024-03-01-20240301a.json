@@ -1,0 +1,69 @@
+{
+ "member": "waller",
+ "date": "2024-03-01",
+ "source": "corpus/speeches/waller/20240301a.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "I would like to see the Fed's agency MBS holdings go to zero.",
+   "note": "Wants agency MBS runoff fully completed, a smaller balance sheet."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "As the Federal Reserve continues its QT program, I support further thinking about how many more securities to redeem.",
+   "note": "Supports continuing QT, reducing holdings for some time."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "They do not imply anything about the stance of interest rate policy, which is focused on influencing the macroeconomy and achieving our dual mandate.",
+   "note": "Balance sheet plans separated from rate stance; no restrictiveness view stated here."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "Moving toward more Treasury bills would shift the maturity structure more toward our policy rate\u2014the overnight federal funds rate\u2014and allow our income and expenses to rise and fall together as the FOMC increases and cuts the target range.",
+   "note": "Favors shifting Treasury holdings toward bills, a structural portfolio preference."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "This approach could also assist a future asset purchase program because we could let the short-term securities roll off the portfolio and not increase the balance sheet.",
+   "note": "Supports bill-heavy portfolio to ease future asset purchases."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "So if one wants a particular impact on interest rates at the announcement date, one might lean toward a closed-ended program or be aware that additional guidance on the expected path of the open-ended program will be needed.",
+   "note": "Sees value in clear, pre-specified paths for asset purchases."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it is very important that QE be credibly followed by QT.",
+   "note": "Stresses pre-committing to balance sheet normalization to avoid inflation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the demand for U.S. Treasury securities is broad and deep\u2014the buyers are not a narrow set of deep-pocketed, sophisticated investors but rather the American public. As a result, the pace of runoff is not a problem.",
+   "note": "Sees QT runoff pace as not causing substantial market strains."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I view these funds as excess liquidity that financial market participants do not want, so this tells me that we can continue to reduce our holdings for some time.",
+   "note": "Overnight RRP usage signals room to keep shrinking the balance sheet."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "The level of reserves likely went a bit too low.",
+   "note": "Caution near endpoint: move carefully toward ample reserves."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

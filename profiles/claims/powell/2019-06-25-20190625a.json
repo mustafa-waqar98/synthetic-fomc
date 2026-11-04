@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2019-06-25",
+ "source": "corpus/speeches/powell/20190625a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "We will closely monitor the implications of incoming information for the economic outlook and will act as appropriate to sustain the expansion.",
+   "note": "Signals readiness to ease if needed, without committing to a cut"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "But we are also mindful that monetary policy should not overreact to any individual data point or short-term swing in sentiment.",
+   "note": "Cautions against reacting too quickly, a mild dovish-leaning hold"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Solid fundamentals are supporting continued growth and strong job creation, keeping the unemployment rate near historic lows.",
+   "note": "Sees labor market as strong, not a concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Although inflation has been running somewhat below our symmetric 2 percent objective, we have expected it to pick up, supported by solid growth and a strong job market.",
+   "note": "Inflation below target is the bigger worry, not too high"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "However, the risks to this favorable baseline outlook appear to have grown.",
+   "note": "Trade uncertainty is seen as a growing downside risk requiring response"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "We now state that the Committee will closely monitor the implications of incoming information for the economic outlook and will act as appropriate to sustain the expansion, with a strong labor market and inflation near its symmetric 2 percent objective.",
+   "note": "Shifts toward conditional forward guidance on the policy path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The persistence of lower rates means that, when the economy turns down, interest rates will more likely fall close to zero\u2014their effective lower bound (ELB).",
+   "note": "Views the effective lower bound as a growing constraint on policy"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

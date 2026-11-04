@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2016-02-26",
+ "source": "corpus/speeches/powell/20160226a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "I am not convinced that this distinction has played a central role in determining the successes and challenges of FOMC communications in this remarkable era, or that it helps us improve in the future.",
+   "note": "Doubts the time-based vs data-based distinction is central or useful"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "Often when communicating about the path of policy, it will be hard to avoid a combination of the two forms of guidance.",
+   "note": "Sees mixing time and data language as often unavoidable"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "A data-driven Committee, making decisions meeting by meeting, is likely to surprise markets from time to time.",
+   "note": "Accepts that data-driven policy brings more market surprises"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "This view is a key aspect of many Committee participants' reaction functions, including mine.",
+   "note": "Own reaction function assumes gradual return of rates toward a lower neutral level"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My view is that the dot plot, on balance, is helpful to market participants and hence to the Committee.",
+   "note": "Supports keeping the dot plot in the SEP"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I doubt that most market participants would welcome the elimination of this chart.",
+   "note": "Opposes eliminating the dot plot"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I agree with the paper's suggestion of greater emphasis on the degree of uncertainty around the projections, which is much larger than the dispersion of the individual forecasts.",
+   "note": "Favors conveying projection uncertainty more clearly"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Fan charts could help emphasize that the economic outlook is uncertain, and that consequently there is considerable uncertainty around the path of policy.",
+   "note": "Supports adding fan charts to the SEP"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "I would say the same of the distinction between time-based and data-based forward guidance.",
+   "note": "Views the guidance distinction as too simple to be decisive"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

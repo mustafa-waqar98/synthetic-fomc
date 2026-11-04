@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So, as always, appropriate policy will depend on the incoming data and their implications for the outlook.",
+  "quote_ok": true,
+  "note": "Leans hawkish: sees perhaps three hikes in 2018 and faster tightening if employment growth holds; supports the hike.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supported adopted action; leaned hawkish, seeing risk toward faster hikes and strong labor market.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Overall, I view the risks to this outlook as balanced and not unusually large relative to the past 20 years.",
+  "quote_ok": true,
+  "note": "Speaker's remarks lean hawkish on growth but don't explicitly endorse the hike; focuses on r*, u*, and forecasts.",
+  "voter": false,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Our coming decisions will need to balance, on the one hand, the ongoing expansion in the real economy to levels beyond common estimates of full employment with, on the other, inflation that may well continue to run below our longer-run objective over the next couple of years.",
+  "quote_ok": true,
+  "note": "Supported the hike, leaning hawkish on fiscal stimulus and labor tightness; also favors dropping forward guidance; no serious reservations.",
+  "voter": true,
+  "words": 2022
+ },
+ "evans": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "I do not support raising the federal funds rate today.",
+  "quote_ok": true,
+  "note": "Dissented in favor of holding rates; argued for a pause to support inflation and expectations, leaning toward clearly more accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I, therefore, continue to believe that we should not raise rates further absent evidence of a sustained increase in inflation toward our 2 percent target or a move up in inflation expectations.",
+  "quote_ok": true,
+  "note": "Speaker is Kashkari (voting member); quote is from the remarks attributed to him, dissenting against the hike.",
+  "voter": true,
+  "words": 1645
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as written. With the unemployment rate at 4.1 percent and with expectations of solid near-term real GDP growth, I think we're on a course that will take us well past full employment over the next year and in the medium term.",
+  "quote_ok": true,
+  "note": "Supported the rate hike, citing overheating risks and building cyclical and inflationary pressures; no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "harker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B at this meeting, but I'm somewhat disappointed with the removal of the paragraph 4 language that placed additional emphasis on actual inflation behavior.",
+  "quote_ok": true,
+  "note": "Supports adopted action with hawkish lean: two hikes in 2018, though wants more inflation emphasis; also fostered framework discussion.",
+  "voter": true,
+  "words": 1231
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports adopted action; expects gradual increases and sees a hawkish-leaning path given tight labor market and tax-cut effects.",
+  "voter": true,
+  "words": 1321
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I will support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supported the adopted hike; leaned hawkish, noting the Taylor rule gap suggests faster hikes might be needed.",
+  "voter": true,
+  "words": 1456
+ }
+}

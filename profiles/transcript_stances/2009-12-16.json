@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So my general preference is alternative B, with maintaining, importantly, the \"extended period\" language for the time being, trying to minimize changes that would be viewed as premature signals, either of tightening or ease, and that's a very important aspect of the language.",
+  "quote_ok": true,
+  "note": "Supports adopted alternative B, keeping extended-period language; no reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think if you put \"holdings\" in there, you're inadvertently going to raise the question of whether asset sales are now on the table in a much more assumed way than what we might want to imply there.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish by favoring earlier sequencing of tightening and asset sales, but no serious reservation.",
+  "voter": true,
+  "words": 1411
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Will there now be a firm view in the markets that we are just going to let these things run off, notwithstanding what may happen in the future?",
+  "quote_ok": true,
+  "note": "Supports adopted action but voices hawkish-leaning concern that paragraph 3 runoff language could signal premature exit.",
+  "voter": true,
+  "words": 1546
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": false,
+  "note": "Kohn explicitly supports alternative B, the adopted action, and favors keeping extended-period language and current purchases.",
+  "voter": true,
+  "words": 2116
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "On balance, most reports indicate that businesses have largely completed the employment and capacity reductions associated with right-sizing their operations for what they expect, and when signals point more clearly to a sustainable upturn in the economy, they appear ready to make more definite commitments to ramp up production.",
+  "quote_ok": false,
+  "note": "Evans's remarks in this excerpt are ambiguous: his own text includes 'I, too, support alternative B' and 'I support the winding down of our lending facilities', but the quoted sentence is Evans's business-contact report, not a policy position, so the quote should be checked.",
+  "voter": true,
+  "words": 2375
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Lockhart backed the adopted action, favoring retained extended-period language and cautioning against premature stimulus reduction; no reservations voiced.",
+  "voter": true,
+  "words": 1033
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The case for expecting further disinflation continues to weaken, in my view.",
+  "quote_ok": true,
+  "note": "Lacker favored alternative C over B, arguing against further MBS purchases; he supported the adopted action with hawkish reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "We need to remind ourselves of this fact to counteract the very natural instinct to tighten policy as the economy recovers.",
+  "quote_ok": true,
+  "note": "Argues for clearly more accommodation: inflation undesirably low, Taylor rules call for negative rates, hold near zero longer.",
+  "voter": true,
+  "words": 2390
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the job creation story is both a function of near-term prospects and medium-term prospects, and if medium-term prospects are as uncertain as many of us have described, then we should not be so surprised that the job engine is\u2014\u201ceffectively dead\u201d perhaps overstates\u2014effectively impaired for some time.",
+  "quote_ok": true,
+  "note": "Supports adopted action; expresses financial-stability and sovereign-debt concerns, and says he sees no reason to reverse MBS purchases or retrench facilities.",
+  "voter": true,
+  "words": 1793
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I, too, support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; worries about MBS purchase wind-down and sales, but no serious reservation.",
+  "voter": true,
+  "words": 1932
+ }
+}

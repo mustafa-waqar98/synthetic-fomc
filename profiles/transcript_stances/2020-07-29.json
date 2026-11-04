@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "And I believe that our policy stance remains appropriate for the time being.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold and current stance; forward guidance unchanged, no reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the draft statement and directive as written.",
+  "quote_ok": true,
+  "note": "Speaker supports adopted statement; remarks cover balance sheet and guidance, consistent with adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "In the face of disinflationary pressures, continuing uncertainty, and human hardship, now is not the time to speculate about the timing of liftoff.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold and forward guidance; no reservations, favors maintaining accommodation for quite some time.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "With the recovery likely to face headwinds for some time, in coming months, it will be important for monetary policy to \"pivot\" from stabilization to stimulus.",
+  "quote_ok": true,
+  "note": "Leans dovish, favoring more accommodation like yield targeting; but explicitly supports the adopted statement as written.",
+  "voter": true,
+  "words": 2500
+ },
+ "kaplan": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the draft statement as written.",
+  "quote_ok": true,
+  "note": "Explicitly backed the adopted statement; discussed targeted lending programs and forward guidance, not a dovish or hawkish departure.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I strongly support moving to outcome-based forward guidance.",
+  "quote_ok": true,
+  "note": "Supported adopted hold but leaned dovish, favoring outcome-based guidance and keeping yield curve control on the shelf.",
+  "voter": true,
+  "words": 2500
+ },
+ "harker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I strongly support the key changes to the Statement on Longer-Run Goals and Monetary Policy Strategy suggested by the framework review.",
+  "quote_ok": true,
+  "note": "Speech concerns the framework statement, not the July 2020 rate hold; he says he would support the current draft unchanged.",
+  "voter": true,
+  "words": 2161
+ },
+ "mester": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support maintaining our current policy stance and the statement as written.",
+  "quote_ok": true,
+  "note": "Mester supports the adopted hold and statement, though she warns of downside risks and raises later forward guidance and balance sheet issues.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the policy statement as currently written.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted statement; on policy stance, favors current accommodation with no change, though skeptical of yield curve control.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the statement as written.",
+  "quote_ok": true,
+  "note": "Quarles backed the adopted statement, while favoring accommodation to be maintained and even increased later.",
+  "voter": true,
+  "words": 2500
+ }
+}

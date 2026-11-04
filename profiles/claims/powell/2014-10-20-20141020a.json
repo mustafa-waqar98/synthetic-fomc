@@ -1,0 +1,15 @@
+{
+ "member": "powell",
+ "date": "2014-10-20",
+ "source": "corpus/speeches/powell/20141020a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve is committed to tailoring its supervisory practices as appropriate for community banks to reduce unnecessary burden, while still ensuring that community banks continue to operate in a safe and sound manner.",
+   "note": "Regulatory, not monetary policy; favors tailored supervision for community banks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

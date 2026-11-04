@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2021-05-03",
+ "source": "corpus/speeches/powell/20210503a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "While the recovery is gathering strength, it has been slower for those in lower-paid jobs",
+   "note": "Sees the labor recovery as uneven, lagging for lower-paid workers"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "The economic downturn has not fallen evenly on all Americans, and those least able to bear the burden have been the hardest hit.",
+   "note": "Emphasizes severe, unequal labor-market damage from the downturn"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "We are not out of the woods yet, but I am glad to say that we are now making real progress.",
+   "note": "Cautiously optimistic; recovery not yet secure"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Our recent history highlights both the benefits of a strong economy and the severe costs of a weak one.",
+   "note": "Stresses the costs of weak labor markets, favoring strong employment"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Fiscal and monetary policy are providing strong support.",
+   "note": "Describes current policy as strongly supportive, i.e., accommodative"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We view maximum employment as a broad and inclusive goal.",
+   "note": "Frames the employment mandate as inclusive of historically left-behind groups"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed is focused on these long-standing disparities because they weigh on the productive capacity of our economy.",
+   "note": "Treats racial and gender labor disparities as a macroeconomic capacity issue"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

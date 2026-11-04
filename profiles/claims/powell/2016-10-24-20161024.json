@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2016-10-24",
+ "source": "corpus/speeches/powell/20161024.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To ensure financial stability, we expect the provision of U.S. government securities settlement services to be robust in nearly all contingencies.",
+   "note": "Views settlement robustness as a financial stability priority; no monetary policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As BNYM becomes the sole provider, we will raise our expectations even higher.",
+   "note": "Supervisory stance: tighter expectations as market concentration rises."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our focus is on the quality of the services offered--their safety, resilience, and support of the market--and not on the particular mechanism for offering them.",
+   "note": "Technology- and structure-neutral view on settlement market design."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

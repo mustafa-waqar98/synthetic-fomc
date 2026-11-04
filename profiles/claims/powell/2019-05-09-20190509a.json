@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2019-05-09",
+ "source": "corpus/speeches/powell/20190509a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The second observation is the widening gap in economic status and prospects between those with a college degree and those without one.",
+   "note": "Treats widening employment gap for non-degree workers as a notable concern, not a monetary signal"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The kind of generational improvements in living standards that were long the hallmark of the American middle class have steadily diminished.",
+   "note": "Concerned about long-term decline in middle-class upward mobility; no monetary policy stance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Finally, across so many dimensions, we continue to see disparities in economic outcomes by race and ethnicity.",
+   "note": "Emphasizes persistent racial and ethnic economic disparities; no monetary policy stance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Sound public policies can support families and businesses and help more Americans reach and remain in the middle class.",
+   "note": "Believes public policy can meaningfully improve middle-class prospects; fiscal and structural, not monetary"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B, Mr. Chairman, with many changes, so it's going to be, as it was last time, an unrecognizable alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted action but proposes many changes, including dropping extended-period language, which leans toward less easing guidance; reservations are not dovish enough to score -1 cleanly.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B, though I am sympathetic to some of the language expressed in alternative A.",
+  "quote_ok": true,
+  "note": "Supported adopted action with some hawkish-leaning sympathy; but argued for maintaining accommodation for an extended period and limited tools.",
+  "voter": true,
+  "words": 341
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I think the big thing over the next couple days will be to see what Portugal, Spain, and Ireland say about their willingness to do fiscal consolidation and how credible that is, because that's really the firewall at this point.",
+  "quote_ok": true,
+  "note": "Remarks are mainly on Greece and European contagion; he says the outlook is unchanged and favors staying where policy is, so no lean toward tighter or looser policy.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think alternative B is both doing the right thing and consistent with what the Vice Chairman and Governor Warsh noted, namely, that we shouldn't be surprising markets at this current time.",
+  "quote_ok": false,
+  "note": "Speaker endorses the adopted action; stresses slack, low inflation, and retaining the extended-period language, with no reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Because they're both uncertain, I think that counsels a \"go slow\" approach, tracking what is happening, and adjusting as you go along.",
+  "quote_ok": true,
+  "note": "Favors asset sales plus earlier rate-hike timing; leans toward less accommodation, supports adopted action with no stated serious reservations.",
+  "voter": true,
+  "words": 2386
+ },
+ "hoenig": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I prefer alternative C, and I think we need to get rid of the \"extended period\" language.",
+  "quote_ok": true,
+  "note": "Speaker is Kocherlakota, not Hoenig; Hoenig's remarks aren't in the excerpt. Quoted speaker argues for tighter policy.",
+  "voter": true,
+  "words": 2474
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I realize these scenarios, as others have said, are hard to model and the range of real outcomes might be wider than has been presented.",
+  "quote_ok": true,
+  "note": "Remarks concern balance sheet unwinding options, not the adopted rate/guidance action; no clear policy-position signal on the statement.",
+  "voter": true,
+  "words": 831
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think that, perhaps, as we get through the next couple of meetings, if we get more comfortable with the contour of the economy, as we'll discuss in the economic go-round tomorrow, we could get more comfortable with signaling what the date could be.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors signaling asset sales that could precede rate changes; supports holding statement as adopted, no reservation about the action.",
+  "voter": true,
+  "words": 2052
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor option 2 for reasons that have already been pretty well articulated here.",
+  "quote_ok": true,
+  "note": "Supported the adopted action (option 2); reservations were about exit sequencing and communications, not easing level.",
+  "voter": true,
+  "words": 1581
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I don't want to tighten monetary policy right now.",
+  "quote_ok": true,
+  "note": "Supports adopted action (no tightening); favors option 2 on asset sales signaling, not a policy-rate dispute.",
+  "voter": true,
+  "words": 2093
+ }
+}

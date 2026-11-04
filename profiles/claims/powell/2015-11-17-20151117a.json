@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2015-11-17",
+ "source": "corpus/speeches/powell/20151117a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I am a believer in the potential benefits of central clearing under the right circumstances.",
+   "note": "Supports central clearing in principle, conditional on circumstances"
+  },
+  {
+   "dimension": "other",
+   "stance": 0,
+   "quote": "But central clearing is not a panacea.",
+   "note": "Qualifies enthusiasm for clearing; cautious about its limits"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In my view, clearing should be limited to those assets that are highly liquid and expected to remain so even in severely stressed market conditions.",
+   "note": "Favors restricting clearing scope to highly liquid assets"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "regulators should be open to emerging clearing solutions where they provide substantial benefits and can meet these standards.",
+   "note": "Open to new repo clearing models if standards are met"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Liquidity risk seems to have been systematically underpriced before the crisis.",
+   "note": "Views pre-crisis liquidity risk as underpriced"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "This is not necessarily a cause for alarm. To some extent, these adjustments are desirable.",
+   "note": "Not alarmed by banks cutting costly clearing services"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "While requiring bank holding companies and their associated broker-dealers to be better capitalized and hold more liquid assets has unquestionably made them safer",
+   "note": "Strongly endorses post-crisis bank capital and liquidity rules"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "CCPs must now plan for a world in which these large firms will fail and be resolved without government support.",
+   "note": "Insists CCPs prepare for clearing member failure without bailouts"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

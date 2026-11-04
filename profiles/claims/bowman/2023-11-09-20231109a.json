@@ -1,0 +1,93 @@
+{
+ "member": "bowman",
+ "date": "2023-11-09",
+ "source": "corpus/speeches/bowman/20231109a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "We have seen considerable progress on lowering inflation, but inflation remains high and recent readings have been uneven.",
+   "note": "Inflation still high; progress acknowledged but incomplete"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "While I continue to expect that we will need to increase the federal funds rate further to bring inflation down to our 2 percent target in a timely way",
+   "note": "Expects further rate hikes needed; holding is only a pause"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to support raising the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled",
+   "note": "Open to hiking if inflation progress stalls"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Currently, the federal funds rate appears to be restrictive, and financial conditions have tightened since September.",
+   "note": "Views current policy as restrictive"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "In my view, there is also a risk that higher energy prices could reverse some of the progress made to bring overall inflation down.",
+   "note": "Concerned energy price shocks could undo disinflation"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The latest employment report showed a labor market with healthy job gains.",
+   "note": "Sees labor market as healthy, not a worry"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a preset course. My colleagues and I will make our decisions at each meeting based on the incoming data.",
+   "note": "Prefers data dependence over explicit forward guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Capital increases of this magnitude are likely to have a detrimental impact on U.S. market liquidity and lending, and firms without sufficient scale are likely to exit certain markets.",
+   "note": "Opposes large capital increases; cites liquidity and lending harms"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Overzealous supervision is just as problematic as inattentive supervision.",
+   "note": "Opposes excessive supervisory scrutiny of banks, not only lax supervision."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "our supervisory posture may have overcorrected relative to the risks that some institutions may face following the banking stress earlier this year.",
+   "note": "Believes supervision has become too tough relative to actual risks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While climate change is an important issue, climate change is not a core risk to the safety and soundness of financial institutions.",
+   "note": "Rejects climate as a core banking risk warranting regulatory focus."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "there has yet to be a data-driven analysis demonstrating that capital levels in the banking system are currently deficient or improperly calibrated.",
+   "note": "Opposes Basel III capital increase absent evidence of a deficiency."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "there was no urgency to finalize this rule at a time when we have yet to fully address potential shortcomings",
+   "note": "Objects to the timing of the CRA rule finalization."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, our regulatory agenda should focus on evolving conditions and data-driven, identified risks.",
+   "note": "Favors targeted, evidence-based regulatory reform over broad changes."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

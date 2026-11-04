@@ -1,0 +1,57 @@
+{
+ "member": "barr",
+ "date": "2024-05-20",
+ "source": "corpus/speeches/barr/20240520a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I think we are in a good position to hold steady and closely watch how conditions evolve.",
+   "note": "Explicitly favors holding the policy rate steady for now"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "But we are not yet all the way to our target of 2 percent.",
+   "note": "Sees inflation still above target, a concern but not alarm"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I remain vigilant to the risks to achieving both components of our mandate.",
+   "note": "Stays vigilant on inflation, not forcefully hawkish"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "I see the performance of our economy as strong.",
+   "note": "Views labor market and economy as strong, not a worry"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The unemployment rate has been below 4 percent for 27 months, the longest stretch of unemployment that low in more than 50 years.",
+   "note": "Cites sustained very low unemployment as evidence of tightness"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "This means that we will need to allow our restrictive policy some further time to continue to do its work.",
+   "note": "Views current policy as restrictive and working"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "These results did not provide me with the increased confidence that I was hoping to find to support easing monetary policy by reducing the federal funds rate.",
+   "note": "Disappointing inflation data removes case for near-term cuts"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I believe that the current approach is a prudent way to manage those risks.",
+   "note": "Endorses current policy stance as prudent"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2023-11-07",
+ "source": "corpus/speeches/bowman/20231107a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "We have seen considerable progress on lowering inflation, but inflation remains high and recent readings have been uneven.",
+   "note": "Acknowledges progress but sees inflation as still too high"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I see a continued risk that core services inflation remains stubbornly persistent.",
+   "note": "Worried that core services inflation is persistent"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "While I continue to expect that we will need to increase the federal funds rate further to bring inflation down to our 2 percent target in a timely way,",
+   "note": "Expects further hikes needed, though holding this meeting"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to support raising the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled or is insufficient to bring inflation to 2 percent in a timely way.",
+   "note": "Explicitly open to a hike if inflation progress stalls"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Currently, the federal funds rate appears to be restrictive, and financial conditions have tightened since September.",
+   "note": "Sees current policy as restrictive, not yet too loose"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "In my view, there is also a risk that higher energy prices could reverse some of the progress made to bring overall inflation down.",
+   "note": "Concerned energy price shocks could undo disinflation progress"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The latest employment report showed a labor market with healthy job gains.",
+   "note": "Views labor market as healthy, not a worry"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a preset course. My colleagues and I will make our decisions at each meeting based on the incoming data.",
+   "note": "Prefers meeting-by-meeting, data-dependent decisions"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

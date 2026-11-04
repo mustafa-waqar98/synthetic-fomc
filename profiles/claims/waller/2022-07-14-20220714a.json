@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2022-07-14",
+ "source": "corpus/speeches/waller/20220714a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "the FOMC is now, and must be, utterly focused on moving inflation down toward our 2 percent target.",
+   "note": "Inflation is top priority; wants forceful action now"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Based on every major labor market indicator, the labor market is very strong and, in historical terms, very tight.",
+   "note": "Sees labor market as very strong, not a concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "We want to reduce excessive inflation, whatever the source, in part because whether it comes from supply or demand, high inflation can push up longer-run inflation expectations",
+   "note": "Responds to inflation regardless of supply or demand source"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I support another 75-basis point increase, bringing the target range for the federal funds rate to 2-1/4 to 2-1/2 percent before August.",
+   "note": "Strongly favors further rate hikes at July meeting"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "I judge that level is close to neutral, by which I mean a level that neither stimulates nor restricts demand, assuming that the economy is growing moderately",
+   "note": "Views policy after July hike as near neutral, not yet restrictive"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I expect monetary policy to be restrictive until there has been a sustained reduction in core personal consumption expenditure (PCE) inflation",
+   "note": "Gives conditional path guidance tied to core inflation data"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "there is a virtue in front-loading tightening so that policy moves as soon as is practical to a setting that restricts demand.",
+   "note": "Advocates front-loading rate increases to restrict demand quickly"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Yesterday's report on the consumer price index (CPI) for June was a major league disappointment.",
+   "note": "Alarmed by 9.1 percent headline inflation reading"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think we need to move swiftly and decisively to get inflation falling in a sustained way, and then consider what further tightening will be needed to achieve our dual mandate.",
+   "note": "Favors swift, decisive tightening with further hikes possible"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

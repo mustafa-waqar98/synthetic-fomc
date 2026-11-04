@@ -1,0 +1,370 @@
+TABLE
+Variable | Median 1 | Central Tendency 2 | Range 3
+2022 | 2023 | 2024 | Longer run | 2022 | 2023 | 2024 | Longer run | 2022 | 2023 | 2024 | Longer run
+Change in real GDP | 1.7 | 1.7 | 1.9 | 1.8 | 1.5–1.9 | 1.3–2.0 | 1.5–2.0 | 1.8–2.0 | 1.0–2.0 | 0.8–2.5 | 1.0–2.2 | 1.6–2.2
+March projection | 2.8 | 2.2 | 2.0 | 1.8 | 2.5–3.0 | 2.1–2.5 | 1.8–2.0 | 1.8–2.0 | 2.1–3.3 | 2.0–2.9 | 1.5–2.5 | 1.6–2.2
+Unemployment rate | 3.7 | 3.9 | 4.1 | 4.0 | 3.6–3.8 | 3.8–4.1 | 3.9–4.1 | 3.5–4.2 | 3.2–4.0 | 3.2–4.5 | 3.2–4.3 | 3.5–4.3
+March projection | 3.5 | 3.5 | 3.6 | 4.0 | 3.4–3.6 | 3.3–3.6 | 3.2–3.7 | 3.5–4.2 | 3.1–4.0 | 3.1–4.0 | 3.1–4.0 | 3.5–4.3
+PCE inflation | 5.2 | 2.6 | 2.2 | 2.0 | 5.0–5.3 | 2.4–3.0 | 2.0–2.5 | 2.0 | 4.8–6.2 | 2.3–4.0 | 2.0–3.0 | 2.0
+March projection | 4.3 | 2.7 | 2.3 | 2.0 | 4.1–4.7 | 2.3–3.0 | 2.1–2.4 | 2.0 | 3.7–5.5 | 2.2–3.5 | 2.0–3.0 | 2.0
+Core PCE inflation 4 | 4.3 | 2.7 | 2.3 |  | 4.2–4.5 | 2.5–3.2 | 2.1–2.5 |  | 4.1–5.0 | 2.5–3.5 | 2.0–2.8 | 
+March projection | 4.1 | 2.6 | 2.3 |  | 3.9–4.4 | 2.4–3.0 | 2.1–2.4 |  | 3.6–4.5 | 2.1–3.5 | 2.0–3.0 | 
+Memo: Projected appropriate policy path
+Federal funds rate | 3.4 | 3.8 | 3.4 | 2.5 | 3.1–3.6 | 3.6–4.1 | 2.9–3.6 | 2.3–2.5 | 3.1–3.9 | 2.9–4.4 | 2.1–4.1 | 2.0–3.0
+March projection | 1.9 | 2.8 | 2.8 | 2.4 | 1.6–2.4 | 2.4–3.1 | 2.4–3.4 | 2.3–2.5 | 1.4–3.1 | 2.1–3.6 | 2.1–3.6 | 2.0–3.0
+
+TABLE
+ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Longer run
+Actual | 2.7 | 2.3 | 2.6 | -2.3 | 5.5 | - | - | - | -
+Upper End of Range | - | - | - | - | - | 2.0 | 2.5 | 2.2 | 2.2
+Upper End of Central Tendency | - | - | - | - | - | 1.9 | 2.0 | 2.0 | 2.0
+Median | - | - | - | - | - | 1.7 | 1.7 | 1.9 | 1.8
+Lower End of Central Tendency | - | - | - | - | - | 1.5 | 1.3 | 1.5 | 1.8
+Lower End of Range | - | - | - | - | - | 1.0 | .8 | 1.0 | 1.6
+
+TABLE
+ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Longer run
+Actual | 4.2 | 3.8 | 3.6 | 6.8 | 4.2 | - | - | - | -
+Upper End of Range | - | - | - | - | - | 4.0 | 4.5 | 4.3 | 4.3
+Upper End of Central Tendency | - | - | - | - | - | 3.8 | 4.1 | 4.1 | 4.2
+Median | - | - | - | - | - | 3.7 | 3.9 | 4.1 | 4.0
+Lower End of Central Tendency | - | - | - | - | - | 3.6 | 3.8 | 3.9 | 3.5
+Lower End of Range | - | - | - | - | - | 3.2 | 3.2 | 3.2 | 3.5
+
+TABLE
+ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Longer run
+Actual | 1.9 | 2.0 | 1.5 | 1.2 | 5.5 | - | - | - | -
+Upper End of Range | - | - | - | - | - | 6.2 | 4.0 | 3.0 | 2.0
+Upper End of Central Tendency | - | - | - | - | - | 5.3 | 3.0 | 2.5 | 2.0
+Median | - | - | - | - | - | 5.2 | 2.6 | 2.2 | 2.0
+Lower End of Central Tendency | - | - | - | - | - | 5.0 | 2.4 | 2.0 | 2.0
+Lower End of Range | - | - | - | - | - | 4.8 | 2.3 | 2.0 | 2.0
+
+TABLE
+ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024
+Actual | 1.7 | 2.0 | 1.6 | 1.4 | 4.6 | - | - | -
+Upper End of Range | - | - | - | - | - | 5.0 | 3.5 | 2.8
+Upper End of Central Tendency | - | - | - | - | - | 4.5 | 3.2 | 2.5
+Median | - | - | - | - | - | 4.3 | 2.7 | 2.3
+Lower End of Central Tendency | - | - | - | - | - | 4.2 | 2.5 | 2.1
+Lower End of Range | - | - | - | - | - | 4.1 | 2.5 | 2.0
+
+TABLE
+Midpoint of target range or target level (Percent) | 2022 | 2023 | 2024 | Longer run
+4.500 |  |  |  | 
+4.375 |  | 1 |  | 
+4.250 |  |  |  | 
+4.125 |  | 4 | 1 | 
+4.000 |  |  |  | 
+3.875 | 1 | 4 | 1 | 
+3.750 |  |  |  | 
+3.625 | 4 | 7 | 2 | 
+3.500 |  |  |  | 
+3.375 | 8 | 1 | 8 | 
+3.250 |  |  |  | 
+3.125 | 5 |  | 2 | 
+3.000 |  |  |  | 2
+2.875 |  | 1 | 2 | 
+2.750 |  |  |  | 
+2.625 |  |  |  | 
+2.500 |  |  |  | 7
+2.375 |  |  |  | 1
+2.250 |  |  | 1 | 6
+2.125 |  |  | 1 | 
+2.000 |  |  |  | 1
+1.875 |  |  |  | 
+
+TABLE
+Percent Range | 2022 | 2023 | 2024 | Longer run
+March projections | June projections | March projections | June projections | March projections | June projections | March projections | June projections
+0.6 - 0.7 |  |  |  |  |  |  |  | 
+0.8 - 0.9 |  |  |  | 1 |  |  |  | 
+1.0 - 1.1 |  | 2 |  | 2 |  | 1 |  | 
+1.2 - 1.3 |  |  |  | 1 |  |  |  | 
+1.4 - 1.5 |  | 4 |  | 3 | 2 | 3 |  | 
+1.6 - 1.7 |  | 4 |  | 3 |  | 4 | 3 | 3
+1.8 - 1.9 |  | 5 |  | 3 | 5 | 2 | 8 | 10
+2.0 - 2.1 | 1 | 3 | 4 | 2 | 7 | 7 | 3 | 3
+2.2 - 2.3 | 2 |  | 5 | 1 | 1 | 1 | 1 | 1
+2.4 - 2.5 | 2 |  | 4 | 2 | 1 |  |  | 
+2.6 - 2.7 | 3 |  | 1 |  |  |  |  | 
+2.8 - 2.9 | 1 |  | 2 |  |  |  |  | 
+3.0 - 3.1 | 5 |  |  |  |  |  |  | 
+3.2 - 3.3 | 2 |  |  |  |  |  |  | 
+
+TABLE
+Percent Range | 2022 | 2023 | 2024 | Longer run
+March projections | June projections | March projections | June projections | March projections | June projections | March projections | June projections
+2.8 - 2.9 |  |  |  |  |  |  |  | 
+3.0 - 3.1 | 1 |  | 1 |  | 1 |  |  | 
+3.2 - 3.3 | 2 | 1 | 3 | 1 | 3 | 1 |  | 
+3.4 - 3.5 | 7 |  | 7 |  | 4 |  | 4 | 4
+3.6 - 3.7 | 5 | 12 | 4 |  | 5 | 1 |  | 
+3.8 - 3.9 |  | 4 |  | 10 |  | 5 | 2 | 2
+4.0 - 4.1 | 1 | 1 | 1 | 4 | 3 | 8 | 5 | 7
+4.2 - 4.3 |  |  |  | 2 |  | 3 | 4 | 4
+4.4 - 4.5 |  |  |  | 1 |  |  |  | 
+
+TABLE
+Percent Range | 2022 | 2023 | 2024 | Longer run
+March projections | June projections | March projections | June projections | March projections | June projections | March projections | June projections
+1.7 - 1.8 |  |  |  |  |  |  |  | 
+1.9 - 2.0 |  |  |  |  | 2 | 4 | 16 | 18
+2.1 - 2.2 |  |  | 3 |  | 5 | 6 |  | 
+2.3 - 2.4 |  |  | 4 | 4 | 7 | 4 |  | 
+2.5 - 2.6 |  |  |  | 6 | 1 | 3 |  | 
+2.7 - 2.8 |  |  | 5 | 3 |  |  |  | 
+2.9 - 3.0 |  |  | 3 | 2 | 1 | 1 |  | 
+3.1 - 3.2 |  |  |  |  |  |  |  | 
+3.3 - 3.4 |  |  |  |  |  |  |  | 
+3.5 - 3.6 |  |  | 1 | 2 |  |  |  | 
+3.7 - 3.8 | 1 |  |  |  |  |  |  | 
+3.9 - 4.0 | 2 |  |  | 1 |  |  |  | 
+4.1 - 4.2 | 4 |  |  |  |  |  |  | 
+4.3 - 4.4 | 3 |  |  |  |  |  |  | 
+4.5 - 4.6 | 1 |  |  |  |  |  |  | 
+4.7 - 4.8 | 2 | 1 |  |  |  |  |  | 
+4.9 - 5.0 | 2 | 6 |  |  |  |  |  | 
+5.1 - 5.2 |  | 6 |  |  |  |  |  | 
+5.3 - 5.4 |  | 3 |  |  |  |  |  | 
+5.5 - 5.6 | 1 | 1 |  |  |  |  |  | 
+5.7 - 5.8 |  |  |  |  |  |  |  | 
+5.9 - 6.0 |  |  |  |  |  |  |  | 
+6.1 - 6.2 |  | 1 |  |  |  |  |  | 
+
+TABLE
+Percent Range | 2022 | 2023 | 2024
+March projections | June projections | March projections | June projections | March projections | June projections
+1.7 - 1.8 |  |  |  |  |  | 
+1.9 - 2.0 |  |  |  |  | 1 | 2
+2.1 - 2.2 |  |  | 3 |  | 6 | 7
+2.3 - 2.4 |  |  | 3 |  | 8 | 4
+2.5 - 2.6 |  |  | 2 | 8 |  | 4
+2.7 - 2.8 |  |  | 3 | 5 |  | 1
+2.9 - 3.0 |  |  | 3 | 1 | 1 | 
+3.1 - 3.2 |  |  | 1 | 2 |  | 
+3.3 - 3.4 |  |  |  |  |  | 
+3.5 - 3.6 | 1 |  | 1 | 2 |  | 
+3.7 - 3.8 | 2 |  |  |  |  | 
+3.9 - 4.0 | 5 |  |  |  |  | 
+4.1 - 4.2 | 3 | 7 |  |  |  | 
+4.3 - 4.4 | 2 | 4 |  |  |  | 
+4.5 - 4.6 | 3 | 6 |  |  |  | 
+4.7 - 4.8 |  |  |  |  |  | 
+4.9 - 5.0 |  | 1 |  |  |  | 
+
+TABLE
+Percent Range | 2022 | 2023 | 2024 | Longer run
+March projections | June projections | March projections | June projections | March projections | June projections | March projections | June projections
+1.38 - 1.62 | 1 |  |  |  |  |  |  | 
+1.63 - 1.87 | 3 |  |  |  |  |  |  | 
+1.88 - 2.12 | 5 |  |  |  |  |  | 1 | 1
+2.13 - 2.37 | 2 |  | 1 |  | 3 | 2 | 6 | 6
+2.38 - 2.62 | 3 |  | 4 |  | 3 |  | 6 | 8
+2.63 - 2.87 | 1 |  | 3 |  | 2 |  |  | 
+2.88 - 3.12 |  |  | 3 | 1 | 3 | 2 | 2 | 2
+3.13 - 3.37 | 1 | 5 | 2 |  | 1 | 2 |  | 
+3.38 - 3.62 |  | 8 | 1 | 1 | 2 | 8 |  | 
+3.63 - 3.87 |  | 4 | 2 | 7 | 2 | 2 |  | 
+3.88 - 4.12 |  | 1 |  | 4 |  | 1 |  | 
+4.13 - 4.37 |  |  |  | 4 |  | 1 |  | 
+4.38 - 4.62 |  |  |  | 1 |  |  |  | 
+
+TABLE
+ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024
+Actual | 2.7 | 2.3 | 2.6 | -2.3 | 5.5 | - | - | -
+Upper end of 70% Confidence Interval | - | - | - | - | - | 3.2 | 3.6 | 4.2
+Median | - | - | - | - | - | 1.7 | 1.7 | 1.9
+Lower End of 70% Confidence Interval | - | - | - | - | - | 0.2 | -0.2 | -0.4
+
+TABLE
+ | Lower | Broadly Similar | Higher
+June projections | 0 | 0 | 18
+March projections | 0 | 1 | 15
+
+TABLE
+ | Weighted to Downside | Broadly Balanced | Weighted to Upside
+June projections | 12 | 6 | 0
+March projections | 9 | 7 | 0
+
+TABLE
+ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024
+Actual | 4.2 | 3.8 | 3.6 | 6.8 | 4.2 | - | - | -
+Upper end of 70% Confidence Interval | - | - | - | - | - | 4.5 | 5.3 | 6
+Median | - | - | - | - | - | 3.7 | 3.9 | 4.1
+Lower End of 70% Confidence Interval | - | - | - | - | - | 2.9 | 2.5 | 2.2
+
+TABLE
+ | Lower | Broadly Similar | Higher
+June projections | 0 | 1 | 17
+March projections | 1 | 0 | 15
+
+TABLE
+ | Weighted to Downside | Broadly Balanced | Weighted to Upside
+June projections | 0 | 5 | 13
+March projections | 0 | 8 | 8
+
+TABLE
+ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024
+Actual | 1.9 | 2.0 | 1.5 | 1.2 | 5.5 | - | - | -
+Upper end of 70% Confidence Interval | - | - | - | - | - | 6.2 | 3.9 | 3.6
+Median | - | - | - | - | - | 5.2 | 2.6 | 2.2
+Lower End of 70% Confidence Interval | - | - | - | - | - | 4.2 | 1.3 | 0.8
+
+TABLE
+ | Lower | Broadly Similar | Higher
+June projections | 0 | 0 | 18
+March projections | 0 | 0 | 16
+
+TABLE
+ | Weighted to Downside | Broadly Balanced | Weighted to Upside
+June projections | 0 | 2 | 16
+March projections | 0 | 0 | 16
+
+TABLE
+ | Lower | Broadly Similar | Higher
+June projections | 0 | 0 | 18
+March projections | 0 | 0 | 16
+
+TABLE
+ | Weighted to Downside | Broadly Balanced | Weighted to Upside
+June projections | 0 | 2 | 16
+March projections | 0 | 0 | 16
+
+TABLE
+SEP | Change in real GDP | Unemployment rate | PCE inflation | Core PCE inflation
+October 2007 | 0.76 | 0.53 | 0.35 | 0.06
+January 2008 | 0.88 | 0.76 | 0.29 | 0.29
+April 2008 | 0.82 | 0.71 | 0.59 | 0.41
+June 2008 | 0.76 | 0.65 | 0.82 | 0.47
+October 2008 | 1 | 0.94 | 0.65 | 0.71
+January 2009 | 1 | 1 | 0.88 | 0.88
+April 2009 | 1 | 1 | 0.82 | 0.82
+June 2009 | 0.94 | 0.94 | 0.76 | 0.76
+November 2009 | 0.94 | 0.82 | 0.76 | 0.82
+January 2010 | 0.82 | 0.71 | 0.71 | 0.76
+April 2010 | 0.71 | 0.76 | 0.71 | 0.65
+June 2010 | 0.82 | 0.76 | 0.71 | 0.65
+November 2010 | 0.89 | 0.83 | 0.72 | 0.72
+January 2011 | 0.72 | 0.67 | 0.72 | 0.67
+April 2011 | 0.59 | 0.65 | 0.71 | 0.59
+June 2011 | 0.76 | 0.76 | 0.76 | 0.65
+November 2011 | 0.94 | 0.82 | 0.65 | 0.59
+January 2012 | 0.94 | 0.82 | 0.53 | 0.47
+April 2012 | 0.76 | 0.76 | 0.47 | 0.35
+June 2012 | 0.95 | 0.95 | 0.47 | 0.37
+September 2012 | 0.89 | 0.89 | 0.37 | 0.32
+December 2012 | 0.95 | 0.89 | 0.26 | 0.26
+March 2013 | 0.63 | 0.63 | 0.16 | 0.16
+June 2013 | 0.37 | 0.32 | 0.16 | 0.16
+September 2013 | 0.24 | 0.24 | 0.12 | 0.12
+December 2013 | 0.18 | 0.18 | 0 | 0
+March 2014 | 0.12 | 0.12 | 0.06 | 0.06
+June 2014 | 0.19 | 0.12 | 0.12 | 0.12
+September 2014 | 0.24 | 0.24 | 0.06 | 0.06
+December 2014 | 0.06 | 0.12 | 0.24 | 0.12
+March 2015 | 0.12 | 0.12 | 0.24 | 0.18
+June 2015 | 0.18 | 0.12 | 0.18 | 0.06
+September 2015 | 0.12 | 0.06 | 0.18 | 0.18
+December 2015 | 0.12 | 0.06 | 0.12 | 0.12
+March 2016 | 0 | 0 | 0.12 | 0.06
+June 2016 | 0.18 | 0.06 | 0.06 | 0
+September 2016 | 0 | 0 | 0.12 | -0.06
+December 2016 | 0.35 | 0.29 | 0.24 | 0.18
+March 2017 | 0.29 | 0.24 | 0.18 | 0.18
+June 2017 | 0.12 | 0 | 0 | 0
+September 2017 | 0.12 | 0 | 0 | 0
+December 2017 | 0.12 | 0.12 | 0 | 0
+March 2018 | 0.07 | 0.07 | 0 | 0
+June 2018 | 0.07 | 0.07 | 0.07 | 0.07
+September 2018 | 0.12 | 0.19 | 0.06 | 0.06
+December 2018 | 0.18 | 0.29 | 0.06 | 0.06
+March 2019 | 0.18 | 0.24 | 0.12 | 0.12
+June 2019 | 0.35 | 0.47 | 0.18 | 0.18
+September 2019 | 0.35 | 0.47 | 0.24 | 0.24
+December 2019 | 0.24 | 0.24 | 0.12 | 0.12
+June 2020 | 1 | 1 | 1 | 1
+September 2020 | 1 | 1 | 0.94 | 0.94
+December 2020 | 0.94 | 0.94 | 0.82 | 0.82
+March 2021 | 0.83 | 0.89 | 0.89 | 0.89
+June 2021 | 0.83 | 0.89 | 1 | 1
+September 2021 | 0.94 | 0.89 | 1 | 1
+December 2021 | 0.94 | 0.94 | 1 | 1
+March 2022 | 0.94 | 0.88 | 1 | 1
+June 2022 | 1 | 0.94 | 1 | 1
+
+TABLE
+SEP | Change in real GDP | Unemployment rate | PCE inflation | Core PCE inflation
+October 2007 | -0.76 | 0.71 | 0.47 | 0.41
+January 2008 | -0.71 | 0.76 | 0.35 | 0.29
+April 2008 | -0.76 | 0.71 | 0.47 | 0.41
+June 2008 | -0.82 | 0.82 | 0.76 | 0.53
+October 2008 | -0.82 | 0.88 | -0.29 | -0.18
+January 2009 | -0.81 | 0.88 | -0.44 | -0.44
+April 2009 | -0.65 | 0.71 | -0.24 | -0.24
+June 2009 | -0.41 | 0.41 | -0.06 | -0.06
+November 2009 | -0.06 | 0.18 | 0 | -0.06
+January 2010 | -0.06 | 0.18 | 0.06 | 0.06
+April 2010 | 0.18 | 0.06 | 0 | 0
+June 2010 | -0.53 | 0.47 | -0.18 | -0.18
+November 2010 | -0.33 | 0.5 | -0.17 | -0.17
+January 2011 | 0.11 | 0.11 | 0.06 | 0.06
+April 2011 | -0.12 | 0.06 | 0.47 | 0.35
+June 2011 | -0.65 | 0.53 | 0.29 | 0.24
+November 2011 | -0.65 | 0.65 | -0.06 | -0.06
+January 2012 | -0.65 | 0.59 | 0 | 0
+April 2012 | -0.47 | 0.53 | 0.18 | 0.12
+June 2012 | -0.79 | 0.68 | -0.16 | -0.16
+September 2012 | -0.74 | 0.68 | -0.05 | -0.05
+December 2012 | -0.68 | 0.68 | -0.05 | -0.05
+March 2013 | -0.42 | 0.32 | -0.11 | -0.11
+June 2013 | -0.37 | 0.32 | -0.16 | -0.16
+September 2013 | -0.47 | 0.24 | -0.24 | -0.24
+December 2013 | -0.12 | 0.06 | -0.18 | -0.18
+March 2014 | -0.12 | 0 | -0.25 | -0.25
+June 2014 | -0.25 | 0.06 | -0.12 | -0.12
+September 2014 | -0.18 | -0.06 | -0.24 | -0.24
+December 2014 | -0.12 | -0.06 | -0.29 | -0.24
+March 2015 | -0.24 | 0 | -0.41 | -0.41
+June 2015 | -0.24 | 0.06 | -0.24 | -0.24
+September 2015 | -0.41 | 0.29 | -0.47 | -0.47
+December 2015 | -0.12 | 0 | -0.41 | -0.47
+March 2016 | -0.47 | 0.12 | -0.65 | -0.59
+June 2016 | -0.35 | 0.18 | -0.35 | -0.35
+September 2016 | -0.18 | 0.06 | -0.24 | -0.24
+December 2016 | 0.18 | -0.18 | 0.06 | 0.06
+March 2017 | 0.18 | -0.24 | 0.18 | 0.18
+June 2017 | 0.06 | -0.12 | -0.06 | -0.06
+September 2017 | 0 | -0.06 | -0.19 | -0.19
+December 2017 | 0.19 | -0.19 | 0 | 0
+March 2018 | 0.2 | -0.27 | 0.2 | 0.2
+June 2018 | 0.07 | -0.07 | 0.07 | 0.07
+September 2018 | 0.06 | -0.06 | 0.19 | 0.19
+December 2018 | -0.12 | -0.06 | 0.06 | 0.06
+March 2019 | -0.24 | 0.06 | -0.18 | -0.18
+June 2019 | -0.82 | 0.71 | -0.53 | -0.53
+September 2019 | -0.76 | 0.53 | -0.29 | -0.29
+December 2019 | -0.53 | 0.47 | -0.35 | -0.35
+June 2020 | -0.71 | 0.71 | -0.76 | -0.76
+September 2020 | -0.65 | 0.65 | -0.59 | -0.59
+December 2020 | -0.29 | 0.41 | -0.47 | -0.47
+March 2021 | 0.06 | -0.06 | 0.22 | 0.22
+June 2021 | 0.06 | -0.06 | 0.72 | 0.72
+September 2021 | -0.22 | 0.06 | 0.72 | 0.72
+December 2021 | -0.22 | 0.06 | 0.83 | 0.83
+March 2022 | -0.56 | 0.5 | 1 | 1
+June 2022 | -0.67 | 0.72 | 0.89 | 0.89
+
+TABLE
+ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024
+Actual | 1.4 | 2.4 | 1.6 | .1 | .1 | - | - | -
+Upper end of 70% Confidence Interval | - | - | - | - | - | 4 | 5.6 | 5.7
+Median | - | - | - | - | - | 3.4 | 3.8 | 3.4
+Lower End of 70% Confidence Interval | - | - | - | - | - | 2.8 | 2 | 1.1
+
+TABLE
+Variable | 2022 | 2023 | 2024
+Change in real GDP 1 | ± 1.5 | ± 1.9 | ± 2.3
+Unemployment rate 1 | ± 0.8 | ± 1.4 | ± 1.9
+Total consumer prices 2 | ± 1.0 | ± 1.3 | ± 1.4
+Short-term interest rates 3 | ± 0.6 | ± 1.8 | ± 2.3

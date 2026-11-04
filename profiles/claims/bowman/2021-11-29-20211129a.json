@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2021-11-29",
+ "source": "corpus/speeches/bowman/20211129a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve, with all of the powerful tools at its disposal, can't fully succeed unless Native people, and others that have existed on the margins of the economy, have the opportunity to become full participants.",
+   "note": "Views economic inclusion as a core Fed objective; no monetary-policy stance expressed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Credit is often more expensive for reasons not fully explained by available borrower characteristics alone.",
+   "note": "Sees unexplained credit pricing gaps for Indigenous borrowers as a concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the U.S. context, effective outreach must be regular and extensive, so we are able to capture the wide range of perspectives represented within and across 574 federally recognized tribes.",
+   "note": "Emphasizes sustained community engagement as part of Fed work."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Central banks can also leverage their unique role in the economy and society by fostering important connections between lenders, funders, other public agencies, and academics working with Indigenous communities.",
+   "note": "Supports a convening and partnership role for central banks in inclusion."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

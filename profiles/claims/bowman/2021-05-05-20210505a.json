@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2021-05-05",
+ "source": "corpus/speeches/bowman/20210505a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "At this point, the risk that inflation remains persistently above our long-run target of 2 percent still appears small.",
+   "note": "Sees persistent inflation risk as small despite expected near-term overshoot."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Over the next several months, I expect that headline inflation measures will move above our long-run target of 2 percent.",
+   "note": "Expects a temporary headline overshoot, but does not frame it as alarming."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Although I expect these upward price pressures to ease after the temporary supply bottlenecks are resolved, the exact timing of that dynamic is uncertain.",
+   "note": "Expects supply-driven price pressures to be temporary; would look through them unless they persist."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "employment is still considerably short of where it was when the pandemic disrupted the economy and it is well below where it should be, considering the pre-pandemic trend.",
+   "note": "Sees employment as far below where it should be; strong labor-market concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "my colleagues and I on the FOMC decided last week to maintain our highly accommodative stance of monetary policy",
+   "note": "Describes current policy as highly accommodative, not restrictive."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "my colleagues and I on the FOMC decided last week to maintain our highly accommodative stance of monetary policy",
+   "note": "Supports keeping accommodation in place; no case yet for tightening."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I think we are currently on a good path, and our policy is in a good place.",
+   "note": "Views the current policy setting as appropriate, leaning accommodative."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I remain concerned that employment gains for some minority groups have lagged behind those of others.",
+   "note": "Emphasizes uneven labor recovery across groups as a concern."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

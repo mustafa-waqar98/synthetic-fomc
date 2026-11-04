@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Overall I believe that our current funds rate setting is appropriate, and I don't really see any reason to change.",
+  "quote_ok": true,
+  "note": "Bernanke backed holding the 2 percent rate, matching the adopted action; he also favored the statement's financial-strains language.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "As I said, it is my view that the current stance of policy is inconsistent with price stability in the intermediate term and so rates ultimately will have to rise.",
+  "quote_ok": true,
+  "note": "Supported holding rates at 2 percent but argued policy is accommodative and rates must rise later; hawkish reservations, not outright opposition.",
+  "voter": true,
+  "words": 1525
+ },
+ "kohn": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "On policy, Mr. Chairman, I support alternative B, keeping the funds rate at 2 percent.",
+  "quote_ok": true,
+  "note": "Supports the hold, but leans dovish: flags substantial downside growth risks and would consider lowering rates later.",
+  "voter": true,
+  "words": 1248
+ },
+ "fisher": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I would recommend, Mr. Chairman, that we embrace unanimously\u2014and I think it's important for us to be unanimous at this moment\u2014alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly endorsed the adopted hold (alternative B); only minor wording quibble on statement language.",
+  "voter": true,
+  "words": 1065
+ },
+ "stern": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I would favor alternative B as a policy matter.",
+  "quote_ok": true,
+  "note": "Supports holding rates at 2 percent (adopted action); would prefer no change, a half-point cut only as a psychological option.",
+  "voter": true,
+  "words": 482
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So this brings me to support alternative B for no change today.",
+  "quote_ok": true,
+  "note": "Explicitly supports holding rates unchanged, matching the adopted action; suggests statement tweaks but no dissent.",
+  "voter": true,
+  "words": 1243
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Given the events of the weekend, I still think it is appropriate for us to keep our policy rate unchanged.",
+  "quote_ok": true,
+  "note": "Supports holding the rate at 2 percent; has a small preference for alternative A risk language but can support the adopted statement.",
+  "voter": true,
+  "words": 922
+ },
+ "cumming": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Coming into this meeting today, we favor alternative B.",
+  "quote_ok": true,
+  "note": "Favored alternative B (hold at 2%); said a move would be 50bp, so leaned toward easing with growth concerns.",
+  "voter": true,
+  "words": 553
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B and, based on some of the discussion from Presidents Lockhart and Stern, I'd make some simple suggestions that may strike a balance that acknowledges the concerns we have about financial markets but doesn't put us in the position where we are inclined to lurch in one direction.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold at 2 percent, suggesting only statement wording changes; no dovish or hawkish policy push.",
+  "voter": true,
+  "words": 1599
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "In terms of the policy, I, too, would favor alternative B with some change in the language to paragraph 2.",
+  "quote_ok": true,
+  "note": "Supports holding rates at 2 percent, the adopted action, with only a wording change requested to paragraph 2.",
+  "voter": true,
+  "words": 1152
+ }
+}

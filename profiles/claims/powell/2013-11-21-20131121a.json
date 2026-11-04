@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2013-11-21",
+ "source": "corpus/speeches/powell/20131121a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Given their heightened prominence in the financial infrastructure, if CCPs are to mitigate systemic risks they must hold themselves to--and be held to--the highest standards of risk management.",
+   "note": "Strongly favors demanding risk management standards for central counterparties."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it is imperative that international standards such as the PFMIs and the margining framework for noncentrally cleared derivatives be forcefully and consistently implemented across the globe.",
+   "note": "Urges forceful, consistent international implementation of the new standards."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The result is a margin regime that will protect the financial system from the largest and most systemic exposures while also reducing overall liquidity costs and providing relief to smaller derivatives market participants.",
+   "note": "Endorses the calibrated final margin framework as a balanced outcome."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It should also be noted that these margin requirements are new to the market and their effects cannot be fully understood before they become effective.",
+   "note": "Supports monitoring and experience-based review of margin rules after implementation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

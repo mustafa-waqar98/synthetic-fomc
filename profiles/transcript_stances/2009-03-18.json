@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "The other approach was to maintain the same pace of MBS purchases through the second half of the year\u2014subject to a bit of language about timing, in response to the point that was raised\u2014and to open a new front on the Treasuries side; there I was responding to concerns that a number of people raised about monetization and the independence perception, and so on, trying to make it seem more like a step into this arena rather than a big-scale, new intervention.",
+  "quote_ok": true,
+  "note": "Speaker is Bernanke, the Chair; he favors a combined package, more aggressive than the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "I think there are lots of good reasons to escalate: The economy is weaker; financial conditions are tighter; in addition, the TALF is off to a slow start because of all of the stuff that's swirling around on AIG and TARP.",
+  "quote_ok": true,
+  "note": "Argued for escalating asset purchases well beyond the adopted amounts, including a Treasury purchase program up to $500 billion.",
+  "voter": true,
+  "words": 2138
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think we need to recognize some uncertainty about which theories are the right ones to rely on and how to think about what we do.",
+  "quote_ok": true,
+  "note": "Supported the adopted action but with hawkish reservations about TALF leverage and balance sheet size; also urged monetary base floor.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I'd be willing to expand the Treasury purchases to $500 billion, but nobody else has indicated that.",
+  "quote_ok": true,
+  "note": "Argued for larger asset purchases than adopted ($300B Treasuries); supported adopted action while preferring more.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I came here favoring growing the balance sheet with more asset purchases principally because of the deteriorating outlook.",
+  "quote_ok": true,
+  "note": "Supports adopted expansion but prefers smaller scale than adopted, leans hawkish on size and communication.",
+  "voter": true,
+  "words": 1819
+ },
+ "yellen": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think it's essential to fix the banking system for exactly the reason that President Hoenig and others emphasized.",
+  "quote_ok": true,
+  "note": "Supports adopted action; wants more aggressive bank cleanup and Treasury purchases, but no serious reservations about the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I must admit, I am quite uncom fortable with the idea of purchasing long-term Treasuries in size.",
+  "quote_ok": true,
+  "note": "Opposed Treasury purchases, preferring agency MBS; the adopted action included $300 billion of Treasuries, so he leans hawkish.",
+  "voter": true,
+  "words": 2325
+ },
+ "kohn": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "So I think we need to lean against that tendency in a very visible, transparent way. I think buying longer-term Treasuries is the way to do that.",
+  "quote_ok": true,
+  "note": "Kohn argues for more asset purchases, including Treasuries, beyond the adopted action; supports it wholeheartedly.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "First, it seems to me that under current circumstances, for the reasons many of you have stated, the risks for us are in doing too little, not in doing too much.",
+  "quote_ok": true,
+  "note": "Favors a large asset-purchase figure, at or above the adopted total, and an asymmetric MBS emphasis; a tilt toward more easing.",
+  "voter": true,
+  "words": 1834
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I suppose ultimately I come down in favor of A plus\u2032.",
+  "quote_ok": true,
+  "note": "Favored the larger asset-purchase option, but the adopted action was alternative A-type; discussion focused on communication and effectiveness, not clear policy tightening.",
+  "voter": true,
+  "words": 2500
+ }
+}

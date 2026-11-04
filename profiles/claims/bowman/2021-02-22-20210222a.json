@@ -1,0 +1,21 @@
+{
+ "member": "bowman",
+ "date": "2021-02-22",
+ "source": "corpus/speeches/bowman/20210222a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "While the economy has recovered substantially from the effects of the pandemic, it is concerning to see signs that the improvements have been uneven, with some households continuing to struggle with unemployment and facing financial difficulty.",
+   "note": "Recovery is substantial but uneven; some households still struggle with unemployment."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Even so, unemployment remained very high in July, and 23 percent of SHED respondents said they were either \"just getting by\" or \"finding it difficult to get by.\"",
+   "note": "Describes unemployment as very high and financial strain as widespread, though not a policy call."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

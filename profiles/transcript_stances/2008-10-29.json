@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Frankly, I don\u2019t think that we should try to signal that we are going to stand pat, that we are reluctant or refuse to move lower.",
+  "quote_ok": true,
+  "note": "Supports the 50bp cut but signals readiness to go lower; hawkish reservation about standing pat is absent, so mild dovish-leaning support, scored as slight hawkish-tilt relative to adopted action is not warranted.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I would support alternative A.",
+  "quote_ok": true,
+  "note": "Fisher supported the adopted action, though he voiced doubts earlier about whether rate cuts still transmit; no reservations stated at the end.",
+  "voter": true,
+  "words": 1965
+ },
+ "geithner": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "We expect a recession at least as bad as the 1990\u201391 recession, with a significant risk of a deeper, more protracted downturn worse than the \u201980s, and a very substantial rise in the unemployment rate.",
+  "quote_ok": true,
+  "note": "Argues for much more easing: says the Bluebook implies another 100bp cut and that waiting is too risky; supports the 50bp cut as insufficient.",
+  "voter": true,
+  "words": 2500
+ },
+ "stern": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I\u2019m reluctantly in favor of this.",
+  "quote_ok": true,
+  "note": "Supports the 50bp cut; remarks focus on liquidity/credit programs, reluctance not clearly dovish or hawkish.",
+  "voter": true,
+  "words": 947
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think the lessons of history, including from Japan, are that the closer you get to the zero lower bound the more aggressive you should be.",
+  "quote_ok": true,
+  "note": "Speaker is Kohn, but the quoted sentences come from another participant's remarks; Kohn's own argument supports the 50bp cut.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I do not believe that we inspire confidence by appearing to react to market fluctuations.",
+  "quote_ok": true,
+  "note": "Preferred to stand pat rather than cut 50bp; supported the cut only reluctantly, with hawkish concerns about future rates and liquidity.",
+  "voter": true,
+  "words": 2500
+ },
+ "kroszner": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So I support alternative A with the language as drafted.",
+  "quote_ok": true,
+  "note": "Supported the 50bp cut, leaning dovish, citing end-of-year tail risks and low inflation costs; no serious reservations.",
+  "voter": true,
+  "words": 1806
+ },
+ "pianalto": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I strongly favor alternative A, a 50 basis point cut in our fed funds target rate today.",
+  "quote_ok": true,
+  "note": "Supported the 50bp cut; leaned dovish by urging aggressive, prompt easing and warning against measured steps near zero bound.",
+  "voter": true,
+  "words": 700
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative A.",
+  "quote_ok": false,
+  "note": "Supports adopted 50bp cut (alternative A); stresses preserving credibility over further moves, though voices no serious reservation.",
+  "voter": true,
+  "words": 1829
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I do think it's important that the markets focus on the other efforts, and with that I would support alternative A.",
+  "quote_ok": true,
+  "note": "Supported the adopted 50bp cut (alternative A) with reservations about fed funds effectiveness; leaned toward non-rate tools.",
+  "voter": true,
+  "words": 1743
+ }
+}

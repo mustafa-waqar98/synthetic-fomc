@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2013-03-04",
+ "source": "corpus/speeches/powell/20130304a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, it holds real promise.",
+   "note": "Views the too-big-to-fail reform project as promising but unfinished."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This proposal seems neither directly related to the causes of the financial crisis, nor likely to help end too big to fail.",
+   "note": "Opposes reinstating Glass-Steagall-style activity limits."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If these reforms achieve their purpose, in my view they would be preferable to a government-imposed break-up, which would likely involve arbitrary judgments, efficiency losses, and a difficult transition.",
+   "note": "Prefers current reforms over forced breakups of large banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Any new size limits should be designed to limit systemic footprint while minimizing costs to efficiency.",
+   "note": "Open to size limits if efficiency costs are minimized."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I do not believe that it does. OLA requires by its terms that the losses of any financial company placed into FDIC receivership be borne by the private sector stockholders and creditors of the firm.",
+   "note": "Believes Dodd-Frank's OLA does not enshrine taxpayer bailouts."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As we developed the simulation, however, I came around to the view that it is possible to resolve a large, global financial institution.",
+   "note": "Now believes large global firms can be resolved, given single-point-of-entry."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I strongly support these efforts to provide more clarity to market participants.",
+   "note": "Strongly supports FDIC efforts to clarify OLA treatment for creditors."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Today, the market still appears to provide a subsidy, of changing and uncertain amount, to very large banks to account for the possibility of a government bailout in the event of failure.",
+   "note": "Sees a continuing implicit funding subsidy for very large banks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

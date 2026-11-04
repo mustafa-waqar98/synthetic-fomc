@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The first is to get closer to nailing down the specifics of the approach we will eventually take in phasing out or ceasing reinvestments.",
+  "quote_ok": true,
+  "note": "Speaker is the Chair; remarks cover reinvestment-policy process and communications, not a stance on the adopted rate action.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the case for tightening monetary policy at the June FOMC meeting will be quite strong.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors June hike and says more tightening is needed; supports the hold but signals further tightening.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Labor force participation remains strong. I continue to see scope for rising labor force participation, especially among prime-age workers.",
+  "quote_ok": true,
+  "note": "Remarks on labor market and inflation data; no explicit vote or stated view on the adopted hold, which Kashkari backs implicitly by discussing the data and uncertainty.",
+  "voter": true,
+  "words": 2006
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Taken together, it seems likely that further removal of accommodation will be appropriate later this year.",
+  "quote_ok": true,
+  "note": "Supported the hold with hawkish lean, favoring removal of accommodation later this year despite inflation concerns.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B, and I agree with President Kashkari on his suggestion about removing \"wealth\" for the reasons he articulated and others have said.",
+  "quote_ok": true,
+  "note": "Speaker here is Williams? No: this is Kaplan-style remarks; Williams supported adopted action, but the transcript excerpt presented is a different speaker. Scored from the text provided.",
+  "voter": false,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Overall, I view inflation as being very close to our target.",
+  "quote_ok": true,
+  "note": "Speaker discusses labor market, inflation, r*; no explicit support or opposition to the adopted hold, but leans toward caution on accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I also believe we should sometime later this year begin the process of allowing the balance sheet to run off.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors three hikes in 2017 and balance-sheet runoff this year, while supporting holding rates today.",
+  "voter": true,
+  "words": 1900
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B. My baseline forecast has not changed much since March and so, for me, I still see one or two additional rate increases this year as being appropriate.",
+  "quote_ok": true,
+  "note": "Remarks mainly on outlook and balance sheet; Evans's policy view in this excerpt is mixed, so this quote is from another speaker.",
+  "voter": true,
+  "words": 1722
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "In sum, I see good prospects for further moderate growth, with evenly balanced upside and downside risks and some further tightening in labor markets.",
+  "quote_ok": true,
+  "note": "Remarks are on the economic outlook and rate path, not the adopted hold; they lean toward tightening but reflect no clear opposition to the hold.",
+  "voter": true,
+  "words": 1891
+ },
+ "harker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I anticipate that it will be appropriate for us to raise rates two more times over the course of this year as well as to cease reinvestment.",
+  "quote_ok": true,
+  "note": "Leans hawkish: expects two more hikes and ending reinvestment, though the speaker's remarks here concern the outlook rather than this meeting's hold decision.",
+  "voter": true,
+  "words": 1906
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2023-03-31",
+ "source": "corpus/speeches/cook/20230331a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The 3-, 6-, and 12-month changes in February prices for the core PCE index\u2014excluding food and energy\u2014are all around 4-1/2 to 5 percent.",
+   "note": "Core inflation running near 5 percent across horizons signals strong worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Indeed, the inflation picture is less favorable than it appeared earlier this year.",
+   "note": "Recent inflation data have worsened her outlook."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Even so, several factors are likely to contribute to disinflation.",
+   "note": "Expects disinflation drivers, tempering concern somewhat."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Another potential source of disinflation is that wage growth has moderated somewhat, even as the labor market remains very strong by most measures.",
+   "note": "Sees labor market as very strong, not a current worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Nonetheless, there are some signs that the labor market is softening at the margin.",
+   "note": "Notes early softening signs in labor data."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "After the swift policy response of the past year, monetary policy is now in restrictive territory.",
+   "note": "Views policy as restrictive, though not clearly very tight."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "Since my first FOMC meeting last June, my data-dependent, risk-management approach has led me to support the Fed's response of frontloading monetary policy tightening to bring inflation under control.",
+   "note": "Has backed frontloaded hikes to fight inflation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "On the other hand, if data show continued strength in the economy and slower disinflation, we may have more work to do.",
+   "note": "Conditionally open to further tightening if disinflation stalls."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I think this communication is appropriate as we seek to calibrate monetary policy to be sufficiently restrictive amid uncertainty about the economic outlook.",
+   "note": "Endorses dialing back explicit forward guidance under uncertainty."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "And follow a risk-management approach that considers not only the expected outcomes, but also various risks to the outlook.",
+   "note": "Weighs risks around the outlook, not just the baseline path."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,69 @@
+{
+ "member": "waller",
+ "date": "2022-11-16",
+ "source": "corpus/speeches/waller/20221116a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation remains too high relative to the FOMC's target, and I thought it would be helpful to offer some detail of what I will be looking at to see continuing improvement in the inflation outlook.",
+   "note": "Inflation far above target; urgent need to bring it down"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Though welcome news, we must be cautious about reading too much into one inflation report. I don't know how sustained this deceleration in consumer prices will be.",
+   "note": "Skeptical that the October CPI moderation is durable"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "Until then, I support continued rate increases and ongoing reductions in the Fed's balance sheet to restrain aggregate demand.",
+   "note": "Explicitly supports continued hikes and balance sheet runoff"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Despite these actions, I believe that policy is barely in restrictive territory today, so more interest rate hikes are needed to get inflation down.",
+   "note": "Views policy as only barely restrictive, needing more tightening"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Even as economic output has slowed, the labor market remains very tight. While there was roughly one job vacancy for every job seeker in what was a strong labor market before the pandemic, now there are almost two jobs for every person looking for work.",
+   "note": "Sees labor market as very tight, not a worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "If you believe, as I do, that supply bottlenecks in the economy have mostly abated and that elevated inflation is primarily a function of high demand, then slowing down economic growth is absolutely necessary to bring inflation down to our 2 percent target.",
+   "note": "Attributes inflation mainly to demand, not supply shocks"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Looking toward the FOMC's December meeting, the data of the past few weeks have made me more comfortable considering stepping down to a 50-basis-point hike.",
+   "note": "Leans toward slowing hike pace to 50bp, still hiking"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "There is a tendency for Fed watchers to view each meeting's policy decision as solely determined by what has happened in the preceding six weeks. For me, this new sentence is an important reminder that each decision we make in the coming months will be heavily influenced by the significant, cumulative effect of the decisions we made earlier this year.",
+   "note": "Values cumulative tightening and explicit reaction-function framing"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will not be head-faked by one report and will continue to watch the data between now and the December FOMC meeting before deciding on the next step for policy.",
+   "note": "Data-dependent; wants more evidence before deciding next step"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "At this angle of ascent, with policy already in restrictive territory, the federal funds rate can still be increased quite rapidly with several 50-basis-point increases, a pretty aggressive path for policy.",
+   "note": "Policy restrictive but expects further sizable hikes"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

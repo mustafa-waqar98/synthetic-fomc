@@ -1,0 +1,63 @@
+{
+ "member": "cook",
+ "date": "2022-10-06",
+ "source": "corpus/speeches/cook/20221006a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "inflation remains stubbornly and unacceptably high, and data over the past few months show that inflationary pressures remain broad based.",
+   "note": "Describes inflation as unacceptably high and broad based; strong concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I think it is critical that we prevent an inflationary psychology from taking hold.",
+   "note": "Strong priority on preventing entrenchment of inflation expectations."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The Labor Market I will begin with the labor market, which is very strong.",
+   "note": "Sees labor market as very strong, not a worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "restoring price stability likely will require ongoing rate hikes and then keeping policy restrictive for some time",
+   "note": "Favors continued hikes, prioritizing inflation over labor."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The rate hikes so far this year, coupled with expectations of further hikes and ongoing balance sheet runoff, have led to a sharp tightening of U.S. financial conditions.",
+   "note": "Sees financial conditions as sharply tightened, policy moving toward restrictive."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Domestically, the recent threat of a rail strike, though averted, highlights the existence of latent risks that could result in further negative supply shocks.",
+   "note": "Worried about further supply shocks, though not treating them as reason to look through."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I fully supported the step-up in the front-loading of policy over the past three FOMC meetings.",
+   "note": "Supports the recent aggressive 75 basis point hikes."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "policy judgments must be based on whether and when we see inflation actually falling in the data, rather than just in forecasts.",
+   "note": "Data-dependent but emphasizes actual data over forecasts; moderate guidance stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "At some point, as we continue to tighten monetary policy, it will become appropriate to slow the pace of increases while we assess the effects of our cumulative tightening on the economy and inflation.",
+   "note": "Signals future slowing of hike pace, conditional on cumulative effects."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

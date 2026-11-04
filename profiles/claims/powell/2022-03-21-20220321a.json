@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2022-03-21",
+ "source": "corpus/speeches/powell/20220321a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "the current picture is plain to see: The labor market is very strong, and inflation is much too high.",
+   "note": "Strongly concerned that inflation is far above target"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "There is an obvious need to move expeditiously to return the stance of monetary policy to a more neutral level, and then to move to more restrictive levels if that is what is required to restore price stability.",
+   "note": "Favors rapid rate hikes, possibly into restrictive territory"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "And if we determine that we need to tighten beyond common measures of neutral and into a more restrictive stance, we will do that as well.",
+   "note": "Willing to move policy to restrictive levels if needed"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The labor market is very strong, and inflation is much too high.",
+   "note": "Sees labor market as very strong and extremely tight"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "In normal times, when employment and inflation are close to our objectives, monetary policy would look through a brief burst of inflation associated with commodity price shocks. However, the risk is rising that an extended period of high inflation could push longer-term expectations uncomfortably higher",
+   "note": "Normally looks through shocks, but current high inflation changes that"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "We also said that we expect to begin reducing the size of our balance sheet at a coming meeting.",
+   "note": "Supports shrinking the balance sheet"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "we anticipate that ongoing rate increases will be appropriate to reach our objectives.",
+   "note": "Gives explicit forward guidance on rate path while noting projections aren't fixed"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The rise in inflation has been much greater and more persistent than forecasters generally expected.",
+   "note": "Concerned about persistence of inflation surge"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "if we conclude that it is appropriate to move more aggressively by raising the federal funds rate by more than 25 basis points at a meeting or meetings, we will do so.",
+   "note": "Open to faster-than-25bp hikes"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

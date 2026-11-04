@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I believe that our current policy stance is appropriate.",
+  "quote_ok": true,
+  "note": "Powell endorsed holding rates at the effective lower bound, consistent with the adopted action, with no reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think we should be planning for a more severe downturn, and we should be thinking about monetary policy with that in mind.",
+  "quote_ok": false,
+  "note": "Supports adopted action but urges firmer, stronger forward guidance and tying it to employment; leans dovish.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support no change in our policy stance today, including the target range for the federal funds rate, our forward guidance, and balance sheet actions, and I support the statement as written.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted action unchanged, while flagging possible future need for more accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "If developments point to a protracted downturn, with both employment and inflation moving away from our goals, our response could evolve in the direction of committing to strong outcome-based forward guidance that conditions liftoff on sustained achievement of full employment and 2 percent average inflation.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; leans dovish by urging future escalation toward stronger forward guidance, QE, and yield curve control.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the proposed statement.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted statement; mostly financial-stability and fiscal remarks, no reservations on the policy action itself.",
+  "voter": true,
+  "words": 2464
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the statement as written.",
+  "quote_ok": true,
+  "note": "Explicitly supported the adopted statement; no reservations about the policy action.",
+  "voter": true,
+  "words": 2336
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I believe our policy and communication today are in a good place coming into and going out of this meeting, and I fully support our decision, our statement, and the directive that we will issue today.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted action; forward-looking remarks on future guidance are not disagreement.",
+  "voter": true,
+  "words": 1870
+ },
+ "harker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I can, of course, support the statement as written.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted statement; no policy disagreement, only reflections on future language.",
+  "voter": true,
+  "words": 1543
+ },
+ "kaplan": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree with the statement as written and, obviously, the actions that we've taken, and I agree with many of the comments made by other presidents talking about the excellence of the work that the Fed has done and the reaction of the public.",
+  "quote_ok": true,
+  "note": "Explicitly endorsed the statement and actions; remarks mostly on energy and fiscal/structural issues, no policy disagreement.",
+  "voter": true,
+  "words": 1364
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the policy statement as written.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold at 0 to 1/4 percent; leans on forward guidance and market functioning, no dissent.",
+  "voter": true,
+  "words": 1771
+ }
+}

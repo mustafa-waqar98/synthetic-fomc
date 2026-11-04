@@ -1,0 +1,81 @@
+{
+ "member": "cook",
+ "date": "2024-02-22",
+ "source": "corpus/speeches/cook/20240222a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I believe our current monetary policy stance is restrictive, putting significant downward pressure on aggregate demand.",
+   "note": "Sees current policy as clearly restrictive, weighing on demand"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I would like to have greater confidence that inflation is converging to 2 percent before beginning to cut the policy rate.",
+   "note": "Favors holding now, with cuts only after more confidence"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "The behavior of inflation expectations helps underpin my growing confidence that inflation will continue to ease.",
+   "note": "Growing confidence inflation is easing; concern is receding"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "the risk of persistently high inflation, though it has not disappeared, appears to have diminished.",
+   "note": "Persistent-inflation risk has diminished, not gone"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Given the disinflation and labor market normalization I have described, I believe the risks to achieving our employment and inflation goals are moving into better balance after being weighted toward excessive inflation.",
+   "note": "Risks now two-sided rather than skewed to high inflation"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Overall, demand and supply in the labor market appear to have come into better alignment over the past year, after two years of considerable upheaval.",
+   "note": "Labor market normalizing, not a current worry"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "One area of uncertainty worth watching is whether greater moderation in labor demand could eventually cause firms to react on the layoff margin, which would likely lead to a much more pronounced rise in unemployment than we have seen so far.",
+   "note": "Concerned about possible shift from hiring slowdown to layoffs"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "it is likely that the post-pandemic world could be characterized by greater volatility of supply.",
+   "note": "Expects more supply volatility from geopolitics and climate"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I am now weighing the possibility of easing policy too soon and letting inflation stay persistently high versus easing policy too late and causing unnecessary harm to the economy.",
+   "note": "Explicitly balances risk of cutting too early versus too late"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "We should continue to move carefully as we receive more data, maintaining the degree of policy restriction needed to sustainably restore price stability while keeping the economy on a good path.",
+   "note": "Supports keeping current restriction until price stability is secured"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I intend to closely monitor incoming data to determine whether the disinflation process is continuing and to observe the effects on the economy of the Federal Open Market Committee's (FOMC) previous policy tightening.",
+   "note": "Data-dependent approach, no explicit forward path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If productivity growth remains strong, a faster pace of economic growth need not be inflationary.",
+   "note": "Strong productivity could allow faster growth without inflation"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

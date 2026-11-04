@@ -1,0 +1,21 @@
+{
+ "member": "powell",
+ "date": "2019-03-11",
+ "source": "corpus/speeches/powell/20190311a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the current strength of the overall economy masks the struggles many individuals and families face in lower-income urban and rural communities",
+   "note": "Describes overall economy as currently strong; concern is distributional, not aggregate weakness"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But I do want to express my support for an interagency effort to revise the regulations to promote clarity and consistency in our evaluations of banks, particularly in light of the changes in the way bank products and services are delivered.",
+   "note": "Supports interagency CRA regulatory revision; not a monetary policy view"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

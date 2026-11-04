@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I think that the argument for specifying a range is that it seems a little clearer.",
+  "quote_ok": true,
+  "note": "Speaker is Chairman Bernanke, who chaired and proposed alternative B; adopted action not stated in excerpt, so scored on remarks.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I can't support that, and I'll tell you why.",
+  "quote_ok": true,
+  "note": "Opposes the adopted zero-to-quarter-point target language; prefers ambiguous alternative A and focus on liquidity and credit spreads.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I think we need to be careful not to convey to the market that monetary policy has become ineffective, and I don't think anyone at this table wishes to do that.",
+  "quote_ok": true,
+  "note": "Plosser opposes credit-allocation substitution and governance ceding; argues for tighter, clearer commitment, dissenting in substance from the adopted easing path.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "The economy is in a steep decline.",
+  "quote_ok": true,
+  "note": "Kohn leans dovish, urging policy to limit economic weakness; he prefers alternative A but could live with either, with reservations about drafting details.",
+  "voter": true,
+  "words": 2500
+ },
+ "stern": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we should, and because I think we should, I think we should say that.",
+  "quote_ok": true,
+  "note": "Speaker's exact policy position on the adopted action is unavailable; statement text missing. Scored from remarks favoring Treasury purchases and cautious tone, with mild hawkish caution on inflation targeting.",
+  "voter": true,
+  "words": 1270
+ },
+ "pianalto": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I strongly support moving quickly.",
+  "quote_ok": true,
+  "note": "Supports near-zero rates and asset purchases; favors aggressive easing, mild dovish lean; no disagreement.",
+  "voter": true,
+  "words": 1807
+ },
+ "cumming": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think, therefore, that we should bring rates down now as far as we think we can take them.",
+  "quote_ok": true,
+  "note": "Speaker wants rates cut to minimum but stresses exit criteria and hawkish-leaning caution about withdrawing stimulus too early; no clear disagreement with the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I would prefer to avoid setting a ceiling on conventional rates\u2014that\u2019s not the role of the Fed.",
+  "quote_ok": true,
+  "note": "Leans dovish: favors zero-rate move and more asset purchases, with cautious reservations about pushing to zero.",
+  "voter": true,
+  "words": 2500
+ },
+ "kroszner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Being constrained by or picking out a particular number for reserves doesn't seem to be the most effective way to build our credibility that we will fight these problems.",
+  "quote_ok": true,
+  "note": "Favors asset-side tools over reserves targeting; prefers the range-based alternative B, and accepts the adopted 75bp cut.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I do favor alternative A.",
+  "quote_ok": true,
+  "note": "Favored alternative A, which suspends the funds-rate target; leaned dovish on tools but preferred the chosen framework.",
+  "voter": true,
+  "words": 2500
+ }
+}

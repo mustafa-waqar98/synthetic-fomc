@@ -1,0 +1,27 @@
+{
+ "member": "cook",
+ "date": "2024-05-14",
+ "source": "corpus/speeches/cook/20240514a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "CDFIs are not immune to the challenges associated with hiring and retaining staff, and managing labor costs, that are faced by many employers in a tight job market.",
+   "note": "Describes the job market as tight, a challenge rather than a weakness."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "They also have been among the most affected by recent inflation.",
+   "note": "Concern about inflation's uneven burden on vulnerable communities, not a policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the current interest rate environment, where financial institutions have generally tightened credit, CDFIs are especially important for those borrowers who benefit from the flexible underwriting and terms they offer.",
+   "note": "Notes tighter credit conditions from high rates; no explicit policy direction stated."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

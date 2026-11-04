@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In particular, as President Williams emphasized, we should be cautious about assuming that these financial market developments necessarily signal stronger aggregate demand.",
+  "quote_ok": true,
+  "note": "Supported adopted action; argued labor market tightness may warrant further hikes this year, hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly supported the adopted action (alternative B); also expected one more hike this year, a hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If the economy continues on its current path of above-trend growth and strong labor market conditions, I could support another rate increase at the December meeting.",
+  "quote_ok": true,
+  "note": "Supports adopted hold; leans hawkish, signaling a possible December hike and baseline assumption of one.",
+  "voter": true,
+  "words": 1251
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it's important to keep the possibility of a December rate hike alive, because of how easy financial conditions already are and the fact that market participants are somewhat skeptical that we will, in fact, actually raise our federal funds rate target in December.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold-and-normalization action but leans hawkish, favoring further hikes and keeping December hike alive.",
+  "voter": true,
+  "words": 1969
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "In my view, we should hold off on any further increases in the federal funds rate until we've reached our inflation goal of core PCE at 2.0 percent on a 12-month basis unless we see a large further decline in the headline unemployment rate, suggesting that slack has been used up, or evidence of inflation expectations starting to drift higher, which we're not seeing right now.",
+  "quote_ok": true,
+  "note": "Leans dovish: wants no further hikes until inflation hits target; prefers alternative A, can support B; supports balance sheet start.",
+  "voter": true,
+  "words": 1214
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I expect the economy to overshoot potential further and by a significant degree, with the unemployment rate dipping a touch below 4 percent in the second half of next year.",
+  "quote_ok": true,
+  "note": "Speaker favors one more hike in 2017 and three in 2018, a tighter path than the adopted hold; no reservations expressed.",
+  "voter": false,
+  "words": 1434
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "The recent lack of progress on inflation is troubling against the backdrop of five straight years of undershooting our target.",
+  "quote_ok": true,
+  "note": "Leans hawkish on rate path but wants inflation confirmed before further hikes; serious reservations about pace, not opposition to action.",
+  "voter": true,
+  "words": 2108
+ },
+ "harker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B at this meeting and the proposed language revisions.",
+  "quote_ok": true,
+  "note": "Supported the adopted action, with hawkish lean: favors balance sheet unwinding and possible further hike; concerned about low inflation.",
+  "voter": true,
+  "words": 940
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I strongly support the proposal to begin to wind down the Fed's balance sheet.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish, favoring gradual removal of accommodation and openness to a December hike.",
+  "voter": true,
+  "words": 1667
+ },
+ "evans": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I continue to be concerned, however, about persistently low inflation.",
+  "quote_ok": true,
+  "note": "Supported the hold with hawkish-leaning outlook: penciled three hikes each year, but wants more accommodation for inflation; overall supports adopted action.",
+  "voter": true,
+  "words": 2186
+ }
+}

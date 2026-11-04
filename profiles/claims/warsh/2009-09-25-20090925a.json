@@ -1,0 +1,63 @@
+{
+ "member": "warsh",
+ "date": "2009-09-25",
+ "source": "corpus/speeches/warsh/20090925a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "policymakers should continue to communicate as clearly as possible the guideposts, conditions and means by which extraordinary monetary accommodation will be unwound",
+   "note": "Favors preparing for removal of accommodation, leaning toward tightening"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "prudent risk management suggests that policy will likely need to begin normalization before it is obvious that it is necessary, possibly with greater force than is customary",
+   "note": "Strongly favors early, forceful normalization of policy"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "There is a risk, of much debated magnitude, that the unusually high level of reserves, along with substantial liquid assets of the banking system, could fuel an unanticipated, excessive surge in lending.",
+   "note": "Worries about excess reserves fueling future inflationary lending"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "It may be, for example, that potential output has fallen by virtue of the panic and its aftermath. If the resulting economy proves less adaptive, for example, the natural rate of unemployment may well threaten to move upward",
+   "note": "Sees possible rise in natural unemployment; labor slack uncertain"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "if policymakers insist on waiting until the level of real activity has plainly and substantially returned to normal--and the economy has returned to self-sustaining trend growth--they will almost certainly have waited too long.",
+   "note": "Implies current policy is still too accommodative relative to normal conditions"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "policymakers should continue to communicate as clearly as possible the guideposts, conditions and means by which extraordinary monetary accommodation will be unwound, including the removal of excess bank reserves.",
+   "note": "Favors clear communication of exit conditions, though timing is unknowable"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "the policy accommodation that requires timely removal as the economy rebounds is substantial.",
+   "note": "Favors timely unwinding of large balance sheet and liquidity support"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Of course, countervailing risks could cause a mark-up in economic potential that cannot be dismissed: Productivity gains may turn out to be larger and more enduring than we expect",
+   "note": "Acknowledges upside potential-output risks, balancing downside concerns"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The asymmetric application of policy ultimately could cause the innovative policy approaches introduced in the past couple of years to lose their standing as valuable additions in the arsenal of central bankers.",
+   "note": "Insists on symmetric policy response, reversing accommodation as firmly as it was applied"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

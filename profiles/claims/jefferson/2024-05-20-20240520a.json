@@ -1,0 +1,57 @@
+{
+ "member": "jefferson",
+ "date": "2024-05-20",
+ "source": "corpus/speeches/jefferson/20240520a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "However, inflation remains above the Federal Open Market Committee's (FOMC) 2 percent inflation objective.",
+   "note": "Inflation still well above target; concern elevated but easing"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I am acutely aware that high inflation imposes significant hardship as it erodes purchasing power, especially for those on fixed incomes and those least able to meet the higher costs of essentials",
+   "note": "Strong concern about inflation's hardship on households"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I believe that our policy rate is in restrictive territory as we continue to see the labor market come into better balance, and inflation decline although nowhere near as quickly as I would have liked.",
+   "note": "Sees policy as restrictive; wants faster inflation progress"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "The FOMC noted that it does not expect it will be appropriate to reduce the target range until it has gained greater confidence that inflation is moving sustainably toward 2 percent.",
+   "note": "Holding rates; cuts conditional on sustained disinflation"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market remains solid. Monthly payroll gains slowed in April, with employers adding 175,000 jobs.",
+   "note": "Labor market seen as solid, not a major worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Another reason for the strong performance of the U.S. economy over the past year is improving supply conditions as pandemic bottlenecks have unwound.",
+   "note": "Supply improvement helpful; not alarmed by supply shocks"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "The cap on Treasury redemptions will be lowered from the current $60 billion per month to $25 billion per month as of June 1.",
+   "note": "Supports continued balance sheet runoff, slowed pace"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Fortunately, data on expectations suggest that the FOMC's inflation-fighting credibility remains intact.",
+   "note": "Long-run inflation expectations anchored, reducing urgency"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

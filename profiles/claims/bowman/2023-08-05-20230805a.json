@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2023-08-05",
+ "source": "corpus/speeches/bowman/20230805a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "both total and core inflation remain well above our 2 percent target.",
+   "note": "Inflation still far above target; strong concern."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I also expect that additional rate increases will likely be needed to get inflation on a path down to the FOMC's 2 percent target.",
+   "note": "Expects further hikes; favors tightening."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "the demand for workers continues to exceed the supply of available job seekers, adding upward pressure on prices.",
+   "note": "Sees labor market as tight, a source of inflation pressure."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "how long the federal funds rate will need to remain at a restrictive level.",
+   "note": "Views current rate as restrictive, though not explicitly too tight."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "monetary policy is not on a preset course. My colleagues and I will make our decisions based on the incoming data",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "We should remain willing to raise the federal funds rate at a future meeting if the incoming data indicate that progress on inflation has stalled.",
+   "note": "Willing to hike again if disinflation stalls."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Consumer spending has been robust, and the housing sector appears to be rebounding with accelerating growth in house prices",
+   "note": "Strong demand and housing rebound fuel inflation concern."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

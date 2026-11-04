@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2017-08-30",
+ "source": "corpus/speeches/powell/20170830a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our largest banking firms are without question much stronger than before the crisis.",
+   "note": "Views large firms as much stronger post-crisis; governance topic, not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We do not intend that these reforms will lower the bar for boards or lighten the loads of directors.",
+   "note": "Supports maintaining high expectations for bank boards despite the reform."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Failure to ensure the independence of these functions from the revenue generators and risk takers has been shown to be dangerous, and this is something for which the board is accountable.",
+   "note": "Stresses independence of risk management and internal audit from revenue generators."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Over time, this guidance has increased the number of specific directives aimed at boards well into the hundreds, which may have fostered a \"check-the-box\" approach by boards.",
+   "note": "Sees accumulated granular supervisory guidance as counterproductive for boards."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the parlance of the proposed guidance I just outlined, we fully expect the board to actively manage the information flow related to MRAs and to hold management accountable for remediating them.",
+   "note": "Expects boards to delegate granular MRA tracking while holding management accountable."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We need financial institutions that are strong enough to support economic growth by lending through the economic cycle.",
+   "note": "Frames the goal of regulation as supporting lending and economic growth."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

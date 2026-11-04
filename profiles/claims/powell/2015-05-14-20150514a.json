@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2015-05-14",
+ "source": "corpus/speeches/powell/20150514a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Supervision of community banks is not a watered-down version of supervision of larger banks, but a significantly different process tailored to the business model of smaller banks.",
+   "note": "Supports tailoring supervision to bank size; not a monetary policy view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe community banks should not face significant burdens from complying with these requirements, so I support raising the asset threshold for both the Volcker rule and incentive compensation rules, perhaps to $10billion.",
+   "note": "Favors regulatory relief for smaller banks from Volcker and compensation rules"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the failure of a community bank would not cause a widespread contraction in credit or have any other systemic consequences.",
+   "note": "Sees community banks as not systemically risky, justifying lighter rules"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve does not use a one-size-fits-all approach to regulation and supervision and is committed to continually reevaluating and improving oversight",
+   "note": "Commits to tiered, continually reviewed regulation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I firmly believe that community banks are here to stay.",
+   "note": "Expresses confidence in long-run viability of community banks"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2020-08-27",
+ "source": "corpus/speeches/powell/20200827a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "The persistent undershoot of inflation from our 2 percent longer-run objective is a cause for concern.",
+   "note": "Worried about inflation running too low, not too high"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "Therefore, following periods when inflation has been running below 2 percent, appropriate monetary policy will likely aim to achieve inflation moderately above 2 percent for some time.",
+   "note": "Favors accommodative policy to push inflation above target"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "when employment is below its maximum level, as is clearly the case now, we will actively seek to minimize that shortfall by using our tools to support economic growth and job creation.",
+   "note": "Labor market weak now but emphasis on robust sustained job market"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "With interest rates generally running closer to their effective lower bound even in good times, the Fed has less scope to support the economy during an economic downturn by simply cutting the federal funds rate.",
+   "note": "Policy rates near lower bound constrain the Fed; implies policy not tight"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Thus, our policy actions continue to depend on the economic outlook as well as the risks to the outlook, including potential risks to the financial system that could impede the attainment of our goals.",
+   "note": "Outlook-dependent approach with forward-looking emphasis"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we are prepared to use our full range of tools to support the economy.",
+   "note": "Willing to deploy all tools, including balance sheet, at lower bound"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "employment can run at or above real-time estimates of its maximum level without causing concern, unless accompanied by signs of unwanted increases in inflation",
+   "note": "Tolerates tight labor markets absent inflation signs; no preemptive tightening"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In practice, the Committee has not conducted policy in this way, but rather has supported continued gains in the labor market.",
+   "note": "Committee has not pushed to lower employment; tolerates a strong labor market"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": null,
+   "quote": "the unemployment rate does not adequately capture the full range of experience in the labor market.",
+   "note": "Views the unemployment rate as an incomplete labor market gauge; no direction stated"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2014-11-14",
+ "source": "corpus/speeches/powell/20141114a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Overall, accommodative monetary policy seems to have provided significant support for U.S. growth.",
+   "note": "Views current policy as accommodative and supportive of growth, not overly tight."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Taken together, developments in U.S. bond portfolios do not indicate a worrisome pickup in risk-taking in external investments.",
+   "note": "Sees no worrying rise in risk-taking in U.S. external bond holdings."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "It is much harder to find evidence that low interest rates have led to increased post-crisis risk-taking by U.S. banks.",
+   "note": "Doubts that low rates have driven bank risk-taking after the crisis."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Together, these results suggest a potential spillover from accommodative U.S. monetary policy through increased risk-taking in syndicated loans globally",
+   "note": "Acknowledges a potential risk spillover from accommodative policy in loan markets."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, while market volatility will continue to ebb and flow, these fluctuations are not likely to have important implications for policy.",
+   "note": "Market volatility should not much alter the policy path."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "We take the consequences of such spillovers seriously, and the Federal Reserve is intent on communicating its policy intentions as clearly as possible",
+   "note": "Favors clear communication of policy intentions to limit market disruption."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "The path of policy will depend on the progress of the economy toward fulfilment of the dual mandate.",
+   "note": "Policy path is tied to economic progress, implying data-dependence."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

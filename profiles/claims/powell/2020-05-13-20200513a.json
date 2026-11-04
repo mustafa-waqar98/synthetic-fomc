@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2020-05-13",
+ "source": "corpus/speeches/powell/20200513a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "We are seeing a severe decline in economic activity and in employment, and already the job gains of the past decade have been erased.",
+   "note": "Describes severe labor market deterioration as a central concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "This time, high inflation was not a problem. There was no economy-threatening bubble to pop and no unsustainable boom to bust.",
+   "note": "Inflation is not the current risk; downturn is demand and virus driven."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "The current downturn is unique in that it is attributable to the virus and the steps taken to limit its fallout.",
+   "note": "Frames the shock as exogenous, not a generic supply-shock stance; mild relevance."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "After rapidly cutting the federal funds rate to close to zero, we took a wide array of additional measures to facilitate the flow of credit in the economy",
+   "note": "Policy rate at zero plus extensive facilities signals very accommodative stance."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 2,
+   "quote": "First, outright purchases of Treasuries and agency mortgage-backed securities to restore functionality in these critical markets.",
+   "note": "Active large-scale asset purchases to restore market functioning."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "At the Fed, we will continue to use our tools to their fullest until the crisis has passed and the economic recovery is well under way.",
+   "note": "Commits to maximal accommodation until recovery is well underway."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Since the answers are currently unknowable, policies will need to be ready to address a range of possible outcomes.",
+   "note": "Emphasizes preparedness across scenarios rather than explicit path commitments."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Additional fiscal support could be costly, but worth it if it helps avoid long-term economic damage and leaves us with a stronger recovery.",
+   "note": "Supports additional fiscal support to avoid lasting damage, while deferring to Congress."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Recall that the Fed has lending powers, not spending powers.",
+   "note": "Stresses limits of Fed authority; fiscal tradeoffs belong to elected representatives."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

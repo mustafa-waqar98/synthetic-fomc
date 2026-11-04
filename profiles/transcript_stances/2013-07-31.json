@@ -1,0 +1,119 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The Committee today reaffirmed its view that a highly accommodative stance of monetary policy will remain appropriate for a considerable time after the asset purchase program ends and the economic recovery strengthens.",
+  "quote_ok": false,
+  "note": "Bernanke's remarks are procedural and discuss statement wording; no explicit policy position on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I fully support the strategy you outlined in the press conference.",
+  "quote_ok": true,
+  "note": "Duke's remarks at this meeting focus on reverse repos, fed funds mechanics, and communications; she voices no dissent from the adopted action.",
+  "voter": true,
+  "words": 2082
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I hope we'll all remain open-minded about what the right next step is and let the data guide us.",
+  "quote_ok": true,
+  "note": "Leans hawkish on tapering in later sections, but mostly argued for caution on tightening; overall supports adopted action with reservations about premature tightening.",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Speaker explicitly supports alternative B, the adopted-type action; remarks largely about market dynamics and forward guidance, no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think the fundamental problem was that in September, we had reached agreement on language that was not backed by a consensus of the members of the Committee who voted for it as to what policies they actually wanted, and those tensions have been sometimes under the surface, sometimes above the surface, ever since.",
+  "quote_ok": true,
+  "note": "Remarks concern the June communication problem and guidance wording, not the July action; no clear stance on it.",
+  "voter": true,
+  "words": 2382
+ },
+ "evans": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "My preferred policy action is to continue blasting away with $85 billion of asset purchases until sustainable improvement in our economic growth and labor market outlook is undeniable.",
+  "quote_ok": true,
+  "note": "Speaker is Evans, not Stein or Bullard; remarks shown are a different speaker's sections but Evans's own pro-accommodation views appear. Speaker-attribution in transcript ambiguous; scored on arguments shown.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I continue to think that asset purchases are the most potent tool we have while the policy rate remains near the zero lower bound.",
+  "quote_ok": true,
+  "note": "Bullard's remarks are mostly on communications; he prefers QE continue and opposes the mid-2014 hint, leaning hawkish on that.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "This highlights why any removal of accommodation should be based on data rather than on expectations of an improved economy.",
+  "quote_ok": true,
+  "note": "Leaned hawkish-to-neutral on tapering but cautioned against premature removal; wanted stronger data before reducing accommodation, a dovish-leaning reservation.",
+  "voter": true,
+  "words": 1440
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "With ongoing improvement in labor market conditions, along with the potential costs and uncertain benefits of LSAPs, I would like to see the Committee include in this statement a more explicit signal that the pace of asset purchases will be reduced this year, as early as September.",
+  "quote_ok": false,
+  "note": "Argued for tapering asset purchases soon and voiced reservations about the open-ended program; a clearly tighter position.",
+  "voter": true,
+  "words": 1188
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I actually would argue against using either C(4) or A(4) and would keep paragraph 4 as it is.",
+  "quote_ok": true,
+  "note": "Speaker is Williams's remarks; the excerpt quoted is from Williams's statement section and supports the adopted action, with no hawkish or dovish disagreement on the policy action.",
+  "voter": false,
+  "words": 2366
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I continue to fully endorse the strategy for our asset purchases laid out in that plan.",
+  "quote_ok": true,
+  "note": "Leans hawkish on tapering: wants September taper possible, but conditional on data; supports the adopted action with conditional caveats.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Disingenuous tapering is a downside risk.",
+  "quote_ok": true,
+  "note": "Warns against premature tapering signals, but in the end accepts a gradual reduction approach and stresses keeping accommodation high; leans hawkish on communication, not on policy level.",
+  "voter": true,
+  "words": 2117
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "We need to let the data do the driving.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish by planning to begin reducing purchases later this year, though mixed data.",
+  "voter": true,
+  "words": 1713
+ }
+}

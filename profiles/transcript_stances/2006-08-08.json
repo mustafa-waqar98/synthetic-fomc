@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I characterize this as a hawkish pause.",
+  "quote_ok": true,
+  "note": "Supported adopted hold with hawkish tilt; favored B over D, preferred pause with inflation-vigilance signal.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I favor alternative B. It is a tough decision.",
+  "quote_ok": true,
+  "note": "Yellen favored a pause (alternative B) with hawkish inflation concern; she admitted a case for hiking and favored an asymmetric tightening bias.",
+  "voter": true,
+  "words": 2500
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So in summary, Mr. Chairman, I still think there are risks to both of our objectives.",
+  "quote_ok": false,
+  "note": "Pianalto's remarks lean hawkish on inflation but she did not state a policy position on the action; she was not the speaker of the pause remark.",
+  "voter": true,
+  "words": 1626
+ },
+ "guynn": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Again, all things considered, I favor no change in policy today and language similar to what's in alternative B.",
+  "quote_ok": true,
+  "note": "Preferred a pause over tightening; said he would not dissent if the consensus favored a hike.",
+  "voter": true,
+  "words": 1834
+ },
+ "lacker": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "Therefore I favor a 25 basis point increase in the federal funds rate and a statement something like alternative D, and I favor them enough to vote accordingly.",
+  "quote_ok": true,
+  "note": "Argued for a hike and dissented; clearly tighter policy than the adopted hold.",
+  "voter": true,
+  "words": 2500
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "We could obviously justify moving today, but we don't need to move today.",
+  "quote_ok": true,
+  "note": "Geithner supported the hold but stressed inflation risks remain predominantly to the upside and more tightening may be needed.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So my conclusion is that the staff forecast of a gradual moderation of core inflation after the second quarter is a reasonable expectation, although I am very worried about upside risks to inflation.",
+  "quote_ok": true,
+  "note": "Supports the hold while voicing strong worry about upside inflation risks; hawkish reservations, not opposition.",
+  "voter": true,
+  "words": 2481
+ },
+ "bies": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I'm coming down on the side of a pause right now, partly because I'm more pessimistic than the staff forecast on the second-order effects of the slowdown in housing.",
+  "quote_ok": false,
+  "note": "Bies had the first remarks noting a close call; the second segment favors a pause (adopted hold), with hawkish-tilted concerns on inflation and oil.",
+  "voter": true,
+  "words": 1396
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am willing to agre e to a pause. But, again, I think that puts the burden on laying the predicate that we are in fact poised and prepared to act as necessary.",
+  "quote_ok": true,
+  "note": "Accepts the hold but leans hawkish, stressing inflation concerns and need for communication that further firming remains possible.",
+  "voter": true,
+  "words": 2500
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "On net, there are some advantages to keeping policy unchanged but communicating very, very strongly our wariness about inflation.",
+  "quote_ok": true,
+  "note": "Supported the hold; signaled inflation wariness and valued pausing, with a hawkish communication emphasis.",
+  "voter": true,
+  "words": 2406
+ }
+}

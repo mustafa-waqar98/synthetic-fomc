@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2021-11-08",
+ "source": "corpus/speeches/bowman/20211108a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Because housing costs are a large share of living expenses for most people, these increases are adding to current inflationary pressures in the economy.",
+   "note": "Sees rising housing costs as adding to current inflation pressure."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I anticipate that these housing supply issues are unlikely to reverse materially in the short term, which suggests that we are likely to see higher inflation from housing for a while.",
+   "note": "Expects housing-driven inflation to persist for some time."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The supply chain bottlenecks that I mentioned earlier are slowing down construction further.",
+   "note": "Treats supply chain bottlenecks as a persistent drag on housing supply."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I will continue to watch the incoming data closely.",
+   "note": "Signals data-dependent monitoring rather than explicit guidance on path."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "we do not see much of the decline in underwriting standards that fueled the home price bubble in the mid-2000s.",
+   "note": "Sees mortgage underwriting as conservative, lowering systemic housing risk."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "With banks and the broader financial system currently quite robust, such a credit crunch seems unlikely.",
+   "note": "Judges the banking system resilient and a credit crunch unlikely."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "If the transition out of forbearance is handled smoothly, I am cautiously optimistic that it will not have a material effect on the larger economy.",
+   "note": "Cautiously optimistic that forbearance exit will not hurt the economy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am concerned about some of the differences in the prudential oversight of banks and nonbanks in the mortgage market.",
+   "note": "Favors equal treatment of bank and nonbank mortgage oversight; regulatory concern."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

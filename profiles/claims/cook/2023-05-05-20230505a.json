@@ -1,0 +1,21 @@
+{
+ "member": "cook",
+ "date": "2023-05-05",
+ "source": "corpus/speeches/cook/20230505a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Economic success is not limited to financial wealth.",
+   "note": "Broad view of economic wellbeing; no direct policy signal in this speech."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "homeownership is the principal way people form roots in their communities and build generational wealth.",
+   "note": "Emphasizes homeownership and wealth-building; general social view, not a rate or balance-sheet position."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

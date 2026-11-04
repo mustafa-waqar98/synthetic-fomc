@@ -1,0 +1,101 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Together, those facts mean that the case that the economy demands further rate increases has weakened.",
+  "quote_ok": true,
+  "note": "Speaker favors waiting but notes case for further hikes has weakened; the adopted patient stance aligns with hawkish-leaning caution, not disagreement.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Clarida endorsed the adopted statement, noting concerns about inflation expectations sitting below target, but expressed no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "For today, watchful waiting in the context of prudent risk management is an appropriate response.",
+  "quote_ok": true,
+  "note": "Supports the hold and patience; expresses no serious reservations on the adopted action, though flags communication concerns.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I myself retain more of an upward bias to rates rather than being purely neutral.",
+  "quote_ok": true,
+  "note": "Supports the hold but leans hawkish, favoring eventual rate hikes; no serious objection to the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I am going to react, a little bit, to Governor Quarles and others. The analysis that I talked about from the New York Fed staff, that used various models, the analysis that I think Steve showed from the 2016 episode, and the analysis from the Board staff, show that the big delta in the economic forecast is the change in financial conditions.",
+  "quote_ok": true,
+  "note": "Speaker is Williams, who supports alternative B (adopted hold), with a 'solid' amendment; leans slightly hawkish-leaning-patient on policy, not dovish.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I see our current policy rate setting as mildly restrictive.",
+  "quote_ok": true,
+  "note": "Leans dovish: says policy is mildly restrictive, favors data-dependence with no presumed hikes, supports the 'if any' clause, but doesn't dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think today's move is the right move, but I think it's going to be viewed as a substantial dovish shift relative to December, certainly, but even relative to expectations coming into this meeting.",
+  "quote_ok": true,
+  "note": "Not Kashkari; quote is from a later speaker. Kashkari's remarks cover balance sheet, the economy, and the dot plot, not the rate decision.",
+  "voter": false,
+  "words": 2439
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alt-B as written.",
+  "quote_ok": true,
+  "note": "Supports adopted patient, wait-and-see action; no disagreement, leans neither hawkish nor dovish.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I do support a statement that would come out of this meeting that indicates our intention to continue with the current operating framework over the longer run.",
+  "quote_ok": true,
+  "note": "Speaker George's remarks largely address balance sheet framework, not the rate decision; no clear stance on the adopted hold.",
+  "voter": true,
+  "words": 2113
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it is important that our communication from this meeting be somewhat nuanced\u2014 supportive if the economy needs it\u2014but clarify that we have not made a sudden and dramatic shift from our assessment of the economy or appropriate policy in our December SEP to a current stance that could be viewed as signaling no further hikes.",
+  "quote_ok": true,
+  "note": "Supports the patient hold but warns against signaling no further hikes; leans hawkish.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Thank you, Chairman Powell. I support alternative B.",
+  "quote_ok": true,
+  "note": "Supported the adopted hold and patient language; leaned hawkish, noting rates may be very close to neutral.",
+  "voter": true,
+  "words": 2293
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2020-02-27",
+ "source": "corpus/speeches/bowman/20200227a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Knowing the burden that third-party monitoring in particular can present to employees of the smallest banks, I have also encouraged Federal Reserve staff to consider options for further tailoring our expectations for community banks with assets under $1 billion in this area.",
+   "note": "Favors tailoring supervisory burden for the smallest banks; deregulatory lean on supervision."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I also believe the Federal Reserve should allow banks to conduct shared due diligence on potential partners.",
+   "note": "Supports easing third-party due diligence requirements for community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As a supervisor of banks, we can support responsible innovation by reducing regulatory burden where we can, clarifying expectations, and improving the ability of community banks to manage their relationships effectively.",
+   "note": "Prioritizes reducing regulatory burden to support innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe regulators and supervisors have a role to play in ensuring that regulatory burden is tailored to bank size, risk, complexity, and capacity.",
+   "note": "Views tailoring of regulation by bank size and risk as a core supervisory principle."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

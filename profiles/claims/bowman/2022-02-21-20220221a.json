@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2022-02-21",
+ "source": "corpus/speeches/bowman/20220221a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is much too high.",
+   "note": "Strongly concerned; inflation at forty-year highs demands action."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I intend to support prompt and decisive action to lower inflation",
+   "note": "Wants prompt, forceful response to inflation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "conditions in the labor market have been and are currently consistent with the FOMC's goal of maximum employment, and as such, my focus has been on the persistently high inflation.",
+   "note": "Sees labor market at maximum employment; not a worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Unfortunately, monetary policy isn't well-suited to address supply issues.",
+   "note": "Acknowledges supply shocks are outside monetary policy's reach."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I support raising the federal funds rate at our next meeting in March and, if the economy evolves as I expect, additional rate increases will be appropriate in the coming months.",
+   "note": "Favors near-term rate hikes starting in March, with more to follow."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "the FOMC can help alleviate those pressures by removing the extraordinary monetary policy accommodation that is no longer needed.",
+   "note": "Sees current policy as still accommodative, needing removal."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "In the coming months, we need to take the next step, which is to begin reducing the Fed's balance sheet by ceasing the reinvestment of maturing securities already held in the portfolio.",
+   "note": "Wants balance sheet reduction starting soon."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I support raising the federal funds rate at our next meeting in March and, if the economy evolves as I expect, additional rate increases will be appropriate in the coming months.",
+   "note": "Signals expected path of hikes, though conditional on data."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My intent would be to take forceful action to help reduce inflation, bringing it back toward our 2 percent goal, while keeping the economy on track to continue creating jobs and economic opportunity for Americans.",
+   "note": "Commits to forceful tightening while protecting employment."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

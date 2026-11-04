@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2018-02-13",
+ "source": "corpus/speeches/powell/20180213a.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "We are in the process of gradually normalizing both interest rate policy and our balance sheet with a view to extending the recovery and sustaining the pursuit of our objectives.",
+   "note": "Endorses gradual balance sheet normalization, implying a shrinking balance sheet."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "We are in the process of gradually normalizing both interest rate policy and our balance sheet with a view to extending the recovery and sustaining the pursuit of our objectives.",
+   "note": "Gradual rate normalization implies a mild preference for further tightening."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Since then, monetary policy has continued to support a full recovery in labor markets and a return to our inflation target; we have made great progress in moving much closer to those statutory objectives.",
+   "note": "Describes labor market recovery as largely achieved, so not a major worry."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "As a public institution, we must be transparent about our actions so that the public, through its elected representatives, can hold us accountable.",
+   "note": "Values transparency and explanation, but speech gives no explicit rate-path guidance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2021-06-23",
+ "source": "corpus/speeches/bowman/20210623a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "In recent months, inflation has risen to well over the Federal Reserve's longer-run goal of 2 percent.",
+   "note": "Acknowledges inflation well above target, but without alarm"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "But there is more to the recent rise in inflation than just these measurement issues.",
+   "note": "Sees the inflation rise as partly real, not only a base effect"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "These upward price pressures may ease as the bottlenecks are worked out",
+   "note": "Expects bottleneck-driven price pressures to fade; leans toward looking through"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "I am concerned about those individuals falling behind.",
+   "note": "Strong concern about lower-education workers lagging in recovery"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "these gaps in employment and other measures of economic wellbeing can be interpreted to show that more progress is needed to reach maximum employment.",
+   "note": "Sees remaining employment gaps as meaning maximum employment not yet reached"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "This is exactly the type of environment that the Federal Reserve has been working to encourage with accommodative financial conditions promoting the flow of credit to households and small businesses.",
+   "note": "Describes current Fed policy as accommodative and supportive"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will continue to monitor the situation closely and will adjust my outlook as needed.",
+   "note": "Open to revising inflation outlook; data-responsive, not committed"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

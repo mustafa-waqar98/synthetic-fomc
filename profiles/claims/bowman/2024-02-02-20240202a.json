@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2024-02-02",
+ "source": "corpus/speeches/bowman/20240202a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to raise the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled or reversed.",
+   "note": "Holds rates but would hike if disinflation stalls; hawkish-leaning hold."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "the current stance of monetary policy appears to be sufficiently restrictive to bring inflation down to 2 percent over time",
+   "note": "Views current policy as restrictive enough, not too loose."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "And a number of important upside inflation risks remain.",
+   "note": "Sees meaningful upside inflation risks despite recent progress."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "In my view, we are not yet at that point.",
+   "note": "Does not yet think conditions justify beginning rate cuts."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "including the prominent risk of spillovers from geopolitical conflicts and the extent to which food and energy markets and supply chains remain exposed to these influences",
+   "note": "Concerned about geopolitical and energy supply shocks feeding inflation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "economic activity has continued to expand at a strong pace while the labor market has remained tight",
+   "note": "Views labor market as tight and strong, more an inflation risk than a worry."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "monetary policy is not on a preset course. My colleagues and I will make our decisions at each meeting based on the incoming data",
+   "note": "Prefers meeting-by-meeting, data-dependent decisions over explicit guidance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

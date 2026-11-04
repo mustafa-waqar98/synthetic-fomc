@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2021-08-03",
+ "source": "corpus/speeches/bowman/20210803a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Despite the encouraging pace of recent hiring, employment is still far below where it was.",
+   "note": "Sees employment well below pre-pandemic levels, a mild labor-weakness concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The record number of job openings in May is a very promising sign that opportunities are increasing, and I think that development bodes well for both households and the country.",
+   "note": "Views the rebound in job openings as a positive labor development."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I am hopeful that we will continue to build on this recent positive momentum, since there is more work to be done to get the economy back on strong footing, as it was before the public health emergency.",
+   "note": "Says substantial labor-market recovery work remains; mild concern."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

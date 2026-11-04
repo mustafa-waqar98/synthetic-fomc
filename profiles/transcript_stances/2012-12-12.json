@@ -1,0 +1,110 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree with the communications points.",
+  "quote_ok": true,
+  "note": "Speaker supports adopted action, following the September commitment; expresses no reservations, though notes the decision's difficulty.",
+  "voter": true,
+  "words": 2500
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I can very reluctantly support alternative B as long as we do take some steps to ratchet back market expectations.",
+  "quote_ok": true,
+  "note": "Speaker is Pianalto, but these remarks are from a different participant; quote drawn from the transcript's remarks.",
+  "voter": true,
+  "words": 2432
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I'm concerned that the actions contemplated in this meeting are setting us on a path to a much larger balance sheet with likely benefits that are not commensurate to the risks that we're bearing.",
+  "quote_ok": true,
+  "note": "Opposes the adopted Treasury purchases, favors MBS-focused program; votes for option 1 with misgivings.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I oppose expanding our asset purchases for the same reason I opposed them in September.",
+  "quote_ok": true,
+  "note": "Opposed the adopted asset purchase expansion and the threshold-based forward guidance; argued for tighter policy.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "But now that we do have some experience with our formulation, it is important to examine that experience for clues about why the discrepancy between market expectations and expected policy has developed.",
+  "quote_ok": true,
+  "note": "Favors reducing asset purchases by midyear and worries about balance sheet size; supports Alternative B but with reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "The stronger our commitment now, the more likely we will succeed; we'll have a better likelihood of being able to dial back our purchases at a relatively early date.",
+  "quote_ok": true,
+  "note": "Argues against dialing back purchases; supports $45B Treasury pace; no hawkish-leaning recommendation, but stance coded relative to adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "The expectation for additional accommodation that we put in place in September still seems appropriate to me.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; leans dovish, arguing against dialing back accommodation and favoring continued purchases.",
+  "voter": true,
+  "words": 1622
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted action, which matches alternative B; reservations about efficacy and costs but endorses continuing purchases.",
+  "voter": true,
+  "words": 2458
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So putting all of that together, it seems to me that the case for insufficient aggregate demand is still a pretty strong one and is likely to be strong regardless of the resolution of the fiscal cliff.",
+  "quote_ok": true,
+  "note": "Tarullo supports adopted action (alternative B), citing insufficient demand; expresses communication worries but no opposition.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "Further monetary accommodation is required to offset the stiff headwinds holding back aggregate demand.",
+  "quote_ok": true,
+  "note": "Speaker here is Williams; his remarks strongly favor more accommodation, with a closer-call reservation on thresholds.",
+  "voter": true,
+  "words": 1744
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I may be the first, other than President Dudley, to state outright my support for alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted action, with hawkish reservations about open-ended purchases and their optics; no serious objection.",
+  "voter": true,
+  "words": 1651
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I support alternative B, though I do so with fairly serious reservations, similar to some of those expressed by President Pianalto and Governor Duke.",
+  "quote_ok": true,
+  "note": "Supports adopted action but with serious reservations; prefers dialing back Treasury purchases and reining in balance sheet expectations.",
+  "voter": true,
+  "words": 2500
+ }
+}

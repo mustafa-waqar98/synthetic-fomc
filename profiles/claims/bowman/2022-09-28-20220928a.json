@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2022-09-28",
+ "source": "corpus/speeches/bowman/20220928a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "One way to do this is by relaxing the deposit-market-based HHI thresholds in the current bank merger guidelines to reflect the increased competitive influence banks face from nonbanks today.",
+   "note": "Favors loosening merger screen thresholds to account for nonbank competition."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "More systematically include credit unions in all competitive analyses.",
+   "note": "Wants credit unions counted as bank competitors in merger reviews."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the absence of specific data about a digital bank's presence in a market, those deposits should be weighed in pro rata in each banking market at the percentage reported annually in the Summary of Deposits in any competitive analysis.",
+   "note": "Proposes crediting online deposits in market share calculations."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Size should not be the controlling factor.",
+   "note": "Opposes size-based presumptions in bank merger review."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "For banks in these types of communities, the best option might be to merge with another local bank to continue to provide banking services for residents and small businesses.",
+   "note": "Supports local rural bank mergers as a way to preserve services."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In markets already designated as concentrated or uncompetitive, however, the current guidelines limit prospective merger partners to out-of-market institutions",
+   "note": "Views current guidelines as too restrictive for rural merger partners."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our current framework is meant to promote a competitive marketplace for banking products and services. But if that framework does not account for the full range of competitors, we're only restricting banks from making strategic merger choices",
+   "note": "Argues the framework wrongly restricts banks while ignoring nonbank rivals."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

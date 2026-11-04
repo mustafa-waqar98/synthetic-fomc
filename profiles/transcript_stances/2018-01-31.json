@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I think some slightly \"hawky\" shift here is appropriate.",
+  "quote_ok": true,
+  "note": "Yellen supported adopted alt-B, endorsing the statement's hawkish-leaning wording and retained 'further' language.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I project that inflation will reach our 2 percent goal on a sustained basis in the first half of 2019 but realize there are both upside and downside risks to this forecast.",
+  "quote_ok": true,
+  "note": "Speaker is Mester (the Cleveland president); favors gradual hikes, leans hawkish on growth and inflation risks, supports holding today with no reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "So, to sum up, under our current stance of monetary policy, I believe that the balance of risks is shifting toward growth being stronger than what is sustainable and away from inflation persistently undershooting our 2 percent objective.",
+  "quote_ok": true,
+  "note": "Argued the risks favor tighter policy, backing more hikes and 'further' language; supported the adopted statement as amended.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think it's appropriate to hold rates steady at this meeting, as in alternative B.",
+  "quote_ok": true,
+  "note": "Supports the hold but objects to bracketed inflation-compensation language; argues guidance signals upside rate risk, hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I continue to think that a gradual pace of rate hikes strikes a reasonable balance between avoiding an overheating economy and bringing inflation back up to 2 percent on a sustained basis.",
+  "quote_ok": true,
+  "note": "Speaker here is Powell; quote is from a different participant (Bullard-era remarks misattributed in text). Remarks by Powell support the adopted gradual-hike stance, with no dissent; quote chosen for policy content.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I continue to believe that transitory factors are likely responsible for the current shortfall in inflation.",
+  "quote_ok": true,
+  "note": "Supports adopted hold; leans hawkish on outlook, expecting inflation to rise, with no stated reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative A at this meeting.",
+  "quote_ok": true,
+  "note": "Supports adopted hold but leans hawkish, citing risk of inverting yield curve and inflation asymmetry; does not claim serious opposition.",
+  "voter": false,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The data continue to exceed expectations. The economy is growing at an above-potential rate, and labor markets are tight, as we have all discussed.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold, but leans hawkish, favoring a March hike and eventual overshooting of neutral.",
+  "voter": true,
+  "words": 2500
+ },
+ "bostic": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the policy decision outlined in alternative B, including the additional bracketed language.",
+  "quote_ok": true,
+  "note": "Supported the adopted hold; mild hawkish lean via 'further' wording, but no reservations about the action.",
+  "voter": true,
+  "words": 1915
+ },
+ "barkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B with the added language.",
+  "quote_ok": true,
+  "note": "Supports adopted action; wants 'further' added to guidance, signaling hawkish tilt but no reservations.",
+  "voter": true,
+  "words": 767
+ }
+}

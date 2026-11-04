@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2018-10-02",
+ "source": "corpus/speeches/powell/20181002a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Our policy of gradual interest rate normalization represents the FOMC's attempt to take both of these risks seriously.",
+   "note": "Frames policy as balanced, neither clearly too tight nor too loose."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Thus, we have been and will remain alert for possible downward drift in expectations.",
+   "note": "Watches downside inflation risk; concern is two-sided, not alarmed."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "From the standpoint of contingency planning, our course is clear: Resolutely conduct policy consistent with the FOMC's symmetric 2 percent inflation objective, and stand ready to act with authority if expectations drift materially up or down.",
+   "note": "Commits to acting forcefully if expectations drift, in either direction."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The unemployment rate stands at 3.9 percent, near a 20-year low.",
+   "note": "Describes labor market as very strong; not a worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Our policy of gradual interest rate normalization represents the FOMC's attempt to take both of these risks seriously.",
+   "note": "Supports continuing gradual rate increases, a modest tightening bias."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Our best estimates, however, suggest that so long as inflation expectations remain anchored, a modest steepening of the Phillips curve would be unlikely to cause a significant rise in inflation or demand a disruptive policy tightening.",
+   "note": "Sees tight labor and input markets as manageable if expectations stay anchored."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "Common sense suggests we should beware when forecasts predict events seldom before observed in the economy.",
+   "note": "Emphasizes uncertainty and risk management over a fixed forward path."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

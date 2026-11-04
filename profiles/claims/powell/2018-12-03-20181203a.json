@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2018-12-03",
+ "source": "corpus/speeches/powell/20181203a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Unemployment is 3.7 percent, the lowest in nearly half a century.",
+   "note": "Describes the labor market as very strong, not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Over 17 million jobs have been created during this expansion, with an additional 250,000 created in October.",
+   "note": "Points to robust job creation as evidence of strength."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Wage gains, increased household wealth, and elevated consumer confidence are supporting robust consumer spending.",
+   "note": "Sees consumer spending and the expansion as robust."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "An aging population is limiting growth in labor supply, which in turn limits potential growth.",
+   "note": "Views demographics as a structural limit on potential growth."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Productivity has picked up in recent months after several years of very slow growth, but it is not clear whether this is a trend that will be sustained.",
+   "note": "Uncertain whether recent productivity gains will persist."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

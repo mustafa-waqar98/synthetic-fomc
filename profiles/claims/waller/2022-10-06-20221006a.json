@@ -1,0 +1,75 @@
+{
+ "member": "waller",
+ "date": "2022-10-06",
+ "source": "corpus/speeches/waller/20221006a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "As far as achieving our dual mandate, this is a one-sided battle. We currently do not face a tradeoff between our employment objective and our inflation objective, so monetary policy can and must be used aggressively to bring down inflation.",
+   "note": "Strongly prioritizes fighting inflation; calls for aggressive policy."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Meanwhile, the labor market remains strong and very tight.",
+   "note": "Sees labor market as strong, not a concern."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "until that progress is both meaningful and persistent, I support continued rate increases, along with ongoing reductions in the Fed's balance sheet, to help restrain aggregate demand.",
+   "note": "Supports continued hikes and balance sheet runoff."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "I support continued rate increases, along with ongoing reductions in the Fed's balance sheet, to help restrain aggregate demand.",
+   "note": "Favors ongoing balance sheet reduction."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "So, as of today, I believe the stance of monetary policy is slightly restrictive, and we are starting to see some adjustment to excess demand in interest-sensitive sectors like housing.",
+   "note": "Views policy as slightly restrictive, still needing more tightening."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I anticipate additional rate hikes into early next year, and I will be watching the data carefully to decide the appropriate pace of tightening as we continue to move into more restrictive territory.",
+   "note": "Expects further hikes into early next year."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Core PCE inflation is not only high, but very persistent, with monthly prints of core PCE inflation at an annualized rate averaging about 5 percent this year.",
+   "note": "Describes inflation as high and persistent, far from goal."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Though gasoline prices fell, which was very welcome news for consumers, food prices increased notably.",
+   "note": "Descriptive only; no clear stance on responding to supply shocks."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "As we think about policy actions for the remainder of the year, one can look at the Summary of Economic Projections released by the FOMC at our meeting last month.",
+   "note": "Refers to projections as a guide, but stresses data dependence."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I don't think that this extent of data is likely to be sufficient to significantly alter my view of the economy, and I expect most policymakers will feel the same way.",
+   "note": "Signals firm conviction on the policy path before the next meeting."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "Let me be clear that this is not something I'm considering or believe to be a very likely development.",
+   "note": "Rejects using policy to address financial stability concerns to slow hikes."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

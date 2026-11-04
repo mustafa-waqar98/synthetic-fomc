@@ -1,0 +1,69 @@
+{
+ "member": "waller",
+ "date": "2021-12-17",
+ "source": "corpus/speeches/waller/20211217a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Turning to inflation, it is alarmingly high, persistent, and has broadened to affect more categories of goods and services, compared with earlier this year.",
+   "note": "Calls inflation alarmingly high and persistent, broadening across categories."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I believe an increase in the target range for the federal funds rate will be warranted shortly after our asset purchases end.",
+   "note": "Favors raising the policy rate soon after tapering ends in March."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "In light of November's job report, I believe the economy is closing in on maximum employment.",
+   "note": "Sees labor market near maximum employment, not a worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I have argued for some time that there are upside risks to inflation, and with inflation exceeding the FOMC's 2 percent target for some time now, I strongly supported the Committee's decision this week to speed up the pace of the tapering of asset purchases.",
+   "note": "Strongly supports faster tapering due to upside inflation risks."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "Assuming this new pace of reductions in our monthly asset purchases continues, the FOMC will end purchases in March.",
+   "note": "Supports accelerated reduction of asset purchases, ending them in March."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "We are learning that the long and complex supply chains that have facilitated trade and driven down production costs in recent years are quite fragile and are taking longer to repair than I would have expected.",
+   "note": "Concerned supply disruptions persist longer than expected, feeding inflation."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I will be closely watching indicators of inflation expectations for signs that consumers and investors have come to expect high inflation well into the future, a development that could signal that the moderation in inflation I expect will not be coming soon.",
+   "note": "Watching expectations closely as a key risk to his moderation baseline."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "The appropriate timing for the first increase in the policy rate, of course, will depend on the evolution of economic activity, something that I will be closely monitoring.",
+   "note": "Timing tied to data; leans toward conditional but signaled path."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Accounting for retirees leaving the workforce, I estimate that employment is only about 1-1/2 million jobs below its February 2020 level, when monetary policy was less accommodative",
+   "note": "Implies current policy is accommodative relative to pre-pandemic."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Likewise, I have been surprised at the persistence of the bottlenecks and other supply disruptions that have been a prominent source of elevated inflation.",
+   "note": "Treats persistent supply bottlenecks as a meaningful inflation driver."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-09-26",
+ "source": "corpus/speeches/bowman/20240926a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I continue to see greater risks to price stability, especially while the labor market continues to be near estimates of full employment.",
+   "note": "Sees price-stability risks as the greater concern right now"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Although the labor market data have been showing signs of cooling in recent months, still-elevated wage growth, solid consumer spending, and resilient GDP growth are not consistent with a material economic weakening or fragility.",
+   "note": "Downplays labor weakness; sees economy as strong"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I preferred a smaller initial cut in the policy rate while the U.S. economy remains strong and inflation remains a concern, despite recent progress.",
+   "note": "Favors a smaller 25bp cut over the 50bp move"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Therefore, I think we are much closer to neutral than would have been the case under pre-pandemic conditions, and I did not see the peak stance of policy as restrictive to the same extent that my colleagues may have.",
+   "note": "Views policy as already near neutral, less restrictive than peers think"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Global supply chains continue to be susceptible to labor strikes and increased geopolitical tensions, which could result in inflationary effects on food, energy, and other commodity markets.",
+   "note": "Concerned about supply-driven inflation risks, not dismissing them"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a preset course.",
+   "note": "Prefers meeting-by-meeting, data-dependent decisions over preset paths"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I was concerned that reducing the target range for the federal funds rate by 1/2 percentage point could be interpreted as a signal that the Committee sees some fragility or greater downside risks to the economy.",
+   "note": "Worried a 50bp cut would signal weakness, a communication concern"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I would support taking action and adjust monetary policy as needed while taking into account our inflation mandate.",
+   "note": "Would ease only if labor market shows material weakening"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

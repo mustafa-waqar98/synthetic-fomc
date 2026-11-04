@@ -1,0 +1,27 @@
+{
+ "member": "barr",
+ "date": "2023-03-29",
+ "source": "corpus/speeches/barr/20230329a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "one of the best tools that we, as regulators, have to help ensure banks meet their affirmative obligation to serve the credit needs of the communities in which they do business",
+   "note": "Views CRA as a key regulatory tool for community credit access; not monetary policy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "a successful reform of CRA must advance the core purpose of the statute",
+   "note": "Priority: CRA reform should advance its core purpose of credit access"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "a modern CRA must accommodate banks of different sizes and business models and ensure that smaller banks do not have the same requirements as large banks with much greater capacity",
+   "note": "Favors tailoring CRA requirements to bank size and business model"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

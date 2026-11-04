@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2018-07-17",
+ "source": "corpus/speeches/powell/20180717a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "the best way forward is to keep gradually raising the federal funds rate",
+   "note": "Favors continued gradual rate hikes as the appropriate path for now"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The unemployment rate is low and expected to fall further.",
+   "note": "Sees labor market as strong, not a concern"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "we have continued to dial back the extra boost that was needed to help the economy recover from the financial crisis and recession.",
+   "note": "Policy still somewhat accommodative, being gradually reduced"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "We will continue to keep a close eye on inflation with the goal of keeping it near 2 percent.",
+   "note": "Monitoring inflation near target; not alarmed"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "On a brighter note, moderate wage growth also tells us that the job market is not causing high inflation.",
+   "note": "Wage growth seen as not driving inflation"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Because energy prices move up and down a great deal, we also look at core inflation.",
+   "note": "Focuses on core inflation, partly looking through energy swings"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "last October we started gradually reducing the Federal Reserve's holdings of Treasury and mortgage-backed securities.",
+   "note": "Supports ongoing gradual balance sheet runoff"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We say that the 2 percent objective is \"symmetric\" because the FOMC would be concerned if inflation were running persistently above or below our objective.",
+   "note": "Describes symmetric inflation objective, concerned about undershoot too"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Overall, we see the risk of the economy unexpectedly weakening as roughly balanced with the possibility of the economy growing faster than we currently anticipate.",
+   "note": "Sees growth risks as roughly balanced"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

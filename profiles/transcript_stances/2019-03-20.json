@@ -1,0 +1,101 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Until the data show clear signs of breaking in one direction or the other, I think we would be wise to remain on hold with no presumption about the direction of our next policy move.",
+  "quote_ok": true,
+  "note": "Supports hold, but notes inflation risks and a lower neutral rate; leans mildly hawkish on policy level.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Overall, I support the revised Balance Sheet Normalization Principles and Plans, along with the taper in the runoff of Treasury securities, although I was intrigued by President Daly's option of thinking about the market reaction by starting that in June and ending in September.",
+  "quote_ok": true,
+  "note": "Speaker here is George's remarks; supports the adopted balance-sheet plan, though with a wish to revisit maturity-composition language.",
+  "voter": true,
+  "words": 1085
+ },
+ "williams": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "In a world in which the neutral rate is very low and that constrains policy space, persistently low inflation can pull inflation expectations lower, and that in turn pulls inflation further down in a vicious circle.",
+  "quote_ok": false,
+  "note": "Leans dovish: worries inflation expectations may become anchored too low, but supports the patient, adopted action with no stated reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "For these reasons, I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold (watchful waiting) but leans dovish, citing downside risks and recession probability; no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "And as I mentioned yesterday, in March 19-20, 2019 148 of 232 development",
+  "quote_ok": false,
+  "note": "Leans hawkish on rate hikes absent evidence; supports alternative B, but no explicit dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Thus, a risk-management approach to the current situation, which is a pause in monetary policy actions, makes sense to me and is fully consistent with the \"pivot\" in our communication.",
+  "quote_ok": false,
+  "note": "Supports the pause; notes tight labor and possible future tightening, so mildly hawkish.",
+  "voter": true,
+  "words": 2459
+ },
+ "bullard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "On policy, which I will talk about tomorrow, the flat expected rate path is very sensible, in my view.",
+  "quote_ok": true,
+  "note": "Supports the flat rate path; hedges with a call for vigilance, not a stated dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do have some concerns. The taper doesn't appear to be widely expected by the market. I imagine at face value the taper will be taken as a dovish signal.",
+  "quote_ok": true,
+  "note": "Supports adopted balance sheet action; mild hawkish unease that it reads as dovish, but supportive overall.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support ending the reduction in our asset holdings as of September.",
+  "quote_ok": false,
+  "note": "Supports the adopted balance sheet plan (tapering runoff, MBS cap); remarks on rates are patient and neutral.",
+  "voter": true,
+  "words": 1499
+ },
+ "kashkari": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B. I'm generally happy with the current policy stance.",
+  "quote_ok": true,
+  "note": "Kashkari's remarks here are from the March 2019 meeting but the quoted lines are from a different participant's section; the transcript excerpt given for Kashkari concerns balance sheet and labor market views, not the rate decision directly.",
+  "voter": false,
+  "words": 1980
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "To move inflation expectations to where I think they should be, my new policy rate path holds rates at the current level through this year and most of next.",
+  "quote_ok": true,
+  "note": "Supported the hold but leaned dovish, favoring a shallower path with an overshoot of 2 percent and fewer hikes.",
+  "voter": true,
+  "words": 2086
+ }
+}

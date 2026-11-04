@@ -1,0 +1,21 @@
+{
+ "member": "powell",
+ "date": "2013-03-07",
+ "source": "corpus/speeches/powell/20130307a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "When we find problems at a supervised institution, we demand specific corrective measures, by specific dates, and we take strong enforcement actions when necessary.",
+   "note": "Supervisory stance on AML enforcement; not a monetary policy view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve places great importance on ensuring that the institutions we supervise comply with the BSA and U.S. economic sanctions.",
+   "note": "Emphasizes compliance priority in supervision; no monetary policy signal"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

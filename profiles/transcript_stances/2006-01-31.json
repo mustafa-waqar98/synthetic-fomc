@@ -1,0 +1,92 @@
+{
+ "greenspan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So far I think it's fairly clear that there's consensus around the table that we'll move 25 basis points today.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike and the 'may be needed' language; notes policy is near target, leans slightly hawkish on continued firming.",
+  "voter": true,
+  "words": 2500
+ },
+ "ferguson": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I suggest that we be a little more nuanced and put out some words that suggest it's at least possible that we move at the next meeting.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike, leaning hawkish by wanting forward language kept open toward further tightening.",
+  "voter": true,
+  "words": 1344
+ },
+ "kohn": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support the increase in the federal funds rate today.",
+  "quote_ok": true,
+  "note": "Supports the hike; signals likely further firming at next meeting, hawkish lean with no reservations.",
+  "voter": true,
+  "words": 1003
+ },
+ "lacker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support a \u00bc point move today, Mr. Chairman, and I support the language in this statement.",
+  "quote_ok": true,
+  "note": "Supports the adopted 25bp hike and statement; his one dissent concerned the foreign currency operation, not policy.",
+  "voter": true,
+  "words": 866
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "With this outlook and this set of risks, we believe some further tightening of monetary policy is necessary with another small move today and a signal that some further tightening is probable.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike and signals further tightening, expressing modest inflation concern; no reservations voiced.",
+  "voter": true,
+  "words": 1030
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "And I also support fully your recommendation with respect to the 25 basis point move and with respect to the language, and I agree with the Vice Chairman's comments that the discussion about what we should vote on is very important.",
+  "quote_ok": true,
+  "note": "Explicitly supports the 25bp hike and statement language; mentions downside risks but no reservations about the action.",
+  "voter": true,
+  "words": 930
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I still think so. If monetary policy is a combination of science and art, I think we're now out of the laboratory and inside the art studio, and having flexibility as we go forward is highly desirable to me.",
+  "quote_ok": true,
+  "note": "Supports the hike; leans hawkish by noting upside inflation risks and favoring a possible surtax, but no serious reservations.",
+  "voter": true,
+  "words": 553
+ },
+ "guynn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "All things considered, I think we have to be reasonably comfortable with the outlook and the policy path we have been on, but I look forward to discussions of policy and the way we communicate what we see ahead.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike implicitly; discusses regional and national conditions, no explicit vote-level reservation about the adopted action.",
+  "voter": true,
+  "words": 1223
+ },
+ "olson": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I suggest that we make the obvious move and raise our target \u00bc point but not be any more definitive or predictive than necessary in the accompanying statement.",
+  "quote_ok": true,
+  "note": "Explicitly supports the 25bp hike and the statement, with no serious reservations.",
+  "voter": true,
+  "words": 414
+ },
+ "bies": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The inflation numbers ticking up to 2.2 percent gave me a bit of pause.",
+  "quote_ok": true,
+  "note": "Supported the 25bp hike; voiced mild inflation concern and housing-debt worries, no explicit dissent or hawkish push.",
+  "voter": true,
+  "words": 797
+ }
+}

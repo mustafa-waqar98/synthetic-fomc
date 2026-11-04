@@ -1,0 +1,21 @@
+{
+ "member": "barr",
+ "date": "2023-11-28",
+ "source": "corpus/speeches/barr/20231128a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This historic update reflects years of public engagement and several rounds of rulemaking by the Board, FDIC, and OCC.",
+   "note": "Speech is on CRA rulemaking, not monetary policy; no macro stance expressed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We now need to turn our attention to building awareness of the opportunities introduced by the new regulations, and to supporting their clear and consistent implementation.",
+   "note": "Supervisory priority on CRA implementation; not related to rate or inflation views."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

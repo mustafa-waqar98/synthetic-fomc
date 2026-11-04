@@ -1,0 +1,75 @@
+{
+ "member": "bowman",
+ "date": "2024-04-05",
+ "source": "corpus/speeches/bowman/20240405a.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "I supported keeping the target range for the federal funds rate at 5-1/4 to 5-1/2 percent and continuing to reduce our securities holdings.",
+   "note": "Supports continued balance sheet runoff at the latest meeting."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "However, we are still not yet at the point where it is appropriate to lower the policy rate",
+   "note": "Favors holding the policy rate steady, not cutting yet."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "While it is not my baseline outlook, I continue to see the risk that at a future meeting we may need to increase the policy rate further should progress on inflation stall or even reverse.",
+   "note": "Open to a hike if disinflation stalls; hawkish tilt."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Reducing our policy rate too soon or too quickly could result in a rebound in inflation, requiring further future policy rate increases to return inflation to 2 percent over the longer run.",
+   "note": "Warns against premature cuts, citing inflation rebound risk."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I continue to see a number of upside risks to inflation.",
+   "note": "Concerned about upside inflation risks, though baseline is decline."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "At its current setting, our monetary policy stance is restrictive and appears to be appropriately calibrated to reduce inflationary pressures.",
+   "note": "Views current policy as restrictive but appropriately calibrated."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "We have seen significant progress on lowering inflation over the past year while economic activity and the labor market have remained strong.",
+   "note": "Sees labor market as strong, not a concern."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Geopolitical developments could also pose upside risks to inflation, including the risk of spillovers from geopolitical conflicts",
+   "note": "Treats geopolitical supply risks as meaningful inflation upside."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Another upside inflation risk I see is from additional fiscal stimulus or a higher spend-out rate from existing and new appropriations.",
+   "note": "Fiscal stimulus seen as adding to inflation pressure."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "it is quite possible that the level of the federal funds rate consistent with low and stable inflation will be higher than before the pandemic.",
+   "note": "Believes neutral rate may be structurally higher, implying fewer cuts."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "it is also necessary that our communications explain not only how the economic outlook affects our monetary policy decisions",
+   "note": "Favors communications explaining the reaction function and risks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

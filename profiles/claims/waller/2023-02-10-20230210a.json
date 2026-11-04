@@ -1,0 +1,39 @@
+{
+ "member": "waller",
+ "date": "2023-02-10",
+ "source": "corpus/speeches/waller/20230210a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To me, a crypto-asset is nothing more than a speculative asset, like a baseball card.",
+   "note": "Views crypto-assets as purely speculative, with value driven by belief."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "if you buy crypto-assets and the price goes to zero at some point, please don't be surprised and don't expect taxpayers to socialize your losses.",
+   "note": "Opposes taxpayer bailouts of crypto investment losses."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I'm supportive of prudent innovation in the financial system, while at the same time concerned about banks engaging in activities that present a heightened risk of fraud and scams",
+   "note": "Supports innovation but wants tight bank oversight of crypto activity."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "While it is critical that we ensure that the financial stability risks associated with crypto-assets are mitigated",
+   "note": "Treats crypto financial stability risks as a priority to mitigate."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Doing so will ensure we do not unduly limit the development and potential future uses of the positive features of the crypto ecosystem.",
+   "note": "Cautions against overly broad crypto regulation that stifles innovation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

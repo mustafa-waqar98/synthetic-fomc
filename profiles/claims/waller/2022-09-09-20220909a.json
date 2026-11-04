@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2022-09-09",
+ "source": "corpus/speeches/waller/20220909a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "inflation is far too high, and it is too soon to say whether inflation is moving meaningfully and persistently downward.",
+   "note": "Views inflation as far too high and not yet clearly falling"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I support continued increases in the FOMC's policy rate and, based on what I know today, I support a significant increase at our next meeting on September 20 and 21",
+   "note": "Backs another significant hike at the September meeting"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Because of the strong labor market, right now there is no tradeoff between the Fed's employment and inflation objectives, so we will continue to aggressively fight inflation.",
+   "note": "Sees labor market as strong, freeing focus to fight inflation"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "I believe forward guidance is becoming less useful at this stage of the tightening cycle.",
+   "note": "Prefers data dependence over explicit forward guidance now"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "The policy rate will have to move meaningfully above this neutral level to further restrain aggregate demand and put more downward pressure on prices.",
+   "note": "Sees policy needing to move well above neutral to restrain demand"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "One thing that is more predictable and has a significant effect on tightening policy over time is the shrinking of the Fed's holdings of assets",
+   "note": "Views ongoing balance sheet runoff as a useful tightening tool"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I expect that getting inflation to fall meaningfully and persistently toward our 2 percent target will require increases in the target range for the federal funds rate until at least early next year.",
+   "note": "Expects rate increases to continue into early 2023"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In that case, I would support our policy rate peaking near 4 percent.",
+   "note": "Conditional peak rate around 4 percent under a baseline path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To me, this means that the public retains confidence that the Fed will be able to rein in inflation in the medium term.",
+   "note": "Takes stable long-term expectations as evidence of Fed credibility"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

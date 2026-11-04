@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2024-04-18",
+ "source": "corpus/speeches/bowman/20240418a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "And we must be cautious not to cross the line from supervisor to member of the management team and avoid interfering with the decisionmaking of bank management.",
+   "note": "Bowman opposes supervisors intruding on bank management decisions."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should be cautious that these changes do not distract banks or supervisors from focusing on core and emerging risks or impair the long-term viability of the banking system\u2014especially for mid-sized and smaller banks.",
+   "note": "Concerned supervisory changes could harm mid-sized and smaller banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We must also ensure that liquidity requirements and supervisory expectations are commensurate with the bank's size, complexity, and risk profile.",
+   "note": "Favors tailoring supervision and liquidity rules to bank risk profile."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Conducting supervision in a manner that respects due process and provides transparency around supervisory expectations goes a long way in accomplishing these goals.",
+   "note": "Emphasizes due process and transparency in supervision."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

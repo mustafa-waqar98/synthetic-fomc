@@ -1,0 +1,45 @@
+{
+ "member": "barr",
+ "date": "2023-07-18",
+ "source": "corpus/speeches/barr/20230718a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We believe that the disparate impact test is an important tool to ensure that lending decisions are fair.",
+   "note": "Supports disparate impact as a core fair lending enforcement tool."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While these technologies have enormous potential, they also carry risks of violating fair lending laws and perpetuating the very disparities that they have the potential to address.",
+   "note": "Sees AI and machine learning lending as promising but risky for fair lending."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These risks are amplified when a model is opaque and lacks a sufficient degree of explainability\u2014the degree to which the bank can understand how data, variables, and other features inform the credit decisions.",
+   "note": "Wants explainable credit models; opacity amplifies fair lending risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Use of machine learning or other artificial intelligence may perpetuate or even amplify bias or inaccuracies inherent in the data used to train the system",
+   "note": "Concern that AI models can amplify bias present in training data."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am fully supportive of both these proposals because homeownership is an important way for families to build wealth, and we should give them every opportunity to share in those benefits.",
+   "note": "Strong support for automated valuation and appraisal reform proposals."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Fair lending is safe and sound lending.",
+   "note": "Views fair lending compliance as integral to prudent bank supervision."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

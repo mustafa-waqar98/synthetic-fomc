@@ -1,0 +1,63 @@
+{
+ "member": "barr",
+ "date": "2023-10-02",
+ "source": "corpus/speeches/barr/20231002a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "In my view, the most important question at this point is not whether an additional rate increase is needed this year or not, but rather how long we will need to hold rates at a sufficiently restrictive level to achieve our goals.",
+   "note": "Favors holding rates at a restrictive level for a while, not further hikes"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I expect that the full effects of past tightening are yet to come in the months ahead.",
+   "note": "Views current policy as restrictive, with lagged effects still to arrive"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I strongly agree with the point that Chair Powell has made often, which is that without price stability, the economy does not work for anyone.",
+   "note": "Strongly prioritizes price stability, though not framed as alarm"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Of course, the labor market is tight and the data show that employment continued to expand through August, but incoming data also suggest we are making progress on bringing labor demand and supply back into better balance.",
+   "note": "Sees labor market as tight but rebalancing, not a major worry"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I expect this below-trend growth will be associated with some further softening in the labor market.",
+   "note": "Expects some labor market softening from restrictive policy"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "We are being helped by improvements in supply.",
+   "note": "Credits supply improvements for easing inflation, not a policy trigger"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I will continue to evaluate a range of incoming data as I make my assessments at upcoming meetings.",
+   "note": "Data-dependent approach, no explicit forward guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Monetary policy cannot be indifferent to financial stability risks.",
+   "note": "Middle-ground view: monetary policy should account for financial stability"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Therefore, monetary policymakers are generally best served by focusing squarely on their macroeconomic objectives.",
+   "note": "Generally prefers using other tools for financial stability over rate policy"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

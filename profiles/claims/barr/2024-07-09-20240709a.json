@@ -1,0 +1,33 @@
+{
+ "member": "barr",
+ "date": "2024-07-09",
+ "source": "corpus/speeches/barr/20240709a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Banks must have controls to manage risks and prevent violations of law, and their approach must keep pace with the growth of new products and services.",
+   "note": "Supervisory view: bank risk controls must keep pace with innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Durably supporting financial inclusion means ensuring that necessary controls grow in step.",
+   "note": "Innovation's inclusion benefits depend on matching risk controls."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We do see great promise to improve financial access when innovation is done with the appropriate risk controls in place.",
+   "note": "Conditional optimism about alternative data and innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "For example, regulators will need to be diligent so that the entities to which consumers grant access to their data safeguard privacy and data security.",
+   "note": "Emphasizes consumer data privacy and security oversight by regulators."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

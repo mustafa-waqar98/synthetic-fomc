@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2015-11-20",
+ "source": "corpus/speeches/powell/20151120a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But it isn't satisfying to me to say that the market worked as it was intended to.",
+   "note": "Views October 2014 Treasury volatility as a genuine concern, not a benign event."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The real question is whether there are dynamics at play here that are likely to produce more episodes of sudden, outsized volatility without any obvious cause.",
+   "note": "Worries that structural dynamics could generate repeated unexplained volatility spikes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulators are not necessarily well placed to dictate specific trading structures.",
+   "note": "Prefers market-led experimentation over regulatory mandates on market structure."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should have strong evidence that any change in structure represents an improvement before implementing it on a wide scale.",
+   "note": "Demands strong evidence before adopting structural changes broadly."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

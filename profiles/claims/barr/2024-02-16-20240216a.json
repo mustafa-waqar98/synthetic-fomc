@@ -1,0 +1,45 @@
+{
+ "member": "barr",
+ "date": "2024-02-16",
+ "source": "corpus/speeches/barr/20240216a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The banking system is sound and resilient, and supervisors have been on the frontlines to help ensure it remains that way.",
+   "note": "Views the banking system as sound; supervision-focused, not a monetary policy signal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Higher capital or liquidity requirements can serve as an important safeguard until risk controls improve, and they can focus management's attention on the most critical issues.",
+   "note": "Supports temporary add-on capital or liquidity requirements for weak firms."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we continue to evaluate whether we should temporarily require additional capital or liquidity beyond regulatory requirements where the firm has trouble in managing its risks.",
+   "note": "Open to temporary capital or liquidity add-ons for firms with risk-management problems."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the case of SVB, supervisors delayed action to gather more evidence even as weaknesses were growing.",
+   "note": "Admits supervisors acted too slowly; motivates faster, more forceful supervision."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In a market economy, poorly run firms should go out of business.",
+   "note": "Accepts bank failures as market discipline; supervision need not prevent all failures."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These actions do not represent a change in policy; they reflect the impact of the changing economic, interest rate, and financial environment on a bank's financial resources.",
+   "note": "Frames increased enforcement as a response to conditions, not a policy shift."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

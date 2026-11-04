@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2020-09-30",
+ "source": "corpus/speeches/bowman/20200930a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "Looking ahead, continued monetary and targeted fiscal policy support will likely be needed.",
+   "note": "Calls for continued monetary support, favoring accommodation over tightening."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "while unemployment remains quite high",
+   "note": "Notes unemployment is still very high despite encouraging recovery data."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "it is likely that margins will remain under pressure given the low interest rate environment",
+   "note": "Describes the low-rate environment as currently accommodative for banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Asset prices in particular, remain vulnerable to significant price declines should the pandemic seriously worsen.",
+   "note": "Flags financial stability risk from asset price declines if pandemic worsens."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These banks may benefit from further regulatory relief, without undermining the goals of safety and soundness, consumer protection, and financial stability.",
+   "note": "Favors further regulatory relief for smaller banks while keeping stability goals."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

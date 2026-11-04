@@ -1,0 +1,21 @@
+{
+ "member": "powell",
+ "date": "2021-11-08",
+ "source": "corpus/speeches/powell/20211108a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Mothers of small children were more likely to exit the labor force during the pandemic compared with previous periods.",
+   "note": "Concerned about mothers' labor force exits, a distributional issue rather than aggregate weakness"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Long-standing disparities weigh on the productive capacity of our economy, which can only realize its full potential if everyone has a solid chance to contribute to, and to reap the benefits of, broad-reaching prosperity.",
+   "note": "Views gender and other disparities as constraining the economy's productive capacity"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

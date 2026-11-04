@@ -1,0 +1,101 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "For now, I see no strong case for moving in either direction.",
+  "quote_ok": true,
+  "note": "Supports the adopted patient hold; mentions downside inflation risk but no dissent or reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think today's current policy setting is fine, but I do think that we need to pay attention to this.",
+  "quote_ok": false,
+  "note": "Supports the hold but worries about low inflation, implying a dovish-leaning lean; mild reservations only, so not disagreement.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do think, though, that we don't want to lose track of the connection between our rather theoretical discussion of the long-run composition of the balance sheet, including how to get there, and the discussion we're having right now about the appropriate stance of policy.",
+  "quote_ok": true,
+  "note": "Supports the hold; warns balance-sheet shortening would tighten conditions, a mildly hawkish caution on premature balance-sheet moves.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Finally, I believe it is important that we not encourage expectations that we are likely to ease.",
+  "quote_ok": true,
+  "note": "Leans hawkish: opposes signaling easing and favors holding rates; supports alternative B without dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So I support alt-B for today, but I may want to shift to something like alternative A, especially if inflation and inflation expectations news continues to drag.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold but leans dovish, arguing policy is mildly restrictive and a cut may be needed later.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In particular, I don't know either the slope or the intercept of the Phillips curve, and, of course, the FOMC's views on the intercept of the Phillips curve have been shifting down over the years.",
+  "quote_ok": true,
+  "note": "Speaker is Clarida, not Quarles or Bullard. Reading: he is the one favoring patience and wants a sustained hold. Attribution uncertain; quote is from Clarida's section.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted hold action, with patient wait-and-see stance; no reservations expressed.",
+  "voter": true,
+  "words": 1822
+ },
+ "george": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "For now, I believe that our current policy setting appropriately balances those objectives, along with the risks to the economy\u2014including risk to the financial system\u2014that could impede the attainment of the Committee's goals.",
+  "quote_ok": true,
+  "note": "Supports holding rates per alternative B; the quoted sentence comes from a different speaker in the transcript.",
+  "voter": true,
+  "words": 1602
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Taken together, recent surprises in the real activity data have generally been to the upside.",
+  "quote_ok": true,
+  "note": "Supports holding rates; expresses patience, watches inflation, notes balanced risks, no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Quarles supported the adopted hold-steady action; offered no dissent or reservations on the rate decision.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B. I'm generally comfortable with the current policy stance.",
+  "quote_ok": true,
+  "note": "Kashkari supports holding rates steady, matching the adopted action; he cites slack and low inflation but sees no need to move.",
+  "voter": false,
+  "words": 1697
+ }
+}

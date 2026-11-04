@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2020-04-09",
+ "source": "corpus/speeches/powell/20200409a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "We are moving with alarming speed from 50-year lows in unemployment to what will likely be very high, although temporary, levels.",
+   "note": "Very worried about the sharp rise in unemployment"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "To those ends, we have lowered interest rates to near zero in order to bring down borrowing costs.",
+   "note": "Supports maximal easing, rates cut to near zero"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "We have also committed to keeping rates at this low level until we are confident that the economy has weathered the storm and is on track to achieve our maximum-employment and price-stability goals.",
+   "note": "Favors explicit commitment on the path of rates"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "by providing a measure of relief and stability during this period of constrained economic activity",
+   "note": "Describes current policy as providing relief, i.e. accommodative"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "We will continue to use these powers forcefully, proactively, and aggressively until we are confident that we are solidly on the road to recovery.",
+   "note": "Committed to aggressive, sustained use of emergency lending"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I would stress that these are lending powers, not spending powers.",
+   "note": "Views Fed limited to lending; fiscal support must come from Congress"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But there will also be entities of various kinds that need direct fiscal support rather than a loan they would struggle to repay.",
+   "note": "Recognizes some needs require fiscal rather than Fed tools"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

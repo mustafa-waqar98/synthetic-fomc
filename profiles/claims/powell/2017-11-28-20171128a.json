@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2017-11-28",
+ "source": "corpus/speeches/powell/20171128a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "We expect interest rates to rise somewhat further and the size of our balance sheet to gradually shrink.",
+   "note": "Expects further gradual rate hikes; leans toward tightening, not a forceful hike."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "We expect interest rates to rise somewhat further and the size of our balance sheet to gradually shrink.",
+   "note": "Supports gradual balance sheet runoff, i.e., a shrinking balance sheet."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Our aim is to sustain a strong jobs market with inflation moving gradually up toward our target.",
+   "note": "Describes the jobs market as strong and aims to sustain it."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Our aim is to sustain a strong jobs market with inflation moving gradually up toward our target.",
+   "note": "Sees inflation below target and rising gradually; no strong worry either way."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "So we must retain the flexibility to adjust our policies in response to economic developments.",
+   "note": "Values predictability but prioritizes flexibility over firm commitments."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we must be prepared to respond decisively and with appropriate force to new and unexpected threats to our nation's financial stability and economic prosperity",
+   "note": "Emphasizes readiness to respond forcefully to unexpected shocks to stability."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We will continue to consider appropriate ways to ease regulatory burdens while preserving core reforms",
+   "note": "Supports easing regulatory burden for community banks while keeping core capital and liquidity rules."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

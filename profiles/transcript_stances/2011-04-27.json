@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Chairman Bernanke: Thank you very much.",
+  "quote_ok": false,
+  "note": "Speaker is Chairman Bernanke, who chairs the meeting; remarks concern procedure and wording, not a clear policy stance on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think including the Board of Governors' action in the FOMC statement is confusing and potentially problematic from a governance point of view.",
+  "quote_ok": true,
+  "note": "Speaker favors earlier removal of extended-period language and tighter future policy; his remarks here concern governance, not the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Given inflation developments, I think that time may be sooner than what's priced into the federal funds market, which expects the funds rate to increase in the first half of next year, and very likely sooner than what is in the Tealbook, which assumes no change in the fed funds rate until the third quarter of next year.",
+  "quote_ok": false,
+  "note": "Argues exit should come sooner than markets and Tealbook expect; hawkish, though he doesn't dissent from the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I was tempted to embrace alternative C and to dissent at this meeting; I will not do so.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B) with hawkish reservations about inflation and financial practices; not a dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Over the last several years, I have supported asset purchases as our only option for easing.",
+  "quote_ok": true,
+  "note": "Supports adopted action; remarks focus on exit strategy and balance sheet, not the current policy stance itself.",
+  "voter": true,
+  "words": 1737
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as well, but I should say, I support it with the understanding that paragraph 3 genuinely is communicating neutrality with respect to the potential for adjustment of holdings in one direction or another in the future.",
+  "quote_ok": true,
+  "note": "Supports adopted action; wants neutral language on securities holdings; slightly cautious on inflation but no clear lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I think it is very difficult for them to get back to business as usual.",
+  "quote_ok": true,
+  "note": "Remarks on Japan and Europe; policy position not clearly stated, but he explicitly supports alternative B and finishing the $600 billion purchases.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B.",
+  "quote_ok": true,
+  "note": "Williams explicitly backed alternative B, the adopted action; no reservations stated.",
+  "voter": false,
+  "words": 2228
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B. I support the announced $600 billion of additional asset purchases. I support maintaining the \"extended period\" language.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans dovish, arguing slack keeps inflation low and accommodation should continue.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the continuation of our forward guidance that the federal funds rate is likely to remain exceptionally low for an extended period.",
+  "quote_ok": false,
+  "note": "Speaker is Yellen, not Duke; the excerpt supports the adopted action, with dovish-leaning outlook but no clear reservation.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B, because the economic recovery is too halting and uneven to warrant a substantial shift now in the stance of monetary policy.",
+  "quote_ok": true,
+  "note": "Raskin says exit is premature but favors stopping reinvestment and starting asset sales after liftoff; leans slightly hawkish on exit sequencing, no clear disagreement.",
+  "voter": true,
+  "words": 1947
+ }
+}

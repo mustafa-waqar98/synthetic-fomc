@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2023-10-04",
+ "source": "corpus/speeches/bowman/20231004a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Bank failures demand scrutiny, but bank failures alone do not justify wholesale revisions to the bank regulatory framework.",
+   "note": "Resists sweeping regulatory overhaul after the 2023 bank failures."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Research can protect against over-reactive regulation, especially that which is not efficient, calibrated and tailored to address the actual risks and challenges facing the banking system.",
+   "note": "Favors evidence-based, restrained rulemaking over reactive reform."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The cumulative burden of regulations coupled with extensive supervisory guidance can be a significant headwind for community banks",
+   "note": "Sees cumulative regulatory burden as a serious problem for community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Under our current framework, it appears as if regulators have closed the door to a broad range of potential mergers that are perceived to raise competitive concerns in rural markets",
+   "note": "Criticizes current merger review as too narrow and obstructive."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Clearly, these policies need to change, unless the goal is to facilitate further consolidation of banking products and services into the hands of a few national players.",
+   "note": "Argues merger and competition policy must change to protect community banks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

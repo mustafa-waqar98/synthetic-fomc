@@ -1,0 +1,110 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Rather, we think that in a world in which inflation expectations are well anchored and, therefore, wage\u2013price spirals are a thing of the past, observed year-to- year movements in price inflation are likely to mostly reflect a mix of changes in slack, supply shocks, and idiosyncratic variation, not independent movements in labor cost growth.",
+  "quote_ok": true,
+  "note": "Remarks are about labor costs and inflation modeling, not explicit policy; no stance on the rate decision expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I don't accept the notion that we should necessarily be committed to a project to push up the federal funds rate.",
+  "quote_ok": false,
+  "note": "Leans hawkish-to-dovish: supports hold but resists a normalization path; reads as dovish reservations, not hawkish.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "To me, unless something changes, raising rates in this context wouldn't be normalizing them. It would be \"abnormalizing\" them.",
+  "quote_ok": true,
+  "note": "Leaned dovish: opposed raising rates absent sustained inflation increases; comfortable with the hold.",
+  "voter": false,
+  "words": 802
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Even if we argue that r* is low today, it would also have to trend back toward steady state, sending the policy rate higher in tandem.",
+  "quote_ok": true,
+  "note": "Supports holding rates but argues policy should be higher; leans hawkish, prefers one hike later on good news.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the center of the Committee has, in fact, had a higher hurdle regarding another rate increase than has been perceived, although I don't think it's as high a hurdle as the one that I would fashion.",
+  "quote_ok": true,
+  "note": "Favors tighter policy than adopted, but accepted the hold; wants clearer communication, mentions possible future dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Our thinking is heavily influenced by the nature of the forecast that we get from the staff in the SEP process.",
+  "quote_ok": true,
+  "note": "Argues for flexibility and possible July move, but does not oppose the adopted hold; leans hawkish.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B with no changes.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; leans dovish, stressing downside risks and a shallow, gradual path.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So, all else being equal, in light of where we are on our dual-mandate goals and in light of the progress I anticipate seeing over the next year or two, I think that's an economic situation that would call for a continued gradual removal of accommodation being appropriate.",
+  "quote_ok": true,
+  "note": "Supports the hold but leans hawkish, favoring gradual removal of accommodation later this year; no serious disagreement.",
+  "voter": false,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B. It is appropriate to wait to see whether the employment report was anomalous.",
+  "quote_ok": true,
+  "note": "Supports adopted hold; leans hawkish, favoring possible July tightening and gradual removal of accommodation.",
+  "voter": true,
+  "words": 1104
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supported the adopted hold; leaned toward patience but signaled no serious reservations about the action.",
+  "voter": true,
+  "words": 1442
+ },
+ "george": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Because monetary policy affects the economy with a lag, steps to withdraw accommodation ought to be initiated before our goals are fully reached.",
+  "quote_ok": false,
+  "note": "Favored a hike via alternative C; supported B only reluctantly, citing May jobs and U.K. risks, so hawkish reservations.",
+  "voter": true,
+  "words": 963
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In light of my outlook and the risks, I believe a gradual upward path of interest rates over the forecast horizon remains appropriate.",
+  "quote_ok": true,
+  "note": "Leans hawkish: wants earlier rate hikes, but accepts holding at this meeting given Brexit risk, without serious objection.",
+  "voter": true,
+  "words": 2500
+ }
+}

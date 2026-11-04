@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think this proposal is a wimpy response to data that don\u2019t require action.",
+  "quote_ok": true,
+  "note": "Speaker opposed the adopted reinvestment-in-Treasuries action, preferring B2; argued for no change and rejected MBS reinvestment, so leans hawkish relative to adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "At a minimum, offsetting the shrinkage of our balance sheet by reinvesting maturing agency debt and agency MBS would seem appropriate in order to keep the policy setting from automatically moving in a tightening direction as the economy weakens.",
+  "quote_ok": false,
+  "note": "Argues for more accommodation (reinvest agency proceeds), supporting the adopted action's balance-sheet hold; no dissent noted.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support paragraph 4 with the longer-term Treasuries provision.",
+  "quote_ok": true,
+  "note": "Supported the adopted action but leaned hawkish on the promise-to-stay-low language; wanted Treasuries-only reinvestment as a step toward normalization.",
+  "voter": true,
+  "words": 1603
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I worry that economic growth that barely attains potential, coupled with extremely high unemployment, may begin to affect the longer-run health of the economy.",
+  "quote_ok": true,
+  "note": "Rosengren supports adopted action but wants more accommodation options; leans dovish on mortgage purchases, not explicit disagreement.",
+  "voter": true,
+  "words": 1417
+ },
+ "pianalto": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "In this environment, if we are surprised to the downside, our limited and untested policy tools raise the risk that we would find it even more difficult to achieve our objectives.",
+  "quote_ok": true,
+  "note": "Leans dovish: skewed-to-downside risks, weaker-recovery scenario could justify more aggressive response; supports adopted action, no stated disagreement.",
+  "voter": true,
+  "words": 1196
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I do not construe the hurdle as low.",
+  "quote_ok": true,
+  "note": "Warsh opposed the adopted reinvestment-in-Treasuries language, favoring MBS reinvestment; leaned hawkish on Treasury purchases, citing risk of signaling more easing.",
+  "voter": true,
+  "words": 2463
+ },
+ "hoenig": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "To ease policy in an improving economy, as we are proposing here, is, I think, unwise.",
+  "quote_ok": false,
+  "note": "Dissented; argued for less accommodation, opposing extended-period language and reinvestment of principal into Treasuries.",
+  "voter": true,
+  "words": 2356
+ },
+ "kohn": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "So I would have regretted more not trying what we could try than trying and not succeeding.",
+  "quote_ok": false,
+  "note": "Argued for further easing via MBS reinvestment in Treasuries, supporting the action with a larger expansion of accommodation.",
+  "voter": true,
+  "words": 2342
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I don't think this action will alter either the outlook or the outcome in any appreciable way.",
+  "quote_ok": true,
+  "note": "Supports adopted action but with real reservations about its effectiveness and possible misinterpretation; hawkish-leaning on threshold.",
+  "voter": true,
+  "words": 1750
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I can support alternative B for a lot of the reasons that Sandy and Kevin have already mentioned.",
+  "quote_ok": true,
+  "note": "Supports the adopted action (alternative B-style reinvestment in Treasuries); also urges broader tool consideration.",
+  "voter": true,
+  "words": 2500
+ }
+}

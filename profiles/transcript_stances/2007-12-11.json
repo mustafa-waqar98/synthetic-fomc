@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If the choice were between 0 and 50 basis points, I would be very tempted to do 50 basis points.",
+  "quote_ok": true,
+  "note": "Favored larger 50bp cut but recommended 25bp adopted action; reservations about signaling and inflation expectations, so mild hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the action and language of alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted 25bp cut and statement, though with a view that more easing may follow.",
+  "voter": true,
+  "words": 1727
+ },
+ "geithner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the reduction in the fed funds rate of 25 basis points and the language in alternative B for almost all the reasons that were raised around the table.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted 25bp cut and statement; no reservations about the action itself.",
+  "voter": true,
+  "words": 2147
+ },
+ "poole": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think it is very important to look at the level of rates as well as the spreads, and I insert the comment\u2014and I notice you\u2019re nodding your head \u201cyes\u201d\u2014that the rates on high-quality paper have in general come down.",
+  "quote_ok": true,
+  "note": "Opposed the swap line as unnecessary and feared intervention signals; implicitly hawkish on easing, though he dissented on the swap, not the rate cut.",
+  "voter": true,
+  "words": 2061
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor a \u00bc point reduction in the fed funds rate today.",
+  "quote_ok": true,
+  "note": "Supports adopted 25bp cut; favors it over 50bp, reservations about inflation and possible further easing noted.",
+  "voter": true,
+  "words": 2244
+ },
+ "hoenig": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I am uneasy about lowering rates into a rising inflation environment, and I think we should have allowed more time for the 75 basis points to work.",
+  "quote_ok": true,
+  "note": "Hoenig leaned hawkish, uneasy with cuts amid inflation risk; accepted 25bp only reluctantly, opposing 50bp.",
+  "voter": true,
+  "words": 1323
+ },
+ "rosengren": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "This seems to be the appropriate time to take significant further action, knowing that, should the economy perform much better than we currently anticipate, we could be equally nimble in raising rates as appropriate.",
+  "quote_ok": true,
+  "note": "Dissented for a 50bp cut; argued for decisive, aggressive easing versus the adopted 25bp move.",
+  "voter": true,
+  "words": 778
+ },
+ "mishkin": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think that there is a significant probability that things will go south.",
+  "quote_ok": false,
+  "note": "Preferred 50bp cut (alternative A) over adopted 25bp, but accepted the adopted action for consensus; dovish reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as is.",
+  "quote_ok": true,
+  "note": "Speaker is Warsh; the closing remarks reflect the policy vote, not the adopted 25bp action. Adopted action matches alternative B, so supportive.",
+  "voter": false,
+  "words": 2452
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I favor a 25 basis point reduction with the other actions that we will be taking with respect to liquidity\u2014the TAF and the swap.",
+  "quote_ok": true,
+  "note": "Explicitly supports the 25bp cut adopted; expresses worry about housing and credit but no reservations.",
+  "voter": true,
+  "words": 2004
+ }
+}

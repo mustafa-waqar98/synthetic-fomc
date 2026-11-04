@@ -1,0 +1,45 @@
+{
+ "member": "jefferson",
+ "date": "2022-11-17",
+ "source": "corpus/speeches/jefferson/20221117a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Low inflation is key to achieving a long and sustained expansion\u2014an economy that works for all.",
+   "note": "Frames low inflation as essential; strong concern about inflation's costs"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "as the economy has recovered, strong demand and a variety of supply constraints have contributed to the fastest increases in consumer prices since the early 1980s.",
+   "note": "Describes recent inflation as the fastest since early 1980s, a serious problem"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "inflation directly erodes the purchasing power of their savings.",
+   "note": "Stresses direct harm from inflation to households' purchasing power"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Today, while material disparities in unemployment rates along racial lines persist, these disparities have almost returned to the narrower ranges we saw just before the pandemic.",
+   "note": "Labor market recovered near pre-pandemic strength; little labor worry"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Pursuing our dual mandate is the best way for the Federal Reserve to promote widely shared prosperity.",
+   "note": "Sees dual mandate pursuit as the core contribution of monetary policy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But monetary policy cannot address these issues directly.",
+   "note": "Limits monetary policy's reach to inflation and employment outcomes"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

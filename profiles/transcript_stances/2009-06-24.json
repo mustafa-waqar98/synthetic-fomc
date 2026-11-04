@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I would recommend dropping the last sentence.",
+  "quote_ok": true,
+  "note": "Bernanke supports the adopted statement, recommending alternative B and striking the exit-signaling sentence; no reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we have to be really clear on that, or else we are going to confuse people into thinking we're about to exit because we're talking about our ability to exit.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish on exit communication, wary of signaling early tightening.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I support the language of alternative B without the bracketed sentence.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; mild hawkish concern about removing inflation sentence, but no serious reservation.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I don't think expanding our purchases makes any sense now, given the stabilization of the economy, the diminution of concerns about deflation, and the emergence of some scattered concerns about inflation.",
+  "quote_ok": false,
+  "note": "Supports adopted action but leans hawkish, favoring lower purchase paths and earlier exit planning.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I guess I'm more persuaded\u2014although the continued staff analysis will be helpful on this\u2014that it's likely to be more contemporaneous; that is, when we decide that we need to tighten, we can bring these tools to bear quickly and may not have to signal very much in advance.",
+  "quote_ok": true,
+  "note": "Speaker explicitly prefers alternative B and says they are comfortable with the adopted statement; no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I can support it as it's presented.",
+  "quote_ok": true,
+  "note": "Supports the adopted statement; prefers stay-the-course, but notes it is not withdrawing stimulus and favors conditional exit planning.",
+  "voter": true,
+  "words": 1060
+ },
+ "tarullo": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "I would be prepared to go along with alternative B.",
+  "quote_ok": false,
+  "note": "Leaned dovish, wanted more purchases via stretching Treasury program; accepted adopted action with reservations about language and policy.",
+  "voter": true,
+  "words": 2063
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I\u2019m exceptionally uncomfortable with expanding asset purchases, particularly now.",
+  "quote_ok": true,
+  "note": "Opposes expanding purchases and is uncomfortable with the Treasury buying program, though he supports the adopted action without explicitly opposing it.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I think we need to do all that we can to avoid creating the impression that we intend to raise the federal funds rate any time soon.",
+  "quote_ok": true,
+  "note": "Supports adopted alternative B but leans hawkish on exit-strategy language; wants it removed or softened, and prefers the wording shift.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I'm generally in favor of the proposal, but I wonder if one option might be to raise the minimum rate for TAF at the same time we increase the spread on the primary credit, so that we'd be treating the two different types of borrowers the same way.",
+  "quote_ok": true,
+  "note": "Speaker discusses liquidity facilities, exit tools, and reserves; supports the adopted action, offering no clear accommodation or tightening stance.",
+  "voter": true,
+  "words": 2048
+ }
+}

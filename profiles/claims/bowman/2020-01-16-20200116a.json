@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2020-01-16",
+ "source": "corpus/speeches/bowman/20200116a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Unemployment is the lowest it has been in 50 years, and FOMC participants expect it to remain low.",
+   "note": "Sees unemployment at multi-decade lows, not a concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "One of the most remarkable features of the current economic expansion has been the vitality and resilience of the U.S. job market.",
+   "note": "Describes the job market as strong and resilient."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation has been muted and is expected to rise gradually to the FOMC's 2 percent objective.",
+   "note": "Sees inflation as subdued, below target, not a worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I should add that housing activity is also being supported by interest rates that remain quite low by historical standards",
+   "note": "Views current rates as low and supportive of growth."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it's extremely difficult to find and hire workers, skilled or otherwise.",
+   "note": "Flags acute construction labor shortages as a key challenge."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The second challenge I want to highlight relates to the declining presence of community banks in the consumer real estate mortgage market.",
+   "note": "Concerned about community banks exiting mortgage lending due to regulation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I remain optimistic about the outlook for housing.",
+   "note": "Positive outlook for housing sector growth."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

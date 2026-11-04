@@ -1,0 +1,45 @@
+{
+ "member": "cook",
+ "date": "2024-10-01",
+ "source": "corpus/speeches/cook/20241001a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "My hope is that rising productivity gains will serve as a counterweight to inflation going forward.",
+   "note": "Sees productivity gains as offsetting inflation pressure; mildly unconcerned."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "it could help constrain unit labor costs and inflation in the long run",
+   "note": "Views AI-driven productivity as a long-run disinflationary force."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "it becomes harder to imagine entire positions becoming redundant.",
+   "note": "Doubts widespread job displacement from AI; not a major labor worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "adjustments in the labor market that follow as the economy adapts to technical change can affect maximum employment.",
+   "note": "Acknowledges AI-driven labor adjustments as a relevant employment consideration."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I anticipate an acceleration in productivity grounded in the impressive advances in AI, but substantial uncertainty attends that forecast.",
+   "note": "Expects productivity acceleration but with high uncertainty; no clear policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "there is tremendous uncertainty about AI's implications.",
+   "note": "Emphasizes deep uncertainty about AI's macroeconomic effects."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

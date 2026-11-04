@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2023-02-13",
+ "source": "corpus/speeches/bowman/20230213a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Let me begin with the FOMC's effort to lower inflation, which continues to be much too high.",
+   "note": "Strongly worried that inflation remains far too high."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I expect that ongoing increases will be appropriate to bring the federal funds rate to a sufficiently restrictive level and that it will need to remain there for some time to restore price stability.",
+   "note": "Favors continued rate hikes and a prolonged restrictive stance."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I expect that ongoing increases will be appropriate to bring the federal funds rate to a sufficiently restrictive level",
+   "note": "Policy not yet sufficiently restrictive; wants further tightening."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "labor demand exceeds the supply of available workers, which is leading employers to increase wages in an effort to retain and attract workers.",
+   "note": "Sees labor market as tight, adding upward inflation pressure."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "The ongoing tightness in the labor market puts upward pressure on inflation, even if some components of inflation moderate due to improvements in supply-side factors.",
+   "note": "Discounts supply-side improvements; focuses on demand-driven inflation."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I see the costs and risks of allowing inflation to persist as far greater.",
+   "note": "Views persistent inflation as the larger risk versus tightening costs."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "my views on the future path of monetary policy will continue to be informed by the incoming data and its implications for the outlook.",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "reducing our balance sheet holdings of Treasury and agency mortgage-backed securities.",
+   "note": "Describes balance sheet runoff as part of the forceful tightening path."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

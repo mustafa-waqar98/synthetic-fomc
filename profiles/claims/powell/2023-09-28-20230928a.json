@@ -1,0 +1,21 @@
+{
+ "member": "powell",
+ "date": "2023-09-28",
+ "source": "corpus/speeches/powell/20230928a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "When my colleagues and I publish our projections for the most likely path for the economy and interest rates, as we did a couple of weeks ago, one of our goals is to influence spending and investment decisions today and in the months ahead.",
+   "note": "Values publishing projections of the rate path to shape spending decisions."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That will only be the case if people understand what we are saying and what it means for their own finances.",
+   "note": "Stresses that Fed communication must be understood by the public to work."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

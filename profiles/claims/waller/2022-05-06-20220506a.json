@@ -1,0 +1,51 @@
+{
+ "member": "waller",
+ "date": "2022-05-06",
+ "source": "corpus/speeches/waller/20220506a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "When inflation broke loose in March 2021, even though I had expected it to run above 2 percent in 2021 and 2022, I never thought it would reach the very high levels we have seen in recent months.",
+   "note": "Describes inflation as far above expectations; implies strong concern now."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "we needed to \"go early and go fast\" on tapering our asset purchases to position ourselves for rate hikes in 2022 should we need to tighten policy.",
+   "note": "Advocated early tapering and hikes; leaning hawkish in 2021."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The 2-year Treasury yield, which I view as a good market indicator of our policy stance, went from approximately 25 basis points in late September 2021 to 75 basis points by late December.",
+   "note": "Argues forward guidance already tightened financial conditions meaningfully."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Some of us concluded the labor market was healing fast and we pushed for earlier and faster withdrawal of accommodation.",
+   "note": "Speaker's own view: labor market healing fast, not a worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Indeed, I expected it would eventually fade, due to the nature of these shocks.",
+   "note": "Expected inflation drivers to be temporary, so looked through them then."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "In a world of forward guidance, one simply cannot look at the policy rate to judge the stance of policy.",
+   "note": "Strongly relies on forward guidance as a policy tool."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I want to thank the organizers for inviting me to speak here today.",
+   "note": "Placeholder; no scorable view. Remove if filtering strictly."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

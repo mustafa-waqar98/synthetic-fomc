@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "For these reasons, it may be appropriate to hold off raising the target range for the federal funds rate again until we can verify that the recent slowdown in inflation is indeed transitory\u2014something that might not be possible before late in the year, provided economic growth remains moderate.",
+  "quote_ok": false,
+  "note": "Leans hawkish-cautious: supports holding rates now but wants to delay hikes less than an open-ended pause; no formal dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So if financial conditions do not tighten as we desire, then we are likely to have to do more.",
+  "quote_ok": true,
+  "note": "Leans hawkish: sees easing financial conditions as warranting faster removal of accommodation, but supports the hold and the signaled gradual path.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B, though I agree with President Bostic that the inflation language from alternative A is more appropriate, and I would support that change if others were also supportive.",
+  "quote_ok": true,
+  "note": "Supports adopted action but wants stronger inflation language; leans hawkish on rates, dovish on inflation concern.",
+  "voter": true,
+  "words": 1745
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I consider normalization of the federal funds rate to be well under way, the criterion for commencing balance sheet normalization.",
+  "quote_ok": true,
+  "note": "Supports adopted action; favors balance sheet normalization soon, but wants inflation evidence before further rate hikes.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I continue to agree with that view, which is to say that I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold and balance-sheet language; expressed mild reservations about timing but no serious dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe this cyclical effect is likely to be offset\u2014and is being offset to some degree\u2014by the secular forces of technology-enabled disruption and, to a lesser extent, globalization.",
+  "quote_ok": false,
+  "note": "Supports the hold but leans hawkish: sees cyclical wage pressures building, favors patience only, not indefinite easing.",
+  "voter": true,
+  "words": 1971
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B with the \"relatively soon\" modification, and I, too, am comfortable with \"For the time being.\"",
+  "quote_ok": true,
+  "note": "Supported adopted action; leaned hawkish, favoring a rate hike by year-end and balance sheet normalization in September.",
+  "voter": false,
+  "words": 1794
+ },
+ "harker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am on record for supporting three rate hikes this year, but I may need to reconsider that position if the likelihood of the staff's and my July 25\u201326, 2017 forecasts for a gradual rate of return of inflation to target starts to wane.",
+  "quote_ok": false,
+  "note": "Supported holding rates; leans hawkish, favoring three hikes this year, and backs starting balance sheet normalization in September.",
+  "voter": true,
+  "words": 1334
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supported the adopted hold and balance-sheet plan; no reservations about the action itself, though he flagged inflation and financial-stability risks.",
+  "voter": true,
+  "words": 1303
+ },
+ "evans": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I support alternative B today as written and, barring any sharp deterioration in the economic growth or inflation outlooks, the current plans for a September commencement in the balance sheet normalization.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish on rate hikes if inflation improves, but dovish-leaning worry about persistent low inflation.",
+  "voter": true,
+  "words": 1595
+ }
+}

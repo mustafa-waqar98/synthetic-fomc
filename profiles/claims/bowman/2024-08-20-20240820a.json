@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-08-20",
+ "source": "corpus/speeches/bowman/20240820a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "The progress in lowering inflation since April is a welcome development, but inflation is still uncomfortably above the Committee's 2 percent goal.",
+   "note": "Inflation uncomfortably above goal despite progress; moderately concerned"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I will remain cautious in my approach to considering adjustments to the current stance of policy.",
+   "note": "Holds current stance; cautious about any cut in near term"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Should the incoming data continue to show that inflation is moving sustainably toward our 2 percent goal, it will become appropriate to gradually lower the federal funds rate",
+   "note": "Conditional openness to gradual cuts if inflation falls sustainably"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I still see some upside risks to inflation as supply conditions have now largely normalized and any further improvements to supply seem less likely to offset price pressures arising from increasing geopolitical tensions, additional fiscal stimulus, and increased demand for housing due to immigration.",
+   "note": "Upside inflation risks from limited supply offsets and geopolitical pressures"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "There are also risks that the labor market has not been as strong as the payroll data have been indicating, and it appears that the recent rise in unemployment may be exaggerating the degree of cooling in labor markets.",
+   "note": "Sees labor softening and data overstating strength; some concern"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "My baseline outlook is that inflation will decline further with the current stance of monetary policy.",
+   "note": "Current policy restrictive enough to bring inflation down further"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "In my view, we should consider a range of possible scenarios that could unfold when assessing how the FOMC's monetary policy decisions may evolve.",
+   "note": "Monetary policy not on a preset course; data-dependent, no explicit path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My view continues to be that restoring price stability is essential for achieving maximum employment over the longer run.",
+   "note": "Prioritizes price stability as foundation for maximum employment"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

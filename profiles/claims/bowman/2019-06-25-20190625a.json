@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2019-06-25",
+ "source": "corpus/speeches/bowman/20190625a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "One of the most important ways to help MDIs is by reducing regulatory burden.",
+   "note": "Prioritizes reducing regulatory burden on minority and community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We are acting to implement provisions of a new law, S-2155, and reviewing comments on several proposals made in 2018 to ensure they do not unduly burden community banks.",
+   "note": "Supports deregulatory rulemakings tailored to protect community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Bank Exams Tailored to Risk (BETR) program identifies low-risk or, conversely, high-risk activities within state member banks and appropriately streamlines or expands examination work programs commensurate with the identified risk.",
+   "note": "Endorses risk-tailored supervision that streamlines exams for low-risk banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This minimizes the burden for banks that are well managed and directs supervisory resources to higher-risk activities where they are most needed.",
+   "note": "Favors lighter supervision for well-managed banks, focusing resources on risk."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

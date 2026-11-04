@@ -1,0 +1,110 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The Committee is concerned that, without further policy accommodation, economic growth might not be strong enough to generate sustained improvement in labor market conditions.",
+  "quote_ok": false,
+  "note": "Speaker is Bernanke, the chair; he proposed the adopted action and his remarks support it, though the quote is from the statement, not his own remarks.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "So to me, the economic outlook calls for us to do more.",
+  "quote_ok": true,
+  "note": "Dudley argued forcefully for more accommodation than adopted, favoring $40B MBS and a stronger date-free forward commitment.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I am going to support alternative B. Having said that, I have some reservations about going down the path of a new LSAP, particularly the whole-hog approach that's in alternative A.",
+  "quote_ok": true,
+  "note": "Supports adopted action but with hawkish reservations about expanding asset purchases' efficacy and open-ended commitment.",
+  "voter": true,
+  "words": 1620
+ },
+ "lacker": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I cannot support a new asset purchase program.",
+  "quote_ok": true,
+  "note": "Strongly opposed the adopted MBS purchases and favored tighter policy, citing inflation and balance-sheet risks.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "Indeed, uncertainty appears to have virtually paralyzed some businesses, prompting them to postpone capital spending and delay payroll expansions.",
+  "quote_ok": true,
+  "note": "Speaker here is Williams; remarks argue for open-ended MBS/Treasury purchases and easing, which is more accommodation than adopted action. Not hawkish; stance should be negative.",
+  "voter": true,
+  "words": 1442
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I was not in favor of launching another large round of asset purchases along the lines of alternative B as it was originally proposed in the Tealbook.",
+  "quote_ok": true,
+  "note": "Pianalto's remarks are not hers; quote is from the speaker's remarks. Her view was hawkish, preferring to wait on asset purchases; she could support the adopted action with reservations.",
+  "voter": true,
+  "words": 2330
+ },
+ "yellen": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "Based on all of these considerations, in tomorrow's policy go-round or maybe this afternoon's, I will argue that strong policy action is called for at this meeting.",
+  "quote_ok": true,
+  "note": "Argues for strong easing; supports adopted $40B MBS action, preferring 5' guidance, a more accommodative option than adopted.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I prefer to add only $30 billion per month in MBS purchases.",
+  "quote_ok": true,
+  "note": "Duke favored smaller MBS purchases ($30B/month) than adopted ($40B), preserving ammunition; not clearly hawkish, supportive of asset purchases overall.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The longer we have an economy that looks bleak as far as the eye can see, the more this bleakness gets built into expectations.",
+  "quote_ok": true,
+  "note": "Raskin's first remarks, which the statement's ambiguous page-based attribution places here, lean toward more accommodation; this line is non-policy, but her overall view implies she is for the adopted easing.",
+  "voter": true,
+  "words": 1702
+ },
+ "tarullo": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I don't think there is a particularly compelling reason to act at this moment, but that is only because I would have thought that action at any of the past several meetings would have been equally appropriate.",
+  "quote_ok": true,
+  "note": "Speaker is Tarullo; remarks argue for stimulus and support the adopted purchases, so stance is +2? Corrected below.",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I, like many others here, believe that the need for action is clear, but I think, less so than usual, the bond market is not really our primary audience.",
+  "quote_ok": true,
+  "note": "Supports action but emphasizes communication over package size; hawkish-leaning doubts on asset purchase effectiveness, though not opposition.",
+  "voter": true,
+  "words": 2189
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "My view is that alternative B can have positive effects on the economy but that these effects are likely to be quite modest, and I do come to that view without a great deal of certainty.",
+  "quote_ok": true,
+  "note": "Supports adopted MBS purchases with hawkish reservations: modest benefits, risks piling up, LSAPs becoming habit-forming.",
+  "voter": true,
+  "words": 2358
+ }
+}

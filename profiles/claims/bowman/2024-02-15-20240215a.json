@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-02-15",
+ "source": "corpus/speeches/bowman/20240215a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "our pursuit of improvements in the payments system must avoid the temptation to rely on new technology alone",
+   "note": "Technology alone is insufficient; payment improvements depend on policy choices"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "As one who values efficiency, I am generally supportive of opportunities to address unnecessary frictions.",
+   "note": "Supports reducing unnecessary payment frictions, but not all frictions"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "some are necessary while others may not be necessary.",
+   "note": "Distinguishes necessary safeguard frictions from removable ones"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it is a complexity that results from the discretion to apply various compliance frameworks in different jurisdictions.",
+   "note": "Attributes cross-border compliance complexity to national discretion"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Encouraging more cost-effective remittance services could result in a greater proportion of funds reaching the intended recipients",
+   "note": "Favors lowering remittance costs to benefit recipients"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I have long supported responsible innovation that solves specific problems and enables financial service providers to meet the needs of consumers and businesses in a safe and sound manner.",
+   "note": "Supports innovation that is safe, sound, and problem-specific"
+  },
+  {
+   "dimension": "other",
+   "stance": 0,
+   "quote": "Continued collaboration like these efforts across the public and private sectors must support responsible innovation, including a well-defined regulatory perimeter that protects consumers and the broader financial system.",
+   "note": "Wants clear regulatory perimeter alongside innovation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our progress will likely be incremental and slow, requiring a longer-term view.",
+   "note": "Expects gradual, incremental progress on cross-border payments"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

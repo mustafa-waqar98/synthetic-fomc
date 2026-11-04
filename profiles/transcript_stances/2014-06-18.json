@@ -1,0 +1,101 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am also worried by the continued failure of real wages to grow in line with productivity.",
+  "quote_ok": true,
+  "note": "Leans hawkish on timing but stresses caution and data-dependence; supports adopted action with reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B. I also support your proposal about the press conference.",
+  "quote_ok": true,
+  "note": "Supported the adopted action; only wording quibbles about forward guidance, no policy reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I believe that we should be planning for the possibility of more-aggressive responses to low inflation.",
+  "quote_ok": true,
+  "note": "Argues for more accommodation via deadlines and new purchases, yet the quoted line describes planning, not the adopted action directly; stance taken from the speaker's broader dovish push.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I don't embrace the suggestion that overshooting full employment is necessary if we're to get inflation up to target.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors earlier tightening, tapering reinvestments; supported the adopted action, no stated disagreement with it.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we need to begin working on language that will convey more of the concept of a policy reaction function, the factors that are in that reaction function, and the state-contingent nature of future policy.",
+  "quote_ok": true,
+  "note": "Supported adopted taper with hawkish reservations: wants earlier liftoff, faster balance sheet shrinkage, and communication changes.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe we need to include ON RRP in the normalization toolkit, but, subject to further discussion today and between now and our July meeting, my current view is that we should aim for the ON RRP program to play more of a backup role.",
+  "quote_ok": false,
+  "note": "Speaker discusses only normalization/ON RRP design, not the adopted June taper step; leans hawkish on balance-sheet tools but expresses no clear objection to the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Also, I think we should make no commitment to making it permanent, but I would prefer not to make a commitment to making it temporary, either.",
+  "quote_ok": true,
+  "note": "Remarks are about the overnight RRP facility design, not the June 2014 asset purchase taper decision; no clear stance on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Madam Chair.",
+  "quote_ok": true,
+  "note": "Speaker's remarks here don't address the adopted asset-purchase taper or forward guidance directly; no clear policy position stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The judicious wording changes in alternative B properly leave the first quarter behind while highlighting policy continuity.",
+  "quote_ok": true,
+  "note": "Speaker is Williams, but the remarks are mixed; the Williams passage with 2015-2016 projections and long-term unemployment contains no policy stance on the adopted action.",
+  "voter": false,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B today.",
+  "quote_ok": true,
+  "note": "Supports adopted tapering path; reservations only on forward guidance wording, not the action itself.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B. I think there's a virtue in confirming market expectations of continuity in the policy stance at this juncture, given recent data.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; reserves detailed views on asset purchase questions, but notes concerns about low inflation risks.",
+  "voter": true,
+  "words": 319
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I'm going to note that we have been purchasing T-bills and conducting repurchase operations consistent with the plan announced in October.",
+  "quote_ok": false,
+  "note": "Speaker discussed the statement's guidance and communications, supporting holding rates unchanged; no clear dovish or hawkish lean beyond the adopted hold.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I do believe that the current target range for the federal funds rate is somewhat accommodative relative to my personal estimate of long-run nominal r* of 2.5 percent, and thus that our cumulative 75 basis point adjustment in the rate should be sufficient, under my baseline outlook, to provide the policy support needed.",
+  "quote_ok": false,
+  "note": "Supports the hold; leans dovish, saying policy must stay accommodative for some time, with no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think if we think that we have enough accommodation to overshoot, we should support that.",
+  "quote_ok": true,
+  "note": "Supports the hold but objects to 'near 2 percent' wording, wanting explicit return-to-2-percent language; hawkish-leaning reservation on communications.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "After three easings in a row and taking into account the fact that monetary policy's effect works with lags, I would prefer to leave rates unchanged unless there's a substantial change in the forecast.",
+  "quote_ok": true,
+  "note": "Supports holding rates; leans hawkish, preferring to reserve policy space and resisting further easing signals.",
+  "voter": true,
+  "words": 2298
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In my view, this inflation outlook is unsatisfactory.",
+  "quote_ok": true,
+  "note": "Supports adopted hold, but argues inflation is too low and wants the statement's 'near' 2 percent language changed.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Since our previous meeting, communications have been handled extremely well, and market expectations seem well aligned with what I perceive to be the Committee's reaction function.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; wanted 'near 2 percent' changed to symmetric language but supports alternative B as written.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as currently written.",
+  "quote_ok": true,
+  "note": "Explicitly backed the hold; remarks mostly on communications and distributional issues, with a supportive outlook for policy.",
+  "voter": true,
+  "words": 1525
+ },
+ "george": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; mentions prior cuts were not her preferred path but endorses holding steady.",
+  "voter": true,
+  "words": 1633
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think the current stance of policy is appropriate to support growth while we continue to monitor the incoming data and assess the evolving risks.",
+  "quote_ok": true,
+  "note": "Quarles's remarks on the transcript excerpt mention policy only in passing, endorsing the current stance and the hold.",
+  "voter": true,
+  "words": 1426
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So when I interpret this, I look at this and say, \"This is an estimate of long-run r* versus short-run r*.\"",
+  "quote_ok": true,
+  "note": "Kashkari's remarks are not about the adopted policy; he has argued for easing and opposed rate hikes, so I score his dovish tilt.",
+  "voter": false,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written as well.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold at 1-1/2 to 1-3/4 percent; remarks reflect no hawkish or dovish reservations about the action.",
+  "voter": true,
+  "words": 2500
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "In my view, it will be appropriate to continue on our gradual path by raising the target range for the federal funds rate by 25 basis points at the conclusion of tomorrow's meeting.",
+  "quote_ok": false,
+  "note": "Supports the adopted 25bp hike; notes inflation risks two-sided and gradual path, no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The case for continuing to remove monetary policy accommodation gradually, I think, remains very compelling, as I said yesterday.",
+  "quote_ok": true,
+  "note": "Supports the hike; leans hawkish, citing trade-driven overheating risk, but no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as written. Increasing the policy rate at this meeting is consistent with the gradual pace of tightening that I think is appropriate.",
+  "quote_ok": true,
+  "note": "Supported the hike with hawkish lean, noting accommodation persists and calling for gradual tightening.",
+  "voter": true,
+  "words": 1550
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I continue to view gradual increases in the federal funds rate as the appropriate path, although I will remain vigilant for the emergence of risks.",
+  "quote_ok": false,
+  "note": "Supports the adopted hike and gradual path; expresses no reservations about the action itself.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B. I continue to focus on three key indicators\u2014core PCE inflation, inflation expectations, and slack in the labor market.",
+  "quote_ok": true,
+  "note": "Supports the hike, but flags the yield curve and says pause once neutral is reached; hawkish-leaning, no serious objection.",
+  "voter": false,
+  "words": 1961
+ },
+ "barkin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as well.",
+  "quote_ok": true,
+  "note": "Supported the adopted hike with hawkish lean: favors continuing gradual normalization, open to pausing only on weakening.",
+  "voter": true,
+  "words": 982
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Raising rates today is appropriate, in light of the progress we've already made on our dual-mandate goals and the very positive outlook.",
+  "quote_ok": true,
+  "note": "Williams supports the adopted hike and says four increases this year, with no reservations expressed.",
+  "voter": true,
+  "words": 2460
+ },
+ "mester": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I support increasing the federal funds rate target range by 25 basis points today, and I'm comfortable with the language in alternative B.",
+  "quote_ok": true,
+  "note": "Argued for faster removal of accommodation than SEP median; steeper path, concerns about falling behind curve.",
+  "voter": true,
+  "words": 2204
+ },
+ "bostic": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support draft alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports adopted hike; leans hawkish on neutral rate, but cautious about signaling faster tightening.",
+  "voter": true,
+  "words": 1791
+ }
+}

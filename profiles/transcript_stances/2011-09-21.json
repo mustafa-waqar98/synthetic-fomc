@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Financial volatility and financial stress are very important headwinds.",
+  "quote_ok": true,
+  "note": "Speaker is Bernanke; this is the Chairman's concluding remarks, not a policy position on the action, so the mix is hard to infer. Supports the adopted action, mild hawkish leaning on inflation balance.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I do not support a change in policy at this juncture, and therefore, I support alternative C.",
+  "quote_ok": true,
+  "note": "Opposed the adopted easing (Operation Twist); cited rising inflation and limited real effects, voting against.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "The ECB has the capacity to provide them with liquidity in euros and in dollars.",
+  "quote_ok": true,
+  "note": "Speaker focused on European risks and backstops; supports adopted accommodative action, though his remarks lean toward more accommodation via contingency planning.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I cannot support alternative A. I agree with Mr. Lacker on his points about inflation.",
+  "quote_ok": true,
+  "note": "Fisher argued against accommodation, dissenting; the quoted sentence is about alternative A, not the adopted action, but his broader remarks oppose extension.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I favor alternative C. I do not see alternative B as being consistent with our decisionmaking in November of 2010.",
+  "quote_ok": true,
+  "note": "Speaker is Plosser-style hawk; but speaker here is Kocherlakota's remarks. Argued for tighter policy and opposed added accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "While I agree with the qualitative features of this plan\u2014removing duration risk from the market without increasing the size of the balance sheet\u2014it is unlikely that the magnitude we are considering by itself will deliver an impulse sufficient to get the economy out of the doldrums.",
+  "quote_ok": true,
+  "note": "Supports the Twist but argues it is too small; wants larger accommodation and stronger tools.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I think that the Chairman, especially the Chairman, should craft a speech or testimony in which he describes exactly what we mean by these important policy options, and then they find their way into the statement in a way that is well understood by the public when they first see them.",
+  "quote_ok": true,
+  "note": "Evans urged more accommodation: thresholds, 3% inflation tolerance, and MEP only; accepts Alt B for now but signals reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "In that event, we would likely be employing unconventional policies and operating at the zero lower bound for many, many years, much as Japan has.",
+  "quote_ok": true,
+  "note": "Williams argues the outlook has darkened and that the Tealbook implies roughly 85 basis points more easing; supports adopted action B.",
+  "voter": false,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I support alternative B. The economic outlook has deteriorated significantly since our August meeting and downside risks are looming ever larger.",
+  "quote_ok": true,
+  "note": "Argued for stronger accommodation than adopted; supported the maturity extension action, favoring full program and extra tools.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "For this reason, I support the first paragraph 3 rather than 3\u2032.",
+  "quote_ok": true,
+  "note": "Supports the adopted maturity extension, leaning toward less accommodation with hawkish reservations about forward guidance and reloading language.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "As I read the Tealbook last week, I was reminded of some of the wisdom of that eminent economic forecaster, Roseanne Roseannadanna.",
+  "quote_ok": true,
+  "note": "Speaker favors more accommodation (MBS, further stimulus) but supports the adopted action; mild hawkish reservations on growth potential and inflation tilt imply +1 on the extension program.",
+  "voter": true,
+  "words": 2500
+ }
+}

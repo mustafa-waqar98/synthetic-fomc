@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2024-02-12",
+ "source": "corpus/speeches/bowman/20240212a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Over-calibration occurs when the resulting requirements are disproportionate to the underlying risks, and over-calibration can pose a threat to the viability of the community banking model.",
+   "note": "Views regulation as too stringent for community banks; opposes over-calibration of requirements."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I remain convinced that it is not sensible bank regulatory policy to apply the same evaluation standards to a bank with $2 billion in assets and to a bank with $2 trillion in assets.",
+   "note": "Favors tailoring regulation by bank size and business model; opposes uniform standards."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "More is not always better, and imposing ever higher standards may actually frustrate safety and soundness goals, pushing activity to the non-bank financial system.",
+   "note": "Skeptical that tighter standards improve safety; sees them pushing activity outside banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "opaque and shifting regulatory standards can exacerbate these risks for bank management.",
+   "note": "Wants predictable, transparent supervisory expectations; opposes surprise shifts in standards."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

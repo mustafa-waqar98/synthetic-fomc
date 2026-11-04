@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2019-06-04",
+ "source": "corpus/speeches/powell/20190604a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "We have made no decisions about particular changes.",
+   "note": "Placeholder, replaced below"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Core inflation is currently running a bit below 2 percent on a trailing 12-month basis. In this setting, a similar low-side surprise, if it were to persist, would bring us uncomfortably closer to the ELB.",
+   "note": "Worried about inflation running below target, not above"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "My FOMC colleagues and I must\u2014and do\u2014take seriously the risk that inflation shortfalls that persist even in a robust economy could precipitate a difficult-to-arrest downward drift in inflation expectations.",
+   "note": "Concern centers on persistent undershoot and anchoring of expectations"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "with the economy growing, unemployment low, and inflation low and stable, this is the right time to engage the public broadly on these topics.",
+   "note": "Describes labor market as strong, not a worry"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "The combination of lower real interest rates and low inflation translates into lower nominal rates and a much higher likelihood that rates will fall to the ELB in a downturn.",
+   "note": "Implies policy rates are close to constraining lower bound, so limited room"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "we will act as appropriate to sustain the expansion, with a strong labor market and inflation near our symmetric 2 percent objective.",
+   "note": "Ready to respond to trade-related developments as needed"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "My own view is that these policies provided meaningful support for demand, but that they should not be thought of as a perfect substitute for our traditional interest rate tool.",
+   "note": "Supports forward guidance and asset purchases as useful tools"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "we have a responsibility to thoroughly evaluate what mix of these tools is likely to work best when the next ELB episode arrives.",
+   "note": "Views large-scale asset purchases as likely needed in future ELB episodes"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Perhaps it is time to retire the term \"unconventional\" when referring to tools that were used in the crisis.",
+   "note": "Sees crisis tools as standard expected components of the toolkit"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In times of high uncertainty, the median dot might best be thought of as the least unlikely outcome.",
+   "note": "Favors communicating how policy responds to surprises over dot plot"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

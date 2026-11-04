@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The table is set for us to move in September in a way that is proactive, that gets us in charge, and that follows through and validates the Statement on Longer-Run Goals and Monetary Policy Strategy in a way that will be credibility enhancing.",
+  "quote_ok": false,
+  "note": "Supports adopted action; favors strong outcome-based guidance, with some lean toward firmer commitment; no dissent expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans dovish via outcome-based guidance through 2023 and asset purchase extension, no reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written. A vote for this action is consequential not only in terms of the forward guidance it provides, but also because it is our first effort to translate the ambitious goals and aspirations of our newly ratified consensus statement into concrete policy action.",
+  "quote_ok": true,
+  "note": "Clarida supports the adopted action, praising its threshold guidance and asset purchase language; no reservations expressed.",
+  "voter": true,
+  "words": 1672
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "I prefer alternative A in this meeting.",
+  "quote_ok": true,
+  "note": "Dovish reservation: wants guidance tied to sustained core inflation at 2 percent, not labor market judgments; voted against adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support maintaining our target range for the federal funds rate at 0 to \u00bc percent and continuing our Treasury security and agency MBS asset purchases at the current pace.",
+  "quote_ok": true,
+  "note": "Speaker is Mester. Supports adopted action; wanted a different forward guidance wording but voted for it.",
+  "voter": true,
+  "words": 2500
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I prefer that the Committee retain greater policy rate flexibility beyond that point.",
+  "quote_ok": true,
+  "note": "Dissented on forward guidance; supports current rate but opposes committing to keep rates at lower bound, leaning hawkish on guidance.",
+  "voter": true,
+  "words": 2500
+ },
+ "harker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Maybe we could change \"and\" to an \"or\" just try to create some flexibility for the Committee in the future.",
+  "quote_ok": true,
+  "note": "Supports the adopted statement but with reservations about the inflation/employment 'and' linkage and 'moderately' wording; hawkish-leaning on flexibility.",
+  "voter": true,
+  "words": 1916
+ },
+ "brainard": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "The road ahead is long before the labor market regains its full strength, and the even- longer road to achieve the Committee's average inflation goal suggests monetary policy will need to commit to provide substantial accommodation over that sustained period to achieve our goals.",
+  "quote_ok": true,
+  "note": "Argued for alternative B's stronger outcome-based forward guidance and substantial sustained accommodation, beyond the adopted statement; supported adoption.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support reaffirming and clarifying our intent to provide monetary policy accommodation for an extended period.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B); reservations about inflation-averaging emphasis, not about the action itself.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I agree with what the Chair said at the end of yesterday's session: There's no need to wait further.",
+  "quote_ok": true,
+  "note": "Supports alternative B, the adopted statement, with notes on off-ramps; a dovish-leaning endorsement, not reservations.",
+  "voter": true,
+  "words": 2500
+ }
+}

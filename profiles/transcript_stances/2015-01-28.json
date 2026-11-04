@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Let me stop there, and I thank everyone for a very useful discussion.",
+  "quote_ok": true,
+  "note": "Remarks here are procedural and on communications; no clear stance on the adopted action beyond cautious, data-dependent tightening.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I'm very uncomfortable working at the effective lower bound.",
+  "quote_ok": true,
+  "note": "Leans toward accommodation via dovish-to-hawkish tradeoffs; argues against waiting for 2% inflation, favors possibly moving sooner; supports statement overall.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe that if we change the language in a way that I suggested, it's basically saying to the world, it's now on the table: The possibility of federal funds rate increases is going to be actively debated at probably each succeeding meeting now that rates are in play",
+  "quote_ok": true,
+  "note": "Leans hawkish: wants patient language removed to put liftoff on the table; supports the adopted hold.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "For me, what that means, ultimately, is that it will be appropriate to lift off in June or September.",
+  "quote_ok": true,
+  "note": "Speaker is Powell in the later-round remarks; leans hawkish, favoring liftoff by June or September, but supports adopted patient language.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think the risks are asymmetric in terms of the timing, and the cost of lifting off too early and having to reverse course are higher than the cost of lifting off later and having to catch up.",
+  "quote_ok": true,
+  "note": "Dudley's remarks lean dovish: wants to keep June on table but emphasizes patience given low inflation and weak foreign outlook; supports adopted statement.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the inflation outlook could also change significantly over a short period as well.",
+  "quote_ok": true,
+  "note": "Lacker favors a faster, above-Tealbook recovery and sees inflation expectations stable; supports the adopted patient language and calls for measured, not aggressive, tightening signals.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "But in my book, this adds up to only one out of three possibilities being acceptable. And I just don't like those odds.",
+  "quote_ok": true,
+  "note": "Leans dovish: inflation outlook unsatisfactory, argues patience and no hurry; seriously worried about breakevens, though supports alternative B.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Indeed, in view of the momentum in the economy, and the highly accommodative stance of monetary policy, I see a very real possibility, or probability, that we will significantly overshoot full employment next year, even beyond what is already built into the Tealbook baseline.",
+  "quote_ok": true,
+  "note": "Leans hawkish: expects overshoot of full employment, favors lift-off in later 2015 and earlier normalization; supports adopted action with hawkish reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "While I am mostly comfortable looking through the sharp decline in oil prices, I am increasingly uncomfortable doing the same with regard to market-based measures of inflation compensation, which have continued to decline.",
+  "quote_ok": true,
+  "note": "Speaker discusses inflation, term premia and liftoff timing; does not directly endorse or oppose the adopted statement, so scored as neutral.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am prepared to support the use, at liftoff, of an expanded reverse repo program to add some insurance.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; leans hawkish on timing, preferring waiting longer before liftoff and cautious on tool adjustments.",
+  "voter": true,
+  "words": 2021
+ }
+}

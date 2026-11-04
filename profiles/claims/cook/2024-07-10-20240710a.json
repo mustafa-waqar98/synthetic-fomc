@@ -1,0 +1,39 @@
+{
+ "member": "cook",
+ "date": "2024-07-10",
+ "source": "corpus/speeches/cook/20240710a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In the U.S., what I have seen so far appears to be consistent with a soft landing: Inflation has fallen significantly from its peak, and the labor market has gradually cooled but remains strong.",
+   "note": "Sees US labor market as still strong, not a major worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Thus, my baseline forecast (and that of many outside observers) is that inflation will continue to move toward target over time, without much further rise in unemployment.",
+   "note": "Expects inflation to keep falling toward target; not alarmed"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "For similar reasons I try to incorporate a discussion of alternative scenarios in my own speeches.",
+   "note": "Favors scenario-based communication to convey policy reaction function"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Of course, I am closely monitoring incoming data to see how the economy further develops.",
+   "note": "Emphasizes data dependence over fixed rate path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is possible that some features of the recent inflation episode may make a soft landing more likely in countries around the globe.",
+   "note": "Optimistic that the inflation episode's features aid a soft landing"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2019-02-11",
+ "source": "corpus/speeches/bowman/20190211a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "regulators have an obligation to develop and refine approaches to supervision that fit the smaller size and less-complex risk profiles of these banks.",
+   "note": "Supports tailoring supervision to smaller, simpler banks; not a monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the Federal Reserve continues to tailor supervision and refine our approach to risk-focused examinations of community banks.",
+   "note": "Priority on risk-focused, tailored supervision of community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "concentrations of commercial real estate are rising, and are quite high at some banks, prompting us to remind bankers of the difficulties that such concentrations presented in the past.",
+   "note": "Flags rising CRE concentration risk as a supervisory concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This enhanced tailoring of supervision minimizes regulatory burden for the many community banks that are well managed, and directs supervisory resources to higher-risk activities where they are most needed",
+   "note": "Favors reducing burden on well-managed banks while focusing on higher-risk activities."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the health of the community banking sector has improved significantly since the financial crisis.",
+   "note": "Views community bank condition as sound and improving."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

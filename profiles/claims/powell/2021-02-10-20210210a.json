@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2021-02-10",
+ "source": "corpus/speeches/powell/20210210a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "At present, we are a long way from such a labor market.",
+   "note": "Sees labor market far from strong; strong concern about labor weakness."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "Employment in January of this year was nearly 10 million below its February 2020 level, a greater shortfall than the worst of the Great Recession's aftermath",
+   "note": "Emphasizes severity of employment shortfall relative to past recessions."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "These late-breaking improvements in the labor market did not result in unwanted upward pressures on inflation, as might have been expected; in fact, inflation did not even rise to 2 percent on a sustained basis.",
+   "note": "Inflation is below target; not a concern, rather a problem of too little inflation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "we expect that it will be appropriate to maintain the current accommodative target range of the federal funds rate until labor market conditions have reached levels consistent with maximum employment",
+   "note": "Strongly favors keeping rates low for an extended period, no hikes soon."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Also important is a patiently accommodative monetary policy stance that embraces the lessons of the past",
+   "note": "Views current policy as accommodative and intends to stay so."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 2,
+   "quote": "we will continue to increase our holdings of Treasury securities and agency mortgage-backed securities by $80 billion and $40 billion per month, respectively, until substantial further progress has been made",
+   "note": "Supports continuing large asset purchases."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "we expect that it will be appropriate to maintain the current accommodative target range of the federal funds rate until labor market conditions have reached levels consistent with maximum employment and inflation has risen to 2 percent",
+   "note": "Favors explicit conditional guidance on the policy path."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": null,
+   "quote": "This means that we will not tighten monetary policy solely in response to a strong labor market.",
+   "note": "Signals policy will not tighten pre-emptively on labor strength alone."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "we now explicitly seek to achieve inflation that averages 2 percent over time.",
+   "note": "Commits to making up past inflation shortfalls, a dovish framework shift."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

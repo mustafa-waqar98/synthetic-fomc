@@ -1,0 +1,119 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I remain very comfortable, personally, with the high level of accommodation, and I don't see any basis for changing that in this meeting.",
+  "quote_ok": true,
+  "note": "Supports adopted action; flags balance-sheet and communication concerns but no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I continue to expect real GDP growth at or above 3 percent for 2013, slightly more than the Tealbook forecast.",
+  "quote_ok": true,
+  "note": "Bullard leans dovish: worried inflation is too low, supports the aggressive policy and counsels patience, but expresses no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "I seriously worry that if we prematurely ease off on our flow of accommodation, we could see outsize and counterproductive effects on both employment and price stability.",
+  "quote_ok": true,
+  "note": "Evans argues for maintaining the full pace of purchases, not tapering, given low inflation; more accommodation than adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Speaker supports the adopted action (alternative B) and argues labor markets haven't improved enough; leans dovish, no reservations.",
+  "voter": true,
+  "words": 2192
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I don't see developments since September as arguing for significantly more or less monetary stimulus than I had assumed back then.",
+  "quote_ok": true,
+  "note": "Speaker is Williams; remarks are about policy stance, supporting continued asset purchases; he backs the adopted action without reservations.",
+  "voter": false,
+  "words": 1990
+ },
+ "george": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Because of these concerns, I would prefer to take steps now that signal an intention to begin tapering these purchases at midyear and allow markets to adjust their expectations, reduce reliance on asset purchases, and return to more-normal risk pricing and market functioning.",
+  "quote_ok": false,
+  "note": "Argued for earlier tapering and dissent-consistent hawkish reservations about prolonged zero rates and asset purchases.",
+  "voter": true,
+  "words": 1184
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think it makes sense to revise the exit principles and make that known sooner rather than later, because, clearly, what we have in place today is no longer operative.",
+  "quote_ok": true,
+  "note": "Dudley backed the adopted action but signaled hawkish reservations about the unemployment threshold and labor market confidence, plus the exit principles.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Moreover, accumulating evidence suggests the long-run Phillips curve is extremely flat and not vertical at low inflation rates, likely reflecting downward nominal wage rigidity and well-anchored inflation expectations.",
+  "quote_ok": true,
+  "note": "Argues slack is wider than estimated and inflation below target calls for more accommodation; supports adopted action with no stated reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think it's possible, even likely, that we ultimately might conclude that even with a very large balance sheet, we can manage a broad spectrum of short-term interest rates quite well using repos and reverse repos, along with the IOER.",
+  "quote_ok": true,
+  "note": "Speaker discusses economy, banking, exit principles and framework; no clear stance on the adopted action itself, and no stated disagreement.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think we're just, now, going to sit and see the degree to which March is an anomaly or a portent of the kind of setback that has occurred, now, three previous times during the recovery.",
+  "quote_ok": true,
+  "note": "Speaker's remarks on the 2013-05-01 meeting concern labor/economic outlook and balance sheet; no clear dissent from the adopted action, so stance is neutral.",
+  "voter": true,
+  "words": 2459
+ },
+ "raskin": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "The best rationale for tapering would be underlying economic improvement.",
+  "quote_ok": true,
+  "note": "Speaker argues tapering could come soon if labor data improve; the adopted action continues purchases, so stance is leaning toward less accommodation (hawkish reservations).",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we're basically caught in an expectational trap here.",
+  "quote_ok": true,
+  "note": "Argues the communications bar keeps ratcheting up and we are losing control; favors signaling via pace changes, leaning toward tapering, not a clear policy dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe that we ought to take the next plausible opportunity reduce the pace of purchases, and I hope that time will come in June.",
+  "quote_ok": true,
+  "note": "Supported adopted action but argued for tapering sooner; leaned hawkish, no serious reservations about the action itself.",
+  "voter": true,
+  "words": 2500
+ }
+}

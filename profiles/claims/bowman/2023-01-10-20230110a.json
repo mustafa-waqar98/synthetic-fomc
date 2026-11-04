@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2023-01-10",
+ "source": "corpus/speeches/bowman/20230110a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is much too high, and I am focused on bringing it down toward our 2 percent goal.",
+   "note": "Strongly concerned about inflation, wants it brought down forcefully"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I expect the FOMC will continue raising interest rates to tighten monetary policy, as we stated after our December meeting.",
+   "note": "Favors further rate hikes at upcoming meetings"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I expect that once we achieve a sufficiently restrictive federal funds rate, it will need to remain at that level for some time in order to restore price stability",
+   "note": "Policy not yet restrictive enough; rates must stay high for a while"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I take this as a hopeful sign that we can succeed in lowering inflation without a significant economic downturn.",
+   "note": "Sees labor market as resilient, though expects some softening"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "It is likely that as a part of this process, labor markets will soften somewhat before we bring inflation back to our 2 percent goal.",
+   "note": "Accepts that labor softening is a necessary cost of disinflation"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Monetary policy can do very little to improve supply disruptions, but it can help bring supply and demand into better alignment.",
+   "note": "Recognizes supply shocks but policy cannot offset them directly"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I will be looking for compelling signs that inflation has peaked and for more consistent indications that inflation is on a downward path",
+   "note": "Explicitly data-dependent, guided by incoming inflation signals"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I see the costs and risks of allowing inflation to persist as far greater.",
+   "note": "Views the risk of persistent inflation as worse than tightening costs"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

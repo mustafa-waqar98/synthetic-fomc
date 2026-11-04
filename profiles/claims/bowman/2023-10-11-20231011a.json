@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2023-10-11",
+ "source": "corpus/speeches/bowman/20231011a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "It is essential that central banks facing high inflation bring inflation back to target.",
+   "note": "Inflation must return to target; failure is a serious risk"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "A failure to do so would only lead to greater financial stability risks through less certain and unstable economic conditions and through reduced central bank credibility.",
+   "note": "Treats persistent inflation as a major threat to credibility and stability"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "This suggests that the policy rate may need to rise further and stay restrictive for some time to return inflation to the FOMC's goal.",
+   "note": "Leans toward further hikes and holding restrictive policy for a time"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "This suggests that the policy rate may need to rise further and stay restrictive for some time to return inflation to the FOMC's goal.",
+   "note": "Views current policy as restrictive and wants it kept that way for a while"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Domestic spending has continued at a strong pace, and the labor market remains tight.",
+   "note": "Sees labor market as tight, not a source of worry"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "but limit the Federal Reserve's overall footprint in financial markets in the longer term.",
+   "note": "Prefers limiting the Fed's market footprint over time"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "it is possible that an overreaction in adjusting policies in light of recent stresses could worsen conditions rather than ameliorate them.",
+   "note": "Warns against overreacting to financial stress with policy changes"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In many jurisdictions, including the United States, financial stability tools separate and distinct from monetary policy tools may be most effective to mitigate and address financial stability risks.",
+   "note": "Prefers keeping financial stability tools separate from rate decisions"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,21 @@
+{
+ "member": "waller",
+ "date": "2023-10-26",
+ "source": "corpus/speeches/waller/20231026a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "I have yet to hear a convincing answer.",
+   "note": "Skeptical that a CBDC is needed; no convincing market-failure rationale yet."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "What then are the reasons that support why we should change our role to sitting out front and engaging directly with the consumers? I haven't heard a good answer to that",
+   "note": "Opposes the Fed directly serving consumers, favoring the existing intermediated model."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

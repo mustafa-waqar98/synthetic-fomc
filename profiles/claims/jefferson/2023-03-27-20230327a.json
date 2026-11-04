@@ -1,0 +1,45 @@
+{
+ "member": "jefferson",
+ "date": "2023-03-27",
+ "source": "corpus/speeches/jefferson/20230327a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Currently, the unemployment rate is low, and the inflation rate is above the Fed's 2 percent target.",
+   "note": "Inflation above target is a clear concern, though he notes it is coming down."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Currently, the unemployment rate is low, and the inflation rate is above the Fed's 2 percent target.",
+   "note": "Describes the labor market as strong, not a current worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Currently, we are tightening monetary policy.",
+   "note": "Speaker endorses the current tightening direction."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "we are still learning about the full effect of our tightening thus far",
+   "note": "Policy is tightening; lags mean effects are still building."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "In June 2022, we began the process of significantly reducing the size of our balance sheet, after announcing our plans in May.",
+   "note": "Supports ongoing quantitative tightening and a smaller balance sheet."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "some of this disinflation is due to other factors, such as supply chain bottlenecks easing and falling energy prices",
+   "note": "Credits supply-side easing for part of disinflation, not a reason for response."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

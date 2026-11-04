@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2023-11-28",
+ "source": "corpus/speeches/bowman/20231128a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "my baseline economic outlook continues to expect that we will need to increase the federal funds rate further to keep policy sufficiently restrictive to bring inflation down to our 2 percent target in a timely way.",
+   "note": "Baseline expects further rate hikes despite holding rates now."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But the level of inflation remains high, with the most recent readings of 12-month total and core PCE inflation at 3.4 percent and 3.7 percent, respectively.",
+   "note": "Inflation still well above target; strong concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "We should keep in mind the historical lessons and risks associated with prematurely declaring victory in the fight against inflation, including the risk that inflation may settle at a level above our 2 percent target without further policy tightening.",
+   "note": "Warns against easing before inflation is clearly beaten."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to support raising the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled or is insufficient to bring inflation down to 2 percent in a timely way.",
+   "note": "Conditional willingness to hike if inflation progress stalls."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "In my view, there is also a risk that over the coming months higher energy prices could reverse some of the recent progress made by supply-side improvements to bring overall inflation down.",
+   "note": "Worried energy shocks could undo disinflation from supply gains."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The most recent employment report showed a continuation of healthy job gains.",
+   "note": "Sees labor market as healthy, not a current worry."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "However, monetary policy is not on a preset course, and I will continue to closely watch the incoming data as I assess the implications for the economic outlook and the appropriate path of monetary policy.",
+   "note": "Explicitly data dependent, no preset path."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "There is also a risk to inflation from higher services consumption.",
+   "note": "Sees persistent services demand as an upside inflation risk."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "it is quite possible that the level of the federal funds rate consistent with low and stable inflation will be higher than before the pandemic.",
+   "note": "Believes neutral rate has likely risen; supports higher policy rates."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

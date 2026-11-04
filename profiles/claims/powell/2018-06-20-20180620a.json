@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2018-06-20",
+ "source": "corpus/speeches/powell/20180620a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "the case for continued gradual increases in the federal funds rate is strong.",
+   "note": "Explicitly favors continued rate hikes at a gradual pace."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The labor market is particularly robust, with unemployment at its lowest level since April 2000.",
+   "note": "Sees labor market as strong, not a source of concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has moved up close to our 2 percent objective, although we have yet to see it remain near that objective on a sustained basis.",
+   "note": "Inflation near target but not yet sustainably there; moderate concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Earlier in the expansion, as the economy recovered, the need for highly accommodative monetary policy was clear.",
+   "note": "Implies policy has moved away from accommodative stance but is not yet clearly tight."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "If central banks were instead to try to exploit the nonresponsiveness of inflation to low unemployment and push resource utilization significantly and persistently past sustainable levels, the public might begin to question our commitment to low inflation",
+   "note": "Warns against running the economy persistently past sustainable levels; anchoring matters."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Today I see U.S. financial stability vulnerabilities as moderate and broadly in line with their long-run averages.",
+   "note": "Sees financial stability risks as moderate, not elevated."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": null,
+   "quote": "Expansionary fiscal policy is expected to add to aggregate demand over the next few years.",
+   "note": "Notes demand-side fiscal boost; no explicit view on supply shocks."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": null,
+   "quote": "Today, with the economy strong and risks to the outlook balanced, the case for continued gradual increases in the federal funds rate remains strong and broadly supported among FOMC participants.",
+   "note": "Signals a clear rate path without explicit guidance framing; weakly informative."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

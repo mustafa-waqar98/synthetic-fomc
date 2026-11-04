@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels of the federal funds rate for an extended period.",
+  "quote_ok": false,
+  "note": "Remarks are procedural; no policy position stated. Statement language is quoted from the adopted action, not the speaker.",
+  "voter": true,
+  "words": 2500
+ },
+ "hoenig": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I think it's very important that we take this \"extended period\" language out, that we open up the possibility of selling assets as the economy evolves.",
+  "quote_ok": true,
+  "note": "Lockhart-style speaker (labelled Lacker in transcript); favors removing extended-period language, a hawkish lean versus the adopted action.",
+  "voter": true,
+  "words": 1349
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I would not want to do anything that would be or could be construed as a monetary policy tightening in light of the fact that the economic outlook has deteriorated since the last meeting.",
+  "quote_ok": true,
+  "note": "Supports the adopted accommodative action; no tightening, notes downside risks and prefers no portfolio changes now.",
+  "voter": true,
+  "words": 512
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I would be inclined, as Dennis said, to stand pat across the board.",
+  "quote_ok": false,
+  "note": "Favors standing pat on rates and the adopted action; expresses no reservations about the statement's policy.",
+  "voter": true,
+  "words": 2464
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "I think it would be particularly puzzling right now\u2014in this environment, with the inflation rate forecast lower, the unemployment rate forecast higher, the market as a whole thinking that interest rates are lower because a bad outcome is more likely, and the stock market down\u2014if we said we've decided to do a tightening.",
+  "quote_ok": true,
+  "note": "Speaker is Rosengren; the excerpt includes his remarks plus later passages attributed to other speakers. Opposes tightening and asset sales; favors no change, leaning dovish.",
+  "voter": true,
+  "words": 2347
+ },
+ "kohn": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think the \"extended period\" is still appropriate, and I fear the \"extended period\" is going to be appropriate for an extended period.",
+  "quote_ok": true,
+  "note": "Supports adopted statement (alternative B) while favoring easier policy; says path is unsatisfactory and would cut rates if possible.",
+  "voter": true,
+  "words": 688
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In terms of the statement itself, I think paragraph 1 will sound to markets a little stronger than expectations\u2014not a lot, but a little.",
+  "quote_ok": true,
+  "note": "Leans hawkish on statement tone and balance sheet, but supports the adopted action; \"extended period\" is fine as written.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think the better way to play this is to say that we would take back the quantitative easing, which is the last thing we did, without necessarily signaling anything about what we're going to do with interest rates; we even could extend the \"extended period\" language and say we might wait on interest rate policy.",
+  "quote_ok": false,
+  "note": "Supports adopted action but leans dovish: favors extended-period language and further delay of rate increases; not a stated objection to the vote.",
+  "voter": true,
+  "words": 2413
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B and the coupon swap.",
+  "quote_ok": true,
+  "note": "Supports adopted action; Duke's remarks are about balance-sheet tools and communication, not the funds rate language.",
+  "voter": true,
+  "words": 663
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B. I think the uncertainties are too great to adjust our policy in either direction at this meeting.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold action; reservations are about downside risks, not the action itself.",
+  "voter": true,
+  "words": 826
+ }
+}

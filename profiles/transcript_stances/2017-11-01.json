@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we should wait until tomorrow.",
+  "quote_ok": true,
+  "note": "Speech is mostly Yellen's pre-meeting remarks; she supports holding and a December hike, mildly hawkish; no formal dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "While my view is that inflation is likely to return to 2 percent if the economy performs roughly as expected with our extended undershoot, inflation risks do appear to be skewed to the downside.",
+  "quote_ok": true,
+  "note": "Supports adopted hold but leans hawkish, favoring a December rate increase and gradual tightening path.",
+  "voter": true,
+  "words": 1598
+ },
+ "dudley": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "So, for me, assuming this outlook persists over the next six weeks, I would favor tightening monetary policy at our next meeting, but more on that tomorrow.",
+  "quote_ok": true,
+  "note": "Dudley's remarks are on the Fed's hold-action statement, not a December move; he endorsed the status quo at this meeting while favoring a hike soon.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I believe we've been too hasty in removing accommodation.",
+  "quote_ok": true,
+  "note": "Kashkari argues for tighter-than-adopted? No: he opposes further tightening, arguing for holding rates until inflation reaches 2 percent.",
+  "voter": true,
+  "words": 1739
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe, as we've discussed, we're making good progress in reaching our full employment objective, the U.S. consumer is healthy, business activity continues to strengthen, global growth is stronger than expected in 2017, and the rate of growth expected for this year should be sufficient to continue to remove slack from the economy.",
+  "quote_ok": true,
+  "note": "Supports the hold; leans hawkish, favoring December removal of accommodation and gradual tightening.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "If the data confirm today's combination of much weaker-than-expected inflation and slack in line with expectations, this would seem to call for one less rate increase than we anticipated last December.",
+  "quote_ok": true,
+  "note": "Argued for fewer hikes than anticipated, wait-and-see; supported hold but with hawkish-leaning dissent on financial stability and pace",
+  "voter": true,
+  "words": 2493
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do think that taking it out in December is the right thing.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish, wary of pushing too hard on inflation; no explicit dissent.",
+  "voter": true,
+  "words": 1307
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I have a high bar for surprises that could change my mind about the appropriateness of a December rate increase.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold but leans hawkish, expecting a December hike and gradual tightening.",
+  "voter": false,
+  "words": 2180
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "I can support alternative B with the single sentence about the balance sheet in paragraph 5 today.",
+  "quote_ok": true,
+  "note": "Supports the hold but favors delaying hikes to mid-2018; dovish reservations on inflation credibility.",
+  "voter": true,
+  "words": 1568
+ },
+ "harker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B at this meeting. It leaves December open for a rate hike, but it does not commit us to take action, which I believe is the appropriate policy stance at this moment.",
+  "quote_ok": true,
+  "note": "Supports adopted hold; leaves December hike open, hawkish-leaning, no serious reservations.",
+  "voter": true,
+  "words": 959
+ }
+}

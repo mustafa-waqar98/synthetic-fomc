@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2024-05-15",
+ "source": "corpus/speeches/bowman/20240515a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We must fight the temptation to say \"no\" and resist new technology, and instead focus on solutions",
+   "note": "Strong stated preference for regulatory openness over reflexive resistance to innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In fairness, sometimes \"no\" is the correct regulatory response when innovation either does not solve an actual problem, or simply cannot be executed in a safe and sound manner and in compliance with applicable laws.",
+   "note": "Acknowledges that rejecting innovation is sometimes justified on safety or legal grounds."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In this construct, the same activities that present the same risks must be subject to the same regulatory expectations\u2014regardless of what the product is called or where it is offered.",
+   "note": "Favors technology-neutral, same-risk same-rule regulation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Therefore, new technology alone cannot solve the issue unless it also addresses the required safeguards.",
+   "note": "Insists compliance safeguards must be preserved when adopting new payment technology."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Transformational technology requires clear, consistent, and transparent guardrails and expectations to govern the activities that are allowed into the regulated financial system.",
+   "note": "Wants clear, transparent rules before new activities enter the regulated system."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Where current regulation does not contemplate a new activity, should it be acceptable for financial agencies to regulate the activity through supervision and enforcement alone?",
+   "note": "Questions whether supervision alone suffices for activities outside current rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Or should congressional action address the treatment of these activities in the financial system?",
+   "note": "Suggests congressional legislation may be needed for novel activities."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Before we craft a useful public policy around innovation in banking, we need to understand the various dynamics involved with particular innovations.",
+   "note": "Treats understanding the technology as a prerequisite for sound policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Ultimately, this could lead to a banking system that may be safer and smaller, but also less effective at providing banking products and services and in supporting the U.S. economy.",
+   "note": "Views excessive resistance to change as costly to banking and the economy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

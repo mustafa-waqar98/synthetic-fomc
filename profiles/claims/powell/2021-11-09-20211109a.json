@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2021-11-09",
+ "source": "corpus/speeches/powell/20211109a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "when we assess whether we are at maximum employment, we purposely look at a wide range of indicators, and we are attentive to disparities in the labor market, rather than just the headline numbers.",
+   "note": "Looks beyond headline labor data for disparities, suggesting some concern about uneven labor conditions."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Most entrenched inequities are beyond the power of monetary policy to address.",
+   "note": "Views monetary policy as limited in addressing structural inequities."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "defined maximum employment as a broad and inclusive goal.",
+   "note": "Supports a broad, inclusive reading of the employment mandate in the framework."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

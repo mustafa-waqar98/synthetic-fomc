@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2018-08-24",
+ "source": "corpus/speeches/powell/20180824a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Most people who want jobs can find them.",
+   "note": "Describes the labor market as strong, not a source of concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "we have seen no clear sign of an acceleration above 2 percent, and there does not seem to be an elevated risk of overheating.",
+   "note": "Sees no clear inflation acceleration or overheating risk, though inflation is near target."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I see the current path of gradually raising interest rates as the FOMC's approach to taking seriously both of these risks.",
+   "note": "Endorses continued gradual rate hikes as the appropriate path."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "As the most recent FOMC statement indicates, if the strong growth in income and jobs continues, further gradual increases in the target range for the federal funds rate will likely be appropriate.",
+   "note": "Gives conditional forward guidance on further gradual rate increases."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "the ongoing normalization process, which has moved the stance of policy gradually closer to the FOMC's rough assessment of neutral as the expansion has continued.",
+   "note": "Policy is moving toward neutral, not yet clearly restrictive."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "We are also allowing our securities holdings--assets acquired to support the economy during the deep recession and the long recovery--to decline gradually as these securities are paid off.",
+   "note": "Supports continuing gradual balance sheet runoff."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Thus, risk management suggests looking beyond inflation for signs of excesses.",
+   "note": "Argues financial excesses, not inflation, should guide risk assessment."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Inflation may no longer be the first or best indicator of a tight labor market and rising pressures on resource utilization.",
+   "note": "Believes inflation is now a weaker signal of labor market tightness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am confident that the FOMC would resolutely \"do whatever it takes\" should inflation expectations drift materially up or down or should crisis again threaten.",
+   "note": "Commits to a forceful response if expectations unanchor or a crisis hits."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

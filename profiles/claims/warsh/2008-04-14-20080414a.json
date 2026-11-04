@@ -1,0 +1,51 @@
+{
+ "member": "warsh",
+ "date": "2008-04-14",
+ "source": "corpus/speeches/warsh/20080414a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Increases in food and energy prices have pushed up overall consumer prices and are putting upward pressure on core inflation and inflation expectations.",
+   "note": "Concerned about inflation pass-through to core and expectations, but not alarmed"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Consistent with our dual mandate of promoting maximum employment and stable prices, we also need to be alert to risks to price stability.",
+   "note": "Says energy and food price shocks warrant alertness, not a forceful response"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "A credit crunch, particularly for small businesses and consumers, poses meaningful downside risks to the real economy.",
+   "note": "Sees meaningful downside risk to real activity from credit tightening"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "These actions, together with significant actions to support liquidity, are intended to promote growth and mitigate downside risks to economic activity.",
+   "note": "Describes the cumulative 3-point easing as supportive, implying policy is not tight"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "More consequentially, we should recognize that Fed-supplied liquidity is a poor substitute for private-sector-supplied liquidity.",
+   "note": "Wants Fed liquidity facilities to be temporary, with private liquidity returning"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Hence, we should remain at center stage as long as is necessary, but no longer.",
+   "note": "Favors ending Fed emergency role as soon as conditions allow"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Time is an oft-forgotten, yet equally essential, tool of our policy response.",
+   "note": "Favors patience and avoiding overreach in policy response"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

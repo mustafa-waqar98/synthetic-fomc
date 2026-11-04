@@ -1,0 +1,15 @@
+{
+ "member": "powell",
+ "date": "2019-10-07",
+ "source": "corpus/speeches/powell/20191007a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "a central bank able to make decisions in the long-term best interest of the economy, without regard to the political pressures of the moment.",
+   "note": "Speaker stresses central bank independence from political pressure as most important; no current policy signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

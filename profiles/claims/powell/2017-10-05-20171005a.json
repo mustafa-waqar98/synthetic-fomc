@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2017-10-05",
+ "source": "corpus/speeches/powell/20171005a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "More regulation is not the best answer to every problem.",
+   "note": "Skeptical that adding regulation is the default fix for market problems; not a monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There is certainly a role for regulation, but regulation should always take into account the impact that it has on markets--a balance that must be constantly weighed.",
+   "note": "Favors weighing market impact against regulatory benefits; a general regulatory philosophy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We do not want to create a regulatory arbitrage where the same activity done within a broker-dealer is treated differently than when it is done within a bank.",
+   "note": "Priority on a level playing field across regulated institutions; not a policy-rate signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

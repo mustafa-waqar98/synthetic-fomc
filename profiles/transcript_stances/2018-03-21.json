@@ -1,0 +1,83 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In my view, the policy of gradual rate increases that we have been pursuing balances those risks in roughly an appropriate manner.",
+  "quote_ok": false,
+  "note": "Supports the adopted hike; leans hawkish, suggesting a modestly steeper path, but no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the recent data support the view that the shortfall of inflation in relation to target over the past year was due to transitory factors that were fast fading.",
+  "quote_ok": true,
+  "note": "Supports adopted hike; leans hawkish on inflation outlook, but notes natural-rate doubts favoring room to run economy.",
+  "voter": true,
+  "words": 1613
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it's important to get monetary policy back to a broadly neutral monetary policy setting\u2014and that implies that four 25 basis point hikes are likely to be appropriate this year.",
+  "quote_ok": true,
+  "note": "Supports the adopted hike but favors four hikes in 2018 and says policy must tighten further, a hawkish lean.",
+  "voter": true,
+  "words": 1697
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "If we really thought maybe 5 percent was the right unemployment number representing current slack in the labor market, in a situation of low nominal wage growth, modest inflation, and modest inflation expectations, would we be raising rates now? Probably not.",
+  "quote_ok": true,
+  "note": "Prefers alternative A, a less hawkish option; supports the hike only from continuity, citing skepticism about slack.",
+  "voter": false,
+  "words": 1691
+ },
+ "barkin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The logic for normalizing rates is straightforward and consistent with that articulated by President Bostic.",
+  "quote_ok": true,
+  "note": "Supports the hike; hawkish lean on tight labor markets and anchored expectations, no serious reservations.",
+  "voter": true,
+  "words": 976
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor a 25 basis point increase in the target range of the federal funds rate at this meeting.",
+  "quote_ok": true,
+  "note": "Supported the adopted 25bp hike (alternative B); suggested future statement changes but no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Conditional on my outlook, I believe further increases in the federal funds rate over the forecast horizon will be appropriate, balancing the risk so that our long-run goals of price stability and maximum employment are met and maintained.",
+  "quote_ok": true,
+  "note": "Supports the hike and expects further increases; hawkish lean, no reservations about the adopted action.",
+  "voter": true,
+  "words": 2261
+ },
+ "bostic": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "We need to get our monetary policy back to a neutral stance. And since we are not there now, this action is appropriate.",
+  "quote_ok": true,
+  "note": "Supports the hike; favors getting to neutral, wants no move much beyond neutral absent overheating evidence.",
+  "voter": true,
+  "words": 1595
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So, under my 2\u00bd percent estimate of the long-run neutral funds rate, these increases lead to the funds rate exceeding the longer-run neutral level a year from now, and it's for the reasons that President Bullard said.",
+  "quote_ok": true,
+  "note": "Supports the adopted hike; favors gradual tightening, signals forward-guidance language may soon need changing.",
+  "voter": true,
+  "words": 1787
+ }
+}

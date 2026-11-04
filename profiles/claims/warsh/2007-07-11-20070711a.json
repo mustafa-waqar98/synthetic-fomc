@@ -1,0 +1,33 @@
+{
+ "member": "warsh",
+ "date": "2007-07-11",
+ "source": "corpus/speeches/warsh/20070711a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Board believes that the increased scale and scope of hedge funds has brought significant net benefits to financial markets.",
+   "note": "Views hedge fund growth as net positive for markets; no monetary policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Board shares the considered judgment of the PWG: the most effective mechanism for limiting systemic risks from hedge funds is market discipline",
+   "note": "Favors market discipline over direct regulation for hedge fund systemic risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Board believes that even those banks with the most sophisticated risk-management practices must further strengthen their enterprise-wide systems to put the PWG Principles fully into practice.",
+   "note": "Wants banks to strengthen risk management further; supervisory, not monetary, view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "losses in the hedge fund sector could pose significant risks to financial stability.",
+   "note": "Sees hedge fund losses as a real financial stability risk if unmanaged."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

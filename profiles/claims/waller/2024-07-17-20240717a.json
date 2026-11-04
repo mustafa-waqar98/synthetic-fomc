@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2024-07-17",
+ "source": "corpus/speeches/waller/20240717a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I believe current data are consistent with achieving a soft landing, and I will be looking for data over the next couple months to buttress this view. So, while I don't believe we have reached our final destination, I do believe we are getting closer to the time when a cut in the policy rate is warranted.",
+   "note": "Leans toward rate cuts soon, conditional on continued data"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "The recent data are making me more confident we will achieve the inflation goal of our dual mandate.",
+   "note": "Inflation progress encouraging, but not yet fully confident"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "As of today, I see there is more upside risk to unemployment than we have seen for a long time.",
+   "note": "Growing concern about labor market loosening and rising unemployment"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "That credibility has helped inflation fall as quickly as it has in the past 18 months and squandering it would be a grave mistake.",
+   "note": "Views current restrictive policy as having done its job; cautions against premature easing"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "it is even more important to communicate those alternative policy paths to the public so that they can also make plans.",
+   "note": "Favors communicating scenario-based policy paths explicitly"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "For reasons that I will elaborate on later, I believe current data are consistent with achieving a soft landing",
+   "note": "Frames outlook via explicit scenarios rather than a single path"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "inflation jumped in the first quarter. At the same time, both the labor market and economic growth ran strong enough that some commentators wondered whether monetary policy was restrictive enough",
+   "note": "Treats the Q1 inflation jump as a real concern, not dismissed as noise"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The evidence is mounting that the first quarter inflation data may have been an aberration and that the effects of tighter monetary policy have corralled high inflation.",
+   "note": "Views Q1 inflation spike as possibly temporary; policy restraint working"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "my consistent view was that there was no urgency to cut rates until the Committee is confident that inflation is returning sustainably to 2 percent.",
+   "note": "Patient stance, cuts contingent on sustained inflation progress"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

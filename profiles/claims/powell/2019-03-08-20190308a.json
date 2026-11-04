@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2019-03-08",
+ "source": "corpus/speeches/powell/20190308a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Right now, most measures of the health and strength of the labor market look as favorable as they have in many decades.",
+   "note": "Sees labor market as very strong, not a worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Core inflation, which is often a reliable indicator of where inflation is headed over time, is quite close to 2 percent.",
+   "note": "Core inflation near target, limited inflation worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Inflation will probably run a bit below our objective for a time due to declines in energy prices, but those effects are likely to prove transitory.",
+   "note": "Looks through energy price declines as transitory"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "With nothing in the outlook demanding an immediate policy response and particularly given muted inflation pressures, the Committee has adopted a patient, wait-and-see approach",
+   "note": "Explicitly favors holding rates steady for now"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "The federal funds rate is now within the broad range of estimates of the neutral rate",
+   "note": "Policy stance roughly neutral, not too tight or loose"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "My own view is that, if properly understood, the dot plot can be a constructive element of comprehensive policy communication.",
+   "note": "Favors some forward-looking communication via the dot plot"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "Once balance sheet runoff ends, we may, if appropriate, hold the size of the balance sheet constant for a time to allow reserves to very gradually decline to the desired level",
+   "note": "Supports continued gradual shrinkage of balance sheet"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "They are largely untried, however, and we have reason to question how they would perform in practice.",
+   "note": "Skeptical of makeup strategies despite their merits"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "It is therefore very important for central banks to find more effective ways to battle the low-inflation syndrome that seems to accompany proximity to the ELB.",
+   "note": "Strong concern about persistently low inflation near lower bound"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

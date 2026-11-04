@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2014-03-13",
+ "source": "corpus/speeches/powell/20140313a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "The task for monetary policy will be to provide continued support as long as necessary, and to return policy to a normal stance over time without sparking inflation or financial instability.",
+   "note": "Policy is still accommodative; support needed for now"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "This will require a careful balancing, as there are risks from removing monetary accommodation too soon as well as too late.",
+   "note": "Cautious on timing of removing accommodation; no push to hike"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Today, our economy continues to recover from the effects of the global financial crisis, unevenly and at a frustratingly slow pace.",
+   "note": "Sees recovery as too slow, signaling labor slack concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "to return policy to a normal stance over time without sparking inflation or financial instability.",
+   "note": "Balanced view on inflation risk; no strong alarm"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

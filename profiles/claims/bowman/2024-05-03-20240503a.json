@@ -1,0 +1,69 @@
+{
+ "member": "bowman",
+ "date": "2024-05-03",
+ "source": "corpus/speeches/bowman/20240503a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "After seeing considerable progress on slowing inflation last year, we have not seen further progress over the first quarter of this year.",
+   "note": "Sees inflation progress stalled; elevated concern about disinflation path"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "With annualized 3-month core PCE inflation jumping to 4.4 percent in March, well above average inflation in the second half of last year, I expect inflation to remain elevated for some time.",
+   "note": "Expects inflation to stay elevated for an extended period"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "recent employment reports show a continued tight labor market, with the unemployment rate remaining below 4 percent",
+   "note": "Views labor market as tight, not a source of weakness"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "At its current setting, our monetary policy stance appears to be restrictive, and I will continue to monitor the incoming data to assess whether monetary policy is sufficiently restrictive to bring inflation down to our target.",
+   "note": "Policy is restrictive but sufficiency is still an open question"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to raise the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled or reversed.",
+   "note": "Holds rates now but open to hikes if inflation stalls"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "It is unclear whether further supply-side improvements will continue to lower inflation. Geopolitical developments could also pose upside risks to inflation",
+   "note": "Worried about geopolitical and supply-side upside risks to inflation"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "There is also the risk that the loosening in financial conditions since late last year and additional fiscal stimulus could add momentum to demand, stalling any further progress or even causing inflation to reaccelerate.",
+   "note": "Flags demand-side upside risks from loose financial conditions and fiscal policy"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a preset course. My colleagues and I will make our decisions at each FOMC meeting based on the incoming data",
+   "note": "Emphasizes data dependence over explicit forward guidance"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "to continue to reduce the Federal Reserve's securities holdings.",
+   "note": "Supports continued balance sheet runoff as part of current stance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will remain cautious in my approach to considering future changes in the stance of policy.",
+   "note": "Cautious, gradual approach to any change in policy stance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

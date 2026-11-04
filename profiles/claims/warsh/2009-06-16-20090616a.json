@@ -1,0 +1,105 @@
+{
+ "member": "warsh",
+ "date": "2009-06-16",
+ "source": "corpus/speeches/warsh/20090616a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "The Federal Reserve should not--and will not--compromise another kind of stability--price stability--to help achieve other government policy objectives.",
+   "note": "Explicitly commits to price stability over other government objectives; mild inflation focus."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "unemployment rates, in my judgment, are likely to remain higher and linger longer than in recent recessions.",
+   "note": "Expects unemployment to stay elevated longer than in past recessions."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "recent extraordinary monetary policy actions are intended to lower risk-free rates and grow balance sheet capacity to help offset the pullback by private financial intermediaries.",
+   "note": "Describes current monetary policy as extraordinarily accommodative."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we must be wary of macroeconomic policies that--in the name of stability-- may have the effect of lowering trend growth and employment rates.",
+   "note": "Warns that stability-focused policy could cut trend growth and employment."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Policies aimed at limiting the range of economic outcomes do not, in my view, keep unemployment rates low.",
+   "note": "Opposes policies that narrow economic outcomes; favors dynamism and job churn."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "if macroeconomic policies were to become unanchored, or misunderstood by markets, continued government aggressiveness could prove counterproductive.",
+   "note": "Skeptical of further aggressive stimulus absent credible frameworks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The costs of the stability experiment might turn out to be large.",
+   "note": "Sees significant downside costs from the shift toward stability policies."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Stability is a fine goal, but it is not a final one.",
+   "note": "Views stability as subordinate to sustained growth as the policy objective."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "The Federal Reserve should not--and will not--compromise another kind of stability--price stability--to help achieve other government policy objectives.",
+   "note": "Firm commitment to price stability over accommodating fiscal goals; not alarmed about current inflation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "More important, unemployment rates, in my judgment, are likely to remain higher and linger longer than in recent recessions.",
+   "note": "Expects unemployment to stay elevated well beyond typical recovery timing."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "And recent extraordinary monetary policy actions are intended to lower risk-free rates and grow balance sheet capacity to help offset the pullback by private financial intermediaries.",
+   "note": "Describes current policy as extraordinarily accommodative, aimed at offsetting weakness."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "recent extraordinary monetary policy actions are intended to lower risk-free rates and grow balance sheet capacity to help offset the pullback by private financial intermediaries.",
+   "note": "Accepts expanded balance sheet as a temporary crisis tool, not a long-run goal."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "The panic's hasty retreat should not be confused with robust recovery. For economic performance will turn ultimately on the force of private final demand; and for now, it remains weak.",
+   "note": "Views demand as weak; not focused on supply shocks."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "On balance, I would not be surprised if these countervailing forces--unprecedented public support and underwhelming private demand--fight to a draw by the fourth quarter.",
+   "note": "Sees offsetting forces; no clear push toward tightening or easing yet."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "financial markets may extract penalty pricing if fiscal authorities are unable to demonstrate a credible return to sustainable budgets.",
+   "note": "Stresses fiscal credibility and central bank independence as core concerns."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In evaluating new measures, however, policymakers' predominant interest should be ensuring the credibility of their fiscal and monetary frameworks.",
+   "note": "Prioritizes framework credibility over further aggressive policy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,33 @@
+{
+ "member": "waller",
+ "date": "2024-05-24",
+ "source": "corpus/speeches/waller/20240524a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I do not believe any of these factors can explain the possible recent increase in r*, but some may conceivably be a contributing factor to an increase in r* in the future.",
+   "note": "Skeptical that recent evidence shows r* has risen; sees little support for a higher neutral rate."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This will continue to put downward, not upward, pressure on r*.",
+   "note": "Expects demographic aging to keep the neutral rate low over coming decades."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is probably not news to many people that the U.S. is on an unsustainable fiscal path.",
+   "note": "Flags fiscal sustainability as a possible future upward risk to r* via Treasury supply."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That's why we always need to be humble in citing a numerical value for r*.",
+   "note": "Stresses high uncertainty in r* estimates, cautioning against overconfident policy inferences."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

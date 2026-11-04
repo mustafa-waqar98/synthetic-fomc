@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Let me give anybody who wants it in there an opportunity to say so.",
+  "quote_ok": true,
+  "note": "Remarks are Yellen's chair-led discussion of statement wording; no clear policy position on the adopted action expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I will support alternative B.",
+  "quote_ok": true,
+  "note": "Supported the adopted action (alternative B) with minor wording suggestions; no clear hawkish or dovish lean on policy level.",
+  "voter": true,
+  "words": 2061
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I'd urge us just to plan on making these decisions at meetings.",
+  "quote_ok": true,
+  "note": "Remarks on operational/IOER and discount rate settings; implicitly hawkish on normalization, no explicit policy-rate position on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Dudley backed alternative B, consistent with the adopted action; he leaned slightly dovish on June liftoff odds given weak growth.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I\u2019m certainly fine with that.",
+  "quote_ok": true,
+  "note": "Speaks to delegation and governance logistics, not the rate or balance-sheet decision; no clear policy-stance signal.",
+  "voter": true,
+  "words": 1829
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B, although with a language change, which I will get to toward the end of my remarks.",
+  "quote_ok": true,
+  "note": "Supports adopted action; hawkish-leaning on liftoff timing, not formal reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "On balance, my assessment is that, although June should remain on the table, the probability of liftoff has shifted from June to later in the year.",
+  "quote_ok": true,
+  "note": "Leans hawkish relative to adopted action: shifts liftoff timing later, not dovish; supports alternative B but notes labor and inflation not yet at conditions.",
+  "voter": true,
+  "words": 2207
+ },
+ "evans": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I continue to believe that economic conditions will most likely be consistent with an appropriate time for liftoff being sometime in 2016.",
+  "quote_ok": true,
+  "note": "Favors later liftoff than the adopted statement implies, yet supports the action; hawkish-leaning remarks reflect a view on timing, not dissent.",
+  "voter": true,
+  "words": 2323
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Ok, I'm going to be making this clear in the model in the statement.",
+  "quote_ok": false,
+  "note": "Williams's remarks here address data, inflation signals, and r*, not a clear policy vote; he supports the statement's guidance and data-dependent framing.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B, in which the first three paragraphs do a good job of showing that we are watching the data carefully, and that the probability of a June liftoff has declined, but that June remains on the table.",
+  "quote_ok": true,
+  "note": "Supports the adopted statement (alternative B), favoring keeping June liftoff open; no reservations expressed.",
+  "voter": true,
+  "words": 2500
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2017-01-07",
+ "source": "corpus/speeches/powell/20170107a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "While growth has been frustratingly slow, employment gains have been solid.",
+   "note": "Sees labor market gains as solid, so not worried about weakness"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Nonetheless, there is good reason to think that low rates have provided significant support for demand, and my view is that they have done so.",
+   "note": "Views current policy as supportive of demand, i.e. accommodative"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "More recently, with inflation under control, overheating has shown up in the form of financial excess.",
+   "note": "Treats inflation as under control; concern is financial, not price"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Nonetheless, the current extended period of very low nominal rates calls for a high degree of vigilance against the buildup of risks to the stability of the financial system.",
+   "note": "Watchful about financial stability risks from prolonged low rates"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "I do not see valuations as significantly out of line with historical experience.",
+   "note": "Asset valuations not a concern overall"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Overall, I do not see leveraged finance markets as posing undue financial stability risks.",
+   "note": "Leveraged lending judged not a material stability risk"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In contrast, valuations in commercial real estate are high in some markets.",
+   "note": "Flags commercial real estate valuations as elevated in places"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "And if risk-taking does not threaten financial stability, it is not the Fed's job to stop people from losing (or making) money.",
+   "note": "Opposes Fed leaning against risk-taking absent stability threat"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2016-11-29",
+ "source": "corpus/speeches/powell/20161129a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "In my view, the case for an increase in the federal funds rate has clearly strengthened since our previous meeting earlier this month.",
+   "note": "Explicitly favors a near-term rate hike, though not urgently."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "But moving too slowly could eventually mean that the Committee would have to tighten policy abruptly to avoid overshooting our goals.",
+   "note": "Warns against delaying hikes; favors gradual tightening."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "So, while the current shortfall may seem small, it is important that inflation continue to move up to 2 percent, as I expect it will.",
+   "note": "Worried about inflation running too low, not too high."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Taken together, labor market indicators show an economy that is on solid footing and close to our mandate of maximum employment.",
+   "note": "Sees labor market as healthy and near full employment."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "today's low rates are not as stimulative as they seem",
+   "note": "Policy is accommodative but less so than headline rates suggest."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Of course, the path of rates will depend on the path of the economy.",
+   "note": "Frames rate path as data-dependent rather than pre-committed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "With interest rates so low, we are not well positioned to respond to negative shocks, whatever the source.",
+   "note": "Concern about limited policy room to counter future shocks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

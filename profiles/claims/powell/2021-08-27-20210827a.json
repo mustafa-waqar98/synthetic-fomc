@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2021-08-27",
+ "source": "corpus/speeches/powell/20210827a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation at these levels is, of course, a cause for concern. But that concern is tempered by a number of factors that suggest that these elevated readings are likely to prove temporary.",
+   "note": "Concerned about elevated inflation but judges it likely transitory"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Policymakers and analysts generally believe that, as long as longer-term inflation expectations remain anchored, policy can and should look through temporary swings in inflation.",
+   "note": "Favors looking through temporary inflation swings while expectations stay anchored"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Indeed, responding may do more harm than good, particularly in an era where policy rates are much closer to the effective lower bound even in good times.",
+   "note": "Policy rates near lower bound; reacting to transitory inflation risks harm"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The unemployment rate has declined to 5.4 percent, a post-pandemic low, but is still much too high, and the reported rate understates the amount of labor market slack.",
+   "note": "Labor market still has substantial slack, a concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Today, with substantial slack remaining in the labor market and the pandemic continuing, such a mistake could be particularly harmful.",
+   "note": "Warns against premature tightening given remaining slack"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "At the FOMC's recent July meeting, I was of the view, as were most participants, that if the economy evolved broadly as anticipated, it could be appropriate to start reducing the pace of asset purchases this year.",
+   "note": "Supports beginning taper of asset purchases this year"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "For now, I believe that policy is well positioned; as always, we are prepared to adjust policy as appropriate to achieve our goals.",
+   "note": "Views current policy as well positioned, not too tight"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "The timing and pace of the coming reduction in asset purchases will not be intended to carry a direct signal regarding the timing of interest rate liftoff, for which we have articulated a different and substantially more stringent test.",
+   "note": "Favors explicit, detailed forward guidance on rate liftoff conditions"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "History also teaches, however, that central banks cannot take for granted that inflation due to transitory factors will fade.",
+   "note": "Warns transitory inflation can become persistent if expectations rise"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "If sustained higher inflation were to become a serious concern, the Federal Open Market Committee (FOMC) would certainly respond and use our tools to assure that inflation runs at levels that are consistent with our goal.",
+   "note": "Committed to respond forcefully if inflation proves sustained"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

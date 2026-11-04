@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree with the consensus I heard around the table: Incoming data on the labor market and spending suggest that the labor market is continuing to improve, and that the improvement is likely to be sustainable.",
+  "quote_ok": true,
+  "note": "Supports the adopted taper and statement; she voiced no reservations, though she argued labor slack remains and accommodation is needed.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supported the adopted action; remarks on balance sheet and dots are not policy-direction reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I would be sympathetic to thinking about this. There's no reason to try to do anything that particularly marches in this direction right now.",
+  "quote_ok": true,
+  "note": "Remarks focus on repo facilities and money-market structure; no explicit stance on asset purchase pace, which the Committee adopted. Supports alternative B and expresses no reservations about the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I'm not going to rule out anything at this juncture, although I must say, options 1 and 5 seem the least appealing to me, but I'm not going to signal that at this point, and options 2 and 3\u2032 are seemingly preferable.",
+  "quote_ok": true,
+  "note": "Speaker's remarks concern balance-sheet operating system, not the adopted April asset purchase reduction; hawkish lean on raising rates eventually, no explicit view on the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "The job of monetary policy is to shape aggregate demand by influencing the overall tightness of credit conditions, and we can, I believe, do that in an effective fashion by influencing banks' incentives to make loans.",
+  "quote_ok": true,
+  "note": "Speaker's remarks focus on exit-strategy mechanics (IOER), not clearly on the adopted taper; no explicit view on the purchase reduction, so placed mildly dovish-neutral.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we do want to consider, at least intellectually, the possibility of a shift to a monetary policy regime that takes account of that increasing integration of capital markets and traditional lending and that gives us another option in connection with financial stability.",
+  "quote_ok": true,
+  "note": "Supported the adopted taper; hawkish-leaning tilt via financial-stability concerns, but no stated reservation about the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do not want to go to the full-allotment test. I don't think that's called for at this point; I think that's something that we reserve.",
+  "quote_ok": true,
+  "note": "Plosser backed the taper step; leaned hawkish on forward guidance and balance sheet, but no serious objection to adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Speaker supports the adopted taper and forward guidance; remarks otherwise focused on wages and operating framework, not the adopted action.",
+  "voter": false,
+  "words": 1865
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I am going to be brief in my comments today.",
+  "quote_ok": true,
+  "note": "Remarks address normalization framework and tools, not the adopted taper; no explicit view on the asset purchase pace.",
+  "voter": true,
+  "words": 1634
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I wonder whether\u2014this is for the intermeeting period\u2014there is something we can do to either kill it off\u2014I suppose not\u2014or modify it in a way that would make it more credible.",
+  "quote_ok": true,
+  "note": "Supported the adopted taper but flagged concerns about the SEP dots and forward guidance; no clear dissent on the action.",
+  "voter": true,
+  "words": 2457
+ }
+}

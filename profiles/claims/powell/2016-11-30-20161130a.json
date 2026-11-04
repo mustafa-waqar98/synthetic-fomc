@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2016-11-30",
+ "source": "corpus/speeches/powell/20161130a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I have come around to the view that focusing too much on the precise timing of policy moves may be adding to confusion and frustration about our communications.",
+   "note": "Prefers less emphasis on exact timing of rate moves in communications"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "communications should do more to emphasize the uncertainty that surrounds all economic forecasts, should downplay short-term tactical questions such as the timing of the next rate increase,",
+   "note": "Wants communications to downplay near-term timing questions"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I strongly agree with Jon that it is wise not to read too much about the path of policy into all of this communication.",
+   "note": "Cautions against reading policy path into participants' public remarks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While these rules are useful as benchmarks, in my view they should not be excessively relied on for policy decisions.",
+   "note": "Treats policy rules as benchmarks, not decision guides"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The dot plot has been a poor predictor of the Committee's actual policy path, and some have questioned its usefulness.",
+   "note": "Judges dot plot a weak predictor of actual policy path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My strong view is that this institutionalized diversity of thinking is a strength of our System.",
+   "note": "Strongly values diversity of views within the FOMC"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This uncertainty is a fundamental aspect of our world, and it should probably feature more prominently in our communications.",
+   "note": "Argues forecast uncertainty deserves greater prominence in communication"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

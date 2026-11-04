@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2019-07-10",
+ "source": "corpus/speeches/powell/20190710a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "would act as appropriate to sustain the expansion. Many FOMC participants saw that the case for a somewhat more accommodative monetary policy had strengthened.",
+   "note": "Signals leaning toward easing after the June statement and growing uncertainty."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "And there is a risk that weak inflation will be even more persistent than we currently anticipate.",
+   "note": "Worried about too-low inflation, not high inflation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The labor market remains healthy. Job gains averaged 172,000 per month from January through June.",
+   "note": "Sees labor market as strong, not a worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Since our May meeting, however, these crosscurrents have reemerged, creating greater uncertainty.",
+   "note": "Trade and global shocks treated as material risks warranting a response."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "We are committed to providing clear explanations about our policies and activities.",
+   "note": "Values explicit communication, though not strict forward guidance."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "we communicated our intention to slow, starting in May, the decline in the Fed's aggregate securities holdings and to end the reduction in these holdings in September.",
+   "note": "Supports halting balance sheet runoff, leaving the balance sheet larger."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I continue to find these rules helpful, although using these rules requires careful judgment.",
+   "note": "Views policy rules as useful reference tools but not mechanical guides."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We are conducting a public review of our monetary policy strategy, tools, and communications\u2014the first review of its kind for the FOMC.",
+   "note": "Supports reconsidering the framework, with no directional stance on rates."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

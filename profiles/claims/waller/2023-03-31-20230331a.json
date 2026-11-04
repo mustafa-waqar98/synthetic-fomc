@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2023-03-31",
+ "source": "corpus/speeches/waller/20230331a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "A steep Phillips curve means inflation can be brought down quickly with relatively little pain in terms of higher unemployment.",
+   "note": "Steep curve implies disinflation costs little in jobs; he favors this story."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To conclude, it may not surprise you all that I like story number two a lot better.",
+   "note": "Prefers the higher price-change-frequency explanation over unanchored expectations."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "However, I am not sure how much weight to put on this story.",
+   "note": "Skeptical that unanchored short-run expectations drive recent inflation."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I take some comfort in the fact that short-term inflation expectations have moved down reasonably fast over the past year.",
+   "note": "Relieved by the decline in short-term inflation expectations."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "this would be extremely problematic for central bankers because it could require dramatic actions by the FOMC to lower inflation expectations",
+   "note": "Conditional concern: unanchored expectations would demand dramatic action."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "But we will need more data to conclude which story is right\u2014which is what a data-dependent central bank does to implement appropriate monetary policy.",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

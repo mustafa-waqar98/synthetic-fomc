@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-03-07",
+ "source": "corpus/speeches/bowman/20240307a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to raise the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled or reversed.",
+   "note": "Holds rates but openly open to hiking if inflation progress stalls"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "In my view, we are not yet at that point. Reducing our policy rate too soon could result in requiring further future policy rate increases to return inflation to 2 percent over the longer run.",
+   "note": "Opposes near-term cuts; favors holding rates steady"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "At its current setting, our monetary policy stance is restrictive and appears to be appropriately calibrated to reduce inflationary pressures.",
+   "note": "Sees current policy as restrictive and appropriately calibrated"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I still see a number of upside inflation risks that affect my outlook.",
+   "note": "Concerned about upside inflation risks despite progress"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "These include risks from geopolitical developments, including the risk of spillovers from geopolitical conflicts and the extent to which food and energy markets and supply chains remain exposed to these influences.",
+   "note": "Worried about geopolitical and food/energy supply-driven inflation risks"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "recent strong jobs reports\u2014including upward revisions to employment growth\u2014show a continued tight labor market.",
+   "note": "Sees labor market as tight rather than weak"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a preset course.",
+   "note": "Emphasizes data dependence over explicit guidance on path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Liquidity requirements, if not appropriately designed and calibrated, could trap resources that would otherwise be put to better use, like lending to bank customers.",
+   "note": "Skeptical of new liquidity rules; prefers careful calibration"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

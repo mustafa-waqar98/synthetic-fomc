@@ -1,0 +1,69 @@
+{
+ "member": "bowman",
+ "date": "2022-08-06",
+ "source": "corpus/speeches/bowman/20220806a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The number one challenge, of course, is inflation, which continues to be much too high, and a heavy burden for households and businesses.",
+   "note": "Calls inflation the top challenge; strongly worried."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I will share my reasoning for supporting this increase and why I support continued increases until inflation is on a consistent path to significantly decline.",
+   "note": "Supports continued rate hikes until inflation clearly declines."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "My view is that similarly-sized increases should be on the table until we see inflation declining in a consistent, meaningful, and lasting way.",
+   "note": "Favors further 75bp-sized hikes as needed."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 2,
+   "quote": "Regardless of the source of the inflationary pressure, the Federal Reserve has a duty to bring inflation down to our 2 percent target.",
+   "note": "Will respond to supply-driven inflation rather than look through it."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "we continue to see a tight labor market, though there are some emerging signs that would support expectations of loosening.",
+   "note": "Sees labor market as tight, not a current worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In fact, the larger threat to the strong labor market is excessive inflation, which if allowed to continue could lead to a further economic softening",
+   "note": "Views inflation, not policy-induced weakness, as the main labor threat."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I will need to see unambiguous evidence of this decline before I incorporate an easing of inflation pressures into my outlook.",
+   "note": "Policy still needs to tighten further; implies current stance not yet restrictive enough."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I am pleased to see that following the July meeting, the FOMC ended the practice of providing specific forward guidance in our post-meeting communications.",
+   "note": "Prefers avoiding specific forward guidance; criticizes past overly specific guidance."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "Since we have now taken actions to raise rates and finally reduce the Fed's balance sheet, we are following through on that commitment.",
+   "note": "Supports balance sheet runoff as part of tightening."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will allow that information to guide my judgment on how big the increases will need to be.",
+   "note": "Data-dependent on size of future hikes; keeps flexibility."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

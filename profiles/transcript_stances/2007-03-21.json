@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I recommend no action today.",
+  "quote_ok": true,
+  "note": "Bernanke supports holding the rate at 5-1/4 percent, the adopted action, and emphasizes inflation risk as greater.",
+  "voter": true,
+  "words": 2500
+ },
+ "minehan": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I'm very much in favor of that way of talking in this announcement.",
+  "quote_ok": true,
+  "note": "Supports the statement's forward-looking risk language and alternative B; remarks focus on wording, not rate level.",
+  "voter": true,
+  "words": 2500
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The probability that we will tighten further has significantly diminished, but I think our expectations about what makes sense for policy are still above the market's expectations.",
+  "quote_ok": true,
+  "note": "Supports hold but leans hawkish: sees residual tightening risk, wants statement tilted toward neutral; keeps 'predominant' wording.",
+  "voter": true,
+  "words": 2500
+ },
+ "moskow": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I continue to think that over the forecast period as a whole the risks to price stability exceed the risks to sustainable growth.",
+  "quote_ok": true,
+  "note": "Supported the hold with hawkish inflation concerns; favored alternative B and steady policy.",
+  "voter": true,
+  "words": 2500
+ },
+ "poole": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Those really big mistakes are what worry me and are why I think that we should go in this direction.",
+  "quote_ok": true,
+  "note": "Remarks on price stability objective and index choice; no explicit view on the adopted rate action or statement.",
+  "voter": true,
+  "words": 2135
+ },
+ "hoenig": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am inclined toward leaving the rate unchanged, so that would be alternative B.",
+  "quote_ok": true,
+  "note": "Supports the hold, but favors firmer language and sees inflation risks outweighing growth risks.",
+  "voter": true,
+  "words": 2381
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I, too, favor alternative B\u2014keeping the federal funds rate constant at this point.",
+  "quote_ok": true,
+  "note": "Speaker is Kroszner; remarks are on subprime mortgages, statement wording, and inflation goals. Remarks about policy action support the adopted hold.",
+  "voter": true,
+  "words": 2500
+ },
+ "mishkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I'm willing to choose 2 because, when I assess the literature and ask whether there is a difference in terms of the steady state and in terms of the welfare benefits from 2 percent versus 1\u00bd, I just can't find it.",
+  "quote_ok": true,
+  "note": "Remarks concern long-run inflation objective, not the adopted funds rate hold; no direct stance on the March action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think my preference here, partly reasoning from the fall of 2000, would be to give as honest a representation of our views as possible and to downgrade our worry about how the financial markets are going to react.",
+  "quote_ok": true,
+  "note": "Supports adopted statement (Alternative B), leaning hawkish on inflation risks and downplaying market reaction; no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I also generally share the views of alternative B and favor maintaining the federal funds rate today.",
+  "quote_ok": true,
+  "note": "Supports holding rates steady; comments mainly on financial markets, risk, and communication, with no lean toward tightening or easing.",
+  "voter": true,
+  "words": 2500
+ }
+}

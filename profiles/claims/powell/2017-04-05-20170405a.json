@@ -1,0 +1,15 @@
+{
+ "member": "powell",
+ "date": "2017-04-05",
+ "source": "corpus/speeches/powell/20170405a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "half of our monetary policy mandate is maximum sustainable employment. That means that we need to be aware of employment trends across all communities in America, not just the top-line averages, since unemployment rates vary significantly across races and geographies.",
+   "note": "Stresses uneven minority unemployment, a mild labor concern; no overall weakness claim."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

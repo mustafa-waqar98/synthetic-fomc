@@ -1,0 +1,101 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I guess, having listened to the set of comments, my proposal would be to leave alternative B as it stands.",
+  "quote_ok": true,
+  "note": "Speaker is the Chair Yellen; she proposed and endorsed adopted alternative B, a neutral position.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Speaker is Williams; the quoted line is from the Committee-wide round, not his own remarks. Williams' remarks here focus on the outlook, inflation expectations, and external risks; no clear policy position on the adopted action is stated, so stance 0 is inferred from his remarks that global risks have limited effect and he sees no reason to alter the path.",
+  "voter": false,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B as written. Ending the asset purchase program is appropriate because of what we've seen in terms of the substantial improvement in the labor market outlook.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish, seeing June liftoff as most likely and warning against locking in pace.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "At the launch of the taper in December, the FOMC statement said that the Committee would be monitoring inflation developments carefully for evidence that inflation moved back toward its objective over the medium term.",
+  "quote_ok": true,
+  "note": "Argued for alternative A: hold rates until inflation outlook returns to 2%, continue asset purchases; dissented against adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we need to take into account in our modeling\u2014and I don't know the degree to which we do\u2014the positive effect of a decline in energy prices and how it might affect retail sales and consumption, as well as be an offset on employment or have counter crosscurrents on unemployment.",
+  "quote_ok": true,
+  "note": "Fisher's remarks are mostly about oil, retail, and the outlook; no explicit policy stance on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I continue to see inflation returning gradually to 2 percent, assuming that we hit our economic growth projections.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish on growth strength and markdown of accommodation, yet no serious reservations.",
+  "voter": true,
+  "words": 1757
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I personally would still prefer that we remove the reference to \"considerable time following the end of its asset purchase program.\"",
+  "quote_ok": true,
+  "note": "Mester, supporting alternative B and the statement, leans hawkish on forward guidance but does not dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think the Committee is at about the same place where we've been over the past few meetings, and to not end it now would send a more dire signal than people here, as a whole, probably believe.",
+  "quote_ok": true,
+  "note": "Supports ending asset purchases as adopted; also discusses goals statement and forward guidance, with reservations about clunkiness but no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I become more nervous that, as these various policy rules suggest, we may be overly accommodative, and that we might find ourselves in the position later of having to raise rates rather aggressively in response to an improving economy.",
+  "quote_ok": true,
+  "note": "Remarks are by Plosser's colleague (Mester-style passage) context; Plosser's own text favors leaving the statement unchanged and cautions against shifting policy, not a clear hawkish stance on the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "There is widespread agreement on the view that the inflation target should be symmetric, leaving aside questions of what happens in extreme circumstances.",
+  "quote_ok": true,
+  "note": "Remarks concern communications statement language, not the adopted policy action; no position on policy stance expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the added uncertainty and that downside risk validate our strategy of remaining patient about removing accommodation, recognizing the asymmetry of our policy toolkit, and argue for caution in adjusting communication in any way that might signal otherwise.",
+  "quote_ok": true,
+  "note": "Leans hawkish-leaning-patient: supports keeping the adopted statement's patience, flags downside risks; no serious reservations.",
+  "voter": true,
+  "words": 2425
+ }
+}

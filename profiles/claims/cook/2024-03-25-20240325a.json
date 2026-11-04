@@ -1,0 +1,57 @@
+{
+ "member": "cook",
+ "date": "2024-03-25",
+ "source": "corpus/speeches/cook/20240325a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "inflation has fallen considerably while the labor market has remained strong.",
+   "note": "Sees labor market as strong, not a current worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "The risk of easing monetary policy too much or too soon is that it could allow above-target inflation to become entrenched and halt the progress that we have seen.",
+   "note": "Concerned that inflation could become entrenched if easing is premature"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Nonetheless, fully restoring price stability may take a cautious approach to easing monetary policy over time.",
+   "note": "Favors eventual but cautious easing, not an immediate cut"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "a careful approach to further policy adjustments can ensure that inflation will return sustainably to 2 percent while striving to maintain the strong labor market.",
+   "note": "Gradual, careful policy adjustment preferred"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the unemployment rate, which has remained near historical lows even as the Fed has tightened policy and inflation has come down",
+   "note": "Unemployment near historical lows, labor market not a concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The number of total available jobs (which includes employed workers and job openings) still exceeds the number of available workers in the labor force.",
+   "note": "Labor market still tight by jobs-workers gap"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But easing too late could also do unnecessary harm by holding back the economy and depriving people of economic opportunities.",
+   "note": "Explicitly weighs the cost of easing too late, a two-sided risk view"
+  },
+  {
+   "dimension": "other",
+   "stance": 0,
+   "quote": "the risks to achieving our employment and inflation goals are moving into better balance.",
+   "note": "Sees the balance of risks as roughly even now"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

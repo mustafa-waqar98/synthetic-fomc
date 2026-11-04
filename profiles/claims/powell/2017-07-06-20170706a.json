@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2017-07-06",
+ "source": "corpus/speeches/powell/20170706a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "We are near full employment.",
+   "note": "Describes the labor market as near full employment, so not a worry."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The most obvious and direct step forward would be to require ample amounts of private capital to support housing finance activities, as we do in the banking system.",
+   "note": "Favors large private capital buffers in housing finance, as in banking."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If Congress chooses to go in this direction, any such guarantee should be explicit and transparent, and should apply to securities, not to institutions.",
+   "note": "Conditional support for explicit, security-level government guarantees only."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "No single housing finance institution should be too big to fail.",
+   "note": "Opposes any housing finance institution being too big to fail."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The economics of securitization do not require a duopoly.",
+   "note": "Favors greater competition and opening the GSE market to new entrants."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

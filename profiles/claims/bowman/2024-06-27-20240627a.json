@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2024-06-27",
+ "source": "corpus/speeches/bowman/20240627a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I expect inflation to remain elevated for some time.",
+   "note": "Expects inflation to stay elevated, but without calling for a forceful response."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I continue to see a number of upside risks to inflation.",
+   "note": "Sees several upside inflation risks, a moderately hawkish view."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "At its current setting, our monetary policy stance appears to be restrictive",
+   "note": "Judges current policy restrictive, though not explicitly too tight."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "my baseline outlook continues to be that inflation will decline further with the policy rate held steady.",
+   "note": "Baseline is holding rates steady, not a move in either direction."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to raise the target range for the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled or reversed.",
+   "note": "Open to hikes if inflation progress stalls; hawkish contingency."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "it will eventually become appropriate to gradually lower the federal funds rate to prevent monetary policy from becoming overly restrictive.",
+   "note": "Sees eventual cuts as appropriate if inflation moves sustainably toward target."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Despite some further rebalancing between supply and demand, the labor market remains tight.",
+   "note": "Views the labor market as tight, not a source of worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Geopolitical developments could also pose upside risks to inflation, including the risk that spillovers from regional conflicts could disrupt global supply chains, putting additional upward pressure on food, energy, and commodity prices.",
+   "note": "Worried that geopolitical supply disruptions could push up inflation."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to note that monetary policy is not on a preset course.",
+   "note": "Favors data dependence over committing to a pre-set path."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,33 @@
+{
+ "member": "waller",
+ "date": "2024-05-20",
+ "source": "corpus/speeches/waller/20240520a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The dollar remains, by far, the most widely used currency across a variety of metrics, including as a store of value and a medium of exchange.",
+   "note": "Views dollar dominance as durable despite predicted decline."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Such predictions have not materialized.",
+   "note": "Dismisses forecasts of the dollar's imminent demise as wrong so far."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve supports the use of dollars internationally through our liquidity facilities, including the central bank liquidity swap lines",
+   "note": "Supports swap lines as tools for international dollar funding."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This evidence suggests that the central bank swap lines not only ensure that credit continues to flow to U.S. households and businesses, but also that these swap lines have effects that enhance financial stability",
+   "note": "Sees swap lines as enhancing financial stability and dollar standing."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

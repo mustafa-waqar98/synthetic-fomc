@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2024-11-12",
+ "source": "corpus/speeches/waller/20241112a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As a strong believer in the benefits of a capitalist system, I hold the view that it is generally the private sector that can most reliably and efficiently provide goods and services to the economy.",
+   "note": "Strong general preference for private provision over government in payments."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If there isn't a satisfactory answer, then I believe government shouldn't intervene in private markets.",
+   "note": "Sets a test: government intervention only where private markets fail."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In more than three years, I have yet to hear a satisfactory answer as applied to CBDC.",
+   "note": "Skeptical of a retail CBDC; sees no clear problem it would solve."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe this would be a policy mistake and a better approach is one in which the private sector continues to have a significant footprint, with the role of government limited.",
+   "note": "Opposes public sector crowding out private payment innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the Federal Reserve stands ready to support the evolution in payments and do so primarily through our operational role in the payment system, by providing core clearing and settlement infrastructure on which the private sector can innovate.",
+   "note": "Fed role should be mainly infrastructure, leaving innovation to private firms."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Private-sector entities, risking their own funds and seeking to turn a profit, will have a greater incentive to accurately gauge demand for these technologies and bring those products to market faster.",
+   "note": "Argues private firms are better at judging demand for new payment technologies."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

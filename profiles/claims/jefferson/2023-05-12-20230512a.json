@@ -1,0 +1,57 @@
+{
+ "member": "jefferson",
+ "date": "2023-05-12",
+ "source": "corpus/speeches/jefferson/20230512a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Is inflation still too high? Yes. Has the current disinflation been uneven and slower than any of us would like? Yes.",
+   "note": "Inflation still too high; disinflation slower than desired."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "the April 2023 employment report data continue to point to a strong labor market amid improvements in labor supply",
+   "note": "Sees labor market as strong, not a worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "the full effects of our rapid tightening are still likely ahead of us.",
+   "note": "Policy tightening has substantial effects still to come; implies meaningful restraint."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Wage gains are welcome as long as they are consistent with price stability.",
+   "note": "Wage growth above consistent pace; leans toward continued firmness rather than cuts."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "my reading of this evidence is that we are \"doing what is necessary or expected\" of us.",
+   "note": "Believes current policy is appropriately on track overall."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "it is reasonable to expect that recent stress events will lead banks to tighten credit standards further.",
+   "note": "Credit tightening from bank stress expected to add restraint; mild growth drag."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "policymakers should continuously update their priors about how the economy works as new data become available.",
+   "note": "Favors data-driven, Bayesian updating of views on policy."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "policymakers should clearly communicate monetary policy decisions to the public.",
+   "note": "Values clear communication and transparency about decisions."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

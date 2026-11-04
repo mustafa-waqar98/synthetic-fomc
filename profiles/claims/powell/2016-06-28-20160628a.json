@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2016-06-28",
+ "source": "corpus/speeches/powell/20160628a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "We have more work to do to assure that inflation moves back up to our 2 percent goal.",
+   "note": "Worried about inflation running too low, not too high."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Many of those indicators suggest that the labor market is strong.",
+   "note": "Sees labor market as strong, near the natural rate."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "So the possible loss of momentum in job growth is worrisome.",
+   "note": "Concerned by the April-May slowdown in payroll gains."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Even though we are near the natural rate of unemployment, there is still room for improvement on several margins.",
+   "note": "Sees some remaining slack, mainly in participation."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "If the dollar and oil prices remain broadly stable going forward, inflation should move up over time to our 2 percent objective.",
+   "note": "Treats dollar and oil price effects on inflation as transitory."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Today, the real short term interest rate is about negative 1-1/4 percent, so policy is actually only moderately stimulative.",
+   "note": "Sees policy as still accommodative, though only moderately so."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "These global risks have now shifted even further to the downside, with last week's referendum on the United Kingdom's status in the European Union.",
+   "note": "Downside global risks after Brexit argue for a dovish tilt."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Monetary policy will need to remain supportive of growth, as we work through the challenging global environment.",
+   "note": "Favors continued supportive policy, leaning toward accommodation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While inflation expectations seem to me to remain reasonably well anchored, it is essential that they remain so.",
+   "note": "Emphasizes anchoring expectations, which is a key concern for policy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

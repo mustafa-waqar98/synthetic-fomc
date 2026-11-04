@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2023-11-28",
+ "source": "corpus/speeches/waller/20231128a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I would start with the point I made at the outset\u2014monetary policy is restrictive, and it is clearly contributing to the rapid improvement in inflation in the last year.",
+   "note": "Views current policy as clearly restrictive and effective."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "While I am encouraged by the early signs of moderating economic activity in the fourth quarter based on the data in hand, inflation is still too high, and it is too early to say whether the slowing we are seeing will be sustained.",
+   "note": "Inflation still too high but progress noted; cautious."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "But I am increasingly confident that policy is currently well positioned to slow the economy and get inflation back to 2 percent.",
+   "note": "Policy well positioned; leans toward holding, not cutting."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The bottom line here is that the labor market is still fairly tight and I will be watching closely to see whether it continues to moderate in ways that keeps inflation moving toward 2 percent.",
+   "note": "Sees labor market as still fairly tight, not a worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "But most data indicators and anecdotal evidence suggests that supply side problems are largely behind us so they will provide little support in the future in returning inflation to our 2 percent goal.",
+   "note": "Supply easing has run its course; monetary policy must do the work."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Long-term interest rates are still higher than they were before the middle of the year, and overall financial conditions are tighter, which should be putting downward pressure on household and business spending.",
+   "note": "Financial conditions tighter, supporting restrictive stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But the recent loosening of financial conditions is a reminder that many factors can affect these conditions and that policymakers must be careful about relying on such tightening to do our job.",
+   "note": "Wary of relying on market-driven tightening; policy must do the work."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": null,
+   "quote": "I will be closely monitoring the pressure on various categories of goods and services prices in the coming weeks to help me decide if inflation is continuing on its downward path.",
+   "note": "Data-dependent approach; no explicit forward guidance."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I cannot say for sure whether the FOMC has done enough to achieve price stability.",
+   "note": "Uncertain whether policy has done enough; leans toward vigilance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

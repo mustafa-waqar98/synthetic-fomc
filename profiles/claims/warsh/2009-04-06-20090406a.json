@@ -1,0 +1,57 @@
+{
+ "member": "warsh",
+ "date": "2009-04-06",
+ "source": "corpus/speeches/warsh/20090406a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "The unemployment rate is 8.5 percent and likely, in my view, to increase steadily through the balance of the year.",
+   "note": "Expects unemployment to keep rising; strong labor weakness concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": null,
+   "quote": "Market participants wonder whether the forms of financial intermediation and functions of financial institutions--long connecting savers with investors--will be implemented in a manner that will enhance, or reduce, economic well-being.",
+   "note": "Focus on financial system uncertainty rather than policy stance; not scorable on restrictiveness."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Financial stability demands policy stability. The official sector's policy preferences must be communicated clearly, credibly, and consistently and backed by concrete action.",
+   "note": "Strongly favors clear, consistent official communication of policy preferences."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Greater clarity as to policymakers' objectives for financial intermediation would likely prove very constructive to financial markets.",
+   "note": "Favors clearer official objectives to reduce uncertainty."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Policymakers should be wary of policies that make the economy still less capable of the growth, productivity, and employment trends that have marked the postwar period.",
+   "note": "Warns against policies that impair long-run growth and reallocation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Government policies, in my view, should encourage differentiation among firms, even those in seemingly close proximity.",
+   "note": "Implicitly supportive of accommodative financial-sector support; not a direct rate view."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": null,
+   "quote": "Panics involve losses of confidence in the financial system, when even sound firms find it difficult to borrow.",
+   "note": "Frames the shock as financial rather than supply-driven; no direct inflation-shock stance."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "In my view, this period should equally be considered a panic, one that preceded, if not made more pronounced, the official recession.",
+   "note": "Focus entirely on deflationary downturn; no inflation concern expressed."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

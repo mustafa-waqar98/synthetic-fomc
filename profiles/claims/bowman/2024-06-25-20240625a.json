@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2024-06-25",
+ "source": "corpus/speeches/bowman/20240625a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation in the U.S. remains elevated, and I still see a number of upside inflation risks that affect my outlook.",
+   "note": "Explicitly flags persistent upside inflation risks to her outlook."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to raise the target range for the federal funds rate at a future meeting should progress on inflation stall or even reverse.",
+   "note": "Open to hikes if disinflation stalls; leans hawkish, not yet cutting."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "However, we are still not yet at the point where it is appropriate to lower the policy rate.",
+   "note": "Holds rates for now; no cuts yet."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I will be closely watching the incoming data as I assess whether monetary policy in the U.S. is sufficiently restrictive to bring inflation down to our 2 percent goal over time.",
+   "note": "Questions whether policy is restrictive enough; implies it may need to stay tight."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Despite some further rebalancing between supply and demand, the labor market remains tight.",
+   "note": "Sees labor market as still tight, not a weakness concern."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Geopolitical developments could also pose upside risks to inflation, including the risk that spillovers from regional conflicts could disrupt global supply chains, putting additional upward pressure on food, energy, and commodity prices.",
+   "note": "Worried about supply shocks feeding into inflation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Reducing our policy rate too soon or too quickly could result in a rebound in inflation, requiring further future policy rate increases to return inflation to 2 percent over the longer run.",
+   "note": "Warns premature easing could force future hikes; hawkish tilt."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Given the risks and uncertainties regarding my economic outlook, I will remain cautious in my approach to considering future changes in the stance of policy.",
+   "note": "Cautious, scenario-based approach; leans toward some guidance but not firm."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, these factors, combined with new forward guidance introduced in the September and December 2020 FOMC statements following the revisions to the Committee's monetary policy strategy consensus statement in August 2020, contributed to a delay in the removal of monetary policy accommodation in 2021.",
+   "note": "Criticizes past forward guidance as having delayed tightening; skeptical of explicit guidance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

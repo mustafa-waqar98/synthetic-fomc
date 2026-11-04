@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2023-08-22",
+ "source": "corpus/speeches/bowman/20230822a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "One positive development that is supporting the transition of young people into the labor force has been the tight labor market and the reversal of pandemic-period trends for young workers, who typically have limited work experience.",
+   "note": "Views the tight labor market as a positive development, not a worry"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Rising productivity allows living standards to improve without contributing to inflation.",
+   "note": "Sees productivity gains as non-inflationary, suggesting supply-side optimism"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Young adults who disengage from these wealth- and income-building opportunities often face long-term disadvantages, which is concerning both for the individual and for the economy as a whole.",
+   "note": "Concerned about long-term youth disconnection, a structural rather than cyclical worry"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

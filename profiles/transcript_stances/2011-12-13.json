@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "",
+  "quote_ok": false,
+  "note": "Speaker is Bernanke, the Chair, who only moderated; no substantive policy position on the adopted action is stated in these remarks.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support Alternative B.",
+  "quote_ok": true,
+  "note": "Speaker was Lacker in the transcript, but the quoted Alternative B line is from another participant; Lacker's own remarks concern the framework statement, not this action's policy stance.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Mr. Chairman, I support Alternative B. It has the benefit of accurately stating where I believe the economy is.",
+  "quote_ok": true,
+  "note": "Supports adopted action, though with hawkish reservations about maturity extension distortions and inflation trend.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I am willing to support Alternative B at this meeting.",
+  "quote_ok": true,
+  "note": "Supports the adopted action (Alternative B pause) but flags possible January easing via MBS purchases; mild dovish lean, no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Mr. Chairman. The U.S. economic data since our last meeting have been encouraging.",
+  "quote_ok": true,
+  "note": "Remarks are on the economy and uncertainty, not clearly on the adopted action; Williams' policy stance is not explicitly stated.",
+  "voter": false,
+  "words": 2257
+ },
+ "evans": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I favor more accommodation.",
+  "quote_ok": true,
+  "note": "Evans argued for more accommodation than adopted; he opposed the action and rejected Alternative B's tighter stance.",
+  "voter": true,
+  "words": 2221
+ },
+ "kocherlakota": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Obviously this is one data set from one state, but from that one data set from that one state, I would say you can take away the following lessons.",
+  "quote_ok": true,
+  "note": "Kocherlakota's remarks here are on labor-market structure, not the policy action, so stance is inferred; the quote is unrelated to policy direction.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "However, our subcommittee sees a compelling case for incorporating policy projections into the SEP.",
+  "quote_ok": true,
+  "note": "Remarks concern communications (SEP policy projections), not the adopted policy action; no position on rates or purchases stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I prefer Alternative B.",
+  "quote_ok": true,
+  "note": "Speaker prefers Alternative B over A, not directly the adopted action; remarks mostly on balance sheet, communication, and outlook; no clear stance on adopted extension, so scored neutral.",
+  "voter": true,
+  "words": 1547
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "With that qualification, I agree with what Narayana said earlier.",
+  "quote_ok": true,
+  "note": "Remarks mostly on labor market and communications; no clear view on the adopted action itself, so scored neutral.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "I am becoming persuaded that we need to be moving monetary policy in a more accommodative direction in order to make more rapid progress in meeting our statutory mandate.",
+  "quote_ok": true,
+  "note": "Raskin argued for more accommodation; favored Alternative B, which was not the adopted action, though the adopted action was the earlier-stated option.",
+  "voter": true,
+  "words": 2254
+ }
+}

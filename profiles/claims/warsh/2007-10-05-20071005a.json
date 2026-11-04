@@ -1,0 +1,57 @@
+{
+ "member": "warsh",
+ "date": "2007-10-05",
+ "source": "corpus/speeches/warsh/20071005a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "As a result, the Federal Reserve took action to help forestall this risk, including the 50 basis points cut in the target federal funds rate on September 18.",
+   "note": "Endorses the recent rate cut as a response to financial strain"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The specter of financial instability is heightened, and the prospect of harm to the overall economy is difficult to dismiss.",
+   "note": "Sees real downside risk to the economy from market stress"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "the disruptions in the structured finance, mortgage, leveraged loan, commercial paper, and interbank term funding markets made credit considerably less available for many households and businesses and thus, ultimately, represented a risk to the performance of our macroeconomy.",
+   "note": "Credit tightening is a macro risk that justified easing"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Our dashboard of financial indicators, however, points to some encouraging signs, suggesting that financial conditions might be normalizing somewhat.",
+   "note": "Early normalization signs, but judgment on policy effects is premature"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "No central bank financial market dashboard is complete, however, if it does not give considerable weight to measures of price stability.",
+   "note": "Monitors inflation expectations closely but voices no alarm"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "We will rely not only upon economic modeling, but also real-time, forward-looking indicators to help inform our policy judgments.",
+   "note": "Data-dependent approach with no explicit commitment on the rate path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed's interest in promoting financial stability is thus intimately connected with its macroeconomic objectives:  maximum sustainable employment and price stability.",
+   "note": "Frames financial stability as serving the dual mandate"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, financial stability does not demand a state of lessened financial market movements, a state of muted volatility.",
+   "note": "Rejects volatility suppression as the goal of financial stability"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

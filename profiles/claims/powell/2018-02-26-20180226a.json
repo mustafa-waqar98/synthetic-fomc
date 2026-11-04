@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2018-02-26",
+ "source": "corpus/speeches/powell/20180226a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "further gradual increases in the federal funds rate will best promote attainment of both of our objectives",
+   "note": "Favors continued gradual rate hikes, a mild tightening bias"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "inflation has continued to run below the 2 percent rate that the FOMC judges to be most consistent over the longer run with our congressional mandate",
+   "note": "Sees inflation below target, so not worried about overshooting yet"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "we anticipate that inflation on a 12-month basis will move up this year and stabilize around the FOMC's 2 percent objective over the medium term",
+   "note": "Expects inflation to rise toward target; mild upward concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "This pace of job growth was sufficient to push the unemployment rate down to 4.1 percent, about 3/4 percentage point lower than a year earlier and the lowest level since December 2000.",
+   "note": "Labor market very strong, unemployment at multi-decade low"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Despite the recent volatility, financial conditions remain accommodative.",
+   "note": "Views financial conditions and policy as still accommodative"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "We continue to view some of the shortfall in inflation last year as likely reflecting transitory influences that we do not expect will repeat",
+   "note": "Treats low inflation as transitory, looks through temporary factors"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "in October we initiated a balance sheet normalization program to gradually reduce the Federal Reserve's securities holdings. That program has been proceeding smoothly.",
+   "note": "Supports continuing gradual balance sheet runoff"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "As always, the path of monetary policy will depend on the economic outlook as informed by incoming data.",
+   "note": "Emphasizes data dependence while signaling gradual path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "fiscal policy has become more stimulative and foreign demand for U.S. exports is on a firmer trajectory",
+   "note": "Sees fiscal and external demand as tailwinds for the outlook"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

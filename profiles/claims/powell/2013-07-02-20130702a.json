@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2013-07-02",
+ "source": "corpus/speeches/powell/20130702a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "Today, inflation is well below our 2 percent longer-term objective, as measured by prices for personal consumption expenditures.",
+   "note": "Inflation seen as well below target, not a concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "although the unemployment rate has declined notably since its peak in 2010, it remains well above our estimate of a longer-run, more normal level.",
+   "note": "Unemployment still well above normal; labor weakness a concern"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "In the meantime, the case for continued support for our economy from monetary policy remains strong.",
+   "note": "Policy viewed as supportive/accommodative, not tight"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "In all likelihood, this path will involve continued support from accommodative monetary policy for quite some time.",
+   "note": "Favors keeping accommodation for a long period, i.e., no tightening"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "it has become possible, and appropriate, for the Federal Reserve to provide clearer guidance on the path of monetary policy.",
+   "note": "Supports clearer explicit forward guidance on policy path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Basel III capital reforms will substantially improve the resiliency of global banks and will serve as the cornerstone of the global regulatory effort to safeguard the stability of the world's financial system.",
+   "note": "Strong support for Basel III capital reforms as financial stability foundation"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

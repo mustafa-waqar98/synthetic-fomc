@@ -1,0 +1,45 @@
+{
+ "member": "cook",
+ "date": "2023-09-22",
+ "source": "corpus/speeches/cook/20230922a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "the widespread adoption of AI will be a difficult transition for some workers.",
+   "note": "Sees AI adoption as a real but concentrated labor-market adjustment challenge."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Nonetheless, the displacement effect might be concentrated and the productivity effect more diffuse.",
+   "note": "Expects job displacement to fall on a smaller group of workers."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "And, while some observers might warn that means fewer such workers, it is more likely we will need more of them.",
+   "note": "Believes knowledge-worker demand will rise, not fall, with AI."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I do not want to suggest that this transition will be easy or painless.",
+   "note": "Stresses that the AI transition will bring disruption and challenges."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As a policymaker, I look upon model-generated forecasts with a skeptical eye, if they are not coupled with a plausible explanation for the driving factors behind them.",
+   "note": "Skeptical of model forecasts lacking explanation; relevant to how she weighs models."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Whether that explosive progress can be sustained is an open question",
+   "note": "Expresses uncertainty about the pace of future AI progress."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

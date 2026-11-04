@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2024-04-03",
+ "source": "corpus/speeches/bowman/20240403a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "I question whether this approach will truly address the underlying stigma concern.",
+   "note": "Skeptical that mandated collateral pre-positioning or borrowing would reduce discount window stigma."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "These are all important but as yet unanswered questions that need to be explored and understood before imposing such a radical shift.",
+   "note": "Opposes imposing mandatory pre-positioning until its consequences are better understood."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "We should be reluctant to intervene in private markets, including using emergency government lending facilities to support private enterprises.",
+   "note": "Generally reluctant to use emergency lending facilities for private firms."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "The complexity of liquidity issues warrants a broad-based review before we embark on piecemeal changes.",
+   "note": "Prefers a comprehensive review over piecemeal liquidity reforms."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "we must be cautious to not cross the line from supervisor to member of the management team and to avoid interfering with the decisionmaking of bank management by mandating across-the-board changes in response to the failure of a single unique institution.",
+   "note": "Opposes one-size-fits-all liquidity mandates that interfere with bank management."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "we should also seriously consider whether we should finally recognize discount window borrowing capacity in our assessment of a firm's liquidity resources, including in meeting a firm's obligations under the Liquidity Coverage Ratio.",
+   "note": "Supports giving discount window capacity credit in liquidity requirements to reduce stigma."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "shutting down an authorized section 13(3) facility when it is no longer needed, and lending at a true penalty rate so the usage of the facility naturally declines as market conditions normalize.",
+   "note": "Favors ending emergency facilities promptly and pricing them at true penalty rates."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2020-11-19",
+ "source": "corpus/speeches/bowman/20201119a.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "the Federal Reserve took prompt action to purchase large quantities of agency-guaranteed mortgage-backed securities (MBS), because as we learned during the previous financial crisis, the proper functioning of mortgage markets is necessary for monetary policy to support the economy.",
+   "note": "Supports large MBS purchases as necessary for monetary policy transmission."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "All of these policy responses were crucial in easing the stresses in financial markets and helping us weather the period when much of the economy was shuttered.",
+   "note": "Endorses the accommodative crisis policy response as crucial, not too tight."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "we still face a shortfall in employment relative to its level before the onset of the pandemic.",
+   "note": "Views remaining employment shortfall as a real concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These factors suggest that the optimal regulatory framework for mortgage companies should differ from that of banks.",
+   "note": "Favors a tailored regulatory framework for nonbank mortgage companies, not bank-like rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But I would argue that this \"success\" was reliant on rising home prices, low defaults, and massive fiscal and monetary stimulus.",
+   "note": "Cautions that mortgage sector resilience depended on temporary supportive conditions."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

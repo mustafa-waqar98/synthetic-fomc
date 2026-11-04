@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2019-10-08",
+ "source": "corpus/speeches/powell/20191008a.txt",
+ "claims": [
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "Thus, setting aside the effects of geopolitical uncertainty that may accompany higher oil prices, we now judge that a price spike would likely have nearly offsetting effects on U.S. gross domestic product (GDP).",
+   "note": "Judges oil price spikes roughly offset in GDP, so looks through them."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Many indicators show a historically strong labor market, with solid job gains, the unemployment rate at half-century lows, and rising prime-age labor force participation.",
+   "note": "Describes labor market as historically strong, not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "we now judge that, even allowing for such a revision, job gains remain above the level required to provide jobs for new entrants to the jobs market over time.",
+   "note": "Job gains still adequate despite downward benchmark revision."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation is somewhat below our symmetric 2 percent objective but has been gradually firming over the past few months.",
+   "note": "Inflation below target, mildly concerning, but firming."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "my colleagues and I have shifted our views about appropriate monetary policy toward a lower path for the federal funds rate and have lowered its target range by 50 basis points.",
+   "note": "Favors easing; cut target range by 50 basis points."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "We will be data dependent, assessing the outlook and risks to the outlook on a meeting-by-meeting basis.",
+   "note": "Explicitly avoids forward guidance, decides meeting by meeting."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "at some point, we will begin increasing our securities holdings to maintain an appropriate level of reserves.",
+   "note": "Favors reserve-management balance sheet growth, distinct from QE."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

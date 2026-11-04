@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I recommend no action today and alternative B.",
+  "quote_ok": true,
+  "note": "Bernanke backed holding rates, matching the adopted action; he also signaled inflation concern and readiness to act.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I haven't heard enough today that would change my view that we are running an over-accommodative monetary policy.",
+  "quote_ok": true,
+  "note": "Argued for tighter policy (a 25bp hike) and dissented against the hold, citing inflation expectations.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I remain uncomfortable with the longer-term inflation outlook. Indeed, the focus of monetary policy must be on the intermediate to longer term, and we must resist the temptation to act as if our funds rate decisions can manage the outcomes over the very near term.",
+  "quote_ok": true,
+  "note": "Argued for tighter policy and preemptive rate hike; supported the hold with reservations about inflation risks.",
+  "voter": true,
+  "words": 2500
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support no change, alternative B.",
+  "quote_ok": true,
+  "note": "Supported the adopted no-change action; hawkish-leaning comments on inflation but no reservations about the decision.",
+  "voter": true,
+  "words": 1989
+ },
+ "geithner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I don't see a strong case for trying to alter those expectations in either direction at this point.",
+  "quote_ok": true,
+  "note": "Supports holding at 2 percent; sees downside growth risks and upside inflation risks balanced, no dissent.",
+  "voter": true,
+  "words": 1200
+ },
+ "mishkin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do support alternative B. As is obvious from my earlier discussion, I believe that the risks are balanced.",
+  "quote_ok": true,
+  "note": "Supports adopted hold; sees risks balanced, stresses readiness to tighten quickly if inflation expectations unhinge.",
+  "voter": true,
+  "words": 2500
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it is important that we do let the public know that we are serious about opening the doors to a rate increase if that becomes necessary.",
+  "quote_ok": true,
+  "note": "Supported the hold with hawkish reservations, favoring alternative B's stronger inflation language and openness to hikes.",
+  "voter": true,
+  "words": 1137
+ },
+ "stern": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B and the language as displayed here.",
+  "quote_ok": true,
+  "note": "Explicitly supported the adopted action (hold at 2%); expressed no dissent, though flagged future inflation-dependent reservations about the path.",
+  "voter": true,
+  "words": 672
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support keeping the federal funds rate at 2 percent for now. I think that is consistent with bringing inflation down over time.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold; mild hawkish tilt noting eventual tightening, but no reservations about the action.",
+  "voter": true,
+  "words": 1872
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B as written and presented.",
+  "quote_ok": true,
+  "note": "Warsh supported the adopted hold; he favored alternative B, which the Committee's statement reflected, with no dissent.",
+  "voter": true,
+  "words": 1678
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I can't see lending growth ever resuming until the market for financial stocks improves.",
+  "quote_ok": true,
+  "note": "Speaker discusses bank credit and capital conditions but says nothing explicit about the federal funds rate decision.",
+  "voter": true,
+  "words": 1559
+ }
+}

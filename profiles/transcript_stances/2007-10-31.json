@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So why do I favor a cut? Most of the arguments have been made.",
+  "quote_ok": true,
+  "note": "Supported the 25bp cut, with hawkish framing via alternative A's inflation concern and balanced risks; no serious reservations stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the economy is slowing. Even the nonhousing part of the economy is slowing a bit.",
+  "quote_ok": true,
+  "note": "Speaker is Geithner, not Hoenig; remarks mix forecast discussion with a lean toward moving, so this quote does not state his policy position.",
+  "voter": true,
+  "words": 2421
+ },
+ "poole": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I have changed my mind because of really two things.",
+  "quote_ok": true,
+  "note": "Speaker favored a 25bp cut, a stance broadly consistent with adopted action; hawkish caution on overshoot.",
+  "voter": true,
+  "words": 2486
+ },
+ "hoenig": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Personally, I think that we should hold where we are.",
+  "quote_ok": true,
+  "note": "Dissented in favor of holding rates; argued inflation risks outweigh growth risks, a hawkish position against the cut.",
+  "voter": true,
+  "words": 1661
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I find myself torn between alternative A and alternative B and have been anguishing over them much of the last week",
+  "quote_ok": false,
+  "note": "Prefers waiting over cutting now; favors alt B, a hawkish-leaning hold, rather than the adopted cut.",
+  "voter": true,
+  "words": 1467
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I'm okay with the action of 25 basis points today, and I think that the balanced risk assessment is important.",
+  "quote_ok": true,
+  "note": "Evans said he was okay with the 25bp cut and balanced risk language; no serious reservations expressed.",
+  "voter": true,
+  "words": 1900
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I came down on alternative A: reducing 25 basis points but going to risks being roughly balanced.",
+  "quote_ok": true,
+  "note": "Supported the adopted 25bp cut and roughly balanced risk language, with some inflation-concern reservations; no dissent.",
+  "voter": true,
+  "words": 1851
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I worry a lot about inflation psychology and the real effect of importing inflation given dollar weakness and the effect of commodity price increase pass-throughs on a breadth of products.",
+  "quote_ok": true,
+  "note": "Supports the cut but signals hawkish inflation concern; no stated disagreement with the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So that said, I think it is very important and very valuable that we make a move now.",
+  "quote_ok": true,
+  "note": "Kroszner supports the 25bp cut, framing it as insurance against a slow-burn housing downside, with inflation risks a close call.",
+  "voter": true,
+  "words": 2193
+ },
+ "mishkin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I worry more about these downside risks, given the policy path of keeping the federal funds rate constant.",
+  "quote_ok": true,
+  "note": "Speaker favored the cut in the Oct 2007 meeting, arguing downside risks are substantial and justify easing.",
+  "voter": true,
+  "words": 2409
+ }
+}

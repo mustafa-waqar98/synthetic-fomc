@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2015-06-25",
+ "source": "corpus/speeches/powell/20150625a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The market should be the primary driver of change, and government should avoid stifling healthy innovation.",
+   "note": "Favors market-led payment change with limited government role; not a monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Given the current technologies that we have at our disposal, we should assess the continued use of signatures as a means of authenticating card transactions.",
+   "note": "Supports reviewing signature authentication for card payments; payments policy, not rates."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Complacency is everyone's enemy.",
+   "note": "Stresses continuous vigilance on payment security; no policy-rate signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

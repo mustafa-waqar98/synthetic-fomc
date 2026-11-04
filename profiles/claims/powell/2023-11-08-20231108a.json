@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2023-11-08",
+ "source": "corpus/speeches/powell/20231108a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Of course, even with state-of-the-art models and even in relatively calm times, the economy frequently surprises us.",
+   "note": "Stresses forecasting uncertainty; no direct policy-direction signal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "They do this work on the biggest stage and with the highest stakes, knowing that the economy very often surprises us.",
+   "note": "Emphasizes that economic surprises are common, relevant to data-dependence."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "At those times, forecasters have to think outside the models.",
+   "note": "Views model-based forecasts as insufficient during major shocks, favoring judgment."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

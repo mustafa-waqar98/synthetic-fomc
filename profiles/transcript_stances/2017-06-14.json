@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Of course, we should be quite humble regarding our ability to extract information about market expectations from market quotes or surveys.",
+  "quote_ok": true,
+  "note": "Speaker is Yellen's staff-style market-expectations briefing; no explicit policy position on the adopted action stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I believe we should rely on the data to guide us, and that, to me, means we should wait to see whether the recent drop in inflation is transitory or whether inflation is, in fact, actually moving toward our 2 percent target.",
+  "quote_ok": true,
+  "note": "Kashkari dissented against the hike, preferring to hold rates; the 'stance' score is relative to the adopted action, so this is dovish, scored 2 as the closest bound on the tighter side is not applicable.",
+  "voter": true,
+  "words": 1863
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Madam Chair. Well, I think, more generally, President Kaplan raises a very interesting point here.",
+  "quote_ok": true,
+  "note": "Speaker's remarks mostly on r* and inflation; supports alternative B with changes, favors data-dependent path, no clear hawkish or dovish stance beyond the adopted action.",
+  "voter": true,
+  "words": 1993
+ },
+ "harker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B, as amended at this meeting.",
+  "quote_ok": true,
+  "note": "Supported adopted hike; expects one more hike in December, leans hawkish, no reservations about the action.",
+  "voter": true,
+  "words": 1188
+ },
+ "dudley": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "So my bottom line is this: With financial conditions extremely accommodative and few significant downside risks to growth being visible, I don't think a rate hike at this meeting significantly increases the risk of being stuck in a world of 1\u00bd percent inflation indefinitely.",
+  "quote_ok": true,
+  "note": "Argued for a 25bp hike and more tightening; supported the adopted hike with hawkish reservations about financial conditions.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Overall, the outlook for me remains about the same: moderate but above-trend growth of about 2 percent, with further declines in the unemployment rate and, thus, tightening resource constraints.",
+  "quote_ok": true,
+  "note": "Supports the hike, but notes inflation softness and says he'd be reluctant to read much into it; hawkish lean, no serious reservations.",
+  "voter": true,
+  "words": 1050
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am comfortable with another 25 basis point rate hike at this meeting, though I also, obviously, support the cautionary words on inflation that will be made more powerful in paragraph 2 of alt-B.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike with hawkish inflation caution; also favored earlier balance sheet start, leaning tighter.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I see some tension between signs that the economy is in the neighborhood of full employment and signs that the tentative progress we had seen on inflation may be slowing, and I would be concerned if we saw indications of this softness persisting.",
+  "quote_ok": true,
+  "note": "Supports the hike but voices dovish-leaning inflation concern; mixed signals, leaning toward less accommodation on the decision.",
+  "voter": true,
+  "words": 1875
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support the revised version of alternative B. I do believe it's appropriate to raise the federal funds rate today.",
+  "quote_ok": true,
+  "note": "Supported the hike with patient, gradual framing and hawkish-leaning concerns about labor tightness and wage pressure; no serious reservations.",
+  "voter": true,
+  "words": 1961
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B with the revised language for paragraph 2 that you outlined.",
+  "quote_ok": true,
+  "note": "Williams supports raising rates now and wants faster hikes than markets expect; sees balance sheet normalization as appropriate, so leans hawkish relative to the adopted action.",
+  "voter": false,
+  "words": 2077
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2017-06-26",
+ "source": "corpus/speeches/powell/20170626a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it is essential that we protect the core elements of these reforms for our most systemic firms in capital and liquidity, stress testing and resolution.",
+   "note": "Wants core post-crisis bank reforms protected for the largest firms."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In our view, there is room for eliminating or relaxing aspects of the implementing regulation in ways that do not undermine the Volcker rule's main policy goals.",
+   "note": "Supports relaxing Volcker rule details while keeping its main goals."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it is important for us to look for ways to reduce unnecessary burden.",
+   "note": "Favors reducing regulatory burden on banks, a deregulatory lean."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We need a resilient, well-capitalized, well-regulated financial system that is strong enough to withstand even severe shocks and support economic growth by lending through the economic cycle.",
+   "note": "Prioritizes financial resilience alongside credit availability and growth."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

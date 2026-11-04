@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2014-11-06",
+ "source": "corpus/speeches/powell/20141106a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "CCPs and their members must plan to stand on their own and continue to provide critical services to the financial system, without support from the taxpayer.",
+   "note": "CCPs should expect no taxpayer rescue; must plan to stand alone."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the purpose of all of this new infrastructure and regulation is not to facilitate the orderly bailout of a CCP in the next crisis.",
+   "note": "Explicitly rejects any role for government bailouts of CCPs."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "It is time for domestic and international regulators to consider steps to strengthen credit and liquidity stress testing conducted by CCPs.",
+   "note": "Supports strengthening CCP stress testing now."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "CCPs need to provide still greater transparency to their clearing members and to the public.",
+   "note": "Wants more CCP transparency for members and public."
+  },
+  {
+   "dimension": "other",
+   "stance": 0,
+   "quote": "The issue is a complex one, however, and a number of factors would need to be considered in formulating such a requirement.",
+   "note": "Undecided on skin-in-the-game requirement for CCP owners."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Moreover, as CCPs grow into their enhanced role in the financial system, they will represent an ever larger locus for systemic risk.",
+   "note": "Sees CCPs as a growing source of systemic risk."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "It is therefore important not to be lulled into a false sense of security that past performance is a guarantee of future CCP success.",
+   "note": "Cautions against complacency about CCP resilience."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Ultimately, CCPs and their supervisors will need to maintain vigilance to ensure that liquid resources are sufficient to withstand the kinds of liquidity shocks that would likely accompany a member's default.",
+   "note": "Calls for ongoing vigilance on CCP liquidity resources."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In my view, the answer for OTC derivatives reform--and central clearing, in particular--is a positive one. But final pronouncements are premature.",
+   "note": "Judges derivatives reform positively but not yet conclusively."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think my inclination in view of that would be not to make changes today.",
+  "quote_ok": true,
+  "note": "Yellen did not argue a policy stance; she summarized support for alternative B unchanged and the implementation note, so scored as supporting the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support option B, which does a well-crafted job of indicating that we have made further progress toward our goals.",
+  "quote_ok": true,
+  "note": "Speaker favors early normalization soon; supports the adopted hold but leans hawkish, wanting liftoff within a couple of meetings.",
+  "voter": true,
+  "words": 2415
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I still think September liftoff is the most likely, and I think that's appropriate in light of what data we've seen.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors liftoff in September; supports the adopted hold with no stated reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I'm probably even more worried about it now, going back to my childhood.",
+  "quote_ok": true,
+  "note": "Speaker discusses the outlook and liftoff timing, but argues for supporting the adopted hold; no clear dissent from the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The market seems to have fully internalized that and accepted it, and I think we are reaching a point at which a liftoff in the latter part of this year would really raise no threat to the market's understanding of a low path going forward.",
+  "quote_ok": true,
+  "note": "Favors liftoff around September; supports the adopted statement while leaning toward earlier tightening, with no serious reservations.",
+  "voter": true,
+  "words": 2188
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "In addition, I see risk going forward of our data dependence becoming something of a one-way ratchet mechanism, as described by President George, in which the emergence of new reasons for concern, soft data points, lead us to delay expected liftoff, but the dissipation or passing of those soft data points does not lead to a commensurate offsetting movement bringing the expected liftoff backward in time.",
+  "quote_ok": true,
+  "note": "Preferred raising rates now; did not vote against hold but argued for earlier liftoff, a hawkish reservation.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I am not yet reasonably confident that we will soon achieve our targets.",
+  "quote_ok": true,
+  "note": "Leans hawkish-leaning-to-wait: supports the hold but wants more data before liftoff; no serious reservation about the action.",
+  "voter": true,
+  "words": 1770
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Although there are some encouraging signs, not quite enough conclusive evidence has yet accumulated to give me adequate comfort that my outlook is achievable.",
+  "quote_ok": false,
+  "note": "Leans hawkish: sees tight labor markets, rising wages, firming inflation; supports adopted action with reservations about growth, but no objection.",
+  "voter": true,
+  "words": 1220
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I'm having a hard time writing down a forecast that gets inflation returning to target within a reasonable time frame.",
+  "quote_ok": true,
+  "note": "Pushes liftoff to mid-2016, citing soft data and low inflation; supports adopted alternative B but leans dovish.",
+  "voter": true,
+  "words": 2051
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B with the language as drafted in the Tealbook.",
+  "quote_ok": true,
+  "note": "Explicitly supported the adopted action; hawkish-leaning doubts on inflation timing but no policy disagreement.",
+  "voter": true,
+  "words": 2401
+ }
+}

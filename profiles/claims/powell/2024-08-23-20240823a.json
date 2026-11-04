@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2024-08-23",
+ "source": "corpus/speeches/powell/20240823a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "My confidence has grown that inflation is on a sustainable path back to 2 percent.",
+   "note": "Confidence inflation is returning to target; less worried now"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "It seems unlikely that the labor market will be a source of elevated inflationary pressures anytime soon.",
+   "note": "Sees labor market as no longer a source of inflation"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "And the downside risks to employment have increased.",
+   "note": "Growing concern about labor market weakness"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "We do not seek or welcome further cooling in labor market conditions.",
+   "note": "Opposes further labor market cooling"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "We will do everything we can to support a strong labor market as we make further progress toward price stability.",
+   "note": "Strong commitment to supporting employment"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "The direction of travel is clear, and the timing and pace of rate cuts will depend on incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Clearly favors rate cuts now"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "With an appropriate dialing back of policy restraint, there is good reason to think that the economy will get back to 2 percent inflation while maintaining a strong labor market.",
+   "note": "Policy still restrictive; needs dialing back"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The current level of our policy rate gives us ample room to respond to any risks we may face, including the risk of unwelcome further weakening in labor market conditions.",
+   "note": "Current rate is restrictive, leaving room to cut"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "the timing and pace of rate cuts will depend on incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Explicitly data dependent; avoids firm path guidance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

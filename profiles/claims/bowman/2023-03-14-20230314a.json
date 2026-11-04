@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2023-03-14",
+ "source": "corpus/speeches/bowman/20230314a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "Having clear (and public) regulatory expectations not only supports public accountability, but also gives banks greater flexibility to innovate and experiment with new technologies.",
+   "note": "Strongly favors clear, public regulatory expectations as a core regulatory principle."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "For all areas of innovation that banks are interested in pursuing, regulators should continue to prioritize timely, clear, and transparent guidance.",
+   "note": "Calls for regulators to prioritize clear, timely guidance across innovation areas."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "Regulatory expectations should never come as a surprise to regulated institutions, and our examiners find that transparency is an effective tool to promote compliance.",
+   "note": "Views transparency of expectations as the main supervisory tool."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "we must ensure that regulation and supervision do not place unnecessary burdens on small banks.",
+   "note": "Concerned that regulatory burden falls disproportionately on small banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is absolutely critical that innovation not distract banks and regulators from the traditional risks that are omnipresent in the business of banking, particularly credit, liquidity, concentration, and interest rate risk.",
+   "note": "Emphasizes traditional credit and interest rate risks over innovation-driven concerns."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "From my perspective, it will be important to consider how the costs imposed by any final rule compare to the benefits of the rule, not just in the aggregate, but for institutions of different sizes and engaged in different banking activities.",
+   "note": "Stresses cost-benefit analysis of rules, especially for smaller institutions."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

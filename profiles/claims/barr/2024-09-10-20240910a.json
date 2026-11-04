@@ -1,0 +1,45 @@
+{
+ "member": "barr",
+ "date": "2024-09-10",
+ "source": "corpus/speeches/barr/20240910a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "This process has led us to conclude that broad and material changes to the proposals are warranted.",
+   "note": "Signals softening of the original capital proposals after public comment"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "I will recommend that we reduce the calibration for residential real estate exposures so that it is in line with the calibration developed in the Basel process.",
+   "note": "Favors lower capital on mortgages, citing homeownership and affordability"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "To avoid disincentives for client clearing, I intend to recommend to the Board that we not adopt the proposed changes to capital requirements associated with client clearing.",
+   "note": "Opposes adding capital burden on client-cleared derivatives"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Taken together, the re-proposals would increase aggregate common equity tier 1 capital requirements for the G-SIBs, which are the largest and most complex banks, by 9 percent.",
+   "note": "Still supports a meaningful capital increase for the largest banks"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Capital requirements for large banks that are not G-SIBs can be simpler while still supporting resilience.",
+   "note": "Favors simpler capital rules for non-G-SIB large banks"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The re-proposal would maintain this element to better reflect interest rate risk in capital, a problem that played a major role in last March's bank failures.",
+   "note": "Views interest rate risk in capital as a significant concern"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

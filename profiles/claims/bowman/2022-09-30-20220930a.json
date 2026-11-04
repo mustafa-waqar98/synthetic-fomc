@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2022-09-30",
+ "source": "corpus/speeches/bowman/20220930a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Balancing safety and soundness with the need for appropriate risk-taking means that we should not simply assume that the further layering on of capital requirements, including through the application of the CCyB, would be beneficial.",
+   "note": "Skeptical of adding countercyclical capital buffer layers; prefers not to assume more capital helps."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Calibrating capital requirements is not a zero-sum game, where more capital is necessarily always better. Regulation is not cost-free.",
+   "note": "Views higher capital requirements as costly; favors cost-benefit calibration over more capital."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "But we sometimes overlook the significant costs to our economy, and risks to safety and soundness, from over-regulation, where rules are not designed and calibrated to address the actual risks.",
+   "note": "Emphasizes costs of over-regulation, a deregulatory tilt on bank rules."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "our gradual and evolutionary approach was wise. As I look ahead, that record of success is a testament to the progress we have made to date and argues for the same incremental approach to ongoing refinements in supervision and regulation.",
+   "note": "Favors incremental, not sweeping, changes to supervision and regulation."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I believe we should allow banks to participate as long as the risks can be identified and managed appropriately and responsibly.",
+   "note": "Open to banks engaging in crypto-asset activities with appropriate risk management."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There are likely many ways to limit this volatility while maintaining the value of the Board's stress tests, including by averaging results over multiple years.",
+   "note": "Supports reducing year-to-year stress test volatility, e.g., via multi-year averaging."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Fairness dictates that this debate occurs in the arena of regulation, with all the appropriate due process protections that this entails, and not on an ad hoc basis for a single firm",
+   "note": "Insists regional bank resolution changes go through rulemaking, not case-by-case supervision."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

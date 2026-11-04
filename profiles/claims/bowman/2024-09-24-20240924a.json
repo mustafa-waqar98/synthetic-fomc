@@ -1,0 +1,69 @@
+{
+ "member": "bowman",
+ "date": "2024-09-24",
+ "source": "corpus/speeches/bowman/20240924a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I continue to see greater risks to price stability, especially while the labor market continues to be near estimates of full employment.",
+   "note": "Prioritizes price stability risks over labor weakness"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "As I noted earlier, I continue to view inflation as a concern.",
+   "note": "Inflation is a concern, though not an emergency"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I am taking less signal from the recent labor market data until there are clear trends indicating that both spending growth and the labor market have materially weakened.",
+   "note": "Discounts recent labor softening as weak signal"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I preferred a smaller initial cut in the policy rate while the U.S. economy remains strong and inflation remains a concern, despite recent progress.",
+   "note": "Dissented for a 25bp cut instead of 50bp, leaning hawkish"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I did not see the peak stance of policy as restrictive to the same extent that my colleagues may have.",
+   "note": "Views policy as less restrictive than colleagues; closer to neutral"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Therefore, I think we are much closer to neutral than would have been the case under pre-pandemic conditions",
+   "note": "Higher neutral rate estimate means policy near neutral"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Global supply chains continue to be susceptible to labor strikes and increased geopolitical tensions, which could result in inflationary effects on food, energy, and other commodity markets.",
+   "note": "Concern about supply-driven inflation risks"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I was also concerned that reducing the policy rate by 1/2 percentage point could have led market participants to expect that the Committee would lower the target range by that same pace at future meetings",
+   "note": "Wary of signaling a predetermined rate path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "monetary policy is not on a preset course. My colleagues and I will make our decisions at each FOMC meeting based on the incoming data",
+   "note": "Strictly data-dependent, no preset path"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "should the data evolve in a way that points to a material weakening in the labor market, I would support taking action and adjust monetary policy as needed",
+   "note": "Would act if labor market weakens materially"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

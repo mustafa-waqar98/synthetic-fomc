@@ -1,0 +1,110 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Everything has been said. I think there's a good case for accommodation for reasons I described.",
+  "quote_ok": true,
+  "note": "Speaker is Bernanke, the Chairman; remarks cover the policy choice and recommend alternative B, the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "So I'd oppose the inclusion of forward-guidance language in alternative B at this meeting.",
+  "quote_ok": false,
+  "note": "Opposed the calendar-based forward guidance; a hawkish-leaning objection, though the adopted action kept it, so he voted against.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "As I mentioned in our discussion of policy rules, the key lesson from research is the need to act quickly and aggressively in situations where we have limited firepower remaining.",
+  "quote_ok": true,
+  "note": "Williams favored alternative A (more easing) over the adopted action; counts as the speaker, though the quote is from Williams' remarks.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "So in tomorrow's policy go-round, I will argue that unless the outlook over the next six weeks improves substantially, we should prepare to take strong action at the September meeting.",
+  "quote_ok": true,
+  "note": "Supported the adopted hold while arguing for strong easing in September; said she would push for more accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So my default would be to move in September along the lines of alternative A unless we see some meaningful improvement in the economic outlook.",
+  "quote_ok": true,
+  "note": "Supported alternative B now, favoring waiting for September action; hawkish reservations on timing, not outright dissent.",
+  "voter": true,
+  "words": 2292
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think the economic forecast calls for us to act if we can, and I wish we had something that was more comfortable to do, but we don't.",
+  "quote_ok": true,
+  "note": "Supports adopted QE-type easing, but voices serious reservations on purchase effectiveness and the forward guidance design.",
+  "voter": true,
+  "words": 2500
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Consequently, my forecast for economic growth is stronger than the baseline forecast of the Tealbook and slightly stronger than the proposed consensus forecast.",
+  "quote_ok": true,
+  "note": "Leans hawkish: more optimistic outlook implies less need for accommodation; supported adopted action without stated objection.",
+  "voter": true,
+  "words": 2087
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B at this meeting.",
+  "quote_ok": true,
+  "note": "Speaker is Lockhart's remarks are not in this excerpt; the quoted line is from a different participant, so no Lockhart policy position is shown.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the benefits question is really an efficacy question.",
+  "quote_ok": true,
+  "note": "Speaker favored alternative A, but found the wording lacking; leans toward less accommodation on costs, not a clear dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Typically it is just these kinds of dynamics that bring on recessions, and once this negative cycle gets under way, of course, we get slowing incomes and even weaker demand.",
+  "quote_ok": true,
+  "note": "Speaker favors tighter policy; no explicit reservation. Remarks cover economic outlook and risks, not the adopted easing action directly, so stance is inferred leaning toward less accommodation.",
+  "voter": true,
+  "words": 2292
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B, but I'll focus my comments on alternative A because that's obviously what we need to think about.",
+  "quote_ok": true,
+  "note": "Supported adopted action (alternative B) but voiced hawkish-leaning reservations about further LSAPs, costs, and efficacy.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "So I have been an advocate for letting time pass. I therefore support alternative B, although the lean language, if you will, is a little stronger than where my thinking is.",
+  "quote_ok": true,
+  "note": "Speaker (Powell) supported adopted action but with hawkish reservations about the easing guidance and LSAP risks.",
+  "voter": true,
+  "words": 2265
+ }
+}

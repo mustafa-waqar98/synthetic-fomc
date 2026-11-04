@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "On the inflation side, I have somewhat more concern, like a number of people. Core inflation has been remarkably stable, and I do not think it is going to rise very much; but to the extent that there are risks, they are very largely to the upside.",
+  "quote_ok": true,
+  "note": "Leans hawkish: upside inflation risks and expectations concerns, but supports adopted 25bp hike; no stated dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I agree, as I said before, that the inflation risks are higher than they seemed a month or two ago and appear more palpable, more immediate, than they did.",
+  "quote_ok": true,
+  "note": "Speaker is Kohn, but the quoted passage belongs to a different participant in the transcript; Kohn's own remarks, quoted, lean toward caution on inflation and support the 25bp hike.",
+  "voter": true,
+  "words": 1711
+ },
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Our assumption that energy prices follow the futures curve means that our forecast is, of course, still vulnerable as it has been over the past three years to further upside surprises.",
+  "quote_ok": true,
+  "note": "Leans hawkish: sees upside inflation risks, expects more tightening, but no stated objection to the adopted 25bp hike.",
+  "voter": true,
+  "words": 2469
+ },
+ "lacker": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I would have been far happier, however, had they marked up their expected policy path by more and marked up their inflation expectations by less, especially at longer horizons.",
+  "quote_ok": true,
+  "note": "Argued for clearly tighter policy: wants a stronger policy path and stronger inflation-risk emphasis; supports the hike.",
+  "voter": true,
+  "words": 1660
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I favor raising the funds rate 25 basis points, not 50 basis points, today.",
+  "quote_ok": true,
+  "note": "Supported the adopted 25bp hike, leaning hawkish; favored a pause in June unless data surprise up.",
+  "voter": true,
+  "words": 1485
+ },
+ "bies": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support a 25 basis point increase at this meeting, and I like the changes that have been made to alternative B because I wanted to make sure that we came out of this with a statement that left our options open at the next meeting.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike, with hawkish concern over core inflation above her comfort zone and expectations wording.",
+  "voter": true,
+  "words": 1403
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we have reached a point where further policy actions to head off potential price pressures may come at the expense of tipping the scales in the direction of increasingly greater risk to economic activity.",
+  "quote_ok": true,
+  "note": "Supported the 25bp hike but leaned hawkish-cautious: pause-leaning, wait-and-see, and wary of further tightening.",
+  "voter": true,
+  "words": 1210
+ },
+ "guynn": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "First of all, I don't think we have any viable alternative except the 25 basis points of tightening today, so I support that.",
+  "quote_ok": true,
+  "note": "Speaker supports the 25bp hike; leans hawkish on inflation risks, but not against the action.",
+  "voter": true,
+  "words": 1563
+ },
+ "olson": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The staff estimate now is that the 2006 budget deficit will be about $100 billion less than the original estimate of the Administration.",
+  "quote_ok": true,
+  "note": "Remarks are a fiscal/budget update with no stated view on the rate action; no policy position expressed.",
+  "voter": true,
+  "words": 736
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B and would like to echo Governor Kroszner with respect to the reference to inflation expectations remaining contained.",
+  "quote_ok": true,
+  "note": "Supports adopted tightening; leans hawkish on inflation expectations, sees burden on easing rather than hiking, no serious reservations.",
+  "voter": true,
+  "words": 1784
+ },
+ "kroszner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I agree with the 25 basis point move at this time.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike, citing inflation risk and need to keep powder dry; hawkish-leaning but no serious reservations.",
+  "voter": true,
+  "words": 1617
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2022-11-30",
+ "source": "corpus/speeches/powell/20221130a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The report must begin by acknowledging the reality that inflation remains far too high.",
+   "note": "Strongly worried that inflation is far too high."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "By any standard, inflation remains much too high.",
+   "note": "Emphatic that inflation is well above target."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "It seems to me likely that the ultimate level of rates will need to be somewhat higher than thought at the time of the September meeting and Summary of Economic Projections.",
+   "note": "Expects higher terminal rate; favors continued tightening."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "For starters, we need to raise interest rates to a level that is sufficiently restrictive to return inflation to 2 percent.",
+   "note": "Policy must reach a sufficiently restrictive level; more ground to cover."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "In the labor market, demand for workers far exceeds the supply of available workers, and nominal wages have been growing at a pace well above what would be consistent with 2 percent inflation over time.",
+   "note": "Sees labor market as too tight, driving inflation risk."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Reports from businesses and many indicators suggest that supply chain issues are now easing.",
+   "note": "Goods inflation easing as supply constraints ease; neutral on shock response."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "The time for moderating the pace of rate increases may come as soon as the December meeting.",
+   "note": "Open to slowing hike pace while still tightening."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "It is likely that restoring price stability will require holding policy at a restrictive level for some time.",
+   "note": "Expects prolonged restrictive policy."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "As our last postmeeting statement indicates, we anticipate that ongoing increases will be appropriate.",
+   "note": "Uses explicit forward language about the rate path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "History cautions strongly against prematurely loosening policy. We will stay the course until the job is done.",
+   "note": "Committed to not loosening prematurely."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

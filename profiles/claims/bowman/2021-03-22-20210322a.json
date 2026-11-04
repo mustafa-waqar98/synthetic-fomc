@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2021-03-22",
+ "source": "corpus/speeches/bowman/20210322a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I anticipate that the 12-month rates in the next few months will very likely track above our 2 percent benchmark",
+   "note": "Expects near-term inflation overshoot, but attributes it to base effects"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "I expect that these pricing pressures will be temporary, easing over the course of this year as supply bottlenecks are gradually resolved.",
+   "note": "Looks through supply-driven price pressures as temporary"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "let me explain why I do not expect pricing pressures to be excessive",
+   "note": "Does not see inflation becoming excessive despite stimulus"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "while monetary policy has successfully delivered favorable borrowing conditions",
+   "note": "Views current policy as accommodative and supportive"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I believe the Federal Reserve is likely to continue supporting the economy for some time through accommodative monetary policy.",
+   "note": "Favors keeping accommodation for an extended period, no hikes"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "the number of people who report being unemployed for more than six months has continued to rise, suggesting a risk of scarring",
+   "note": "Worried about long-term unemployment scarring the labor market"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "my FOMC colleagues and I expect to maintain an accommodative stance of monetary policy until employment and inflation achieve levels consistent with our maximum employment and inflation goals.",
+   "note": "Gives explicit outcome-based guidance on the policy path"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I am concerned that a growing number of small businesses have already been closed permanently or are on the verge of failure.",
+   "note": "Strong concern about small business failures as a key risk"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "if my outlook for inflation were to change materially, my assessment of the appropriate stance of monetary policy would change as well.",
+   "note": "Conditional, data-dependent stance; policy would shift if inflation outlook changes"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,110 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If the data come in about as the staff expects, I think it would be appropriate to raise the target range for the federal funds rate in December.",
+  "quote_ok": true,
+  "note": "Supports holding today but leans hawkish, favoring a hike at the December meeting.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I do not think it makes sense to change the interest rate this month.",
+  "quote_ok": false,
+  "note": "Supports holding rates at this meeting; but argues for a hike soon after, so mild hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think that will be useful in reinforcing the notion that a December rate hike, barring some unforeseen change in the outlook, is likely.",
+  "quote_ok": true,
+  "note": "Supported the hold while signaling a likely December hike; hawkish lean, no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree with the Chair that we are not in a rush to make these decisions about what I think of as mostly tactical aspects of the operational sides of monetary policy.",
+  "quote_ok": true,
+  "note": "Speaker discusses longer-run framework, not the adopted hold; no clear policy position on the decision itself beyond supporting gradual execution.",
+  "voter": false,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Thus, I would maintain sufficient balance sheet compositional mix and duration to address both macroeconomic stabilization and financial stability concerns.",
+  "quote_ok": false,
+  "note": "Speaker voices a hawkish lean and preference to have moved earlier; supports the hold, citing December move likelihood.",
+  "voter": true,
+  "words": 2367
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I would gradually raise the federal funds rate along the lines of the September SEP.",
+  "quote_ok": true,
+  "note": "Speaker is Powell; passage is Powell's own remarks; supports adopted hold but leans hawkish, favoring a December hike.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I think it would be better for the Committee to state that we are not thinking in terms of a normalization program and that we instead think that the current level of the policy rate and the current size of the balance sheet are approximately correct.",
+  "quote_ok": true,
+  "note": "Argues the Committee should plan a December hike and signal no further 2017 moves; hawkish on near-term rate, opposed to normalization framing.",
+  "voter": true,
+  "words": 1722
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "But I do find it arguable that we're getting to the point at which some further modest, cautious removal of accommodation may be a reasonable response to the continuing diminution of slack in the economy and the labor market.",
+  "quote_ok": true,
+  "note": "Speaker is from the Nov 1-2 transcript; this quote is from the passage above, which I attribute to Tarullo's remarks on rate policy.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I support alternative C, as I view an increase in the federal funds rate as having been appropriate for some time.",
+  "quote_ok": true,
+  "note": "Argued for a rate hike now; dissented in favor of tightening, consistent with the record's dissent.",
+  "voter": true,
+  "words": 1591
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I believe it's appropriate today to take the next step on the gradual policy rate path we have been communicating is the appropriate one.",
+  "quote_ok": true,
+  "note": "Mester favored a 1/2-3/4 percent target range now; dissented in favor of a hike, and expressed reservation about waiting.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "For me to support a move in December, I'm going to want to see continued evidence along those three measurements to understand where that story is and how much more it has to run.",
+  "quote_ok": true,
+  "note": "Speaker favors possible December hike, cautiously; Kashkari's policy-action comments mostly about implementation, but this quote is the policy stance.",
+  "voter": false,
+  "words": 1650
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Looking ahead, in view of the signs that there may be scope for further improvement in the labor market; the fact that inflation continues to run persistently below our target, which is symmetric; the weakness in the PDFP components of spending data; and the presence of several important adverse medium-term risks coming from abroad, I believe it's prudent to wait for more evidence that we are near full employment and that inflation is going to be sustainably at our 2 percent target.",
+  "quote_ok": false,
+  "note": "Supports holding rates as adopted, while urging gradual, shallow future tightening and a dovish statement tweak.",
+  "voter": true,
+  "words": 2500
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2023-12-01",
+ "source": "corpus/speeches/powell/20231201a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "After running below 2 percent for over a decade, inflation increased sharply in 2021, in the United States and in many other countries around the world.",
+   "note": "Stresses inflation as serious; core still well above target."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "but after factoring out energy and food prices, which tend to be volatile, what we call \"core\" inflation is still 3.5 percent, well above our 2 percent objective.",
+   "note": "Core inflation far above target, a clear worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "by many measures, conditions in the labor market are very strong.",
+   "note": "Sees labor market as strong, not a worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "The strong actions we have taken have moved our policy rate well into restrictive territory, meaning that tight monetary policy is putting downward pressure on economic activity and inflation.",
+   "note": "Views policy as clearly restrictive."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "We are prepared to tighten policy further if it becomes appropriate to do so.",
+   "note": "Leaves door open to further hikes; hold-leaning but hawkish."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "It would be premature to conclude with confidence that we have achieved a sufficiently restrictive stance, or to speculate on when policy might ease.",
+   "note": "Favors holding restrictive policy; no cuts yet."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "We are making decisions meeting by meeting, based on the totality of the incoming data and their implications for the outlook for economic activity and inflation, as well as the balance of risks.",
+   "note": "Explicitly data-dependent, avoids forward guidance."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "High inflation initially emerged from a collision between very strong demand and pandemic-constrained supply.",
+   "note": "Attributes inflation to demand and pandemic supply normalization rather than ongoing shocks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Monetary policy is thought to affect economic conditions with a lag, and the full effects of our tightening have likely not yet been felt.",
+   "note": "Argues lagged effects of tightening still to come, supporting patience."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Having come so far so quickly, the FOMC is moving forward carefully, as the risks of under- and over-tightening are becoming more balanced.",
+   "note": "Signals risks now balanced, shifting toward caution."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

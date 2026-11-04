@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "To wrap up, I continue to see that monetary policy will need to be highly accommodative for some time.",
+  "quote_ok": true,
+  "note": "Chair's remarks support the adopted hold at zero and forward guidance; no dissent or reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "So I'd be supportive of whatever action we can take to bolster inflation expectations.",
+  "quote_ok": true,
+  "note": "Kashkari argued for a larger package of forward guidance, yield curve control, and asset purchases tied to inflation; he described the adopted action as providing little accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the draft statement and directive as written.",
+  "quote_ok": true,
+  "note": "Clarida fully supports the adopted statement and directive, with no stated reservations about the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "harker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the statement as written.",
+  "quote_ok": true,
+  "note": "Supported the adopted statement; skeptical of yield curve control but no dissent on the action taken.",
+  "voter": true,
+  "words": 2153
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So my own view will be to try to take a balanced approach and, in some areas of our monetary policy, even be restrained.",
+  "quote_ok": true,
+  "note": "Supported the hold and balance-sheet plans, with hawkish worries about overdoing accommodation and zombie firms.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the statement as currently written.",
+  "quote_ok": true,
+  "note": "Supports adopted statement; notes downside risks and optionality but no call for more or less accommodation.",
+  "voter": true,
+  "words": 1947
+ },
+ "brainard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "It is vitally important to make our 13(3) facilities as broadly available as we can in order to avoid the costly insolvencies of otherwise viable employers and the associated damage to the economy.",
+  "quote_ok": true,
+  "note": "Leans dovish: wants broader facilities, more accommodation later, but supports holding current posture for now.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the proposed statement as written.",
+  "quote_ok": true,
+  "note": "Quarles endorses the adopted statement; leans toward caution on yield curve targeting but is not on policy action.",
+  "voter": true,
+  "words": 2395
+ },
+ "mester": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support maintaining our current policy stance today as proposed.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted hold; raises a concern about attributing financial conditions to policy, but accepts the statement.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "And I think that's really model dependent.",
+  "quote_ok": false,
+  "note": "Supported the hold with dovish tilt: wants strong forward guidance and asset purchases, sees policy not too accommodative, risks to downside.",
+  "voter": true,
+  "words": 2500
+ }
+}

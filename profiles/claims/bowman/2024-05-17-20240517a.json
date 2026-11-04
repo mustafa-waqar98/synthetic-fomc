@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-05-17",
+ "source": "corpus/speeches/bowman/20240517a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I expect inflation to remain elevated for some time.",
+   "note": "Expects inflation to stay elevated; progress has stalled this year"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "At its current setting, our monetary policy stance appears to be restrictive",
+   "note": "Sees current policy as restrictive, though not clearly so"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "my baseline outlook continues to be that inflation will decline further with the policy rate held steady",
+   "note": "Baseline is holding rates steady, with upside risks noted"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I remain willing to raise the target range for the federal funds rate at a future meeting should the incoming data indicate that progress on inflation has stalled or reversed.",
+   "note": "Explicitly open to a hike if inflation progress stalls"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Recent employment reports continue to show a tight labor market, and the unemployment rate remains below 4 percent",
+   "note": "Sees labor market as tight, not a weakness concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Geopolitical developments could also pose upside risks to inflation, including the risk that spillovers from regional conflicts could disrupt global supply chains, putting additional upward pressure on food, energy, and commodity prices.",
+   "note": "Worried about geopolitical supply shocks raising inflation"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Wage growth has remained at an elevated rate of about 4 to 5 percent, still higher than the pace consistent with our 2 percent inflation goal given trend productivity growth.",
+   "note": "Wage growth above consistent-with-target pace is an inflation concern"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "It is important to note that monetary policy is not on a preset course.",
+   "note": "Strongly prefers data dependence over explicit forward guidance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

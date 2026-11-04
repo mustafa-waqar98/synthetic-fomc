@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2023-08-07",
+ "source": "corpus/speeches/bowman/20230807a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I expect that additional increases will likely be needed to lower inflation to the FOMC's goal.",
+   "note": "Explicitly expects further rate hikes, a hawkish preferred direction."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "inflation is still significantly above the FOMC's two percent target",
+   "note": "Sees inflation as far from target, a high level of concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "the labor market continues to be tight, with job openings still far exceeding the number of available workers",
+   "note": "Views labor market as tight, not a source of weakness concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "how long the federal funds rate will need to remain at a sufficiently restrictive level",
+   "note": "Implies current policy is restrictive and must stay so for a time."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Of course, monetary policy is not on a pre-set path, and I will be closely monitoring the incoming data",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "our efforts to reduce inflation have the potential to undermine wage gains and job security for lower-wage workers",
+   "note": "Acknowledges inflation-fighting costs for lower-wage workers, a tradeoff concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will be looking for evidence that inflation is on a consistent and meaningful downward path as I consider whether further increases",
+   "note": "Conditions further hikes on clear evidence of sustained disinflation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

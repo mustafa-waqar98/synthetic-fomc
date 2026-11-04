@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2024-12-02",
+ "source": "corpus/speeches/waller/20241202a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "at present I lean toward supporting a cut to the policy rate at our December meeting.",
+   "note": "Leans toward a December cut, though contingent on incoming data"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I am less pleased about what the data have been telling us the past couple of months about inflation. After making a lot of progress over the past year and a half, the recent data indicate that progress may be stalling.",
+   "note": "Concerned recent inflation readings show stalling progress"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "I take the recent inflation data seriously, but we saw a similar uptick in inflation a year ago that was followed by a continued decline, so I also don't want to overreact.",
+   "note": "Takes inflation risk seriously but avoids overreacting"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Another factor that supports a further rate cut is that the labor market appears to finally be in balance, and we should aim to keep it that way.",
+   "note": "Sees labor market in balance, supporting continued easing"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "After we cut by 75 basis points, I believe the evidence is strong that policy continues to be significantly restrictive and that cutting again will only mean that we aren't pressing on the brake pedal quite as hard.",
+   "note": "Views policy as significantly restrictive"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I expect rate cuts to continue over the next year until we approach a more neutral setting of the policy rate.",
+   "note": "Expects continued cuts toward neutral over the next year"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "In fact, if policymakers' estimates of the target range at the end of next year are close to correct, then the Committee will most likely be skipping rate cuts multiple times on the way to that destination.",
+   "note": "Signals a path to neutral with data-driven pauses, not rigid guidance"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Due to strikes and hurricanes, recent labor market data are giving us a cloudy view of the true state of the labor market that won't be clearer for a couple of months.",
+   "note": "Discounts temporary strike and hurricane distortions in labor data"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will be supportive of holding the policy rate constant.",
+   "note": "Would support a hold if data surprise to the upside"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

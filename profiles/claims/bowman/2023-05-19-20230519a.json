@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2023-05-19",
+ "source": "corpus/speeches/bowman/20230519a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am extremely concerned about calls for casting aside tiering expectations for less complex institutions, given the clear statutory direction to provide for appropriately calibrated requirements for these banks.",
+   "note": "Opposes abandoning tiered regulation for smaller, less complex banks; bank regulation, not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Radical reform of the bank regulatory framework\u2014as opposed to targeted changes to address identified root causes of banking system stress\u2014is incompatible with the fundamental strength of the banking system.",
+   "note": "Favors targeted regulatory changes over broad reform; bank regulation view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should avoid using these bank failures as a pretext to push for other, unrelated changes to banking regulation.",
+   "note": "Wants reforms narrowly tied to the bank failures; bank regulation view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that the Federal Reserve should engage an independent third party to prepare a report to supplement the limited internal review to fully understand the failure of SVB.",
+   "note": "Supports an independent review of the SVB failure; bank supervision view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Eliminating regional banks from the U.S. banking system would be devastating to businesses and communities across America.",
+   "note": "Strongly values regional and community banks; bank structure view."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

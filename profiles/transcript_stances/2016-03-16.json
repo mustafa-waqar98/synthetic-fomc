@@ -1,0 +1,110 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I think that does make a strong case for not moving in March\u2014to collect some more data and make sure that we have a stronger conviction regarding the data both on the outlook for employment and, especially, on inflation.",
+  "quote_ok": true,
+  "note": "Supports adopted hold but signals hawkish lean: sees need for steady rate rises over next couple years and is concerned about falling behind curve.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "If infl ation expectations were less damped and the international situation was less unsettled, I would favor tightening at this meeting, actually.",
+  "quote_ok": true,
+  "note": "Supported holding; hawkish lean but judged caution warranted, so stance 0 with no disagreement.",
+  "voter": true,
+  "words": 2223
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I expect we will see unemployment at about 4\u00bd percent by the end of the year.",
+  "quote_ok": true,
+  "note": "Leans hawkish: sees overheating labor market, inflation rising, and expects normalization over the next few years; no dissent.",
+  "voter": false,
+  "words": 2445
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I'm still not at the point at which I can have reasonable confidence that inflation will return to 2 percent within a reasonable period.",
+  "quote_ok": true,
+  "note": "Supports hold; expresses doubt on inflation but also argues risks are balanced and stance is appropriate.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "On the basis of these data alone, I think there is a strong case to be made that the Committee is today more or less where it expected to be last December, and, therefore, that the Committee should be more strongly considering a follow-up increase in the policy rate than we apparently are.",
+  "quote_ok": true,
+  "note": "Argues for a follow-up hike on data, but voiced inflation-expectations concern; not clear dissent from the hold.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted hold; mild hawkish signals about a possible April move, but no reservations about this action.",
+  "voter": true,
+  "words": 1260
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alt-B.",
+  "quote_ok": false,
+  "note": "Supported the adopted hold; note: alt-B and the statement were both holds, so he backed the status quo at this meeting.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I believe we have much greater policy space using conventional tools to deal with this, and several considerations lead me to assess that the probability of such an outcome is somewhat lower than the alternative.",
+  "quote_ok": true,
+  "note": "Leaned dovish: stressed downside risks, inflation expectations weakness, and endogenous financial tightening; supported the hold, favoring alternative B language.",
+  "voter": true,
+  "words": 2032
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Admittedly, our data on the first quarter are limited.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors gradual hikes this year, but supports holding rates at this meeting (alternative B).",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I support the language in alternative B for paragraphs 1 and 2, but I do not agree with its policy prescription.",
+  "quote_ok": true,
+  "note": "Dissented in favor of a 25 bp hike, arguing for removing accommodation now.",
+  "voter": true,
+  "words": 1760
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So with that background, my modal forecast hasn't changed much since the December SEP round.",
+  "quote_ok": false,
+  "note": "Speaker supports alternative B and patience; leans cautious, close to adopted hold, with downside-risk concerns but no dissent.",
+  "voter": true,
+  "words": 1406
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supported holding rates with dovish tilt: inflation undershooting, weakening expectations, global risks, favoring gradual normalization; no reservations stated.",
+  "voter": false,
+  "words": 745
+ }
+}

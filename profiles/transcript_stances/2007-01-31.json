@@ -1,0 +1,101 @@
+{
+ "geithner": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The most important thing for us to do today, and it's really the only thing we need to do, is to convey a sense that, on the basis of recent data, we see somewhat less downside risk to growth and maybe somewhat less upside risk to inflation.",
+  "quote_ok": true,
+  "note": "Supports hold with a hawkish lean: says tightening may still be needed; no dissent expressed.",
+  "voter": true,
+  "words": 754
+ },
+ "minehan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I have serious misgivings about whether changing what we now do in the Monetary Policy Reports and the related forecasts might be beneficial enough to offset the downside risks.",
+  "quote_ok": true,
+  "note": "Remarks concern communication of forecasts, not the rate decision; leans cautious on change, mildly hawkish tilt on upside inflation risk in minutes.",
+  "voter": true,
+  "words": 2500
+ },
+ "moskow": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I\u2019m less optimistic about inflation than the Greenbook.",
+  "quote_ok": true,
+  "note": "Leans hawkish on inflation, expects possible tightening this year, but supports the hold without stated objection.",
+  "voter": true,
+  "words": 1072
+ },
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think it's important to think about it that way.",
+  "quote_ok": true,
+  "note": "Remarks concern communication and forecast-horizon design, not the adopted rate decision; no policy stance expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "hoenig": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Consequently, it seems to me that there is upside risk to the inflation outlook.",
+  "quote_ok": true,
+  "note": "Hoenig leans hawkish on inflation risks, supporting the hold with a tightening bias, and no disagreement with the action.",
+  "voter": true,
+  "words": 1714
+ },
+ "mishkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I strongly believe, particularly now that I'm involved in this process, that the diversity of views is the strength of our monetary policy process.",
+  "quote_ok": true,
+  "note": "Remarks concern communications and forecast process, not the rate decision; no policy position stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "poole": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I prefer sections 2 and 3 from alternative C.",
+  "quote_ok": true,
+  "note": "Supports the hold but wants the statement's firming language softened, since the market should not be primed for a March hike.",
+  "voter": true,
+  "words": 1021
+ },
+ "bies": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I really don't want to signal anything.",
+  "quote_ok": true,
+  "note": "Supports holding rates and alternative B language; cautious, rejects C's inflation signal, no serious reservations.",
+  "voter": true,
+  "words": 410
+ },
+ "kohn": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I disagree with Vincent's point that somehow it gives us a sense that we're more certain that we're going to need to tighten than we really are.",
+  "quote_ok": true,
+  "note": "Supports adopted statement's firming language; leans hawkish by resisting weaker tightening signal, though no explicit rate-hike advocacy.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Today I, too, favor maintaining the federal funds rate target, and I generally share the views expressed in alternative B.",
+  "quote_ok": true,
+  "note": "Supports the hold; mostly discusses market expectations, with mild concern that the inflation-risk language is slightly dovish.",
+  "voter": true,
+  "words": 373
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I, too, support alternative B and maintaining the federal funds rate at 5.25 percent.",
+  "quote_ok": true,
+  "note": "Explicitly supports holding the rate at 5-1/4 percent, matching the adopted action; no dovish or hawkish tilt.",
+  "voter": true,
+  "words": 329
+ }
+}

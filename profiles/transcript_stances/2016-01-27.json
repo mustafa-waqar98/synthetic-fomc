@@ -1,0 +1,110 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the substance of alternative B.",
+  "quote_ok": true,
+  "note": "Speaker is Lockhart, not Yellen; remarks are Lockhart's, and he supported alternative B, the framework of the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The main result is that the sluggish wage growth may be a poor indicator of labor market slack if you don't control for the compositional effects that I just outlined.",
+  "quote_ok": true,
+  "note": "Speaker's remarks concern wage and productivity composition effects, not the adopted policy action; no policy position stated, so neutral.",
+  "voter": false,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I don't think a zero interest rate is a normal situation.",
+  "quote_ok": true,
+  "note": "Remarks mostly on terminology and fan charts for SEP; no clear position on the adopted rate decision, so scored neutral.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think that the risks are now weighted to the downside, as compared with December.",
+  "quote_ok": true,
+  "note": "Supports adopted hold but sees downside risks rising; leans cautious on tightening, not explicitly endorsing hawkish moves.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The place to which I would like to see this go in the medium term, two to three years, is more at the level of option 2, which is $300 million to $500 million.",
+  "quote_ok": true,
+  "note": "Speaker's remarks mostly on balance sheet/RRP and financial conditions; leans hawkish on balance-sheet normalization, no clear dissent on the adopted action.",
+  "voter": true,
+  "words": 2274
+ },
+ "bullard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Madam Chair. I support alternative B for today as written.",
+  "quote_ok": true,
+  "note": "Bullard explicitly supported the adopted alternative B; his remarks also flagged concern about inflation expectations and weak growth but with no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The key issue for me is, will the tightening in financial market conditions prove persistent, or will it intensify further? I don't know the answer to that.",
+  "quote_ok": true,
+  "note": "Leans hawkish overall, but notes growth and inflation risks tilt downward; the adopted hold is not clearly opposed.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I expect some lower job growth numbers in the next few months, in light of how strong we assessed the release in December to be.",
+  "quote_ok": true,
+  "note": "Speaker is George; remarks lean hawkish, expecting further removal of accommodation, but no explicit dissent.",
+  "voter": true,
+  "words": 1598
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I see the risks associated with my forecasts regarding economic growth and labor markets as remaining roughly balanced.",
+  "quote_ok": true,
+  "note": "Supports adopted hold; leans hawkish, noting lower oil prices may make medium-run inflation risk upward and questioning 'transitory' language.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the statement on longer-run goals and thank the subcommittee for providing language that clarifies that our inflation goal is symmetric.",
+  "quote_ok": true,
+  "note": "Remarks mainly on longer-run goals, RRP facility, and outlook; he supports alternative B and the adopted hold, with downside-risk concerns.",
+  "voter": true,
+  "words": 2369
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support the changes to the statement, and I support the statement itself.",
+  "quote_ok": true,
+  "note": "Kashkari supports the adopted statement, but stresses symmetry on the 2 percent target and anticipates near-term hikes, a mildly hawkish lean.",
+  "voter": false,
+  "words": 1306
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think it's unlikely that we would see a set of data that would give me enough reassurance in the intermeeting period to justify an increase in the federal funds rate in March.",
+  "quote_ok": true,
+  "note": "Speaker argues against a March hike and against the adopted language's balanced-risk framing; expresses dovish-leaning concerns, so hawkish-tilt scored as +1 relative to adopted accommodative stance.",
+  "voter": true,
+  "words": 2500
+ }
+}

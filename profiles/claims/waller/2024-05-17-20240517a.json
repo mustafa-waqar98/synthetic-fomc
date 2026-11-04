@@ -1,0 +1,33 @@
+{
+ "member": "waller",
+ "date": "2024-05-17",
+ "source": "corpus/speeches/waller/20240517a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the early stages of technological advances, standards should not be overly prescriptive to stifle innovation and should be flexible and adaptable as the market changes.",
+   "note": "Favors flexible, non-prescriptive standards early on to avoid stifling innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Conversely, waiting too long to adopt a technical standard could lead to inefficiencies and high costs to comply after the fact.",
+   "note": "Warns that delaying standard adoption carries real costs, so timing matters."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The collective market can identify frictions where standards would be beneficial, and then individual firms can choose whether and when to adopt them based on perceived benefit.",
+   "note": "Prefers voluntary, market-driven adoption of standards over mandates."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "So often a neutral convener is needed to achieve better outcomes.",
+   "note": "Sees the Fed's role as impartial convenor for coordination among competitors."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

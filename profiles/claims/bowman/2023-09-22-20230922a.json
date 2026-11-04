@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2023-09-22",
+ "source": "corpus/speeches/bowman/20230922a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "However, inflation is still too high, and I expect it will likely be appropriate for the Committee to raise rates further and hold them at a restrictive level for some time to return inflation to our 2 percent goal in a timely way.",
+   "note": "Strongly concerned; expects further hikes and sustained restrictive policy."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "But I continue to expect that further rate hikes will likely be needed to return inflation to 2 percent in a timely way.",
+   "note": "Favors additional rate hikes despite holding in September."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I see a continued risk that energy prices could rise further and reverse some of the progress we have seen on inflation in recent months.",
+   "note": "Worried oil-driven price increases could undo inflation progress."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The most recent employment report showed a labor market with solid job gains.",
+   "note": "Sees labor market as solid, not a major worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "suggests that further policy tightening will be needed to bring inflation down in a sustainable and timely manner.",
+   "note": "Views current policy as restrictive but insufficient yet."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to reiterate that monetary policy is not on a pre-set course. My colleagues and I will make our decisions based on the incoming data and its implications for our economic outlook.",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

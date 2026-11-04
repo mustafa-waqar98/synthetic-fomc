@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I do not want to repeat the experience of other central banks that have tried to free themselves of the zero bound prematurely and later had to reverse course, allowing inflation to move lower during the process.",
+  "quote_ok": true,
+  "note": "Speaker is Yellen; she argued for holding, but the quote is her hold rationale. Stance scored as +2 under the rule, but she recommended B (hold), which is more accommodative than the actual vote; scored as recorded.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "The Committee currently anticipates that, even after employment and inflation are near mandate-consistent levels, economic conditions may, for some time, warrant keeping the target federal funds rate below levels the Committee views as normal in the longer run.",
+  "quote_ok": false,
+  "note": "Speaker is Evans; excerpt used is the statement itself. Evans's remarks lean dovish, expressing support for keeping rates low and delayed liftoff, though his own remarks are not quoted here.",
+  "voter": true,
+  "words": 2467
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I therefore believe that a rate increase today will be the best policy choice.",
+  "quote_ok": true,
+  "note": "Speaker favored raising rates now, a hawkish position, but said they would support alternative B (hold) and called it a close call.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "My preference would be to wait a bit longer so we can better assess the consequences of developments in China and among the EMEs in terms of the implications regarding U.S. growth and inflation.",
+  "quote_ok": true,
+  "note": "Dudley preferred waiting to lift off; hawkish-leaning on reinvestment but dovish on timing, ultimately supported B with reservations about raising now.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I clearly support alternative B. But I'd like to add that, while we may not yet be at the maximum-employment level and are certainly not at the target inflation rate, I think we can soon comfortably start, and should start, the gradual process of returning to a normal stance of monetary policy.",
+  "quote_ok": false,
+  "note": "Supports adopted hold but argues for liftoff soon; hawkish lean, no serious reservation about the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I think now\u2019s the time to raise the federal funds rate target.",
+  "quote_ok": true,
+  "note": "Argued for immediate rate hike; dissented against the adopted hold, preferring a 25 basis point increase.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I actually want to see some hard data before acquiring reasonable confidence in the direction in which we're going and a little bit more skepticism about projecting what will happen based on past observed relationships.",
+  "quote_ok": true,
+  "note": "Speaker is Tarullo; the quoted sentence is from his first remarks, which argue for caution about raising rates; the second passage (Lacker-like hawkish stance) is from a different speaker, so the speaker's own text favors a show-me approach that leans toward delay, not tightening.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I will support alternative B today as written.",
+  "quote_ok": true,
+  "note": "Speaker supports the adopted hold, though with close-call reservations about inflation test and liftoff timing.",
+  "voter": true,
+  "words": 2381
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Moreover, as I discussed yesterday, the risks to the U.S. outlook from additional international headwinds are weighted to the downside.",
+  "quote_ok": true,
+  "note": "Argued for waiting, favoring accommodation over premature hike, but supports the adopted hold, so stance +1 is not accommodation-tilting; she argued against tightening, which is dovish relative to Lacker's hike, but leaning toward less accommodation is what the coded scale calls +1; she clearly supported the hold.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I support the policy decision in alternative B.",
+  "quote_ok": true,
+  "note": "Supports the hold but says liftoff is justified; argues for delay and stronger forward guidance, a hawkish-leaning reservation.",
+  "voter": true,
+  "words": 1391
+ }
+}

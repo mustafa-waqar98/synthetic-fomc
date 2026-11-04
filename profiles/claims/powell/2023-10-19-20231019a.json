@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2023-10-19",
+ "source": "corpus/speeches/powell/20231019a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "The stance of policy is restrictive, meaning that tight policy is putting downward pressure on economic activity and inflation.",
+   "note": "Views current policy as clearly restrictive, working to lower inflation."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "In any case, inflation is still too high, and a few months of good data are only the beginning of what it will take to build confidence that inflation is moving down sustainably toward our goal.",
+   "note": "Sees inflation as still too high; wants sustained evidence before easing."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Additional evidence of persistently above-trend growth, or that tightness in the labor market is no longer easing, could put further progress on inflation at risk and could warrant further tightening of monetary policy.",
+   "note": "Leans toward further hikes if growth and labor data stay strong."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Given the uncertainties and risks, and how far we have come, the Committee is proceeding carefully.",
+   "note": "Signals cautious, measured approach rather than aggressive further firming."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Many indicators suggest that, while conditions remain tight, the labor market is gradually cooling.",
+   "note": "Sees labor market as tight but cooling gradually, not a major worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Healing of supply chains in conjunction with the rebalancing of demand and supply in the labor market has allowed disinflation without substantially weaker economic activity.",
+   "note": "Credits supply healing for disinflation; not focused on supply shocks as risk."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Financial conditions have tightened significantly in recent months, and longer-term bond yields have been an important driving factor in this tightening.",
+   "note": "Notes tighter financial conditions doing some of the restraining work."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "We will make decisions about the extent of additional policy firming and how long policy will remain restrictive based on the totality of the incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Emphasizes data dependence over explicit forward commitments."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Doing too little could allow above-target inflation to become entrenched and ultimately require monetary policy to wring more persistent inflation from the economy at a high cost to employment.",
+   "note": "Stresses greater risk from under-tightening, leaning hawkish."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

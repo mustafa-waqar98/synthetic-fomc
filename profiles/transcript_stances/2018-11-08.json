@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I guess I see our baseline policy rate path as continuing to be about right, but we do face these substantial two-sided risks.",
+  "quote_ok": true,
+  "note": "Baseline path 'about right' with two-sided risks; leans slightly hawkish on inflation overheating risk but also notes downside restraint risk.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I found Vice Chairman Williams's comments interesting, because it just shows how there is a blurring between what's considered a financial stability risk and a macroeconomic risk.",
+  "quote_ok": true,
+  "note": "Leans hawkish: stresses rising financial stability risks and possible need for steeper rate path, but supports the hold.",
+  "voter": true,
+  "words": 2500
+ },
+ "bostic": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The economy is in a good position, with performance metrics currently at or very near our targets.",
+  "quote_ok": false,
+  "note": "Remarks in this excerpt are mostly on balance sheet and money market operations, not the rate decision. Later comments support the adopted gradual path, but no clear policy stance on the action.",
+  "voter": true,
+  "words": 2177
+ },
+ "clarida": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I agree that the incoming macrodata leave us on track to raise the funds rate in December, which would put the funds rate very much in the vicinity of estimates of r*.",
+  "quote_ok": true,
+  "note": "Leans hawkish: expects a December hike and seeing statement guidance evolve; supports the hold with that lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I believe we can be gradual in removing accommodation as increases in the productive capacity of the economy allow strong growth without overheating.",
+  "quote_ok": true,
+  "note": "Supports the adopted hold and gradual path; mild openness to waiting, not a dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "barkin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I appreciate and I think I agree with this assessment of risks.",
+  "quote_ok": true,
+  "note": "Remarks concern financial stability and balance sheet, not the rate decision; no clear policy stance on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "daly": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So in that regard, I support the ongoing gradual pace of policy tightening, where I view \"gradualism\" as a process of iterated learning guided by incoming data.",
+  "quote_ok": true,
+  "note": "Remarks on balance-sheet/reserves framework and rate targets, then policy; the quoted statement supports the adopted hold-and-gradual-tightening stance, no reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "So, in sum, pausing right now seems the prudent policy.",
+  "quote_ok": true,
+  "note": "Speaker, pausing hikes is not the adopted action; argued the Committee should stop tightening, which is the more restrictive side relative to adopted action? No: the statement continues gradual hikes; this argues for less accommodation being halted, so a pause is dovish. Scoring corrected below.",
+  "voter": false,
+  "words": 2137
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "For now, I support alternative B.",
+  "quote_ok": true,
+  "note": "Supported the adopted action (hold at 2-2.25%); discussed future communications, no dissent on policy.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In a perfect world, I would hold off on making a change in the policy rate until we have clarity on the operating framework.",
+  "quote_ok": true,
+  "note": "Williams on operating framework; supports adopted hold but signals hawkish lean toward a hike and IOER adjustment.",
+  "voter": true,
+  "words": 2500
+ }
+}

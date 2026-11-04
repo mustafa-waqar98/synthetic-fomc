@@ -1,0 +1,57 @@
+{
+ "member": "jefferson",
+ "date": "2024-10-09",
+ "source": "corpus/speeches/jefferson/20241009a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation is now much closer to the FOMC's 2 percent objective.",
+   "note": "Sees inflation near target, so not a major worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "The FOMC has gained greater confidence that inflation is moving sustainably toward our 2 percent goal.",
+   "note": "Growing confidence that disinflation is sustained."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Even so, the cooling in the labor market is noticeable.",
+   "note": "Labor cooling is a noticeable concern, though unemployment remains low."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "as risks to inflation have diminished and risks to employment have risen, these risks have been brought roughly into balance.",
+   "note": "Employment risks have risen and now weigh on the policy balance."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "To maintain the strength of the labor market, my FOMC colleagues and I recalibrated our policy stance last month, lowering our policy interest rate by 1/2 percentage point.",
+   "note": "Supports the recent 50bp cut to protect employment."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Our restrictive monetary policy stance played a role in restraining demand and in keeping longer-term inflation expectations well anchored",
+   "note": "Views policy as restrictive, though now easing."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "My approach to monetary policymaking is to make decisions meeting by meeting.",
+   "note": "Prefers meeting-by-meeting, data-dependent decisions over explicit guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will carefully watch incoming data, the evolving outlook, and the balance of risks when considering additional adjustments to the federal funds target range",
+   "note": "Open to further cuts but conditional on incoming data."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

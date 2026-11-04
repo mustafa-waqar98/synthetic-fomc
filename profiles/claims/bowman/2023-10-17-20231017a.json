@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2023-10-17",
+ "source": "corpus/speeches/bowman/20231017a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "I have yet to see a compelling argument that a U.S. CBDC could solve any of these problems more effectively or efficiently than alternatives, or with fewer downside risks for consumers and for the economy.",
+   "note": "Skeptical that a retail CBDC is needed or better than alternatives"
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "the potential benefits of a U.S. CBDC remain unclear, and the introduction of a U.S. CBDC could pose significant risks and tradeoffs for the financial system.",
+   "note": "Views a U.S. CBDC as unclear benefit, significant risk"
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "If not properly designed, a CBDC could disrupt the banking system and lead to disintermediation, potentially harming consumers and businesses and presenting broader financial stability risks.",
+   "note": "Concerned CBDC could disintermediate banks and harm stability"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Stablecoins purport to have convertibility one-for-one with the dollar, but in practice have been less secure, less stable, and less regulated than traditional forms of money.",
+   "note": "Critical of stablecoins' security and stability"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it is imperative that the same activities that present the same risks are subject to the same regulations\u2014regardless of what a product is called and by whom it is offered.",
+   "note": "Favors same-risk, same-rules regulation across providers"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the term \"wholesale CBDC,\" despite its wide use, is generally a misnomer that leads to confusion since we already have central bank money in digital form",
+   "note": "Argues wholesale CBDC label is misleading; reserves already exist"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the United States for example, this technology would introduce risks and complexities that do not exist today because a shared ledger might allow central bank money to circulate on a platform that is not owned and operated by the central bank.",
+   "note": "Cautious about central bank money on shared ledgers"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I support a clear regulatory framework that provides for responsible innovation while building upon what works well today and preventing disruption of the U.S. banking and payment system.",
+   "note": "Supports clear framework that protects the banking system"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

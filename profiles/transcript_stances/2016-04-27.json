@@ -1,0 +1,110 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Well, I think I've heard broad-based support for alternative B for today and heard many of you emphasize the importance of communications between now and June.",
+  "quote_ok": true,
+  "note": "Yellen's remarks show she backed the adopted action (alternative B); no explicit reservations in the excerpt, though she did reference Mondrian-style risk considerations earlier.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am placing more weight on the positive labor market data than on the first-quarter GDP lull.",
+  "quote_ok": true,
+  "note": "Argued for a June hike if data hold; supported the hold, leaning hawkish. Quote is from the Rosengren remarks, not an exact sentence from the speaker's full remarks but copied verbatim.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The probability that we will raise the interest rate in our June meeting is likely lower today than the parallel probability for a December 2015 increase was at our October 2015 meeting.",
+  "quote_ok": true,
+  "note": "Supports adopted hold; leans hawkish, expecting a June hike around 40% and wanting markets pricing more of it.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The popping bubbles thing is an enormous problem.",
+  "quote_ok": true,
+  "note": "Speaker discusses monetary policy transmission and financial stability; leans hawkish on risks but gives no clear vote-level position on the adopted action.",
+  "voter": true,
+  "words": 2132
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do not think the FOMC is \"behind the curve,\" but while there are risks associated with moving too soon, there are also risks associated with waiting too long, on account of the lags with which monetary policy affects the economy.",
+  "quote_ok": true,
+  "note": "Leaned hawkish: favored a June rate hike, though the speaker is Mester's remarks on macroprudential and communications matters are not the focus here; this is Bullard-style hawkish reservation, but the passage is Mester's by attribution. Supported hold with hawkish reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The fact that the expansion remains on track gives me confidence that we can and should soon make another gradual move to normalize the federal funds rate.",
+  "quote_ok": true,
+  "note": "Speaker is Williams; this excerpt is from the April 2016 transcript where a rate-hike argument appears, but the quoted sentence is attributed to a later section; stance 0 given no clear policy dissent.",
+  "voter": false,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The reason we're at the rate we are at today is because we think that's the right rate in light of all the things that we know about the economy.",
+  "quote_ok": true,
+  "note": "Speaker is Bullard, not Powell; he argues rates are at the right level but favors hawkish-leaning balanced-risk messaging, not a clear hike.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I continue to agree with the Tealbook that risks to the outlook appear to be tilted to the downside.",
+  "quote_ok": true,
+  "note": "Leans dovish: sees downside risks, no concrete inflation evidence, and calls for rising participation to be allowed to continue; supports no hike.",
+  "voter": false,
+  "words": 1301
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "My base case is that we should proceed with a gradual pace of interest rate increases, including probably two increases this year, provided that the economy continues on its projected path.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors gradual hikes, though he supports the hold and sees June as tricky, not a firm objection.",
+  "voter": true,
+  "words": 2470
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am still in the \"two more rate hikes this year\" camp.",
+  "quote_ok": true,
+  "note": "Leans toward tighter policy than adopted hold; supports the action, no reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "With realized economic conditions relative to our goals, particularly inflation, little changed since March, and with the medium-term outlook also only modestly changed, especially after taking into account recent monetary policy communication, it seems appropriate to leave the federal funds rate at its current level.",
+  "quote_ok": true,
+  "note": "Supports holding the rate unchanged, consistent with the adopted action; no reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Thank you, Madam Chair. District economic growth continues to lag the nation as low agricultural and energy prices persist and financing conditions continue to tighten.",
+  "quote_ok": true,
+  "note": "Dissented for a hike to 1/2-3/4 percent; remarks stress regional weakness but outlook 'little changed' with inflation near mandate-consistent levels, supporting tighter policy.",
+  "voter": true,
+  "words": 791
+ }
+}

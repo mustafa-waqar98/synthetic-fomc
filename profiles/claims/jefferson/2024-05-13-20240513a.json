@@ -1,0 +1,33 @@
+{
+ "member": "jefferson",
+ "date": "2024-05-13",
+ "source": "corpus/speeches/jefferson/20240513a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "First, there is always a risk that policymakers' statements about their economic outlook or their expected future path of the policy rate are interpreted by the public with a false sense of certainty.",
+   "note": "Wary that explicit forward guidance can be misread as commitment"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "That is why policymakers always make sure to stress the data dependence of future policy decisions.",
+   "note": "Emphasizes data dependence over fixed rate-path commitments"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Today, it's widely accepted that clear communication contributes greatly to the effective transmission of monetary policy, especially because clear communication can affect the expected path of interest rates and financial conditions more generally.",
+   "note": "Values clear communication as a policy transmission tool"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The potential for misinterpretation is especially acute when many policymakers speak at the same time and disagree with each other.",
+   "note": "Concern that many dissenting voices create market uncertainty"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

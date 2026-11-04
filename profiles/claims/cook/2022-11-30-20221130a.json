@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2022-11-30",
+ "source": "corpus/speeches/cook/20221130a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I will first turn to the U.S. economy as a whole, where inflation remains much too high.",
+   "note": "Inflation is far too high; strong concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Altogether, inflation is still unacceptably high and must be our primary focus.",
+   "note": "Calls inflation the primary policy focus"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Thus, as we get closer to that uncertain destination, it would be prudent to move in smaller steps.",
+   "note": "Favors continued hikes but at a slower pace"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "What policy rate is sufficiently restrictive we will only learn over time by watching how the economy evolves.",
+   "note": "Policy not yet clearly restrictive enough; uncertain endpoint"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "As we said in the most recent FOMC statement, we anticipate \"ongoing increases in the target range will be appropriate in order to attain a stance of monetary policy that is sufficiently restrictive to return inflation to 2 percent over time.\"",
+   "note": "Endorses the FOMC's explicit forward guidance on ongoing hikes"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But wage growth remains above what would be consistent with 2 percent inflation, given prevailing trends in productivity growth.",
+   "note": "Labor costs too strong relative to inflation target, not labor weakness"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Core goods inflation has finally begun to slow significantly, helped by some long-anticipated improvement in global supply chains.",
+   "note": "Supply-chain easing is welcome; not focused on repeated shocks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Nonetheless, I would be cautious about reading too much into one month of relatively favorable data.",
+   "note": "Cautious about single-month inflation improvement"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "That tightening is clearly slowing demand in sectors that are interest sensitive, especially housing, with residential investment contracting sharply.",
+   "note": "Tightening is biting in interest-sensitive sectors"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But rest assured, we will keep at it until the job is done.",
+   "note": "Firm commitment to finishing the inflation fight"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

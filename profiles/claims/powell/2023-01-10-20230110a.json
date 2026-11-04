@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2023-01-10",
+ "source": "corpus/speeches/powell/20230110a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "But restoring price stability when inflation is high can require measures that are not popular in the short term as we raise interest rates to slow the economy.",
+   "note": "Frames high inflation as a problem requiring rate increases, but no quantified urgency"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "as we raise interest rates to slow the economy",
+   "note": "Describes the Fed's current rate-hiking approach as the needed response to inflation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "without explicit congressional legislation, it would be inappropriate for us to use our monetary policy or supervisory tools to promote a greener economy or to achieve other climate-based goals.",
+   "note": "Opposes using monetary or supervisory tools for climate goals absent legislation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is essential that we stick to our statutory goals and authorities, and that we resist the temptation to broaden our scope to address other important social issues of the day.",
+   "note": "Strong preference to confine the Fed to its dual mandate"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

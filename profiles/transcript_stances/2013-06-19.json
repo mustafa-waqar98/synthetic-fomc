@@ -1,0 +1,119 @@
+{
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think that would have a little bit of a soft sense of being the kind of improvement we're looking for without being a fixed target.",
+  "quote_ok": true,
+  "note": "Bernanke's remarks are about guidance and tapering pace, not directly the adopted action; leans toward reducing accommodation via a 7% unemployment marker.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If we do not sell agency MBS, we're actually adding a little bit of monetary policy accommodation.",
+  "quote_ok": true,
+  "note": "Relevant to accommodation; but his later remarks argue against overly dovish or time-based guidance and against rushing to dial down, so mixed. Leans hawkish on MBS sales.",
+  "voter": true,
+  "words": 2391
+ },
+ "bullard": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "I think the Committee should, in my view, also be willing to contemplate the possibility that inflation will not behave as expected and will continue to drift lower.",
+  "quote_ok": false,
+  "note": "Wants wait-and-see on asset purchases; favors defending inflation target from low side, dovish tilt; voted against.",
+  "voter": true,
+  "words": 2426
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think the authority to vote in this Committee is an extraordinary responsibility, and it requires that each member vote in accordance with his or her best judgment, but I would also view it as a violation of the public trust to add to market confusion with my vote.",
+  "quote_ok": true,
+  "note": "Duke's remarks are about communication and clarity; she supports alternative B, the adopted action, and wants the Chairman to outline a purchase baseline.",
+  "voter": true,
+  "words": 2203
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think 7 percent unemployment is a good end state for this.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors ending purchases near 7% unemployment and a reduction in purchases soon; supports the adopted action.",
+  "voter": true,
+  "words": 1676
+ },
+ "raskin": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I'm not prepared to take any steps that would be perceived as reducing accommodation in a way not supported by changes in the real economy.",
+  "quote_ok": true,
+  "note": "Speaker's remarks on the adopted policy come from a different meeting text; stance judged from the 'Raskin' remarks as written, which are more hawkish-leaning on communication but dovish on substance.",
+  "voter": true,
+  "words": 1998
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I am comfortable with the policy actions described in alternative B for this meeting.",
+  "quote_ok": true,
+  "note": "Speaker is Williams-like remarks in a later segment; supports adopted action, no policy disagreement, though some concerns on the 7 percent threshold wording.",
+  "voter": false,
+  "words": 2089
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I worry that further increases in long rates could cause the economy to grow less than I have forecast.",
+  "quote_ok": true,
+  "note": "Remarks mainly on forecast and money market reform; leans hawkish on policy only mildly, no explicit dissent on the adopted action.",
+  "voter": true,
+  "words": 1716
+ },
+ "evans": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we should communicate state contingency that avoids, as Vice Chairman Dudley said, the rush-to-taper risk.",
+  "quote_ok": true,
+  "note": "Leans hawkish: prefers tapering slightly more likely by December, but supports the adopted action and its state-contingent framing.",
+  "voter": true,
+  "words": 2329
+ },
+ "george": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "Over the past few meetings, I have expressed my concerns about ongoing aggressive monetary stimulus in the face of a growing economy, and I continue to have those concerns.",
+  "quote_ok": true,
+  "note": "Speaker voted against adopted action; argues for less accommodation, but in his remarks he advocates signaling earlier tapering, a hawkish direction, so stance is +1 rather than -1.",
+  "voter": true,
+  "words": 1194
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I could support a reduction in the pace of purchases as soon as September if incoming evidence is consistent with the Tealbook and the SEP central tendency.",
+  "quote_ok": true,
+  "note": "Opposes cutting purchases today; leans toward less accommodation later, with hawkish-leaning reservations about labor market and growth.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I would suggest that the conservative approach here, in the etymological sense of the term, is to have the Chairman articulate something along the lines that he was talking about yesterday, with the Jeremy\u2013Eric gloss.",
+  "quote_ok": true,
+  "note": "Leans hawkish on timing: favors delaying statement changes, though he supports the substance of the state-contingent guidance tilting toward tapering.",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted action (alternative B) while wishing for alternative C; no serious reservations stated.",
+  "voter": true,
+  "words": 2257
+ }
+}

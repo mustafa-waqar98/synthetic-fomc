@@ -1,0 +1,45 @@
+{
+ "member": "cook",
+ "date": "2024-09-26",
+ "source": "corpus/speeches/cook/20240926a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I whole heartedly supported the decision at last week's Federal Open Market Committee (FOMC) meeting to lower our policy interest rate by 1/2 percentage point.",
+   "note": "Strongly backed a 50bp cut at the September 2024 meeting."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "In recent months, the upside risks to inflation have diminished, and the downside risks to employment have increased.",
+   "note": "Sees employment downside risks rising, prompting the cut."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "While the overall labor market remains solid, it has cooled noticeably this year and is now less tight than it was on the eve of the pandemic.",
+   "note": "Labor market cooling is a notable concern, though still solid."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "The slowing of the solid labor market has come alongside a significant easing in inflationary pressure.",
+   "note": "Inflation pressure has eased significantly, reducing inflation worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "as restrictive monetary policy helped bring aggregate demand in line with supply and eased inflationary pressure.",
+   "note": "Views prior policy as having been restrictive and effective."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "In thinking about the path of policy moving forward, I will be looking carefully at incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Signals data-dependent approach rather than explicit forward guidance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

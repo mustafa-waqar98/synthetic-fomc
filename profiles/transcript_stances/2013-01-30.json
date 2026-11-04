@@ -1,0 +1,119 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I guess I would like to express my own preference here: While I understand that distinguishing voters from nonvoters is not perfect, because of the issues that many people raised about turnover, et cetera, I think having only participants is also somewhat imperfect.",
+  "quote_ok": true,
+  "note": "Remarks concern SEP communications design, not the asset purchase or rate policy action; no policy stance expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree that it's appropriate to drop the calendar date today and allow the market to take over the job of judging when the thresholds may be reached.",
+  "quote_ok": true,
+  "note": "Speaker is Yellen; remarks on asset purchases and forward guidance support the adopted policy; she says current guidance and purchase commitment appropriate.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think if you actually took a survey of voters, you'd probably find that the number was probably more like $750 billion, $800 billion.",
+  "quote_ok": true,
+  "note": "Remarks mostly on Europe, Japan, and balance sheet expectations gap; he defends the Committee's outcome-based purchase approach, no clear stance on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think the choice of alternative B for this meeting is a pretty easy call.",
+  "quote_ok": true,
+  "note": "Supports adopted alternative B; the remarks are a review of mortgage and housing conditions, with the policy statement in the final section.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "And I think that strategic perspective is really important for us to maintain when we've got a bunch of novel types of actions, including now both the thresholds and the open-ended LSAPs, on the table.",
+  "quote_ok": true,
+  "note": "Speaker is Tarullo, not Tarullo's policy view; this excerpt is from a different participant's remarks, though the speaker label reads Tarullo. Remarks mostly discuss statement language, not stance on the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I see outright purchases as more accommodative than the now completed Operation Twist program. I see the pace at which we are purchasing assets as very aggressive.",
+  "quote_ok": true,
+  "note": "Leans dovish: sees current purchases as very aggressive and supports the action; no reservations expressed about adopted policy.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B, and I support the statement language with its changes.",
+  "quote_ok": true,
+  "note": "Speaker is Evans; the quote is from the remarks, and the speaker leans dovish, expecting purchases closer to the alt-A path.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "At this juncture, I support the continued accommodation described in alternative B.",
+  "quote_ok": true,
+  "note": "Supported adopted action (alternative B); hawkish-leaning caution, no serious reservations, mostly on communications.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The fact is, as the memo shows\u2014as practice shows now, I believe\u2014the medians of the participants, voters, and various subgroups really aren't very different.",
+  "quote_ok": true,
+  "note": "Speaker discusses SEP communication enhancements, not the adopted policy action; no clear stance on the action.",
+  "voter": false,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "The preferred policy doesn't just get the economy back to full employment, but it also gets us there as soon as possible without increasing inflation expectations.",
+  "quote_ok": true,
+  "note": "Supports alternative B (adopted action) but urges more accommodation for speed of recovery, citing costs of slow return; dovish lean.",
+  "voter": true,
+  "words": 1969
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "Our actions today contemplate continuing a policy that I believe is too accommodative and poses more risks than benefit in achieving our objectives for sustainable economic growth.",
+  "quote_ok": true,
+  "note": "Dissented against adopted action, arguing policy is too accommodative with risks exceeding benefits.",
+  "voter": true,
+  "words": 1528
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B, but looking to the next meeting in March and assuming that the outlook is roughly where it is now, I would favor something where we begin to step down the purchases.",
+  "quote_ok": true,
+  "note": "Supported adopted action (alt B) but favored stepping down purchases by March, leaning toward less accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B at this meeting. However, I also believe that it will soon be time to move to something like alternative C, probably well before the end of this year.",
+  "quote_ok": true,
+  "note": "Supports adopted action but leans hawkish, wanting to end purchases before year-end; no serious reservations stated.",
+  "voter": true,
+  "words": 1993
+ }
+}

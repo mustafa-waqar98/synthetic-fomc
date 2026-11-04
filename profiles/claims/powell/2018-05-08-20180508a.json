@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2018-05-08",
+ "source": "corpus/speeches/powell/20180508a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "We will communicate our policy strategy as clearly and transparently as possible to help align expectations and avoid market disruptions.",
+   "note": "Commits to clear, transparent communication to align market expectations."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "suggesting that markets should not be surprised by our actions if the economy evolves in line with expectations.",
+   "note": "Views market expectations as well aligned with the Committee's projections."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "There is good reason to think that the normalization of monetary policies in advanced economies should continue to prove manageable for EMEs.",
+   "note": "Supports continued policy normalization, i.e., gradual tightening."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will argue that, while global factors play an important role in influencing domestic financial conditions, the role of U.S. monetary policy is often exaggerated.",
+   "note": "Argues U.S. monetary policy's global influence is overstated."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "research at both the Fed and the IMF suggests that actions by major central banks account for only a relatively small fraction of global financial volatility and capital flow movements.",
+   "note": "Downplays central bank actions as drivers of global volatility and flows."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Some investors and institutions may not be well positioned for a rise in interest rates, even one that markets broadly anticipate.",
+   "note": "Flags financial stability risks from rising rates, though not a clear policy vote."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

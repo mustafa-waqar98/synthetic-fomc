@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2013-11-04",
+ "source": "corpus/speeches/powell/20131104a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "As our economic recovery continues, however, the time will come to gradually reduce the pace of asset purchases and eventually bring those purchases to a stop.",
+   "note": "Signals gradual tapering of asset purchases, still accommodative stance overall."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Monetary policy in the United States is likely to remain highly accommodative for some time, as our economy fights to overcome the remaining headwinds from the global financial crisis.",
+   "note": "Views current policy as highly accommodative, not yet restrictive."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Monetary policy in the United States is likely to remain highly accommodative for some time, as our economy fights to overcome the remaining headwinds from the global financial crisis.",
+   "note": "Recovery still incomplete, implying continued labor-market slack concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Given their stage of development and demographic profile, EMEs should grow faster than advanced economies on a trend basis.",
+   "note": "Little inflation focus; discussion centers on capital flows and growth, not price pressure."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "In addition, policymakers should communicate as clearly as possible about their policy aims and intentions in order to limit the odds of policy surprises and a consequent sharp adjustment in financial markets in response.",
+   "note": "Strongly favors clear communication and explicit guidance to avoid surprises."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "The second tool is large scale asset purchases, which likewise increase policy accommodation by reducing longer-term interest rates and raising asset prices.",
+   "note": "Defends asset purchases as effective accommodation tools, though tapering is coming."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Thus, any spillovers from monetary policy actions must be evaluated against the consequences of failing to respond to these adverse shocks.",
+   "note": "Argues accommodation was needed; spillovers should not drive policy away from response."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Accommodative monetary policies in the advanced economies have likely contributed to some of these flow and price pressures, and may also have contributed to the buildup of some financial vulnerabilities in certain emerging markets.",
+   "note": "Acknowledges accommodation has side effects, but views them as modest relative to other factors."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "policymakers should move gradually to restore normal policies only as their economic recoveries are more firmly established, consistent with their mandates.",
+   "note": "Favors gradual, conditional normalization of policy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2019-11-13",
+ "source": "corpus/speeches/powell/20191113a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation continues to run below the Federal Open Market Committee's (FOMC) symmetric 2 percent objective.",
+   "note": "Inflation running below target; concern is about undershooting, not overshooting."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Persistent below-target inflation could lead to an unwelcome downward slide in longer-term inflation expectations.",
+   "note": "Worried about persistent low inflation and de-anchoring downward."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The unemployment rate was 3.6 percent in October\u2014near a half-century low.",
+   "note": "Labor market described as very strong, not a worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Since July, the Committee has lowered the target range for the federal funds rate by 3/4 percentage point.",
+   "note": "Recent cuts; leaning toward accommodation to support the economy."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "We see the current stance of monetary policy as likely to remain appropriate as long as incoming information about the economy remains broadly consistent with our outlook",
+   "note": "Signals holding the current rate level as the baseline."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Nonetheless, the current low interest rate environment may limit the ability of monetary policy to support the economy.",
+   "note": "Sees policy space as constrained at low rates, implying policy is not overly tight."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Policy is not on a preset course.",
+   "note": "Prefers flexibility over firm forward commitments on the rate path."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "The moderate third-quarter reading is partly due to the transitory effect of the United Auto Workers strike at General Motors.",
+   "note": "Treats the strike as transitory; no clear view on shock response."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "we announced in mid-October that we would purchase Treasury bills at least into the second quarter of next year",
+   "note": "Supports reserve-management bill purchases, though framed as technical."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In a downturn, it would also be important for fiscal policy to support the economy.",
+   "note": "Favors fiscal support in downturns; concerned about high federal debt limiting it."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

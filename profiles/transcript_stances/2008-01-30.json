@@ -1,0 +1,83 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Let me also thank the staff for an excellent presentation.",
+  "quote_ok": true,
+  "note": "Speaker only chairs the special financial-crisis briefing; no policy position expressed on the rate action.",
+  "voter": true,
+  "words": 2500
+ },
+ "poole": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I would rather take the risk of a mild recession now rather than the risk of an increase in inflation and a larger recession later.",
+  "quote_ok": true,
+  "note": "Poole supported the 50bp cut but voiced reservations, favoring a pause and warning against inflation risks.",
+  "voter": true,
+  "words": 2467
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree with the action and the language of alternative B.",
+  "quote_ok": true,
+  "note": "Kohn explicitly supported the 50bp cut and the adopted statement language, with reservations only about future easing signals.",
+  "voter": true,
+  "words": 2500
+ },
+ "geithner": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So I would just vote for humility. But the basic point is that we have to err on the side of being worried about reducing the risk that you end up with 75 mile an hour headwinds rather than 25 for a long period of time.",
+  "quote_ok": true,
+  "note": "Supports the 50bp cut, leaning dovish: policy needs to go lower sooner to insure against downside growth risks.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "Our forecast returns to full employment by 2010 only if we reduce interest rates more than they are in the Greenbook.",
+  "quote_ok": true,
+  "note": "Remarks in transcript are the Boston president's; the 'I support alternative B' passage is the same speaker. Argued for more easing than the adopted 50bp cut, signaling further cuts.",
+  "voter": true,
+  "words": 1930
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "",
+  "quote_ok": false,
+  "note": "Speaker's remarks are Evans's; the only policy-relevant lines are not a clear stance on the 50bp cut, and the passage is about the speaker's own forecast, not the adopted action.",
+  "voter": true,
+  "words": 2178
+ },
+ "hoenig": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "To stimulate the economy further at our current inflation rate is to invite, or at least to increase the probability of, higher inflation or encourage the next asset bubble or both, and it will undermine our credibility in the long run.",
+  "quote_ok": true,
+  "note": "Hoenig argued a 3 percent rate is already stimulative and urged stopping cuts; he dissented against the 50bp cut.",
+  "voter": true,
+  "words": 1527
+ },
+ "kroszner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I also support alternative B.",
+  "quote_ok": true,
+  "note": "Kroszner's remarks here concern financial stress, ratings, and inflation uncertainty; he explicitly supports the adopted action, the 125bp easing, with no dovish or hawkish dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So while I have sympathy for some of the ideas and amendments that have been suggested in this discussion, we've come to a pretty tough place, as I said at the outset.",
+  "quote_ok": true,
+  "note": "Supports adopted alternative B (50bp cut), though speaker's remarks here are in the later portion of the transcript; wait, the quote is from the policy discussion of this meeting.",
+  "voter": true,
+  "words": 2273
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Let me try to get your sense of this.",
+  "quote_ok": true,
+  "note": "Remarks concern only statement wording and exit-strategy timing; no clear stance on the policy action itself.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B. I think the economy is very likely to do somewhat better in the third quarter, as some of these transitory factors depressing activity fade.",
+  "quote_ok": true,
+  "note": "Supports adopted action; hawkish tilt on inflation pass-through, but no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B. We are experiencing what looks to be a transitory slowdown in growth, and a transitory bulge in inflation.",
+  "quote_ok": true,
+  "note": "Supported adopted action; addressed policy and statement wording, endorsing current accommodation as appropriate.",
+  "voter": false,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The current weakness is, thus, a soft patch. But I also attach some probability to a darker scenario in which businesses\u2019 responses to uncertainty add to the numerous other headwinds and financial risks and end up aborting an already fragile recovery.",
+  "quote_ok": true,
+  "note": "Yellen's remarks lean hawkish on inflation and not clearly on policy action; she flags growth downside risk and says the next move is toward less accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I would argue strongly that we go ahead and commit that a corridor system is going to be our operating environment going forward, and part of our job is to get us there in a way that is consistent with the dual mandate.",
+  "quote_ok": true,
+  "note": "Prefers corridor system; supports adopted action but wants explicit commitment to tighter balance sheet path.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support B today, and I would support it with President Williams's emendation, which I think is an appropriate one.",
+  "quote_ok": true,
+  "note": "Supports adopted action but expects to favor tightening later in the year; hawkish reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So I do, like President Rosengren, have sympathies with the way that policy is described in alternative A, where we get the benefits of mentioning that the funds rate could be held low into 2012.",
+  "quote_ok": true,
+  "note": "Leans toward more accommodation; prefers alternative A's extended low-rate guidance over the adopted action, but supports it.",
+  "voter": true,
+  "words": 2352
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the impact of this, as it goes through time, becomes less and less potent.",
+  "quote_ok": true,
+  "note": "Leans hawkish on diminishing QE efficacy; favored alternative B over C, wary of more easing; supports the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support the outlook described in alternative B out of an abundance of hope that the serious downside risks to economic growth do not materialize.",
+  "quote_ok": true,
+  "note": "Raskin supported adopted action but argued LSAP-style QE of similar size questionable; leans hawkish on more purchases.",
+  "voter": true,
+  "words": 1921
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think there is a third, which may not be inconsistent with Bill's\u2014that what made this recession so different from the other two recessions that Larry was talking about is that this is a financially induced recession.",
+  "quote_ok": true,
+  "note": "Speaker favors a more cautious outlook yet no explicit tightening; leans hawkish only on inflation services. Mostly reflective, not a policy position.",
+  "voter": true,
+  "words": 2301
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So without those, I\u2019m fully in support of it.",
+  "quote_ok": true,
+  "note": "Duke fully supports the adopted action; her remarks focus on sequencing, bank credit, and communications, not policy stance.",
+  "voter": true,
+  "words": 1300
+ }
+}

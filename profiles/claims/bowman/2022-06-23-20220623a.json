@@ -1,0 +1,69 @@
+{
+ "member": "bowman",
+ "date": "2022-06-23",
+ "source": "corpus/speeches/bowman/20220623a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is the highest we have seen in the United States in 40 years and so far it shows little sign of moderating.",
+   "note": "Very worried; inflation at 40-year high, no sign of easing."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I expect that an additional rate increase of 75 basis points will be appropriate at our next meeting as well as increases of at least 50 basis points in the next few subsequent meetings",
+   "note": "Strongly favors aggressive near-term rate hikes."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "With inflation much higher than the federal funds rate, the real federal funds rate is negative, even after our rate increases this year.",
+   "note": "Views policy as still accommodative; real rate negative."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "the labor market is extremely tight, as indicated by a variety of measures including reports of many employers unable to find workers despite significantly raising wages.",
+   "note": "Sees labor market as very tight, not a weakness concern."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The inflationary effect from the invasion of Ukraine has proven to be lasting for both energy and food commodity prices, with little prospect of the conflict or those price pressures abating very soon.",
+   "note": "Treats energy and food shocks as persistent, not to be looked through."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "As a step toward that goal, I also supported the Committee's action to begin reducing the Fed's balance sheet, which is providing unneeded economic stimulus making inflation worse.",
+   "note": "Strongly supports balance sheet runoff."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "it would make sense to eventually incorporate MBS sales into the plan so that reaching this goal does not take too long.",
+   "note": "Favors faster shrinking, including MBS sales."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "we indicated that further increases will likely be appropriate in the months ahead.",
+   "note": "Uses explicit forward guidance on the rate path."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "in my view, our number one responsibility is to reduce inflation.",
+   "note": "Price stability is the top priority, even at labor-market risk."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "we need to pay close attention and continue to use our tools to address inflation before these indicators rise further or expectations of higher inflation become entrenched.",
+   "note": "Concerned about rising long-term inflation expectations becoming entrenched."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2019-04-02",
+ "source": "corpus/speeches/bowman/20190402a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "We welcome the strong lending growth that many community banks are experiencing, which is fueling job creation and sustaining our economic expansion",
+   "note": "Views lending and job creation as strong, not a labor-market worry; indirect."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "There has been progress in tailoring regulations that affect community banks, and I believe more progress lies ahead as we implement the changes that Congress included",
+   "note": "Favors further regulatory tailoring and lower burden for smaller banks."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "But strong lending growth must be supported by prudent, well-managed funding plans in order to manage the risk that strains on liquidity may arise more quickly than is sometimes anticipated.",
+   "note": "Cautions that fast lending growth raises liquidity risk; supervisory, not monetary, focus."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

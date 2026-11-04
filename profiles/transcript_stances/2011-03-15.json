@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "",
+  "quote_ok": false,
+  "note": "Excerpt contains no remarks by Bernanke on policy stance; discussion concerns statement wording and communications, not a position on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B with Narayana's first-degree amendment and John's second-degree amendment.",
+  "quote_ok": false,
+  "note": "Supports the adopted action (QE2 completion, zero rates); remarks mainly on external risks, labor data, and communications, not policy stance.",
+  "voter": true,
+  "words": 1794
+ },
+ "fisher": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I am against tapering. If I felt that there was any risk that we might advocate tapering, or extending the program, then I would argue alternative C, because I would like to begin tapering now down to lower levels.",
+  "quote_ok": true,
+  "note": "Fisher's quote is about LSAPs, not Fisher's own vote; but it shows he wanted tighter policy. Text is not literal on that point.",
+  "voter": true,
+  "words": 2323
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B. We're still falling well short on both parts of our dual mandate, and I expect that that situation will continue for quite some time.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B); no reservations, only a minor wording tweak.",
+  "voter": false,
+  "words": 1139
+ },
+ "kocherlakota": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B, but I would like to propose changes to the third sentence of paragraph 2 of alternative B, and I'm suggesting these changes because I think the tension in the public's mind about what's going on with headline inflation and our accommodative stance makes it important for us to clarify.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; wants language emphasizing transient inflation, a dovish-leaning tweak. Also argues slack measures don't justify current accommodation, a hawkish-leaning point.",
+  "voter": true,
+  "words": 2033
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "In terms of today's decision, I would support alternative B. I think it accomplishes what we want to do.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted action (alternative B, completing $600B purchases), with no reservations about it.",
+  "voter": true,
+  "words": 2293
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B.",
+  "quote_ok": true,
+  "note": "Evans backed the adopted action (alternative B, completing $600B purchases) with no hawkish or dovish reservations; he noted inflation-expectations risk but supported completion.",
+  "voter": true,
+  "words": 2050
+ },
+ "plosser": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I was not in favor of this policy when it was implemented last November, and I certainly cannot support another round of purchases.",
+  "quote_ok": true,
+  "note": "Opposes continued LSAPs and argues inflation risks are to the upside; favors earlier tightening, though deems the adopted action a disagreement.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B with the changes proposed by Presidents Kocherlakota and Williams.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted action (alternative B); also addresses communications, not the policy stance itself.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Completely unrelated to credit, I was a lot more confident that the recovery was on firm footing before this spike in gas prices.",
+  "quote_ok": true,
+  "note": "Duke leans hawkish-leaning only on growth worries; concern about gas prices hurting spending, not a call for tighter policy; supports adopted action.",
+  "voter": true,
+  "words": 1530
+ },
+ "raskin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I am comfortable with the current stance of monetary policy and underscore the need for vigilance and care as we watch the current course of commodity prices and their potential for dislodging stable inflation expectations.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B); cautions on commodity prices, weighs household spending risks, no serious reservations.",
+  "voter": true,
+  "words": 848
+ }
+}

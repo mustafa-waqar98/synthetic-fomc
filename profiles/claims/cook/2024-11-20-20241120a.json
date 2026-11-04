@@ -1,0 +1,57 @@
+{
+ "member": "cook",
+ "date": "2024-11-20",
+ "source": "corpus/speeches/cook/20241120a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Looking ahead, I remain confident that inflation is moving sustainably toward our 2 percent objective, even if the path is occasionally bumpy.",
+   "note": "Confident inflation is on a sustainable downward path"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Despite this significant progress on disinflation, the elevated core figure suggests that we have further to go before credibly achieving our inflation target of 2 percent.",
+   "note": "Core inflation still elevated, so more progress needed"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market is in a good position\u2014with the supply and demand for workers being roughly in balance\u2014such that it is no longer a source of inflationary pressure in the economy.",
+   "note": "Labor market normalized, not an inflation source"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The broader trend I see is that national job growth is solid but perhaps not quite strong enough to keep unemployment at the current low rate.",
+   "note": "Job growth below breakeven, unemployment rising"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Meanwhile, I see employment risks as weighted to the downside, but those risks appear to have diminished somewhat in recent months.",
+   "note": "Employment risks skewed down, though easing"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Consistent with those balanced risks, in my view, it likely will be appropriate to move the policy rate toward a more neutral stance over time.",
+   "note": "Favors further gradual rate cuts toward neutral"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Together, these moves were a strong step toward removing policy restriction.",
+   "note": "Policy still restrictive, though cuts moved it toward neutral"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I do not view policy as being on a preset course, and I am ready to respond to a changing outlook.",
+   "note": "Prefers data dependence over a preset path"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

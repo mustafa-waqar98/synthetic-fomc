@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I see room for further improvement in labor market conditions, and I expect the rate of decline in the unemployment rate to slow some in the months ahead.",
+  "quote_ok": true,
+  "note": "Speaker favored removing 'patient' and keeping flexibility, but stressed June liftoff not assured and inflation risks; supported adopted alternative B with reservations about inflation.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe we're closing in on full employment, and I'm reasonably confident that inflation will move back to its 2 percent objective over the medium term, not least because I'm confident that this Committee will keep monetary policy sufficiently expansionary until we get there.",
+  "quote_ok": true,
+  "note": "Supports adopted language; leans hawkish, favoring earlier liftoff and signaling June rate rise is not unlikely.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "I can support alternative B today as written.",
+  "quote_ok": true,
+  "note": "Supports adopted action but argues liftoff should wait until Q1 2016 and inflation is too low; serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I can support alternative B. It drops the word \"patient\" and thus keeps June on the table, which I think is essential, because if the data come in reasonably close to our forecast, I think we should raise rates in June.",
+  "quote_ok": true,
+  "note": "Supports adopted action but leans hawkish, favoring a June liftoff and questioning forward guidance wording.",
+  "voter": true,
+  "words": 2329
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I will support alternative B.",
+  "quote_ok": true,
+  "note": "Speaker is Lockhart-like remarks mis-attributed; this excerpt is a different participant. Text addresses liftoff timing and path, not directly the adopted statement; supports alternative B.",
+  "voter": true,
+  "words": 2343
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B. Taking out the \"patient\" language makes sense, given that there are some scenarios, especially those in which the labor market tightens further and wage inflation climbs, in which we'd want to lift off in June.",
+  "quote_ok": true,
+  "note": "Speaker here is Dudley? Remarks are from Lockhart-like or other participant; quote is from the speaker discussing June liftoff; hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I view it as highly significant that the removal of the word \"patient\" is accompanied by economic projections from the Committee that point to a later and more gradual path of policy firming.",
+  "quote_ok": true,
+  "note": "Supports adopted statement but leans hawkish on timing, yet doubts June liftoff conditions being met.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the policy decision in alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted statement; discusses communications timing, no direct policy-stance remarks on accommodation level.",
+  "voter": true,
+  "words": 2223
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it's quite likely that China is going to change its exchange rate policies in reaction to a sustained dollar appreciation, and that they will change the band so the renminbi continues to appreciate on a global trade-weighted basis",
+  "quote_ok": true,
+  "note": "Speaker's remarks on the adopted action: supports removing 'patient' and moving liftoff later, but not hawkishly; mixes hawkish caution and dovish concerns.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I agree that these decisions should be meeting by meeting, based on the data that we have at the time.",
+  "quote_ok": true,
+  "note": "Remarks are on the alternative B statement language and forward guidance, not the adopted action; no clear accommodation or tightening position stated.",
+  "voter": true,
+  "words": 2500
+ }
+}

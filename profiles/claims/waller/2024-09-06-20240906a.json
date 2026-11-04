@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2024-09-06",
+ "source": "corpus/speeches/waller/20240906a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I believe the time has come to lower the target range for the federal funds rate at our upcoming meeting.",
+   "note": "Strongly favors an immediate rate cut, starting at the next meeting."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "I believe that the balance of risks has shifted toward the employment side of our dual mandate, and that monetary policy needs to adjust accordingly.",
+   "note": "Sees downside labor risks as now dominant, driving the policy shift."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Overall, I see significant and ongoing progress toward the FOMC's inflation goal that I expect will continue over the remainder of this year.",
+   "note": "Inflation progress is solid, so inflation is no longer the binding worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I believe there is sufficient room to cut the policy rate and still remain somewhat restrictive to ensure inflation continues on the path to our 2 percent target.",
+   "note": "Views current policy as still restrictive, with room to ease."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I was a big advocate of front-loading rate hikes when inflation accelerated in 2022, and I will be an advocate of front-loading rate cuts if that is appropriate.",
+   "note": "Willing to front-load cuts, favoring a forceful easing path."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "So, the recent rise in the unemployment rate appears to be more of a supply-side-driven phenomenon, not demand driven.",
+   "note": "Attributes unemployment rise to labor supply, not a demand shock needing response."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "While I don't see the recent data pointing to a recession, I do see some downside risk to employment that I will be watching closely.",
+   "note": "Labor downside risk is real but not recessionary; monitoring closely."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I am open-minded about the size and pace of cuts, which will be based on what the data tell us about the evolution of the economy, and not on any pre-conceived notion of how and when the Committee should act.",
+   "note": "Prefers data dependence over committing to a predetermined path."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "If subsequent data show a significant deterioration in the labor market, the FOMC can act quickly and forcefully to adjust monetary policy.",
+   "note": "Willing to respond forcefully if labor market deteriorates further."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

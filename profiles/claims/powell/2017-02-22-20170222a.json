@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2017-02-22",
+ "source": "corpus/speeches/powell/20170222a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Going forward, I see it as appropriate to gradually tighten policy as long as the economy continues to behave roughly as expected.",
+   "note": "Explicitly favors gradual rate hikes if the economy evolves as expected."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Overall, inflation seems to be on track to reach the 2 percent objective over the next couple of years.",
+   "note": "Sees inflation below target but on a path back to 2 percent; not alarmed."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "All in all, we appear to be close to our employment objective, and are nearing our inflation objective.",
+   "note": "Views labor market as near maximum employment, little weakness concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "One important implication is that today's low rates are not as stimulative as they may seem--consider that, despite historically low rates, inflation has run consistently below target.",
+   "note": "Says policy is not as accommodative as it appears, suggesting it is loose in effect, not tight."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I see that as a desirable outcome and do not see data suggesting that we are behind the curve.",
+   "note": "Unemployment below natural rate seen as desirable; policy not behind the curve."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "That means that the Committee must have a clearly communicated, systematic way of responding to changes in economic conditions and the outlook.",
+   "note": "Favors clear, systematic communication of the policy response."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Policy should be systematic, but not automatic.",
+   "note": "Opposes mechanically following a policy rule; favors discretion within a systematic framework."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But there is no consensus today on whether or how to incorporate ELB-related risks into a simple policy rule of the type that I have discussed here.",
+   "note": "Acknowledges unresolved ELB risks; supports precautionary accommodation near the lower bound."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

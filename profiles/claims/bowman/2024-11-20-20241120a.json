@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-11-20",
+ "source": "corpus/speeches/bowman/20241120a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "As I noted earlier, my view is that inflation remains a concern, and I continue to see price stability as essential for fostering a strong labor market and an economy that works for everyone in the longer term.",
+   "note": "Inflation remains a concern; prioritizes price stability"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I see greater risks to the price stability side of our mandate, especially while the labor market remains near full employment",
+   "note": "Sees inflation risks as greater than labor risks"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I would prefer to proceed cautiously in bringing the policy rate down to better assess how far we are from the end point",
+   "note": "Favors continued but gradual rate cuts"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I dissented from that decision, preferring instead to lower the target range by 1/4 percentage point.",
+   "note": "Preferred a smaller 25bp cut over 50bp in September"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "My estimate of the neutral policy rate is much higher than it was before the pandemic, and therefore we may be closer to a neutral policy stance than we currently think.",
+   "note": "Policy is less restrictive than commonly thought, given higher neutral rate"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The real economy continues to be strong, with solid momentum in economic activity, robust household spending and business investment, and a healthy labor market that remains near full employment.",
+   "note": "Sees labor market as strong, near full employment"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I am pleased that the November post meeting statement included a flexible, data-dependent approach, providing the Committee with optionality in deciding future policy adjustments.",
+   "note": "Favors data-dependent flexibility over explicit guidance on path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There are a number of areas where right-sizing regulation and our supervisory approach would be appropriate and can be done in a way that does not sacrifice safety and soundness or threaten financial stability.",
+   "note": "Favors deregulatory right-sizing of bank rules and supervision"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

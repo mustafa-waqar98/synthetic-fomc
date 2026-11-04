@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2018-09-27",
+ "source": "corpus/speeches/powell/20180927a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Unemployment is low, the number of people working is rising steadily, and wages are up.",
+   "note": "Sees labor market as strong, not a worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation is low and stable.",
+   "note": "Inflation viewed as benign, not a current concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "We took another step on that path yesterday, with a quarter-point increase in short-term interest rates.",
+   "note": "Supports continued gradual rate hikes toward normal"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "These rates remain low, and my colleagues and I believe that this gradual return to normal is helping to sustain this strong economy for the longer-run benefit of all Americans.",
+   "note": "Views policy as still low or accommodative"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am confident that the system today is stronger and in a far better position to support the financial needs of households and businesses through good times and bad.",
+   "note": "Confident in post-crisis financial system resilience"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

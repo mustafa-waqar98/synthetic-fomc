@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2020-12-04",
+ "source": "corpus/speeches/bowman/20201204a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am sensitive to the burden that due diligence can pose.",
+   "note": "Concern about regulatory burden on community banks; no monetary policy view expressed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "my intent to elevate those issues related to innovation to the top of the regulatory agenda.",
+   "note": "Priority on fintech and innovation in the regulatory agenda, not rate policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Successful innovation is not just about adopting the latest technologies.",
+   "note": "Emphasizes strategy-aligned innovation for community banks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

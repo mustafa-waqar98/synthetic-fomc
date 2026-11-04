@@ -1,0 +1,29 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think alternative B captures the facts pretty well on the whole.",
+  "quote_ok": true,
+  "note": "Supports adopted action; some hawkish tilt on inflation language but no clear policy disagreement.",
+  "voter": true,
+  "words": 2500
+ },
+ "geithner": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Better to say that we are going to extend in the context of these broader initiatives to strengthen the system and not at the same moment alter their terms and relative attractiveness.",
+  "quote_ok": true,
+  "note": "Remarks concern financial stability facilities and regulation, not the federal funds rate action; no clear monetary policy position stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So I favor having a trial run come October, but I think we should revisit where we stand on the inflation front, the financial institution front, and the growth front before adding this to the mix.",
+  "quote_ok": true,
+  "note": "Remarks concern communication and liquidity facilities, not the funds rate; Warsh's own lean toward removing accommodation is unclear, so stance is coded as mildly hawkish reservation-free support.",
+  "voter": false,
+  "words": 2500
+ }
+}

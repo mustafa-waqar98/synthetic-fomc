@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2013-02-21",
+ "source": "corpus/speeches/powell/20130221a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "In my view, this proposition seems highly unlikely. At a minimum, it is premature.",
+   "note": "Dismisses fiscal-dominance-driven inflation risk as unlikely near term"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I do not personally see fiscal dominance as high on the list of near term risks.",
+   "note": "Fiscal dominance and inflation not a high near-term risk for him"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "Nonetheless, we expect that the LSAPs, which began in late 2008, will result in a net increase in remittances over the life of these programs.",
+   "note": "Defends LSAP benefits and sees them as net positive"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "Greenlaw and his coauthors also note that we have the flexibility to normalize the balance sheet more slowly. For example, a \"no asset sale\" plan--under which assets would simply run off as they mature--would push out the date of normalization by only a year or so.",
+   "note": "Open to slower, run-off-based normalization with no asset sales"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "The Federal Reserve's balance sheet likely will be normalized by late this decade, before the federal debt-to-GDP ratio even increases materially from today's level.",
+   "note": "Expects balance sheet normalization to proceed by late decade"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": null,
+   "quote": "There are legitimate concerns associated with the costs and benefits of continuing asset purchases.",
+   "note": "Acknowledges costs of asset purchases, no firm restrictiveness view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The real threat to the fiscal standing of the United States is that of inaction caused by a long period of political polarization and dysfunction.",
+   "note": "Views fiscal risk as governance problem, not monetary policy matter"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Congress has given us a job to do, and as long as I am a member of the Federal Reserve Board, I will do my utmost to carry out our mandate.",
+   "note": "Commits to dual mandate and resists fiscal role for the Fed"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": null,
+   "quote": "The Federal Reserve's balance sheet likely will be normalized by late this decade",
+   "note": "No explicit labor view stated; placeholder for timing context"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,110 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Instead, you might decide to maintain a wait-and-see approach that likely would leave market expectations for the policy rate path little changed, as in alternative B, or even adopt the language in alternative A.",
+  "quote_ok": true,
+  "note": "Speaker is staff David Lebow briefing, not a voting FOMC participant; no policy position expressed by the speaker.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I can support another increase or two in the federal funds rate this year, I also can imagine that economic growth might be sufficiently soft and the outlook could be sufficiently uncertain that it would make sense to hold off for a while longer.",
+  "quote_ok": true,
+  "note": "Supports adopted hold; leans cautious, argues against foreshadowing September hike, consistent with statement.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The risk that's most salient to the monetary policy approach that I've been taking is that inflation would start moving up sufficiently rapidly as to put the Committee \"behind the curve.\"",
+  "quote_ok": true,
+  "note": "Prefers patience and waiting for more evidence; supports adopted hold while leaning slightly hawkish on future risks.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Finally, uncertainty regarding the estimate of the equilibrium interest rate further bolsters the argument for gradual tightening, as a gradual increase affords us the time to gauge whether we have gone too far or not far enough.",
+  "quote_ok": true,
+  "note": "Speaker is Rosengren; the passage quoted is from Rosengren's remarks, which leaned hawkish, and no dissent was recorded for him.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe we've seen improvements in the labor market in recent months, particularly including in increases in the participation rate.",
+  "quote_ok": false,
+  "note": "Supports hold but argues September hike should not be ruled out; leans hawkish, no serious objection.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I do not think the normalization process is going well.",
+  "quote_ok": true,
+  "note": "Bullard argues for faster normalization and a rate hike, favoring a September move; supports alternative B today but with reservations.",
+  "voter": true,
+  "words": 2448
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I support alternative C. The uncertainties that argued for a delay at our June meeting have largely been resolved, with a favorable baseline economic outlook intact.",
+  "quote_ok": true,
+  "note": "Speaker favored alternative C with a hike and said the adopted hold was too dovish; disagreed with holding.",
+  "voter": false,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "At this point, I think we have the luxury of taking the next step and then taking time to assess conditions before moving again.",
+  "quote_ok": true,
+  "note": "Argued for raising the funds rate now, not holding; opposed the adopted hold, a hawkish dissent in substance.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So, for me, I need to see real evidence that we're moving toward 2 percent before I can support a rate increase.",
+  "quote_ok": true,
+  "note": "Kashkari supports alternative B, holds rates; mild hawkish lean but no serious reservation about adopted hold.",
+  "voter": false,
+  "words": 1378
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I don't see the Committee as needing to be in a hurry to raise rates.",
+  "quote_ok": true,
+  "note": "Leans hawkish: sees one or two hikes possible this year, but favors patience; supports the hold.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In light of the recent slowing in economic momentum, with the economy likely still somewhat short of reaching our goals, the downward tilt of risks to real activity and inflation from abroad counsels a prudent approach.",
+  "quote_ok": true,
+  "note": "Supports holding rates but leans hawkish, favoring a possible September hike and avoiding a soft commitment to delay.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "As a result, I see a 25 basis point increase today as an appropriate adjustment to realized economic conditions, not necessarily a commitment to a preset path to normal rates.",
+  "quote_ok": true,
+  "note": "Argued for a 25bp hike today, opposing the adopted hold; the speaker is George, who voted against the action.",
+  "voter": true,
+  "words": 1625
+ }
+}

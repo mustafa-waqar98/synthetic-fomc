@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2016-11-18",
+ "source": "corpus/speeches/powell/20161118a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": null,
+   "quote": "The global economy is at a critical juncture today.",
+   "note": "Frames global economy as fragile; no direct policy-stance signal"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Investment and productivity remain subdued, despite extremely low and even negative interest rates in many economies.",
+   "note": "Sees low rates failing to revive investment; suggests rates not very stimulative"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "it seems natural that the slowdown in global trade, whatever its causes, could lead to some loss of dynamism and growth in the region.",
+   "note": "Concerned about growth risk from trade slowdown"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": null,
+   "quote": "Trade relative to GDP has held up better, though, in the United States and Latin America.",
+   "note": "Descriptive; not a labor-market view"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "A shift toward external deficits in Asia would be advantageous, considering the low level of external financing costs at present.",
+   "note": "Sees low global rates as supporting external financing and demand"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Normally, we would worry about volatility of these flows and how they might exacerbate risks of financial instability, particularly as U.S. monetary policy normalizes.",
+   "note": "Acknowledges normalization of US policy as a source of risk"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": null,
+   "quote": "Trade has been sluggish almost everywhere.",
+   "note": "Descriptive; no inflation view expressed"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

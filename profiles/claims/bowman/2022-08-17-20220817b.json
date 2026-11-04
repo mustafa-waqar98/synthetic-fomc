@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2022-08-17",
+ "source": "corpus/speeches/bowman/20220817b.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Today's high inflation and strong employment will likely create some pressure on labor and employment.",
+   "note": "Describes inflation as high and a source of labor pressure, without calling for forceful action."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "On the demand side, the labor market continues to be strong and there are abundant job opportunities for workers of all education and skill levels.",
+   "note": "Sees labor demand as strong with abundant job opportunities, so not a worry."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the lesson from this and other recessions is that policymakers need to carefully weigh all of the consequences of their decisions.",
+   "note": "Cautions that policy choices, such as generous benefits, carry unintended labor supply costs."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There is no magic wand that will draw workers back into the labor force, especially when generous government benefits programs are provided for those who are capable of working.",
+   "note": "Views generous benefits as discouraging work, a labor supply concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The lockdowns and other government restrictions on businesses severely limited work, education, and travel.",
+   "note": "Criticizes pandemic lockdowns and restrictions for their economic costs."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

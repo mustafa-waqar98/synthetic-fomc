@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2019-03-28",
+ "source": "corpus/speeches/bowman/20190328a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "With current inflation low and stable, interest rates are substantially lower than in the 1980s, and overall leverage has been less pronounced.",
+   "note": "Describes inflation as low and stable, signaling little inflation worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "higher tariffs on soybeans and other U.S. exports and continued uncertainty over trade policy represent headwinds for American producers.",
+   "note": "Sees tariffs and trade uncertainty as a meaningful drag on farm producers."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Farmland prices are quite high, and working capital continues to decline.",
+   "note": "Flags elevated farmland prices and declining working capital as risks to watch."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "simply pushing every borrower with challenges out of the bank does not benefit the long-term interests of the bank or the community it serves.",
+   "note": "Supervisory view favoring prudent workouts with troubled agricultural borrowers."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

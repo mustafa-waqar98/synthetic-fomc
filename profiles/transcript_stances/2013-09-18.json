@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I hereby adopt the Rubin view that markets will fluctuate, and I do not know for sure exactly how the markets will deal with the fact that we will be surprising them somewhat.",
+  "quote_ok": false,
+  "note": "Speaker argued for holding asset purchases this meeting and backed alternative B, the adopted action's basis; remarks reflect the statement's wording and he supported the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": true,
+  "quote": "I think a more appropriate policy dictates zero rates until nearly the end of 2015 and only a gradual tightening in 2016, as mentioned in paragraph 5 of alternative B.",
+  "quote_ok": true,
+  "note": "Favored alternative B's easing but wanted more accommodation via longer zero rates; opposed exiting asset purchases now, preferring to wait until October.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I thought long and hard about the choice about whether to begin to reduce the pace of purchases, and it is a close call.",
+  "quote_ok": true,
+  "note": "Dudley opposed tapering now, favoring waiting; hawkish-leaning reservations about tightening risk? No, he opposed reduction, so less accommodation is not supported; he supported the adopted hold with reservations about tapering timing.",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "But I want to be a macro pragmatist. I want to ease up a bit. That's the right thing to do, from a macro perspective. I agree with that.",
+  "quote_ok": true,
+  "note": "Explicitly favors the dovish alternative B pushback, but tactically disagrees with the adopted statement's communication and 'taper' signaling, preferring a mechanical approach.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think that on the basis of our inflation projections, we can afford to be patient in assessing the future of our asset purchase program, possibly allowing it to continue for a somewhat longer period than otherwise would have been feasible.",
+  "quote_ok": true,
+  "note": "Supports holding purchases steady, favoring patience and in line with the adopted action; no reservations stated.",
+  "voter": true,
+  "words": 1725
+ },
+ "yellen": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B. I admit, though, that I did not find today's policy decision an easy call.",
+  "quote_ok": true,
+  "note": "Supported adopted action, with lingering doubts and dovish lean toward keeping purchases steady and patient.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I come down, in the end, for alternative B, but with some of the hesitancy and concerns that I think have been reflected in the statements of a number of you who also came down, in the end, for alternative B.",
+  "quote_ok": true,
+  "note": "Supported adopted action (continue purchases, no taper) but argued the case for tapering was close and his policy priors favored not tapering; leaned hawkish on signaling.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do see several advantages to a very modest step-down in the pace of asset purchases, as in alternative C, at this time.",
+  "quote_ok": false,
+  "note": "Prefers tapering now over alternative B, but says B is a close call and he can support it.",
+  "voter": false,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I see little cost to waiting until we experience stronger growth in employment and real GDP before beginning what is likely to be a bumpy and unpredictable reduction in the purchase program.",
+  "quote_ok": true,
+  "note": "Supports alternative B and no taper yet, but argues for more purchases-related dovish caution; not stated as opposition.",
+  "voter": true,
+  "words": 2289
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I continue to support the road map for purchases that the Chairman presented at the June press conference and view the data as having been sufficiently positive to continue with this plan.",
+  "quote_ok": false,
+  "note": "Speaker is 'Thank you, Mr. Chairman... support alternative C' (Plosser-style remarks); quote and stance are from a speaker arguing for tapering now, not George's remarks.",
+  "voter": true,
+  "words": 1672
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I lean to a small taper at this meeting, combined with a sharpening of the guidance.",
+  "quote_ok": true,
+  "note": "Preferred alternative C (small taper) over adopted hold; supports B reluctantly, calling C a close call.",
+  "voter": true,
+  "words": 2500
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2015-02-04",
+ "source": "corpus/speeches/powell/20150204a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "unnecessary, outdated, or unduly burdensome regulations can exhaust the resources of insured depository institutions and reduce the important services that those institutions provide to households and businesses.",
+   "note": "Views excessive regulatory burden as costly; regulatory reform, not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We think it's important to tailor rules whenever possible to clearly distinguish requirements for different portfolios of depository institutions and reduce unnecessary burden on community banks.",
+   "note": "Favors tailoring regulation, easing burden on community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Well-conceived regulations help to ensure the safety and soundness of our banking system as well as the fair treatment of consumers.",
+   "note": "Affirms the value of well-designed regulation for safety and consumer fairness."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

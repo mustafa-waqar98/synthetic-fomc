@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2023-10-10",
+ "source": "corpus/speeches/waller/20231010a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "This is why we have taken forceful steps aimed at reducing inflation\u2014and why we will stay on the job to achieve our objective.",
+   "note": "Strongly committed to reducing inflation; will stay the course"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Price stability is a primary responsibility of the Federal Reserve.",
+   "note": "Frames price stability as the Fed's primary responsibility"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "in tightening monetary policy since early last year, we've made clear that we're determined to bring inflation down to 2 percent.",
+   "note": "Determined to return inflation to 2 percent after tightening"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "I believe that this guidance has made our policy actions more effective.",
+   "note": "Favors explicit forward guidance, credits it with effectiveness"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "caution is justified in having monetary policy responding to gap estimates.",
+   "note": "Skeptical of responding strongly to noisy slack estimates"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "these considerations imply that the prescriptions of the first-difference interest rate rule",
+   "note": "Favors first-difference rule as a crosscheck on slack-based rules"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

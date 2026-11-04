@@ -1,0 +1,81 @@
+{
+ "member": "barr",
+ "date": "2022-12-01",
+ "source": "corpus/speeches/barr/20221201a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "We should monitor the migration of activities from banks to the nonbank sector carefully, but we shouldn't lower bank capital requirements in a race to the bottom.",
+   "note": "Opposes lowering bank capital requirements despite nonbank growth."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "The answer, however, is not lower capital requirements for banks, but more attention to those very risks.",
+   "note": "Favors more attention to nonbank risks, not looser bank capital."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Our inability to predict such events would argue for a higher overall capital level than one based solely on historical experience.",
+   "note": "Argues for higher capital to guard against unpredictable shocks."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "the current U.S. requirements are toward the low end of the range described in most of the research literature.",
+   "note": "Views current U.S. capital requirements as low relative to research."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "We need to worry, a lot, about nonbank risks to financial stability.",
+   "note": "Strong concern about nonbank financial stability risks."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "But they should be stressful: poking and prodding at the system so we can attempt to uncover hidden risks that could become manifest under certain scenarios.",
+   "note": "Wants stress tests to be demanding and forward-looking."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The Board and the FDIC are currently considering whether the costs of a resolution of a large, non-GSIB may also justify the imposition of long-term debt requirements on such firms as well.",
+   "note": "Open to extending long-term debt requirements to large non-GSIBs."
+  },
+  {
+   "dimension": "other",
+   "stance": 0,
+   "quote": "some have indicated that the leverage requirement for large banks is overly binding and may contribute to lower liquidity in Treasury markets, especially in stressed scenarios.",
+   "note": "Open-minded on possible leverage ratio adjustments under review."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This activity was, in part, driven by regulatory arbitrage.",
+   "note": "Securitization was partly driven by banks exploiting lower risk weights, not risk transfer."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These funding sources quickly pulled back when investors began to question the value of the underlying assets.",
+   "note": "Short-term wholesale funding runs amplified the financial crisis."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "For macroprudential regulation, a key risk is pro-cyclicality in the financial system, whereby leverage and asset prices move up together in booms and decline together in busts",
+   "note": "Views procyclicality of leverage and asset prices as the key macroprudential risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While varying stress test scenarios with the cycle can help to offset some of the financial system's procyclical tendencies, other regulatory measures, such as a countercyclical capital buffer, may be better suited to address the specific vulnerabilities arising from procyclical leverage.",
+   "note": "Favors a countercyclical capital buffer over stress scenario variation for procyclicality."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

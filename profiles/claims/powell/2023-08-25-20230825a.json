@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2023-08-25",
+ "source": "corpus/speeches/powell/20230825a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "It is the Fed's job to bring inflation down to our 2 percent goal, and we will do so.",
+   "note": "Firm commitment to returning inflation to target."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Although inflation has moved down from its peak\u2014a welcome development\u2014it remains too high.",
+   "note": "Inflation still judged too high despite progress."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "We are prepared to raise rates further if appropriate, and intend to hold policy at a restrictive level until we are confident that inflation is moving sustainably down toward our objective.",
+   "note": "Open to further hikes; hold at restrictive level otherwise."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "We see the current stance of policy as restrictive, putting downward pressure on economic activity, hiring, and inflation.",
+   "note": "Views policy as clearly restrictive."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "we will proceed carefully as we decide whether to tighten further or, instead, to hold the policy rate constant and await further data.",
+   "note": "Leaning toward caution, weighing further tightening versus holding."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Production of these services is also relatively labor intensive, and the labor market remains tight.",
+   "note": "Sees labor market as still tight, a source of inflation pressure."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "The effects of Russia's war against Ukraine have been a primary driver of the changes in headline inflation around the world since early 2022.",
+   "note": "Notes energy and food shocks but focuses on core inflation."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "there is evidence that inflation has become more responsive to labor market tightness than was the case in recent decades.",
+   "note": "Views Phillips curve as steeper, raising risk of entrenched inflation."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Doing too little could allow above-target inflation to become entrenched and ultimately require monetary policy to wring more persistent inflation from the economy at a high cost to employment.",
+   "note": "Emphasizes risk of undertightening over overtightening."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "we will assess our progress based on the totality of the data and the evolving outlook and risks.",
+   "note": "Data-dependent approach without firm forward commitment."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

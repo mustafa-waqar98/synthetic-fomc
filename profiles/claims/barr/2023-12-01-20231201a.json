@@ -1,0 +1,27 @@
+{
+ "member": "barr",
+ "date": "2023-12-01",
+ "source": "corpus/speeches/barr/20231201a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Banks need to be ready and willing to use the discount window in good times and bad.",
+   "note": "Supervisory view on discount window readiness; not a monetary policy vote signal"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The discount window is also an important tool for monetary policy.",
+   "note": "Describes discount window's policy role; no stance on rate direction"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In part for this reason, the Federal Open Market Committee decided to make the swap lines and FIMA repo standing facilities, after initially setting the operations up only as temporary.",
+   "note": "Supports permanent standing dollar liquidity backstops over temporary arrangements"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

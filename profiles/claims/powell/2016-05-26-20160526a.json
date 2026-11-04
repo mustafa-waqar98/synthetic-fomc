@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2016-05-26",
+ "source": "corpus/speeches/powell/20160526a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If incoming data continue to support those expectations, I would see it as appropriate to continue to gradually raise the federal funds rate.",
+   "note": "Favors gradual rate hikes if data hold; leaning toward tightening"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Depending on the incoming data and the evolving risks, another rate increase may be appropriate fairly soon.",
+   "note": "Signals another hike possibly soon, conditional on data"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation remains below the 2 percent target of the Federal Open Market Committee (FOMC), with total inflation as measured by the price index for personal consumption expenditures at 3/4 percent over the 12 months ending in March",
+   "note": "Inflation well below target; not a current worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "While I see expectations as staying reasonably well anchored, it is essential that they remain so and that inflation return over time to the 2 percent objective.",
+   "note": "Expectations anchored but inflation needs to return to target"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "All told, labor market indicators show an economy on solid footing.",
+   "note": "Sees labor market as healthy and tightening"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Growth and inflation remain stubbornly low for most of our major trading partners.",
+   "note": "Global downside risks noted, but no clear supply-shock stance"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "A long period of very low interest rates could lead to excessive risk-taking and, over time, to unsustainably high asset prices and credit growth.",
+   "note": "Concerned about financial stability costs of prolonged low rates"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Several factors suggest that the pace of rate increases should be gradual, including the asymmetry of risks at the zero lower bound, downside risks from weak global demand and geopolitical events, a lower long-run neutral federal funds rate",
+   "note": "Argues for gradualism, limiting pace of hikes"
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

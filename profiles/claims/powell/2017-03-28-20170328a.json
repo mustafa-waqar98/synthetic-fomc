@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2017-03-28",
+ "source": "corpus/speeches/powell/20170328a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Transparency can also make monetary policy more effective by helping to guide the public's expectations and clarify the Committee's policy intentions.",
+   "note": "Sees transparency and guidance of expectations as aiding policy effectiveness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The structure achieves a practical balance that should not be changed lightly, as it continues to serve the country well.",
+   "note": "Opposes major changes to the Fed's federated governance structure."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My strong view is that this institutionalized diversity of thinking is a strength of our System.",
+   "note": "Strongly values diversity of views within the FOMC."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my experience, the best outcomes are reached when opposing viewpoints are clearly and strongly presented before decisions are made.",
+   "note": "Believes open debate among differing views produces better policy outcomes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that support for the Federal Reserve as a public institution is sustained by the public expression of our diverse views.",
+   "note": "Supports public communication of differing FOMC views as sustaining legitimacy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,33 @@
+{
+ "member": "barr",
+ "date": "2024-09-26",
+ "source": "corpus/speeches/barr/20240926a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "we are exploring a requirement that larger banks maintain a minimum amount of readily available liquidity with a pool of reserves and pre-positioned collateral at the discount window, based on a fraction of their uninsured deposits.",
+   "note": "Supports tighter liquidity requirements for larger banks tied to uninsured deposits"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "we are considering a partial limit on the extent of reliance on HTM assets in larger banks' liquidity buffers, such as those held under the LCR and ILST requirements.",
+   "note": "Favors limiting held-to-maturity securities counted as liquidity buffers"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Incorporating the discount window into a readiness requirement would also reemphasize that supervisors and examiners view use of the discount window as appropriate under both normal and stressed market conditions.",
+   "note": "Wants banks to treat discount window use as normal, not just in stress"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We have heard over the years, however, that the degree of substitutability among these assets has been limited by concerns about capacity in stress for the market to turn securities into reserves immediately; these concerns are valid.",
+   "note": "Accepts that reserves and Treasuries are limited substitutes in stress"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

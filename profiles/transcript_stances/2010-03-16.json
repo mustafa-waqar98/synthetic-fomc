@@ -1,0 +1,83 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I would propose that we take alternative B, including the \"extended period\" language.",
+  "quote_ok": false,
+  "note": "Speaker here is Hoenig, not Bernanke; he endorsed the adopted language with dovish-leaning hopes but spoke of tightening sequencing.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor strongly alternative B. In my view, it's not time to change the \"extended period\" language or, in fact, to do other things, beyond what we've already done in terms of phasing out our liquidity facilities and ending our LSAP programs, to indicate that we're moving in any way closer to tightening monetary policy.",
+  "quote_ok": true,
+  "note": "Supports adopted action, opposing any move toward tightening; raises minor drafting concerns but no reservations about the decision.",
+  "voter": true,
+  "words": 463
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the language we have in alternative B on \"exceptionally low\" and \"extended period\" served a very useful purpose for us when we put it in, so we shouldn't be troubled by its existence now.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B) but expects it to be revised by April; hawkish tilt on balance sheet exit and misallocation concerns.",
+  "voter": true,
+  "words": 1842
+ },
+ "hoenig": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "My concern is that we need to give more weight to these longer-run risks now, before we actually see them and ask \"Is this a bubble?\" because by the time you ask that question, you're probably too late.",
+  "quote_ok": false,
+  "note": "Hoenig dissented; wants to drop the extended-period language and be ready to raise rates sooner, a hawkish position.",
+  "voter": true,
+  "words": 1456
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Risks to inflation in the U.S. in the medium term rest on how finely calibrated our ultra-easy monetary policy is in reaction to a very severe recession, and I'm not sure how good our calibration really is.",
+  "quote_ok": true,
+  "note": "Leans hawkish on calibration of ultra-easy policy, but backs no explicit action or dissent; supportive of the statement overall.",
+  "voter": true,
+  "words": 637
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "While the economy is recovering, it is both a slow and fragile recovery.",
+  "quote_ok": false,
+  "note": "Leans dovish: stresses weak employment, low inflation, and downside risks; supports the adopted action without stated objection.",
+  "voter": true,
+  "words": 796
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "In sum, I see the data since the last meeting as having tended to confirm that there's a considerable output gap; that the gap is unlikely to close very quickly, even at very low interest rates; and that the result is likely to be very slow inflation below Committee members' objectives for some time to come.",
+  "quote_ok": false,
+  "note": "Supports the adopted action; no explicit reservation about the extended-period language, though he sees low rates as warranted.",
+  "voter": true,
+  "words": 1101
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So, for me, every change in the language has to meet a fairly high hurdle rate, because it's going to be interpreted and likely over-interpreted.",
+  "quote_ok": true,
+  "note": "Tarullo supports alternative B, the adopted action, without brackets; no dissent, though he cautions against tightening signals.",
+  "voter": true,
+  "words": 1642
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "When I look at the Greenbook and the Bluebook, I can't find anything that even gives me line of sight to the day when we need to tighten policy.",
+  "quote_ok": true,
+  "note": "Speaker is Governor Tarullo, not Duke; Duke's remarks are on banking and housing, with no clear policy position.",
+  "voter": true,
+  "words": 1660
+ }
+}

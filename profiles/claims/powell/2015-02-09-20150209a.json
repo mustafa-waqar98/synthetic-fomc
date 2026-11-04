@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2015-02-09",
+ "source": "corpus/speeches/powell/20150209a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "the low wage and price inflation we are still experiencing might have turned into outright deflation",
+   "note": "Worried about inflation running too low, not too high"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the recovery in the United States has been stronger than that of other advanced economies, with more rapid job creation, lower unemployment, and faster growth",
+   "note": "Sees US labor market as recovering well"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "These actions helped deliver highly accommodative policy, which was essential given the depth of the recession.",
+   "note": "Views past accommodation as necessary given the downturn"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "published its Normalization Principles, which set forth its plans to reduce the balance sheet to a more normal level over time.",
+   "note": "Supports the FOMC plan to shrink the balance sheet gradually"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "These policies involved communication, providing \"forward guidance\" that the Federal Open Market Committee (FOMC) expected to keep rates low for longer than had been expected",
+   "note": "Defends forward guidance as an effective tool used in crisis"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Based on my own experience in business, in government service, and in life, I doubt that important decisions can be reduced ultimately to such an equation.",
+   "note": "Opposes mechanical policy rules; favors discretion"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "monetary policy is most successful when decisions are rendered independent of influence by elected officials.",
+   "note": "Strong preference for central bank independence from politics"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

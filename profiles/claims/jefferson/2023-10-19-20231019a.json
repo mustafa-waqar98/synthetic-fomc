@@ -1,0 +1,27 @@
+{
+ "member": "jefferson",
+ "date": "2023-10-19",
+ "source": "corpus/speeches/jefferson/20231019a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve does not regulate markets, but we obviously have a special interest in the Treasury market, in part because some of our policy tools operate through that market and because of how important Treasury market functioning is to financial stability.",
+   "note": "Fed's interest in Treasury market stems from policy tools and financial stability, not regulation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The precise structure of each financial market, its trading rules, the mix of market participants and the constraints they face, how and how fast information is transmitted, all part of the microstructure of that market, do make an important difference.",
+   "note": "Believes market microstructure materially affects how markets function."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We want financial markets to be deep and liquid in good times, but also to remain deep and resilient when the economy is stressed.",
+   "note": "Prioritizes Treasury and financial market resilience under stress."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

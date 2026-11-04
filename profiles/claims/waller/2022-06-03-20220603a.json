@@ -1,0 +1,33 @@
+{
+ "member": "waller",
+ "date": "2022-06-03",
+ "source": "corpus/speeches/waller/20220603a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The main issue in crypto-asset regulation isn't how to protect sophisticated crypto-investors; it's how to protect the rest of us.",
+   "note": "Regulation should focus on protecting the public, not sophisticated investors."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It's not to protect high-net-worth investors but to protect society from the often-irresistible pressure to socialize the losses of investors with limited resources, and to limit the spread of financial stress.",
+   "note": "Main rationale for regulating new markets is containing taxpayer bailout and financial stress."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In such a volatile market, any user still has a meaningful chance of losing their money.",
+   "note": "Views crypto markets as inherently high-risk for retail users despite intermediaries."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "for better or worse, you can't program confidence.",
+   "note": "Public confidence in crypto safety requires oversight, not just technological fixes."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2019-04-11",
+ "source": "corpus/speeches/bowman/20190411a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I will focus on opportunities for community banks to innovate through collaboration with fintech firms. I'll also discuss the role our regulatory structure plays in those relationships.",
+   "note": "Frames focus on community bank-fintech partnerships and regulatory barriers, not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I am concerned that some banks are not innovating because they feel they lack the ability to navigate the complex regulatory and compliance issues that may arise.",
+   "note": "Concerned regulation deters prudent innovation; supports lighter supervisory burden."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "we need to think about how our guidance sets expectations for the way banks should engage third parties.",
+   "note": "Wants third-party risk guidance revisited to reduce barriers for community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I think it's vital that we look closely at our work to make sure we are not hindering prudent innovation between community banks and fintech firms.",
+   "note": "Views current supervision as possibly hindering innovation; favors reform."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "how can our approach to supervision be modernized so that it supports responsible innovation by our supervised institutions?",
+   "note": "Supports modernizing supervision to accommodate fintech partnerships."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

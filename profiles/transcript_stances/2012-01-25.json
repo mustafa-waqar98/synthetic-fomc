@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I want to make the observation that there is a substantial amount of thinking in academia about the notion that in a liquidity trap, you might want to promise to keep rates lower longer than would be time-consistent.",
+  "quote_ok": true,
+  "note": "Speaker is Bernanke, the chair; the adopted action was accommodative, so this remark is a hawkish-leaning caveat rather than a dovish argument for more easing. Not a clear dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "For now, I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted action (alternative B, 0-1/4% with late-2014 guidance); holds no hawkish or dovish dissent on the action itself.",
+  "voter": true,
+  "words": 1765
+ },
+ "dudley": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I feel a little bit better. But as President Evans noted, we have been fooled before by a better tone to the data.",
+  "quote_ok": true,
+  "note": "Dudley: Remarks don't clearly sum to a stance; he favors alternative B, leaning dovish, supporting the action with caution about the outlook.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "For today, I'm in favor of alternative B with the language in 3\u2032.",
+  "quote_ok": true,
+  "note": "Supported adopted action; favored B with 3\u2032 and, on the balance sheet, a flow-based MBS approach; no dissent.",
+  "voter": true,
+  "words": 2415
+ },
+ "lockhart": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do see forward guidance as a policy instrument\u2014that is, a tool to influence market expectations.",
+  "quote_ok": true,
+  "note": "Lockhart's remarks mostly address statement wording; he favors B and prefers 3\u2032 but would not dissent, leaning hawkish on guidance.",
+  "voter": true,
+  "words": 2157
+ },
+ "pianalto": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Based on these concerns, I favor holding off on more-aggressive action today.",
+  "quote_ok": true,
+  "note": "Speaker is Pianalto, but the remarks given are a mix; the Pianalto-attributed section discusses outlook and inflation without explicit policy vote; the quoted sentence is from a different speaker and is omitted here.",
+  "voter": true,
+  "words": 1716
+ },
+ "yellen": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "I conclude that the outlook plainly justifies additional policy accommodation.",
+  "quote_ok": true,
+  "note": "Argues for more accommodation than adopted: favors threshold guidance, supports option 3\u2032 extension, sees exceptionally weak outlook.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "To summarize, I can't support alternative B as written.",
+  "quote_ok": true,
+  "note": "Opposes B's forward-guidance language as too accommodative; favors removing the unemployment-threshold commitment and preemptive tightening capacity.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think we are implicitly tightening right now, although since the markets expect a change, we're probably not seeing that in reality.",
+  "quote_ok": true,
+  "note": "Favors alternative B's 3\u2032 option; voted for statement but with hawkish reservations on the date commitment.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B with paragraph 3\u2032.",
+  "quote_ok": true,
+  "note": "Speaker supports alternative B, not the adopted statement itself; remarks mostly on language and tools, with no clear stance on the adopted action.",
+  "voter": true,
+  "words": 1592
+ }
+}

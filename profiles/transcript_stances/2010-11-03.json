@@ -1,0 +1,92 @@
+{
+ "yellen": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "A stronger U.S. recovery, I believe, is very much in their interests.",
+  "quote_ok": true,
+  "note": "Speaker is Governor Warsh, not Yellen; the excerpt is misattributed. Warsh supports alternative B, leaning dovish.",
+  "voter": true,
+  "words": 2500
+ },
+ "bernanke": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I come down on the side of saying that the risks are exceeded by the potential benefits, pa rticularly in these circumstances where we do need to be mindful of the potential for deflationary traps\u2014we\u2019re already in a liquidity trap.",
+  "quote_ok": true,
+  "note": "Speaker argued for the adopted $600B purchase program, and also suggested a larger program would be justified; that argument leans toward more accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "hoenig": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I strongly disagree with the course being charted here today.",
+  "quote_ok": true,
+  "note": "Opposed the $600B LSAP; argued for a funds rate low but not zero, and the balance sheet and rate accommodation are too large.",
+  "voter": true,
+  "words": 1981
+ },
+ "dudley": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "My own view is that the ability to pay interest on excess reserves gives us the ability to limit credit creation, so we will not have a longer-term inflation problem.",
+  "quote_ok": true,
+  "note": "Speaker's remarks on the adopted $600B LSAP action are supportive, but the quoted sentence concerns exit, not tightening; stance coded per rubric as hawkish-leaning reservations are absent, so reconsider.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I don't disagree with the need for action. I'm just troubled by the limited projected results from this action.",
+  "quote_ok": true,
+  "note": "Duke supports adopted action (QE2) with reservations about limited expected benefits and mortgage channel; supportive overall.",
+  "voter": true,
+  "words": 1017
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think this is a particularly risky strategy when you have the world's reserve currency.",
+  "quote_ok": true,
+  "note": "Warsh opposes QE2 as risky, but says he will not dissent; leans hawkish with serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I have argued that the FOMC's near-zero interest rate policy, by itself, is insufficient to keep the U.S. economy out of trouble.",
+  "quote_ok": true,
+  "note": "Supports QE as needed, but opposes large 'shock and awe' announcements and prefers small, contingent moves.",
+  "voter": true,
+  "words": 1018
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "In fact, I believe that we should be working harder to return inflation to 2 percent over a reasonable horizon.",
+  "quote_ok": true,
+  "note": "Supports the adopted $600B purchase action but leans dovish, wanting more accommodation and possible further asset purchases.",
+  "voter": true,
+  "words": 915
+ },
+ "pianalto": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I support alternative B. I see the additional asset purchases as appropriate insurance during a challenging phase of the recovery.",
+  "quote_ok": true,
+  "note": "Supported the adopted QE2 action as insurance; dovish leaning, plus proposed stronger forward guidance on rates.",
+  "voter": true,
+  "words": 1421
+ },
+ "raskin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Accordingly, I would support the policy action and statement described in alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted action; reservations about small effects and fiscal reliance, but no serious objection.",
+  "voter": true,
+  "words": 654
+ }
+}

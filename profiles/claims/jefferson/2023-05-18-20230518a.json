@@ -1,0 +1,51 @@
+{
+ "member": "jefferson",
+ "date": "2023-05-18",
+ "source": "corpus/speeches/jefferson/20230518a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "On the one hand, inflation is too high, and we have not yet made sufficient progress on reducing it.",
+   "note": "Inflation still too high; progress insufficient, moderately concerned"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "inflation in nonhousing services, the largest component of services, has been stubbornly high at around 4.5 percent and shows no signs of significant decline yet.",
+   "note": "Sticky services inflation is a key worry"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the current labor market is one of the strongest that U.S. workers have experienced in decades.",
+   "note": "Sees labor market as very strong, not a concern"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "demand clearly has begun to feel the effects of interest rates that are 5 percentage points higher than they were a little over a year ago.",
+   "note": "Views policy rates as having real restrictive effect"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "a year is not a long enough period for demand to feel the full effect of higher interest rates.",
+   "note": "Lags argue against rushing further hikes; leans toward hold"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Monetary policy should also be data dependent to allow for continuous learning about the underlying structure of the economy as new data arrive.",
+   "note": "Favors data dependence over explicit forward guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it is reasonable to expect that recent stress events will lead some banks to tighten credit standards further.",
+   "note": "Expects banking-stress credit tightening to help restrain demand"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

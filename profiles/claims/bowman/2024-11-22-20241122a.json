@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2024-11-22",
+ "source": "corpus/speeches/bowman/20241122a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Over-regulation of AI can itself present risks by preventing the realization of benefits of improved efficiency, lower operational costs, and better fraud prevention and customer service.",
+   "note": "Strongly favors avoiding over-regulation of AI to preserve innovation benefits."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While I have suggested in my remarks that we need not rush to regulate, it is important that we continue to monitor developments in AI and their real-world effects.",
+   "note": "Prefers monitoring over new AI-specific regulation for now."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Despite these challenges\u2014and the understandable regulatory instinct to limit its use in the financial system\u2014we must avoid this temptation.",
+   "note": "Explicitly resists regulators' instinct to restrict AI use."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "An overly conservative regulatory approach can skew the competitive landscape by pushing activities outside of the regulated banking system or preventing the use of AI altogether.",
+   "note": "Views overly cautious regulation as harmful to banks' competitiveness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think we need a gap analysis to determine if there are regulatory gaps or blind spots that could require additional regulation and whether the current framework is fit for purpose.",
+   "note": "Supports checking existing rules before adding new ones."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should avoid fixating on the technology, and instead focus on the risks presented by different use cases.",
+   "note": "Favors technology-agnostic, risk-focused supervision."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The regulatory response to help address this growing problem has unfortunately been slow, lacking in coordination, and generally ineffective.",
+   "note": "Critical of past regulatory response to check fraud."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the data relied on to inform the Federal Open Market Committee decision-making process often is subject to revisions after-the-fact, requiring caution when relying on the data to inform monetary policy.",
+   "note": "Signals caution about relying on revised economic data for policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I have no strong feelings about the ideal or optimal definition of AI, and some version of the many definitions floating around are probably adequate for our purposes.",
+   "note": "Indifferent on AI definitions; focus is on policy framework."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

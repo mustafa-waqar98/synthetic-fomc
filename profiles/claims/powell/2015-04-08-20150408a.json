@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2015-04-08",
+ "source": "corpus/speeches/powell/20150408a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I view this decline as more likely reflecting movements in risk premiums and other transitory factors, rather than shifts in longer-term inflation expectations.",
+   "note": "Sees low market inflation compensation as transitory, not a lasting inflation threat."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I expect that inflation will return roughly to those earlier levels and then rise gradually to our 2 percent objective over the medium term as labor and product markets tighten further.",
+   "note": "Expects inflation to recover gradually; not worried about overshooting."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "These low current readings are partly a consequence of two transient shocks--the dramatic decline in oil prices and the effect of the appreciation of the dollar on import prices.",
+   "note": "Explicitly treats oil and dollar shocks as transient, looking through them."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The unemployment rate probably understates the amount of slack still remaining in the labor market.",
+   "note": "Sees meaningful labor slack remaining despite low unemployment."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "My view is that, if the economy continues on its expected path, it will be appropriate for a time to increase rates fairly gradually.",
+   "note": "Favors beginning liftoff in 2015 followed by gradual hikes."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Indeed, in the current circumstances, accommodative policy may not only help restore some of our economy's potential, but should also help return inflation to our 2 percent objective more expeditiously.",
+   "note": "Views current policy as accommodative and useful to keep in place."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "To encourage that outcome, as monetary policymakers consider removing accommodation, we should look for a little more proof than usual that labor markets are tightening or other supply-side constraints are binding.",
+   "note": "Cautious about removing accommodation; wants more evidence before tightening."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "For now, I would be more concerned with a second risk, which is that more-accommodative policy could lead to frothy financial conditions and eventually undermine financial stability.",
+   "note": "Financial stability risk from prolonged easing is a growing concern."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

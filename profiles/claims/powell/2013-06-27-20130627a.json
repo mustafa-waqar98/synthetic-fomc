@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2013-06-27",
+ "source": "corpus/speeches/powell/20130627a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation is currently running below the FOMC's 2 percent long-term objective for personal consumption expenditure (PCE) price inflation, and these readings have our attention.",
+   "note": "Inflation below target is noted but treated as partly transitory."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "There is some reason to think that the recent low readings partly reflect transitory factors.",
+   "note": "Views low inflation readings as partly transitory, not a worry on balance."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "The employment side of the dual mandate is a different story.",
+   "note": "Strongly concerned about labor market slack and unemployment."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "The case for continued support for the economy from monetary policy is strong.",
+   "note": "Favors continued accommodation given large labor slack."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "My view is that the LSAPs continue to provide meaningful support for economic activity but perhaps less than what the FRB/US estimates suggest.",
+   "note": "Policy is supportive and accommodative, not restrictive."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 2,
+   "quote": "In all likelihood, the current LSAP program will continue for some time.",
+   "note": "Expects asset purchases to continue; supports current large balance sheet support."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "I see the first tool, forward guidance about rates, as really an extension of traditional central bank rate-setting policy.",
+   "note": "Favors explicit forward guidance tied to unemployment thresholds."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I want to emphasize the importance of data over date. If the Committee's economic outlook is broadly realized, there will likely be a moderation in the pace of purchases later this year.",
+   "note": "Leans toward gradually slowing purchases, but keeps accommodation and data dependence."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Continued low or falling inflation could, however, raise real concerns. Inflation can be too low as well as too high.",
+   "note": "Explicitly flags downside inflation risk as a real concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "With inflation in check, the most important potential risk, in my view, is that of financial instability.",
+   "note": "Financial stability risks from low rates are his main concern about asset purchases."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2023-11-09",
+ "source": "corpus/speeches/powell/20231109a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "We will keep at it until the job is done.",
+   "note": "Firm commitment to finishing the inflation fight despite progress"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "U.S. inflation has come down over the past year but remains well above our 2 percent target",
+   "note": "Inflation progress welcome but still far from target"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The Federal Open Market Committee (FOMC) is committed to achieving a stance of monetary policy that is sufficiently restrictive to bring inflation down to 2 percent over time; we are not confident that we have achieved such a stance.",
+   "note": "Doubts current policy is restrictive enough yet"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If it becomes appropriate to tighten policy further, we will not hesitate to do so.",
+   "note": "Open to further hikes if data warrant"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market remains tight, although improvements in labor supply and a gradual easing in demand continue to move it into better balance.",
+   "note": "Sees labor market as tight but normalizing, not a worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Supply shocks that have a persistent effect on potential output could call for restrictive policy to better align aggregate demand with the suppressed level of aggregate supply.",
+   "note": "Moves away from looking through persistent supply shocks"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 2,
+   "quote": "Monetary policy must forthrightly address any risks of a potential de-anchoring of inflation expectations, as well-anchored expectations help facilitate bringing inflation back to our target.",
+   "note": "Strong priority on protecting inflation expectations"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "We are making decisions meeting by meeting, based on the totality of the incoming data and their implications for the outlook for economic activity and inflation",
+   "note": "Prefers data-dependent, meeting-by-meeting decisions over explicit guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We will continue to move carefully, however, allowing us to address both the risk of being misled by a few good months of data, and the risk of overtightening.",
+   "note": "Cautious gradualism weighing both overtightening and false progress risks"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

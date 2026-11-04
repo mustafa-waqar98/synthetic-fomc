@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2020-08-26",
+ "source": "corpus/speeches/bowman/20200826a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "the sudden loss of employment and the contraction in output were like nothing our nation has experienced before.",
+   "note": "Views pandemic job losses as unprecedented, signaling strong labor-market concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "the restrictions implemented to fight COVID-19 resulted in an unprecedented spike in unemployment",
+   "note": "Describes the unemployment spike as unprecedented and a source of household stress"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "We must therefore recognize that progress toward a full recovery in economic activity may well be slow and uneven",
+   "note": "Expects a slow, uneven recovery, implying continued labor weakness"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "For its part, the Federal Reserve will continue to monitor progress and respond promptly and flexibly to support the recovery.",
+   "note": "Commits to supportive policy response, favoring easier policy"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "To support households and businesses, the Fed quickly lowered our target for the federal funds rate, which has helped to lower borrowing costs but created a different challenge for financial institutions\u2014depressed net interest margins.",
+   "note": "Frames the rate cuts as supportive, implying policy is accommodative"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

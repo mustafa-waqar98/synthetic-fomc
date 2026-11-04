@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2023-06-29",
+ "source": "corpus/speeches/powell/20230629a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation, however, remains well above our longer-run goal of 2 percent.",
+   "note": "Inflation far above target; strong concern about price pressures."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Nonetheless, inflation pressures continue to run high, and the process of getting inflation back down to 2 percent has a long way to go.",
+   "note": "Sees inflation pressures as persistently high with a long path ahead."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "The labor market remains very tight.",
+   "note": "Views labor market as tight, not a source of worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "As noted in the FOMC's Summary of Economic Projections, a strong majority of Committee participants expect that it will be appropriate to raise interest rates two or more times by the end of the year.",
+   "note": "Cites expectation of further hikes; leans toward tightening, though it is the committee's view."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "We see the effects of our policy tightening on demand in the most interest rate\u2013sensitive sectors of the economy, particularly housing and investment.",
+   "note": "Policy is restraining demand, indicating meaningfully tight stance."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "It will take time, however, for the full effects of monetary restraint to be realized, especially on inflation.",
+   "note": "Argues restraint has not fully worked through yet, implying more tightening may be needed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our provision of liquidity through these tools supported the stability of the financial system without restricting the use of our monetary policy tools to firm the stance of policy as part of our efforts to reduce inflation.",
+   "note": "Separates financial stability liquidity tools from the policy stance; keeps tightening intent."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The multiple shocks we have seen over the past year or so\u2014including the extreme volatility in commodity markets following Russia's invasion of Ukraine and, of course, surprisingly high and persistent inflation as well as the associated increase in interest rates\u2014stressed a range of bank and nonbank financial institutions.",
+   "note": "Highlights repeated shocks as a stress source, suggesting concern about them."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2023-06-16",
+ "source": "corpus/speeches/waller/20230616a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "right now that means raising rates to fight inflation.",
+   "note": "Explicitly favors raising rates now to fight inflation."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "A rapid, sizable increase in interest rates resulting from persistently elevated inflation contributed to stresses in the banking system",
+   "note": "Frames persistently elevated inflation as a live problem requiring tightening."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If that is the case, then it might reduce the need for at least some further tightening of monetary policy to lower inflation.",
+   "note": "Open to fewer further hikes if bank strains tighten credit conditions."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I do not support altering the stance of monetary policy over worries of ineffectual management at a few banks.",
+   "note": "Resists easing in response to banking-sector stress."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "monetary policy affects everyone and every part of the economy and would be a blunt and less effective tool to address financial stability problems.",
+   "note": "Views monetary policy as too blunt for financial stability, so tools should be separate."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it is still not clear that recent strains in the banking sector materially intensified the tightening of lending conditions.",
+   "note": "Sees limited evidence so far that bank strains added meaningful tightening."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

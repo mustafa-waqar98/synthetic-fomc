@@ -1,0 +1,45 @@
+{
+ "member": "jefferson",
+ "date": "2024-10-08",
+ "source": "corpus/speeches/jefferson/20241008a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation is now much closer to the Federal Open Market Committee's (FOMC) 2 percent objective.",
+   "note": "Sees inflation near target and not a pressing worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Even so, the cooling in the labor market is noticeable.",
+   "note": "Views labor market cooling as a real concern."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "my FOMC colleagues and I recalibrated our policy stance last month, lowering our policy interest rate by 1/2 percentage point",
+   "note": "Supports the recent cut, leaning toward further easing."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Our restrictive monetary policy stance played a role in restraining demand and in keeping longer-term inflation expectations well anchored",
+   "note": "Describes current policy as restrictive."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "My approach to monetary policymaking is to make decisions meeting by meeting.",
+   "note": "Rejects explicit forward guidance; decides meeting by meeting."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Looking ahead, I will carefully watch incoming data, the evolving outlook, and the balance of risks when considering additional adjustments to the federal funds target range",
+   "note": "Open to further rate adjustments, conditional on incoming data."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

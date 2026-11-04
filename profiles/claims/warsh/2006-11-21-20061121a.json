@@ -1,0 +1,39 @@
+{
+ "member": "warsh",
+ "date": "2006-11-21",
+ "source": "corpus/speeches/warsh/20061121a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation, though down somewhat from its level earlier this year, remains uncomfortably elevated.",
+   "note": "Describes inflation as uncomfortably high, though easing."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "There remain, I believe, clear upside risks to that inflation outlook.",
+   "note": "Sees inflation risks skewed to the upside relative to market-implied path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In spite of a series of shocks, the economy has proven to be remarkably resilient in recent years, and I expect it to remain so in the period ahead.",
+   "note": "Views the economy as resilient despite shocks, with housing drag ahead."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In contrast, my own judgmental forecast includes a wider range of possible outcomes than is implicit in these market-based measures.",
+   "note": "Sees more outcome uncertainty than markets; market cut expectations look too benign to him."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "To do our part in preventing the signals from getting crossed, I believe that we at the Federal Reserve should continue our efforts to make our communications and intentions as clear as possible.",
+   "note": "Favors clear Fed communication of intentions, though not fixed forward guidance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

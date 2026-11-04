@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2021-10-22",
+ "source": "corpus/speeches/bowman/20211022a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "public policymakers must avoid adding regulatory burden on the smallest banks, particularly on those that maintain a more traditional business model.",
+   "note": "Wants regulation eased for smallest, traditional community banks; not a monetary policy view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "policymakers need to appropriately refine the regulatory and supervisory framework to minimize unnecessary compliance costs for smaller banks and address impediments to bank formations.",
+   "note": "Favors reducing compliance costs and barriers to new bank charters"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am concerned that the contraction of community banks could lead to an unhealthy level of similarity in the banking system.",
+   "note": "Worried that fewer community banks reduces diversity and access to credit"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the economic, regulatory, and market realities discourage the formation of de novo banks, as investors have many other options for entry into the financial services market.",
+   "note": "Sees regulation and market conditions as constraining new bank formation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It would be helpful to appropriately acknowledge this competitive disadvantage for banks and tailor the regulatory framework based on the risks and complexity of their activities.",
+   "note": "Argues regulation should be tailored to bank risk and complexity"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

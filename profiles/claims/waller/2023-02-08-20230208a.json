@@ -1,0 +1,51 @@
+{
+ "member": "waller",
+ "date": "2023-02-08",
+ "source": "corpus/speeches/waller/20230208a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But inflation remains quite elevated, and so more needs to be done.",
+   "note": "Inflation still too high; more tightening needed."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I expect the Fed will need to keep a tight stance of monetary policy for some time to slow activity further in 2023.",
+   "note": "Favors keeping policy tight and slowing activity further."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I am prepared for a longer fight to get inflation down to our target.",
+   "note": "Expects rates to stay high longer than markets expect."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Continued upward pressure on inflation comes, in part, from a very tight labor market.",
+   "note": "Sees tight labor market as an inflation source, not a weakness."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I wouldn't exclude food, energy, and housing prices, or want to move toward a narrower inflation target",
+   "note": "Rejects looking through food and energy price moves."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I will need to see continued moderation in inflation before my outlook changes.",
+   "note": "Conditional, data-dependent stance; avoids firm commitments."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "That is why I am determined to get the job done",
+   "note": "Strong commitment to finishing the inflation fight."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

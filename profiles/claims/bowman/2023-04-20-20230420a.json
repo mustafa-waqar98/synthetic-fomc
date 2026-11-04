@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2023-04-20",
+ "source": "corpus/speeches/bowman/20230420a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Lately, as you know, the Fed has been focused on lowering inflation, which is essential if we want to support a growing economy and rising incomes.",
+   "note": "Frames lowering inflation as essential; concern is clear but not framed as urgent."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Our strong labor market has made it extremely difficult for growing businesses to find workers, which, if not addressed, could eventually undermine a strong economy.",
+   "note": "Describes the labor market as strong, with worker shortages as the concern rather than weakness."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "along with the higher interest rates needed to bring inflation down",
+   "note": "Implies current rates are high but needed; not an explicit restrictiveness judgment."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

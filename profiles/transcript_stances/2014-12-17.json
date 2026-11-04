@@ -1,0 +1,101 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Okay. I think the main open issue in the statement is the bracketed word \"somewhat\" in paragraph 1, and I heard one, two, three, four, five, six\u2014eight people propose removing it.",
+  "quote_ok": true,
+  "note": "Speaker's remarks are procedural, summarizing go-round views and the statement edit; no clear policy-stance argument, so scored as supporting the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I cannot support alternative B.",
+  "quote_ok": true,
+  "note": "Fisher opposed the adopted statement, wanting earlier liftoff signaled; he dissented and argued for removing 'considerable time' language sooner.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "With all of that in mind, Madam Chair, at this meeting I'm unwilling to support alternative B.",
+  "quote_ok": true,
+  "note": "Kocherlakota opposed the adopted action, arguing for more accommodation; literal remarks show dovish dissent, so stance is coded +2 as tighter-than-adopted would be wrong here, see note.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do think it's right to change the forward guidance today, notwithstanding some of the comments that we heard from President Lockhart and others about there being some risks to changing the forward guidance.",
+  "quote_ok": false,
+  "note": "Supports adopted guidance; leans hawkish, expecting liftoff in first half of 2015, but no serious reservations.",
+  "voter": true,
+  "words": 2285
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I'm inclined to think that the risk of premature liftoff in current circumstances is greater than the risk of falling behind the inflation curve.",
+  "quote_ok": true,
+  "note": "Leans hawkish on liftoff timing but supports the adopted action; no serious reservations expressed.",
+  "voter": true,
+  "words": 2490
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So we need a few more months of data to convince ourselves that the situation justifies the start of normalization, and the wording in alternative B basically says that.",
+  "quote_ok": true,
+  "note": "Supports adopted patient guidance; favors waiting for more data before liftoff, consistent with the statement.",
+  "voter": true,
+  "words": 2170
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I believe the likely timing of liftoff has moved in somewhat, given the strength of the recent data and the fact that I have greater confidence now that that momentum will be sustained in 2015.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors earlier liftoff and a modestly hawkish statement, but supports the adopted action without serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Given the sizable improvement in the labor market, inflation is now the most worrying issue.",
+  "quote_ok": true,
+  "note": "Williams supports adopted action; signals hawkish-leaning concern on labor market, but his remarks are mostly about natural rate and inflation expectations.",
+  "voter": false,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I worry that continuing to allow expectations to place near-zero probability of liftoff in the first quarter is asking for more volatility later when we finally do lift off.",
+  "quote_ok": true,
+  "note": "Argued for earlier liftoff and removing time-based patience language; said he cannot support alternative B.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "The one place where I differ very modestly from the baseline is in the pace of rate increases.",
+  "quote_ok": true,
+  "note": "Leans hawkish: sees faster rate increases than baseline; supports adopted patient-guidance statement without expressing serious reservations.",
+  "voter": true,
+  "words": 2055
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "On balance, then, I would say that conditions continue to validate our strategy of ending asset purchases in October\u2014this time for real, or so we hope\u2014while remaining somewhat patient on the removal of monetary accommodation, even as we see the day of liftoff coming, I think, into clearer view.",
+  "quote_ok": true,
+  "note": "Supports adopted action; stresses downside risks and caution, but notes liftoff nearing, leaning mildly hawkish.",
+  "voter": true,
+  "words": 1674
+ }
+}

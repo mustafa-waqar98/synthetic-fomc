@@ -1,0 +1,110 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I believe that an important objective in our communications in the months ahead should be to avoid leaving the public with the impression that we simply intend to act to offset any stimulus that fiscal policy may provide.",
+  "quote_ok": true,
+  "note": "Speaker discusses fiscal outlook and communications; supports the rate hike and gradual path, no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The decision to raise the federal funds rate 25 basis points is appropriate for the current state of the economy and in light of policy decisions and statements we've made in the period leading up to this meeting.",
+  "quote_ok": true,
+  "note": "Supports the 25bp hike; remarks focus on uncertainty and communications, with no hawkish or dovish reservations about the action.",
+  "voter": true,
+  "words": 2398
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If fiscal policy ends up being appreciably more expansionary, at future meetings, we may need to modify the \"only gradual\" phrase describing the likely pace of rate increases.",
+  "quote_ok": true,
+  "note": "Supports adopted alternative B; leans hawkish on likely future tightening, but no reservation about the decision itself.",
+  "voter": false,
+  "words": 1808
+ },
+ "dudley": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I'm more confident that we're going to make progress toward our 2 percent objective.",
+  "quote_ok": true,
+  "note": "Supports the hike but leans hawkish: flags inflation overshoot risk and fiscal stimulus, and wants to watch Phillips curve steepening.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B. The market fully expects an increase at this meeting, and our statement at the November meeting set the stage for an increase.",
+  "quote_ok": true,
+  "note": "Supports the adopted hike; wants faster, more regular tightening ahead, a hawkish lean.",
+  "voter": true,
+  "words": 1330
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the hike; leans hawkish, citing tightening labor market and need to watch inflation, but no serious reservations.",
+  "voter": false,
+  "words": 1329
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B for today.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish, favoring balance-sheet runoff and dropping 'run hot' rhetoric.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "As one of our staff economists nicely put it, \"Nearly all labor market indicators are either strengthening or are already strong.\"",
+  "quote_ok": true,
+  "note": "Leaned hawkish: labor slack nearly gone, inflation risks to upside, but supported the hike and gradualism; no serious reservations.",
+  "voter": true,
+  "words": 1813
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "These are all welcome signs that are consistent with a modest removal of policy accommodation.",
+  "quote_ok": true,
+  "note": "Supports the hike; leans hawkish, citing fiscal upside risks and balanced risks, but dovish caveats on persistent low inflation.",
+  "voter": true,
+  "words": 2195
+ },
+ "george": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted hike; leans hawkish, citing unemployment near natural rate and rising inflation, but no serious reservations.",
+  "voter": true,
+  "words": 1005
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "A somewhat tighter monetary policy is likely to be needed.",
+  "quote_ok": true,
+  "note": "Supports the hike but signals hawkish lean: expects tighter policy ahead; no serious reservations expressed.",
+  "voter": true,
+  "words": 1174
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "In light of my outlook, I believe it will be appropriate for the federal funds rate to move up over the forecast horizon.",
+  "quote_ok": true,
+  "note": "Supports the hike; projects a steeper rate path than the September SEP, leaning hawkish.",
+  "voter": true,
+  "words": 2500
+ }
+}

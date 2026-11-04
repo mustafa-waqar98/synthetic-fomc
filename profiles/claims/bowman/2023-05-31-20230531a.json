@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2023-05-31",
+ "source": "corpus/speeches/bowman/20230531a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the employment recovery following the high unemployment during the spring of 2020 leading to the current tight labor market.",
+   "note": "Describes the labor market as tight, not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Today's labor market strength reflects policy decisions taken in light of the pandemic experience, including the widespread lockdowns, reliance upon remote work, and other factors that may have structurally altered the labor market.",
+   "note": "Sees current labor strength as real, partly structural."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "which has implications for our fight to lower inflation.",
+   "note": "Frames bringing inflation down as an ongoing priority."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Much of that initial inflation has moderated, but it will be important to understand the long-term effect of the pandemic environment on household formation and housing demand going forward.",
+   "note": "Notes inflation has eased but flags ongoing uncertainty."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Making the best monetary policy decisions over the business cycle requires distinguishing between temporary effects and lasting, structural changes.",
+   "note": "Emphasizes separating temporary from structural effects in policy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

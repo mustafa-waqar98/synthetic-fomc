@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2023-04-14",
+ "source": "corpus/speeches/bowman/20230414a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "At the same time, barriers to entry into the banking system should not be so strict as to effectively prevent the formation of new banks.",
+   "note": "Favors lighter entry barriers for new banks; regulatory stance, not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulatory burdens affect de novo formation and have contributed to the migration of lending from regulated institutions.",
+   "note": "Argues regulation pushes lending into nonbanks, a case for lighter bank rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Given the continued decline in the number of banks, preserving and enhancing the number of banks should be a regulatory and legislative imperative, including by encouraging new bank formation.",
+   "note": "Treats declining bank count as a priority problem requiring policy action."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The solution should not be to create roadblocks to bank mergers and acquisitions",
+   "note": "Opposes tightening M&A rules as a response to bank consolidation concerns."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that the U.S. financial system and the U.S. banking system remain safe, sound, strong and resilient, and standing on a solid regulatory foundation.",
+   "note": "Views the banking system as sound after the 2023 bank failures."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should not rush to judgment with respect to these ongoing reviews.",
+   "note": "Cautions against hasty regulatory changes before the Silicon Valley Bank reviews finish."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

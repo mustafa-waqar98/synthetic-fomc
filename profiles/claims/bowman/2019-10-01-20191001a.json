@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2019-10-01",
+ "source": "corpus/speeches/bowman/20191001a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "However, consolidation is less desirable when it limits access and choice for customers without other benefits, or when it is an unintended effect of government regulation and the cost of that regulation rather than a result of vigorous competition.",
+   "note": "Views consolidation driven by regulatory cost as undesirable; supports tailoring regulation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Bank regulators should understand how the evolving structure of community banking has affected customers and how regulations can be tailored to limit the extent to which consolidation is driven by unnecessary, ineffective, or excessive regulatory burden.",
+   "note": "Favors regulatory tailoring to reduce burden-driven consolidation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it should not be surprising that the cost of regulation is cited as a leading factor by nearly 75 percent of these respondents.",
+   "note": "Sees regulatory costs as a major driver of community bank sales."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Understanding the lack of new bank formation is as important as understanding the extent of consolidation and competition.",
+   "note": "Flags barriers to new bank formation, including whether regulations are too burdensome."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Acquiring banks need to consider that when you purchase a community bank and enter into a new market, along with the new customers and opportunities come a responsibility to be a part of and to support that community.",
+   "note": "Stresses community responsibility for acquiring banks; no monetary policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

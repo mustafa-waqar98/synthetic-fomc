@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So, to wrap up, anticipating tomorrow's discussion, with generally favorable conditions at home and the risks to the outlook roughly balanced, I see a strong case for a 25 basis point increase in the target range at this meeting.",
+  "quote_ok": true,
+  "note": "Supports the adopted 25bp hike; hawkish tilt noting upside inflation risks and possible need to exceed neutral.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So, absent some uptick in long- term inflation expectations, it isn't clear why we would respond to a fiscal stimulus that's been passed.",
+  "quote_ok": true,
+  "note": "Supported the hike but leaned hawkish-skeptical; wanted gradual path to neutral, not overshoot. Speaker is Kashkari, though the excerpt mixes remarks.",
+  "voter": false,
+  "words": 1539
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "A gradual pace of funds rate increases seems appropriate to achieve the important goal of anchoring underlying trend inflation at target, after a long period of undershooting, while recognizing that the short-run neutral rate is likely rising due to rising tailwinds.",
+  "quote_ok": true,
+  "note": "Supports the hike and gradual path, with hawkish tilt on strong demand and neutral rate; no reservations expressed.",
+  "voter": true,
+  "words": 2473
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support increasing the federal funds rate target range 25 basis points today, and I'm comfortable with the language in alternative B.",
+  "quote_ok": true,
+  "note": "Supports the hike and adopted statement; leans hawkish, expecting further increases if the economy evolves as expected.",
+  "voter": true,
+  "words": 2500
+ },
+ "barkin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I find today's decision relatively straightforward. We've outlined the gradual path.",
+  "quote_ok": true,
+  "note": "Supports the hike and gradual path; leans hawkish on rates given the economy's strength and neutral-rate considerations.",
+  "voter": true,
+  "words": 1218
+ },
+ "quarles": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So, for me, our job is to articulate clearly a general path without fiddling with the dials, still remaining intellectually open to large signals that are given us.",
+  "quote_ok": true,
+  "note": "Supports the hike and removal of accommodative language; would prefer a December hike too, but accepts skipping it.",
+  "voter": true,
+  "words": 1855
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support a decision today to raise the target range for the funds rate by 25 basis points, and I prefer the language in alternative B.",
+  "quote_ok": true,
+  "note": "Clearly supports the adopted 25bp hike and statement language; no reservations about the action.",
+  "voter": true,
+  "words": 1497
+ },
+ "george": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Under these conditions, removing language in today's statement about the accommodative stance of policy seems appropriate to me.",
+  "quote_ok": true,
+  "note": "Supported the hike and statement change, with hawkish lean; wanted more patient, data-dependent path ahead.",
+  "voter": true,
+  "words": 1103
+ },
+ "bostic": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If the data come in over the next couple of months consistent with this new forecast, then I think it will be appropriate to pull forward the timing of rate increases a bit, to four increases this year.",
+  "quote_ok": true,
+  "note": "Leans hawkish: favors pulling forward rate hikes to four this year, but supports the adopted action.",
+  "voter": true,
+  "words": 1316
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "As our policy stance approaches neutral territory, it makes sense to remove the reference to an \"accommodative\" stance, and here I agree with the comments of Governors Brainard, Quarles, and Clarida and others.",
+  "quote_ok": true,
+  "note": "Supports the hike and expects gradual further tightening; hawkish lean, no reservations about the action.",
+  "voter": true,
+  "words": 1678
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2023-06-22",
+ "source": "corpus/speeches/bowman/20230622a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "the U.S. economy experienced the most significant inflation in 40 years, reaching a peak of over 9 percent last year. The FOMC has made progress in lowering inflation, but despite the significant tightening of monetary policy, we continue to see unacceptably high levels of inflation.",
+   "note": "Describes inflation as unacceptably high and persistent, a strong concern."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I believe that additional policy rate increases will be necessary to bring inflation down to our target over time.",
+   "note": "Explicitly favors further rate hikes beyond the current hold."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I expect that we will need to increase the federal funds rate further to achieve a sufficiently restrictive stance of monetary policy to meaningfully and durably bring inflation down.",
+   "note": "Views current policy as not yet sufficiently restrictive."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "one consistent strength has been the resilience of the labor market. Jobs have grown at a solid pace, wages have increased for many workers, and we've seen continued low unemployment.",
+   "note": "Sees labor market as resilient and strong, not a concern."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Many of the supply-side issues have now abated, and the FOMC has rapidly increased the federal funds rate to bring demand into better balance with supply.",
+   "note": "Notes supply issues have eased; focus shifts to demand-side tightening."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I will continue to monitor the incoming data and to look for signs that inflation is on a consistent downward path as I consider appropriate monetary policy at future meetings.",
+   "note": "Data-driven approach, signals openness to further hikes without firm commitment."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I supported the FOMC's decision last week to hold the federal funds rate target range steady and to continue to reduce the Fed's securities holdings",
+   "note": "Supports balance sheet runoff continuing, consistent with smaller balance sheet."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

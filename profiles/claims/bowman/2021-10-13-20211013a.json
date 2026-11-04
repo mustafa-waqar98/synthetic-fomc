@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2021-10-13",
+ "source": "corpus/speeches/bowman/20211013a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I still see a material risk that supply-related pricing pressures could last longer than expected.",
+   "note": "Worried supply-driven inflation may persist longer than expected."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I am concerned that our asset purchases could now be contributing to valuation pressures, especially in housing and equity markets, or that maintaining a highly accommodative monetary policy stance at this stage of the economic expansion may pose risks to the stability of longer-term inflation expectations.",
+   "note": "Concerned accommodation risks unanchoring long-run inflation expectations."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I am very comfortable at this point with a decision to start to taper our asset purchases before the end of the year and, preferably, as early as at our next meeting in November.",
+   "note": "Favors early tapering, a move toward less accommodation."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "our asset purchases were an important part of our response to the economic effects of the pandemic, but they have essentially served their purpose.",
+   "note": "Believes asset purchases have served their purpose; wants them ended."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "If the expansion continues as I expect, I will support a pace of tapering that would end our asset purchases by the middle of next year.",
+   "note": "Supports tapering to end purchases by mid-2022."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "At least part of the recent slowing in payroll growth seems to reflect a limited supply of labor.",
+   "note": "Sees labor supply constraints rather than weak demand as the issue."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Nevertheless, I still see a material risk that supply-related pricing pressures could last longer than expected.",
+   "note": "Treats persistent supply-related price pressure as a material risk to respond to."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "maintaining a highly accommodative monetary policy stance at this stage of the economic expansion may pose risks",
+   "note": "Views current policy as highly accommodative and potentially too loose."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve's policy tools are useful for promoting a strong job market, but they are not well suited to addressing these harmful effects on labor supply.",
+   "note": "Says monetary tools cannot fix labor supply losses."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

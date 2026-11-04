@@ -1,0 +1,45 @@
+{
+ "member": "jefferson",
+ "date": "2023-02-27",
+ "source": "corpus/speeches/jefferson/20230227a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "For these reasons, I am committed to lowering inflation to our 2 percent target.",
+   "note": "Explicit commitment to bringing inflation down to target; strongly concerned."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "today, I have discussed with you how persistently high inflation hurts everyone",
+   "note": "Frames persistently high inflation as costly and harmful."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "In the current context, there is, on the one hand, the risk that monetary policy will not be sufficiently restrictive to bring inflation back to 2 percent over time",
+   "note": "Sees a real risk that current policy is not yet restrictive enough."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "an important source of inflation pressures in this category has likely been the shortage of workers, which has pushed up labor costs at rates above those consistent with 2 percent inflation.",
+   "note": "Describes the labor market as tight and a source of inflation pressure."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "food and energy prices often depend on factors that are beyond the influence of monetary policy",
+   "note": "Notes food and energy shocks lie outside policy's reach; leans toward looking through them."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "seeking an inflation rate in the vicinity of 4 percent or higher would certainly stretch the meaning of \"stable prices\" in the Federal Reserve Act.",
+   "note": "Firmly opposes raising the inflation target to 4 percent."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

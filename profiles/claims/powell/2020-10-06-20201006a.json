@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2020-10-06",
+ "source": "corpus/speeches/powell/20201006a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "While the combined effects of fiscal and monetary policy have aided the solid recovery of the labor market so far, there is still a long way to go.",
+   "note": "Sees labor market as far from recovered despite rapid rebound"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Financial conditions are highly accommodative, and credit is available on reasonable terms for many\u2014though not all\u2014households and businesses.",
+   "note": "Describes policy and financial conditions as very accommodative"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "it expects it will be appropriate to maintain this target range until labor market conditions have reached levels that are consistent with the Committee's assessments of maximum employment",
+   "note": "Committed to near-zero rates until labor market fully recovers"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "with inflation running persistently below our longer-run 2 percent goal, the Committee will aim to achieve inflation moderately above 2 percent for some time",
+   "note": "Tolerates overshoot of 2 percent; inflation is not the worry"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "The forward rate guidance adopted at our September meeting reflects our new consensus statement.",
+   "note": "Endorses explicit forward guidance on the policy path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "By contrast, the risks of overdoing it seem, for now, to be smaller.",
+   "note": "Judges risk of too little support greater than too much"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

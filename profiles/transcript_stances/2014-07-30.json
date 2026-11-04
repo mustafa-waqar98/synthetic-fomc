@@ -1,0 +1,101 @@
+{
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the data flow since our last meeting has been encouraging, and we're making good progress in achieving our goals.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; signals downside inflation risks diminished and hawkish-leaning guidance concerns, but no serious reservation.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B, but with reluctance.",
+  "quote_ok": true,
+  "note": "Supported adopted action with hawkish reservations, favoring earlier removal of accommodation and changes to guidance language.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "If we get another two good labor market reports\u2014or even another one\u2014before the next meeting, I'm pretty sure we'll want to change this statement, as President Fisher and others have suggested, in a far more definite direction.",
+  "quote_ok": true,
+  "note": "Supports alternative B adopted; leans hawkish, favoring earlier liftoff signaling, no reservations about the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I will support alternative B today as written.",
+  "quote_ok": true,
+  "note": "Speaker supports the adopted action as written; expresses concern about future statement pressure, not the current decision.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So it seems to me that \"significant underutilization of labor resources\" is exactly, completely paired with the policy that we're actually pursuing.",
+  "quote_ok": true,
+  "note": "Supports the adopted statement and its language; expects no change to later paragraphs now, so policy action endorsed.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "My outlook for growth is considerably lower, around 1\u00bd percent over 2014 as opposed to around 3 percent.",
+  "quote_ok": true,
+  "note": "Speaker argued inflation is likely below 2% and policy should be more accommodative than Tealbook assumes; disagrees with the adopted path.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I don't hear any disagreement around the table with respect to the policy action we're going to take today, so it all seems to be a matter of wording.",
+  "quote_ok": true,
+  "note": "Remarks focus on labor slack and forward-guidance wording; no clear stance on the adopted action beyond implicit support.",
+  "voter": true,
+  "words": 2500
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we should be doing our best to better align the public's expectations with our own view about the path, and we should do that before we get too close to the liftoff date.",
+  "quote_ok": false,
+  "note": "Mester leans hawkish: supports the tapering, but argues the forward guidance should be revised soon to signal earlier liftoff.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I believe our statement today will likely reinforce these disparities.",
+  "quote_ok": true,
+  "note": "Speaker is not Plosser; this excerpt is from another participant's remarks, so the transcript does not contain Plosser's policy position here.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I fully support alternative B as written.",
+  "quote_ok": true,
+  "note": "Williams explicitly supports the adopted action, the measured taper and accommodative guidance, with no reservations.",
+  "voter": false,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish, favoring earlier liftoff, a shallower path, and altering forward guidance over time.",
+  "voter": true,
+  "words": 2478
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "member": "waller",
+ "date": "2023-10-18",
+ "source": "corpus/speeches/waller/20231018a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Thus, more action would be needed on the policy rate to ensure that inflation moves back to target and expectations remain anchored.",
+   "note": "Open to further hikes if strength persists; leaning toward tightening in one scenario."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "In this scenario, I believe we can hold the policy rate steady and let the economy evolve in the desired manner.",
+   "note": "Prefers holding rates if real side of economy slows."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Monetary policy is restrictive.",
+   "note": "Views current policy as restrictive, though not explicitly saying it is sufficiently so."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I have been concerned since May about a resurgence of housing services inflation and this number heightens my concern that housing services inflation has not slowed, and may not slow, to the rate needed to sustain a return to our 2 percent target.",
+   "note": "Heightened concern about housing services inflation stalling progress."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "we have seen a string of good inflation reports evaporate multiple times in the recent past.",
+   "note": "Skeptical that disinflation progress will persist; wants more evidence."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "although the labor market is showing signs of loosening by various metrics, it is still unusually tight.",
+   "note": "Sees labor market as still tight rather than a worry about weakness."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "whether monetary policy has reached a level that is sufficiently restrictive to support continued progress toward the Federal Open Market Committee's (FOMC) target of 2 percent inflation.",
+   "note": "Uncertain whether policy is restrictive enough."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Consequently, I believe we can wait, watch and see how the economy evolves before making definitive moves on the path of the policy rate.",
+   "note": "Data-dependent, avoids committing to a specific rate path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Should the real side of the economy soften, we will have more room to wait on any further rate hikes and let the recent run-up on longer-term rates do some of our work.",
+   "note": "Sees rising long-term yields as partly substituting for further hikes."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": null,
+   "quote": "Of course, I have been waiting a while for tightening financial conditions to cause a significant slowing of spending, and I have been consistently surprised at the resilience of consumer spending.",
+   "note": "Surprised by spending resilience; suggests policy transmission weaker than expected."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

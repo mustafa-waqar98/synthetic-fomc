@@ -1,0 +1,45 @@
+{
+ "member": "barr",
+ "date": "2023-11-16",
+ "source": "corpus/speeches/barr/20231116a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "But leverage can also increase risks to both market participants and to Treasury market functioning and must be managed appropriately by both investors and their counterparties, including through collecting margin to manage counterparty risk.",
+   "note": "Sees leveraged trading as a real risk requiring active management."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Moreover, liquidation of leveraged Treasury positions by hedge funds appears to have contributed to the Treasury market stress in March 2020.",
+   "note": "Views hedge fund leverage as having amplified past Treasury market stress."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Leverage allows market participants to arbitrage away relatively small pricing discrepancies, enhancing the integration of prices across economically equivalent instruments and markets.",
+   "note": "Recognizes leverage and basis trading as valuable for market efficiency."
+  },
+  {
+   "dimension": "other",
+   "stance": 0,
+   "quote": "It is an important tool of monetary policy because, with the primary credit rate set at the top of the target range, it supports rate control.",
+   "note": "Describes discount window as a rate-control tool; no stance on policy direction."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "To start, I would say that years of very low interest rates led to complacency at some financial institutions about the degree to which banks needed to manage interest rate risk",
+   "note": "Stresses need for vigilance on interest rate risk after low-rate era."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Federal Reserve supervisors have stepped up their supervision of interest rate and liquidity risk, given what we have learned from recent experience",
+   "note": "Supports tougher supervision of interest rate and liquidity risk."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

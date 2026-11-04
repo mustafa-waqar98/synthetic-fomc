@@ -1,0 +1,57 @@
+{
+ "member": "warsh",
+ "date": "2007-09-21",
+ "source": "corpus/speeches/warsh/20070921a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "The action was intended to help forestall some of the adverse effects on the broader economy that might arise from the disruptions in financial markets and to promote moderate growth over time.",
+   "note": "Endorses the 50bp federal funds cut to counter financial disruption."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "The Federal Reserve responded to these developments by providing reserves to the banking system;",
+   "note": "Supports the liquidity injections and term financing as an appropriate response."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "The Committee will continue to assess the effects of these and other developments on economic prospects and will act as needed to meet our dual mandate, fostering price stability and economic growth.",
+   "note": "Signals data-dependent, non-committal path rather than explicit guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "We should be extremely wary of protecting financial institutions and their various stakeholders from incurring losses.",
+   "note": "Opposes bailouts and shielding institutions from losses (moral hazard concern)."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that problems afflicting the subprime-mortgage markets served more as the trigger than the fundamental cause of recent market turmoil and economic uncertainty.",
+   "note": "Views subprime as spark, with liquidity and confidence the deeper cause."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "So perhaps, in some sense, markets can become too liquid.",
+   "note": "Argues excess liquidity fostered complacency and mispricing of risk."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Recent developments in financial markets, including impaired price discovery, have increased the uncertainty surrounding the economic outlook.",
+   "note": "Sees elevated downside risk to the growth outlook from market disruption."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "What originated as a liquidity shock could potentially give rise to increases in credit risk.",
+   "note": "Worries the liquidity shock could spread into broader credit risk."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

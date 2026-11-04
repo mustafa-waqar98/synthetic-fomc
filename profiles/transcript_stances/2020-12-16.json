@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The more important point, and I really encourage everyone to hammer this through the middle of next year\u2014the point we should be making is, the timing will depend on substantial further progress toward maximum employment and price stability, 2 percent inflation, and not on the arrival of a particular date.",
+  "quote_ok": true,
+  "note": "Supports adopted outcome-based guidance; urges patience and no premature pullback, consistent with the adopted statement.",
+  "voter": true,
+  "words": 2500
+ },
+ "harker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I can support alternative B as written and am in favor of the outcome-based changes as well, as Governor Clarida said.",
+  "quote_ok": true,
+  "note": "Supports adopted action; raises communication concerns but no serious reservations about the action itself.",
+  "voter": true,
+  "words": 1562
+ },
+ "kashkari": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Mr. Chair. I support alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly supported alternative B; remarks largely on COVID, vaccines, and return-to-office, with no reservations on the policy action.",
+  "voter": true,
+  "words": 2378
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Explicitly supported the adopted action; endorsed outcome-based asset purchase guidance with no reservations.",
+  "voter": true,
+  "words": 843
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I am concerned that the more we artificially lower the cost of capital, the more we incentivize investors to take excessive risk.",
+  "quote_ok": true,
+  "note": "Supports adopted action but leans hawkish, favoring earlier tapering and worrying about risk-taking from asset purchases.",
+  "voter": true,
+  "words": 1894
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Explicitly backed adopted alternative B; praised asset purchase guidance, though noted WAM extension could have been used, and wanted Main Street facility kept.",
+  "voter": true,
+  "words": 2293
+ },
+ "mester": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support maintaining our target range for the federal funds rate at 0 to \u00bc percent and continuing our Treasury security and MBS asset purchases at the current pace.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; adds communications and future-tightening framing but no reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I see the risks to the recovery as tilted to the downside, and I'm hopeful that this language will help reinforce that we remain ready to provide additional monetary policy accommodation if it is needed.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans dovish, favoring added accommodation via longer-dated Treasuries if needed. No serious reservations.",
+  "voter": true,
+  "words": 1389
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So my forecast assumes that the current pace of asset purchases continues until unemployment approaches 4 percent and inflation is about 2 percent in the fourth quarter of 2021, at which point purchases begin tapering and conclude in the second quarter of 2022.",
+  "quote_ok": true,
+  "note": "Supports adopted action; favors reducing purchase pace and extending duration, with hawkish-leaning tapering preferences and reservations on forward guidance wording.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Explicitly supported the adopted action (alternative B); no hawkish or dovish reservations expressed.",
+  "voter": true,
+  "words": 1901
+ }
+}

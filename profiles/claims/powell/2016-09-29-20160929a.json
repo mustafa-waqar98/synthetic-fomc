@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2016-09-29",
+ "source": "corpus/speeches/powell/20160929a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Fourth, although the lack of entry may be due in part to increased regulatory burden, much of it can be explained by very low interest rates and a post-crisis expansion that has been slower than usual.",
+   "note": "Attributes weak bank entry largely to very low rates and slow growth, not regulation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "recent efforts by the FDIC and others to encourage more chartering of new banks, combined with a return to higher interest rates and stronger economic growth, will mitigate the decline in numbers.",
+   "note": "Expects higher rates and stronger growth to help; no explicit policy direction."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "One of the clearest lessons from our most recent recession is that, when it comes to bank regulation and supervision, one size does not fit all.",
+   "note": "Supports tailoring supervision to institution size and risk; not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve is committed to this approach to community bank oversight and to ensuring that new and existing regulations are not unduly burdensome for community banks.",
+   "note": "Commits to reducing regulatory burden on community banks; not monetary policy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,75 @@
+{
+ "member": "powell",
+ "date": "2013-10-03",
+ "source": "corpus/speeches/powell/20131003a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "community bankers, who played no part in causing the financial crisis, have been forced to fight to ensure that they are not swept up in a torrent of costly new regulations",
+   "note": "Sees new post-crisis regulations as burdensome for community banks, which did not cause the crisis"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The Dodd-Frank Act has spawned a variety of new regulatory initiatives that add to the already-substantial regulatory burden faced by community banks.",
+   "note": "Views Dodd-Frank rules as adding to community bank regulatory burden"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Before imposing more regulatory burden on smaller banks in this area, I would like to understand whether there is any evidence that incentive compensation has caused excessive risk taking in such institutions.",
+   "note": "Skeptical of extending incentive compensation rules to small banks without evidence"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "This area seems to me to be of much more concern when we consider a money-center bank with thousands of shareholders",
+   "note": "Sees incentive pay risks as far greater at large banks than community banks"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "even a slight tightening of standards can have a significant effect on credit markets",
+   "note": "Warns that even small supervisory tightening can hurt credit, especially in downturns"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "a tightening at the beginning of a recession could cause it to be deeper or longer than might otherwise be the case.",
+   "note": "Argues examiner tightening during recessions could deepen downturns"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "implementation of the Volcker Rule should not prevent community banks from using derivatives to manage their risks in a safe and sound manner.",
+   "note": "Wants Volcker implementation to preserve community bank hedging"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "we may not have gotten the balance right in every instance.",
+   "note": "Acknowledges tailoring of capital and other rules may need adjustment for community banks"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "consider whether modifications to rules, or the ways in which we implement them, could achieve our safety and soundness aims with a lesser burden on this class of depository institutions.",
+   "note": "Open to modifying rules to reduce community bank burden while keeping safety goals"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The Federal Reserve will continue to be alert to the possible unintended consequences of regulatory policies",
+   "note": "Commits to watching for unintended harm from regulation to community banks"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "It is incumbent on the Federal Reserve and other regulators to understand the challenges community banks face and to ensure that our regulatory policies do not exacerbate them.",
+   "note": "States regulators must avoid worsening community bank challenges"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

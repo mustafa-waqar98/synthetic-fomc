@@ -1,0 +1,15 @@
+{
+ "member": "powell",
+ "date": "2021-03-18",
+ "source": "corpus/speeches/powell/20210318a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "one of the keys to moving forward will be doing both\u2014improving the existing system where we can while also evaluating the potential of and the best uses for emerging technologies.",
+   "note": "Payments-policy view only; no monetary policy stance expressed."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

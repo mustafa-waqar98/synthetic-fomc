@@ -1,0 +1,101 @@
+{
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do want to have more optionality coming out of this meeting.",
+  "quote_ok": true,
+  "note": "Supports the cut but wants less certainty about September; leans hawkish on forward guidance, not on the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I see no need for additional monetary accommodation at this time.",
+  "quote_ok": true,
+  "note": "Rosengren dissented, favoring holding rates; the remarks argue against easing and cite financial stability concerns.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "For me, the language in alt-B doesn't quite align with my views on where I think the inflation risks are.",
+  "quote_ok": true,
+  "note": "Supports adopted cut but prefers alt-A's 50bp cut and stronger inflation language; reservations about timidity.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support the policy decision to lower the funds rate target range by 25 basis points and to conclude in August the process of reducing the holdings of securities in the SOMA.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted cut and balance-sheet conclusion; reservations are about downside inflation risk, not dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So I think all of the arguments for moving to a somewhat more accommodative policy are aligned.",
+  "quote_ok": true,
+  "note": "Speaker argues for a somewhat more accommodative policy and a further cut later, but not the larger easing some others urged; the 2019-07-31 remarks are the concluding ones quoted here.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we can also argue that today's move provides some insurance against a sharper- than-expected slowdown in the U.S. economy.",
+  "quote_ok": true,
+  "note": "Supports the cut but signals wait-and-see and prefers less balance-sheet emphasis; leans slightly hawkish on future moves.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "Although I do not support the action in alternative B today, I am prepared to adjust our policy settings in the months ahead should economic activity fundamentally shift the outlook for the economy.",
+  "quote_ok": true,
+  "note": "Opposed the cut, favoring holding rates; dissent-style reservations with openness to future adjustment.",
+  "voter": true,
+  "words": 2217
+ },
+ "bowman": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "In sum, given all of the information we currently have in hand, in my view, the balance of risks and available data support making a modest downward adjustment to our policy stance.",
+  "quote_ok": true,
+  "note": "Supports the adopted 25bp cut; remarks are the speaker's, including her agreement with the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "I support alternative A at this meeting, but with a twist that, as I did last time, I would encourage us to add forward guidance that after we cut by 50 basis points we will commit to hold the federal funds rate or not raise it until we see core inflation return to our target in a sustainable manner.",
+  "quote_ok": true,
+  "note": "Argued for a 50bp cut plus stronger forward guidance; the adopted 25bp cut was less accommodative than he wanted.",
+  "voter": false,
+  "words": 2500
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Finally, on ending the balance sheet runoff two months early, this change seems fairly minor and inconsequential to me from both a financial and a policy perspective.",
+  "quote_ok": true,
+  "note": "Speaker is Quarles; the quoted remarks are the final passage, but earlier text in the transcript is his. Those remarks I cannot attribute with certainty here.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I see the case for providing additional accommodation today relative to the case for watchfully waiting as finely balanced.",
+  "quote_ok": true,
+  "note": "Supports the cut but leans hawkish on September guidance; wants to recalibrate language and regain optionality.",
+  "voter": true,
+  "words": 2500
+ }
+}

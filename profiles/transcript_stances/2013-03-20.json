@@ -1,0 +1,119 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Let me tell you what I am planning to do.",
+  "quote_ok": true,
+  "note": "Chair's remarks on press strategy; no explicit stance on adopted action, but supports the statement's framing and continued purchases.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I have yet to see convincing evidence that we've moved into a self-sustaining recovery or that the outlook for the labor market has substantially improved.",
+  "quote_ok": true,
+  "note": "Supported adopted action, leaning dovish; warned against premature tapering and signaled tightening risk.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think you do have to create a little bit of optionality so that you retain the ability in the next couple of press conference meetings if you want to dial down, to taper some.",
+  "quote_ok": true,
+  "note": "Leans toward less accommodation via optionality for tapering; no outright disagreement with the adopted action, though some concerns about the purchase program.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B at this meeting.",
+  "quote_ok": true,
+  "note": "Explicitly supports the adopted action (alternative B), with contingency-planning caveats about future flow adjustments.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I would continue asset purchases at the current size until the unemployment rate reaches an unemployment threshold of 7\u00bc percent.",
+  "quote_ok": true,
+  "note": "Supports the adopted action, leaning dovish: wants purchases continued and sees accommodation as justified; no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "The economic and inflation situations today call for continued strong accommodation.",
+  "quote_ok": true,
+  "note": "Supports the adopted action, but argues for more accommodation with overshooting; leans dovish.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I see the possibility of a sharp and unpleasant rise in longer-term interest rates as somewhat more likely than the staff memo by D'Amico et al., \"Assessing the Risk of a Substantial Increase in Long-Term Interest Rates,\" suggests.",
+  "quote_ok": true,
+  "note": "Argues costs of balance sheet expansion are rising, favors modest tapering and remittance smoothing; reservations about continued QE without opposing the action outright.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I would begin to taper purchases at the June meeting if we get payroll employment somewhere in the range of what we've been seeing, with a view to steadily reducing them along a predictable path.",
+  "quote_ok": true,
+  "note": "Speaker favors tapering purchases from June if payrolls hold; leans less accommodative, no stated dissent from the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I think that one of the things we have to be realistic about in terms of thinking about LSAPs is that there's a body of theories, a body of evidence.",
+  "quote_ok": true,
+  "note": "Williams is not the speaker of this excerpt; the remarks cited are from another participant, so the speaker's position is not in the text.",
+  "voter": false,
+  "words": 2500
+ },
+ "george": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I would prefer that we start now to taper asset purchases and tilt the mix toward Treasury securities in order to conclude the program by year-end.",
+  "quote_ok": true,
+  "note": "Dissented against adopted open-ended purchases; argued for tapering and ending asset purchases this year, a clearly tighter position.",
+  "voter": true,
+  "words": 1840
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B and also the approach that you describe pertaining to your press conference remarks.",
+  "quote_ok": true,
+  "note": "Supported adopted action; hawkish-leaning only on exit-strategy sales, but endorsed continuing purchases at undiminished pace.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "My preferred path is to begin tapering purchases at our June meeting and to end purchases in the range of $750 billion to $800 billion in assets purchased this year.",
+  "quote_ok": true,
+  "note": "Favors tapering purchases from June; supports adopted action but leans toward less accommodation, with reservations about open-ended purchases.",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I would have liked to have been in a position where we could begin modestly tapering the pace of our purchases at this meeting.",
+  "quote_ok": true,
+  "note": "Speaker favored tapering, though supported adopted action; hawkish lean, no outright dissent.",
+  "voter": true,
+  "words": 2500
+ }
+}

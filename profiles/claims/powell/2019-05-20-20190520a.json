@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2019-05-20",
+ "source": "corpus/speeches/powell/20190520a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Despite crosscurrents, the economy is showing continued growth, strong job creation, and rising wages, all in a context of muted inflation pressures.",
+   "note": "Describes inflation pressures as muted; not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Despite crosscurrents, the economy is showing continued growth, strong job creation, and rising wages, all in a context of muted inflation pressures.",
+   "note": "Sees job creation and wage growth as strong."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "because interest rates are quite low by historical standards, the costs of servicing today's higher levels of debt remain low relative to business income",
+   "note": "Notes rates are low by historical standards, implying policy is not tight."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "today business debt does not appear to present notable risks to financial stability.",
+   "note": "Financial stability risks from business debt judged not notable at present."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I currently see such risks as moderate.",
+   "note": "Assesses financial amplification risks from business debt as moderate."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Another sharp increase in debt, unless supported by strong fundamentals, could increase vulnerabilities appreciably.",
+   "note": "Watches for another sharp debt surge as a key vulnerability."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

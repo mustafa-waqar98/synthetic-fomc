@@ -1,0 +1,15 @@
+{
+ "member": "cook",
+ "date": "2023-11-13",
+ "source": "corpus/speeches/cook/20231113a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These generative AI tools could also have implications closer to home, as they may influence how we conduct central bank communications.",
+   "note": "Speech is a conference welcome; only a tangential view on communications, no policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

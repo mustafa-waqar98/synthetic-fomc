@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2016-04-14",
+ "source": "corpus/speeches/powell/20160414.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But post-crisis regulations have also greatly strengthened the major banks and made another financial crisis far less likely.",
+   "note": "Views post-crisis bank regulation as having made the system much safer."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My view is that these regulations are new, and we should be willing to adjust them as we learn.",
+   "note": "Open to revising post-crisis regulations as experience accumulates."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That said, we should also recognize that some reduction in market liquidity is a cost worth paying in helping to make the overall financial system significantly safer.",
+   "note": "Accepts lower market liquidity as a worthwhile trade-off for financial stability."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is important, however, not to overemphasize any effects of regulation.",
+   "note": "Downplays regulation as the main driver of reduced dealer market-making."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The risks to investors generally represent market risk and do not appear to pose risks to the financial system as a whole.",
+   "note": "Sees investor liquidity risks as market risk, not systemic risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is striking that so little data is available--even to regulators--on trading in our nation's Treasury market.",
+   "note": "Sees a clear need for better public and regulatory data on Treasury trading."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

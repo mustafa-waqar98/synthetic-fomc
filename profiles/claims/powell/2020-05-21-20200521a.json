@@ -1,0 +1,33 @@
+{
+ "member": "powell",
+ "date": "2020-05-21",
+ "source": "corpus/speeches/powell/20200521a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "It has already erased the job gains of the past decade and has inflicted acute pain across the country.",
+   "note": "Describes the downturn as erasing a decade of job gains, a strong labor-weakness concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "We are in the midst of an economic downturn without modern precedent. It was sudden, and it is severe.",
+   "note": "Calls the downturn unprecedented and severe, signaling deep concern about economic weakness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We are now experiencing a whole new level of uncertainty, as questions only the virus can answer complicate the outlook.",
+   "note": "Stresses extreme outlook uncertainty tied to the virus; no explicit policy direction."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The feedback we get from our community and business contacts has always been crucial in how we conduct monetary policy.",
+   "note": "Emphasizes listening to community contacts as an input to policy decisions."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

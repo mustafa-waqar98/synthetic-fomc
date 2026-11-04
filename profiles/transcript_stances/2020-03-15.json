@@ -1,0 +1,92 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think now that it's inevitable that we will be at the effective lower bound very soon, and appropriately so, given the likely size of the shock that is just now arriving.",
+  "quote_ok": true,
+  "note": "Chair Powell supported the adopted 100bp cut and liquidity measures; no reservations expressed.",
+  "voter": true,
+  "words": 2305
+ },
+ "harker": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I fully support a 100 basis point reduction in the funds rate at this time, and I also strongly support the need for adding liquidity in both the Treasury securities and MBS markets.",
+  "quote_ok": true,
+  "note": "Supports the adopted cut to zero and liquidity actions; concerns were about QE framing and communication, not the action.",
+  "voter": true,
+  "words": 1310
+ },
+ "kashkari": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I just think, as we think about policies for this and coming meetings, we should not worry about overreacting.",
+  "quote_ok": true,
+  "note": "Speaker urged overreaction, lender-of-last-resort expansion, and more accommodation; the adopted cut to zero was the most aggressive available, though he wanted stronger guidance and larger purchases.",
+  "voter": true,
+  "words": 2345
+ },
+ "clarida": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "For frame of reference, were we not in a \"new neutral\" world featuring low global policy rates, a shock of the magnitude of COVID-19 would, I believe, surely call for us to lower the funds rate by the 150 basis points we will have agreed to with our decision today and two weeks ago.",
+  "quote_ok": true,
+  "note": "Supports the adopted 0-1/4 cut and argues it was warranted; but the 'stance' scale here is accommodation relative to the adopted action, which he endorsed as appropriate, with no hawkish reservation.",
+  "voter": true,
+  "words": 1405
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I fully, strongly support the policy decisions in the FOMC statement.",
+  "quote_ok": true,
+  "note": "Full support for the 100bp cut, balance sheet actions, and guidance; wants 'at least' language and more fiscal help, not a tighter stance.",
+  "voter": true,
+  "words": 2096
+ },
+ "mester": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I believe a reduction in the funds rate is appropriate to support the liquidity actions we are taking to improve market functioning and in light of the material change in the outlook due to the virus, but I favor a 50 basis point reduction at this time.",
+  "quote_ok": true,
+  "note": "Dissented; preferred 50bp cut over adopted 100bp, citing reluctance to reach the lower bound yet.",
+  "voter": true,
+  "words": 2408
+ },
+ "kaplan": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I\u2019m concerned about the psychological effects of going to the zero March 15, 2020 95 of 112 lower bound.",
+  "quote_ok": true,
+  "note": "Preferred a 50bp cut over the adopted 100bp; would support 100bp if the Committee chose it, citing lower-bound concerns.",
+  "voter": true,
+  "words": 1501
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": true,
+  "quote": "I can support that if that is the conclusion of this Committee, as channeled by the Chair.",
+  "quote_ok": true,
+  "note": "Supports the 50bp cut adopted, but with stated reservations; says a 100bp move is also acceptable if the Committee chooses.",
+  "voter": true,
+  "words": 1533
+ },
+ "bowman": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "So while I support the policy statement as currently written, I would have preferred a much smaller rate cut today, especially in light of our recent 50 basis point cut and the proposed announcements of $700 billion of asset purchases.",
+  "quote_ok": true,
+  "note": "Supported the adopted action but wanted a smaller rate cut; expressed hawkish reservations about the size of easing.",
+  "voter": true,
+  "words": 1392
+ },
+ "brainard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "The forward guidance is written carefully so that it could become more clearly contingent on maximum employment and target inflation if the pandemic proves more damaging and long-lasting than anticipated or the effect on the economy is more protracted.",
+  "quote_ok": true,
+  "note": "Supports the adopted cut to zero and asset purchases; flags possible future escalation, no reservations stated.",
+  "voter": true,
+  "words": 1674
+ }
+}

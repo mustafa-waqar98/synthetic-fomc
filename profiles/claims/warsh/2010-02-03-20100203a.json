@@ -1,0 +1,51 @@
+{
+ "member": "warsh",
+ "date": "2010-02-03",
+ "source": "corpus/speeches/warsh/20100203a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We must resurrect market discipline as a complementary pillar of prudential supervision.",
+   "note": "Favors restoring market discipline alongside regulation to address too-big-to-fail."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We need a system in which insolvent firms fail.",
+   "note": "Insists insolvent firms must be allowed to fail, with no government rescue."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "For in the new regime, no firm should be too big to fail.",
+   "note": "States the goal of eliminating too-big-to-fail protection entirely."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulation is too important to be left to regulators alone.",
+   "note": "Skeptical that new regulatory powers alone can solve the problem."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Policymakers, in my view, should be more focused on what constitutes effective prudential supervision, rather than be diverted to the less consequential discussion as to who should perform it.",
+   "note": "Prioritizes supervision effectiveness over institutional design debates."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The tendency by Washington to micromanage can harm an economy that desperately needs a competitive, vibrant, sustainable banking system.",
+   "note": "Opposes government micromanagement of private financial firms."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should not want clients of the state at the core of our financial system.",
+   "note": "Opposes large banks becoming dependent on government support."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

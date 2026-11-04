@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2024-02-15",
+ "source": "corpus/speeches/waller/20240215a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I do not expect to see the U.S. dollar lose its status as the world's reserve currency anytime soon, nor even see a significant decline in its primacy in trade and finance.",
+   "note": "Expects the dollar's reserve status and primacy to hold; no policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Recent developments that some have warned could threaten that status have, if anything, strengthened it, at least so far.",
+   "note": "Sees recent challenges to the dollar as having strengthened its role so far."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is tempting to write off concerns about the dollar's status that never seem to come to pass, but I don't dismiss them.",
+   "note": "Takes dollar-status risks seriously rather than dismissing them outright."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This scenario sounds alarming, but thus far, trends that appear consistent with fragmentation largely can be explained by specific policy actions.",
+   "note": "Attributes trade realignment to tariffs rather than broad geopolitical fragmentation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "So it is likely that any expansion of trading in the DeFi world will simply strengthen the dominant role of the dollar.",
+   "note": "Believes crypto growth via stablecoins will reinforce dollar dominance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "in times of global stress, the world runs to the dollar, not away from it.",
+   "note": "Views the dollar as a safe haven in crises, supporting its reserve role."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,101 @@
+{
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Okay. Before we vote on the statement, I'd just like to say a few words about communications.",
+  "quote_ok": true,
+  "note": "Speaker is Yellen, the Chair; she supports the adopted hike and frames it as consistent with expected gradual increases; no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I support alternative A today. It was a close call for me.",
+  "quote_ok": true,
+  "note": "Opposed raising rates, preferring to hold; but his remarks argue tighter policy via balance sheet, so stance reflects dissent against the hike.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So if we stay with \"stabilize around\" today, my strong advice would be to keep that until you get to the point at which you're revamping the statement, and then you may still want to keep it, or you may want to say something else at that time.",
+  "quote_ok": true,
+  "note": "Supports the rate hike and says today is the right moment, with a gradualist mindset; no serious reservations about the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "fischer": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support the decision specified in alt-B.",
+  "quote_ok": true,
+  "note": "Supports the hike; leans hawkish, noting further increases likely this year and concern about unemployment falling below full employment.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B. I'll have some comments on the language in a bit.",
+  "quote_ok": true,
+  "note": "Speaker supported the rate hike; quoted remarks are Dudley's, though the speaker label is ambiguous in the transcript excerpt.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I continue to pencil in four funds rate increases for this year and even more for 2018.",
+  "quote_ok": true,
+  "note": "Williams' remarks are not about the March statement's policy action directly; he discusses expected rate hikes, supporting tighter-leaning path, no reservations.",
+  "voter": false,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I guess I come down on the side of wanting to have a higher federal funds rate.",
+  "quote_ok": true,
+  "note": "Favors hiking rates over earlier balance sheet reduction; supports the adopted hike with hawkish lean, no reservation about the action.",
+  "voter": true,
+  "words": 2111
+ },
+ "harker": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I support alternative B at this meeting.",
+  "quote_ok": true,
+  "note": "Supports the hike and wants earlier, more consistent tightening, but backs the adopted action with hawkish suggestions on statement language.",
+  "voter": true,
+  "words": 2225
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I can support today's rate move.",
+  "quote_ok": true,
+  "note": "Supported the adopted hike; expressed no serious reservations, though wanted more balance-sheet and inflation-credibility emphasis.",
+  "voter": true,
+  "words": 2362
+ },
+ "kaplan": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think this progress is also consistent with a gradual and patient removal of accommodation during the remainder of 2017.",
+  "quote_ok": false,
+  "note": "Supported the hike; leans hawkish with three 2017 increases in SEP, though no serious reservations.",
+  "voter": true,
+  "words": 1912
+ },
+ "brainard": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "For that reason, I disagree with the suggestion of my esteemed colleague from the Richmond bank to delete the sentence in paragraph 4, and I think I would associate myself with comments that have now come from Presidents Evans, Kaplan, and Williams; Governor Tarullo; and President Kashkari.",
+  "quote_ok": true,
+  "note": "Supported the hike and balance sheet path; leaned hawkish on pace, favoring gradualism and retaining forward-guidance language.",
+  "voter": true,
+  "words": 2500
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "member": "cook",
+ "date": "2023-11-06",
+ "source": "corpus/speeches/cook/20231106a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I think it is particularly important to enhance resilience at large banks, and I support seeking public comment on federal banking agencies' Basel III endgame proposal on bank capital requirements.",
+   "note": "Supports tougher bank capital rules and large-bank resilience."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "However, vulnerabilities have risen somewhat in recent years, as highlighted by fragilities at NBFIs, in the Treasury market, and\u2014most notably this year\u2014at some banks.",
+   "note": "Sees financial vulnerabilities rising, though the system is more resilient than before."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "For example, available data suggest that hedge fund leverage remains elevated, especially for the largest hedge funds.",
+   "note": "Concerned about elevated leverage at large hedge funds."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In particular, prices of residential and commercial properties remain above levels historically associated with fundamentals.",
+   "note": "Views real estate valuations as stretched relative to fundamentals."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I think the Securities and Exchange Commission's (SEC) recent reform on money market funds and proposal for open-end funds are encouraging steps toward mitigating funding risks arising from nonbanks.",
+   "note": "Endorses SEC reforms addressing nonbank funding risks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "an area that I think deserves more attention is the financial stability implications of artificial intelligence (AI), especially its applications in financial services.",
+   "note": "Flags AI as an emerging financial stability priority; no clear direction."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

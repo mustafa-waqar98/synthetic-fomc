@@ -1,0 +1,21 @@
+{
+ "member": "bowman",
+ "date": "2023-12-05",
+ "source": "corpus/speeches/bowman/20231205a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Ensuring that small-dollar lending is available through depository institutions rather than through other non-depository lenders could increase the credit opportunities available to consumers at lower cost and with fewer fees.",
+   "note": "Prefers bank-supplied small-dollar credit over non-bank lenders; not a monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Involving consumers and communities in identifying issues and crafting approaches for solutions is critical to success.",
+   "note": "Stresses community involvement in designing inclusion solutions; no policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

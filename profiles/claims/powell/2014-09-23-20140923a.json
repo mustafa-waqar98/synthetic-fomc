@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2014-09-23",
+ "source": "corpus/speeches/powell/20140923a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The burden of regulatory compliance can be particularly daunting for small banks.",
+   "note": "Views regulatory compliance burden on small banks as a major challenge; no monetary-policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "And many remaining community banks have struggled to survive, especially during the last five or six years.",
+   "note": "Sees community bank viability as a continuing concern after the crisis."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My colleagues on the Federal Reserve Board and I are committed to making sure that we understand the challenges faced by community banks.",
+   "note": "Prioritizes understanding community bank challenges; supervisory focus, not policy direction."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

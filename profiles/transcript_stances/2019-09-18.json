@@ -1,0 +1,101 @@
+{
+ "powell": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Mr. Chair. That completes my prepared remarks.",
+  "quote_ok": true,
+  "note": "Speaker is Powell (Chair); remarks here cover procedure and money-market operations, not a policy position on the rate action.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Supported the adopted 25bp cut; reservations only about inflation expectations and yield curve, no serious dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "With this sequence of easings, I also have communication concerns.",
+  "quote_ok": true,
+  "note": "Opposed the cut, preferring to hold; worried about financial stability and insurance-style easing at the cycle peak.",
+  "voter": true,
+  "words": 2500
+ },
+ "clarida": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "To me, such a baseline indicates that our current policy stance is too tight and inconsistent with our price stability mandate.",
+  "quote_ok": true,
+  "note": "Argues policy is too tight; wants more accommodation than the 25bp cut adopted; neither voted against nor explicitly dissented.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "Overly restrictive policy could produce risks to the expansion.",
+  "quote_ok": true,
+  "note": "Supports adopted cut; leans dovish with lower-for-longer path and overshoot, no reservations expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I think it's indicating that this Committee is currently more \"hawkish\" than necessary.",
+  "quote_ok": true,
+  "note": "Bullard dissented for a 50bp cut, arguing policy was too tight given trade and oil risks and inverted yield curve.",
+  "voter": true,
+  "words": 2500
+ },
+ "bowman": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I recognize that our experience with forward guidance and balance sheet policies is limited.",
+  "quote_ok": true,
+  "note": "Speaker focuses on framework and makeup strategies, not the rate decision; leans hawkish, cautioning against excess accommodation, but no explicit position on the adopted cut.",
+  "voter": true,
+  "words": 1688
+ },
+ "george": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Given the costs and uncertainties associated with alternative makeup policies, my preference is to consider how to bolster the credibility of our existing framework.",
+  "quote_ok": true,
+  "note": "Speaker's remarks cover framework and communication; no clear policy-action stance on the rate decision.",
+  "voter": true,
+  "words": 1978
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "And to the extent that there is room for improvement, we should focus on improving our spelling and not reforming the alphabet.",
+  "quote_ok": true,
+  "note": "Remarks concern framework and communications, not the adopted rate cut; no explicit policy position on the action.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I think we should be more aggressive than a 25 basis point cut.",
+  "quote_ok": true,
+  "note": "Argued for a larger cut than adopted, plus a Feldman-rule forward guidance commitment; dissented in substance.",
+  "voter": false,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "The deterioration of the balance of risks suggests to me that a further small adjustment to the policy stance is appropriate, and we'll have the opportunity to discuss that tomorrow.",
+  "quote_ok": false,
+  "note": "Speaker argued for a further small easing, leaning dovish; the quoted sentence comes from the first remarks; the second excerpt is from a later speaker and is ignored.",
+  "voter": true,
+  "words": 2500
+ }
+}

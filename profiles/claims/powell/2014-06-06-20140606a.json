@@ -1,0 +1,45 @@
+{
+ "member": "powell",
+ "date": "2014-06-06",
+ "source": "corpus/speeches/powell/20140606a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "My view is that forward guidance has generally been effective in providing support for the economy at a time when the federal funds rate has been pinned at its effective lower bound.",
+   "note": "Strongly endorses forward guidance as an effective policy tool"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "In my view, forward rate guidance has helped reduce medium and longer-term interest rates, and by doing so has provided meaningful support for the economy.",
+   "note": "Credits guidance with lowering longer-term rates and supporting the economy"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Committee members have differing thoughts on why that may be the case. In my view, the reasons would include the lingering effects of the financial crisis, including lower potential growth for a time.",
+   "note": "Supports keeping rates below normal, implying accommodative policy"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "these measured steps would continue and asset purchases would come to an end in the fourth quarter of this year.",
+   "note": "Supports continuing measured taper of asset purchases to an end"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Of course, the actual timing of liftoff will depend on the performance of the economy.",
+   "note": "Rate liftoff is explicitly data-dependent, not calendar-driven"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Such situations may be difficult to avoid, given the use of new, unconventional policy tools, although we always try to communicate policy as clearly as possible.",
+   "note": "Acknowledges guidance-market divergence as hard to avoid with new tools"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

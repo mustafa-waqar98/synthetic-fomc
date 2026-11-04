@@ -1,0 +1,39 @@
+{
+ "member": "waller",
+ "date": "2024-10-18",
+ "source": "corpus/speeches/waller/20241018a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the technological innovations stemming from defi are largely complementary to centralized finance.",
+   "note": "Views DeFi technology as complementary to, not a replacement for, centralized finance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Stablecoins thus face all of the same issues any substitute for genuine U.S. dollars faces.",
+   "note": "Sees stablecoins as exposed to run risk like any dollar substitute."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If appropriate guardrails can be erected to minimize run risk and mitigate other risks, such as their potential use in illicit finance, then stablecoins may have benefits in payments and by serving as a safe asset on a variety of new trading platforms.",
+   "note": "Conditionally supportive of stablecoins if guardrails address run and illicit-finance risks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Intermediation is still valuable for the average person, and we see this by the existence of trading exchanges in the crypto world.",
+   "note": "Believes intermediaries retain value, even within crypto markets."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think a balanced view of expeditious disruption and long-term sustainability is merited.",
+   "note": "Favors cautious, balanced approach to financial technology disruption."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

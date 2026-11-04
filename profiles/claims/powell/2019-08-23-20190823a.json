@@ -1,0 +1,69 @@
+{
+ "member": "powell",
+ "date": "2019-08-23",
+ "source": "corpus/speeches/powell/20190823a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "People who live and work in low- and middle-income communities tell us that this job market is the best anyone can recall.",
+   "note": "Describes labor market as very strong, not a concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "Low inflation seems to be the problem of this era, not high inflation.",
+   "note": "Worried about too-low inflation, not too-high."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation fell below our objective at the start of the year. It appears to be moving back up closer to our symmetric 2 percent objective, but there are concerns about a more prolonged shortfall.",
+   "note": "Concerned about persistent undershoot of 2 percent target."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Trade policy uncertainty seems to be playing a role in the global slowdown and in weak manufacturing and capital spending in the United States.",
+   "note": "Sees trade uncertainty as a real drag requiring policy attention."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Setting trade policy is the business of Congress and the Administration, not that of the Fed.",
+   "note": "Monetary policy cannot settle trade issues; response is measured."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Committee participants have generally reacted to these developments and the risks they pose by shifting down their projections of the appropriate federal funds rate path.",
+   "note": "Supports the recent shift toward lower rates in response to risks."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "A lower r* combined with low inflation means that interest rates will run, on average, significantly closer to their effective lower bound.",
+   "note": "Policy rates are constrained near zero, suggesting policy is not very restrictive."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Through the FOMC's setting of the federal funds rate target range and our communications about the likely path forward for policy and the economy, we seek to influence broader financial conditions",
+   "note": "Values communication about likely policy path as a tool."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "we are asking whether we should expand our toolkit.",
+   "note": "Open to expanding tools, implying support for additional instruments like asset purchases."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We face heightened risks of lengthy, difficult-to-escape periods in which our policy interest rate is pinned near zero.",
+   "note": "Highlights effective lower bound risk as central framework concern."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

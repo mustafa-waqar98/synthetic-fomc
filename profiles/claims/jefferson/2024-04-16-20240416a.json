@@ -1,0 +1,63 @@
+{
+ "member": "jefferson",
+ "date": "2024-04-16",
+ "source": "corpus/speeches/jefferson/20240416a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "While we have seen considerable progress in lowering inflation, the job of sustainably restoring 2 percent inflation is not yet done.",
+   "note": "Progress acknowledged, but inflation still too high; restoration incomplete"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I am fully committed to getting inflation back to 2 percent.",
+   "note": "Strong commitment to returning inflation to target"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "My baseline outlook continues to be that inflation will decline further, with the policy rate held steady at its current level",
+   "note": "Baseline is to hold the policy rate steady"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "it will be appropriate to hold in place the current restrictive stance of policy for longer.",
+   "note": "Views current policy as restrictive; would keep it that way if needed"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the labor market will remain strong, with labor demand and supply continuing to rebalance.",
+   "note": "Sees labor market as strong, not a current worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Recent readings on both job gains and inflation have come in higher than expected.",
+   "note": "Recent data surprised to the upside, a hawkish signal"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "inflation persistence where the Bayesian approach, the ambiguity aversion approach, and its close cousin, robust control, all tend to lead to policy that is stronger than the certainty equivalent case",
+   "note": "Favors firmer policy to guard against persistent inflation"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "rigid adherence to the prescriptions of simple rules is unwarranted.",
+   "note": "Rejects rigid rules; favors judgment over fixed formulas"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "words like \"we will do whatever it takes\" will likely be more effective than \"we will take cautious steps.\"",
+   "note": "In crises, forceful communication preferred over cautious language"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

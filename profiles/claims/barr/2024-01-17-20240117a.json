@@ -1,0 +1,27 @@
+{
+ "member": "barr",
+ "date": "2024-01-17",
+ "source": "corpus/speeches/barr/20240117a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But focusing on cyber defense is not sufficient.",
+   "note": "Stresses operational resilience alongside cyber defense; no monetary policy view expressed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Cyber threats are constantly evolving, and we can expect them to become increasingly disruptive as technology advances and our financial system becomes more interconnected.",
+   "note": "Views cyber risk as rising over time; not a rate-policy signal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is ultimately the responsibility of banks to manage their third-party risk, and we have historically seen gaps in this regard.",
+   "note": "Supervisory stance placing third-party cyber risk responsibility on banks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

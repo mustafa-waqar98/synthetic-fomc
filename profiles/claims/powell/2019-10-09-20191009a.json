@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2019-10-09",
+ "source": "corpus/speeches/powell/20191009a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Unemployment is at a half-century low, and inflation is running close to, but a bit below, our 2 percent objective.",
+   "note": "Labor market described as very strong, not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "One clear takeaway of the sessions so far is the importance of sustaining this historically strong job market.",
+   "note": "Emphasizes sustaining a strong, not weak, job market."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Doing so would help prevent inflation expectations among consumers, businesses, and investors from slipping too low, as they appear to have done in several advanced economies.",
+   "note": "Worried about inflation running too low, not too high."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "when inflation\u2014and, consequently, interest rates\u2014are too low, the Fed and other central banks have less room to cut rates to support the economy during downturns.",
+   "note": "Concern about lacking room to cut leans toward keeping easing options available."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Our job is to keep it there as long as possible.",
+   "note": "Describes economy as in good place; implies holding steady."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we are examining strategies that might better allow us to symmetrically and sustainably achieve 2 percent inflation.",
+   "note": "Supports a symmetric inflation target approach in the strategy review."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We are also looking at whether our existing monetary policy tools will be adequate when the next downturn comes.",
+   "note": "Questions adequacy of existing tools for next downturn; no firm position."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": null,
+   "quote": "Finally, we are asking whether our communications practices can be improved to better support the effectiveness of our policy.",
+   "note": "Open to improving communications; no explicit guidance preference stated."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

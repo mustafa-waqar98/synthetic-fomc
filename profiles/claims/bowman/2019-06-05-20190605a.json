@@ -1,0 +1,21 @@
+{
+ "member": "bowman",
+ "date": "2019-06-05",
+ "source": "corpus/speeches/bowman/20190605a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As regulators, we need to ensure that we are not imposing unnecessary burdens on community banks.",
+   "note": "Priority on reducing regulatory burden for community banks; no monetary policy stance given."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "one of my priorities as a Governor has been to appropriately tailor our supervision and regulation to the size, complexity, capacity, and risks posed by an institution.",
+   "note": "Favors tailored supervision scaled to institution size and risk; not a monetary policy signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

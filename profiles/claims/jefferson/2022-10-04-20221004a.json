@@ -1,0 +1,69 @@
+{
+ "member": "jefferson",
+ "date": "2022-10-04",
+ "source": "corpus/speeches/jefferson/20221004a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Nonetheless, inflation remains elevated, and this is the problem that concerns me most.",
+   "note": "Calls inflation his top concern; strongly worried about elevated prices."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "my colleagues and I are resolute that we will bring inflation back down to 2 percent.",
+   "note": "Firm commitment to restoring price stability, signaling a forceful response."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Those inflation expectations can become entrenched and, in doing so, increase the likelihood that high inflation will persist.",
+   "note": "Worried about expectations becoming unanchored and inflation persisting."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market remains strong, as can be seen across a variety of measures, from the low unemployment rate to the high quits rate",
+   "note": "Sees labor market as strong and very tight, not a current worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "In a market with more job openings than workers, the competition to fill vacancies is leading to rapid wage gains now, and the resulting salary compression may lead to further upward wage pressures in the future.",
+   "note": "Flags wage pressures from tight labor market as a risk for inflation."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "While oil and gasoline prices have come down in recent months, I am concerned that fluctuations in prices of the goods to which people pay the most attention, like food and housing, will affect expectations of future inflation.",
+   "note": "Focuses on expectations effects rather than looking through energy price declines."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "in my brief time on the Federal Open Market Committee, we have acted boldly to address rising inflation, and we are committed to taking the further steps necessary.",
+   "note": "Supports continued tightening; committed to further steps needed."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": null,
+   "quote": "Restoring price stability may take some time and will likely entail a period of below-trend growth.",
+   "note": "Accepts that bringing inflation down requires below-trend growth; implicitly restrictive stance."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "As we are assessing the dynamics of the macroeconomy amid rapid changes, we will be watching the data closely and applying rigorous analysis. My focus is on progress toward our goal.",
+   "note": "Emphasizes data-driven decisions over explicit forward guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A data-driven approach is more essential than ever.",
+   "note": "Stresses that changed inflation dynamics demand careful, data-driven analysis."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

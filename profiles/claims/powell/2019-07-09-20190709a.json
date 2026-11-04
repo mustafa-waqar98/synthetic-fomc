@@ -1,0 +1,27 @@
+{
+ "member": "powell",
+ "date": "2019-07-09",
+ "source": "corpus/speeches/powell/20190709a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Stress testing is perhaps the most successful supervisory innovation of the post-crisis era.",
+   "note": "Strong endorsement of stress testing as a supervisory tool; not a monetary policy view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Thus, the tests will need to vary from year to year, and to explore even quite unlikely scenarios.",
+   "note": "Supervisory view that stress test scenarios should keep evolving; not scorable on policy scale"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If the stress tests do not evolve, they risk becoming a compliance exercise, breeding complacency from both supervisors and banks.",
+   "note": "Concern about complacency in supervision; no bearing on rate or balance sheet stance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

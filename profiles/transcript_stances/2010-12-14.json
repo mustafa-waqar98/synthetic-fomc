@@ -1,0 +1,92 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Mr. Chairman. I think the verdict on our latest round of LSAP purchases is still out.",
+  "quote_ok": false,
+  "note": "Bernanke's remarks here are absent; the quoted speaker is Raskin and Fisher. Speaker's remarks about policy are not in the excerpt shown.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "To my mind, the European authorities have not yet taken steps to provide clarity about what happens in 2013 when the funding from the EFSF expires and the peripheral countries will need to regain their access to private markets, nor have they created a firewall around Spain.",
+  "quote_ok": true,
+  "note": "Dudley's remarks focus on Europe, municipal bonds, and rating downgrades; he supports the policy and says he is supporting alternative B.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So instead I would simply state that the pace of purchases would be at $75 billion per month and that we are likely to continue this pace of purchases through the second quarter of 2011, and then I would let the financial markets do the math\u2014they're supposedly good at doing the math.",
+  "quote_ok": false,
+  "note": "Supports adopted QE pace; only objects to stating the $600 billion total explicitly, not the action itself.",
+  "voter": true,
+  "words": 2175
+ },
+ "rosengren": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "While I do not expect these trends to reverse any time soon, if they do, they should be quite observable, allowing us to take appropriate actions when that becomes necessary.",
+  "quote_ok": true,
+  "note": "Supports the adopted purchase program; discusses inflation, lending, and downside risks, but expresses no reservation about the action itself.",
+  "voter": true,
+  "words": 988
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Mr. Chairman. I think we've had a mixed picture since the last meeting, and there have been a lot of those recently.",
+  "quote_ok": true,
+  "note": "Speaker discusses economy and labor market but offers no clear vote-relevant stance on the adopted action; speaking on the real economy, not the policy action.",
+  "voter": true,
+  "words": 1074
+ },
+ "raskin": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "While I don\u2019t think that we\u2019re in serious danger of deflation, I hope that the continuing decline in core inflation does not eventually affect inflation expectations and, thereby, lower wages as well as raise real interest rates.",
+  "quote_ok": true,
+  "note": "Supports the adopted easing; reservations concern falling core inflation, not the action itself, and no dissent stated.",
+  "voter": true,
+  "words": 304
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "On the inflation front, I have found little comfort in the most recent data that the disinflation process is nearing an end.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans hawkish only by noting limited options if inflation rises and downside risks to output.",
+  "voter": true,
+  "words": 742
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B. I think we should stay the course on the policy we announced in November and make minimal modifications to our statement.",
+  "quote_ok": true,
+  "note": "Supports the adopted $600 billion purchase program and statement; no reservations expressed.",
+  "voter": true,
+  "words": 1337
+ },
+ "warsh": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I can accept alternative B.",
+  "quote_ok": true,
+  "note": "Warsh says he can accept the adopted action, with comments that de-emphasize further easing beyond June; no clear lean either way.",
+  "voter": true,
+  "words": 959
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So I think we should hold very, very still and let whatever is helping continue to work, and I support alternative B.",
+  "quote_ok": true,
+  "note": "Speaker is Governor Duke, but the excerpt shown is Governor Tarullo's remarks; Duke's own policy views are absent here.",
+  "voter": true,
+  "words": 1615
+ }
+}

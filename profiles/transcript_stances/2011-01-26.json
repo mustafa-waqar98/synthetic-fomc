@@ -1,0 +1,101 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Let's leave the next sentence as it was last time, and let's drop the other change.",
+  "quote_ok": true,
+  "note": "Speaker is Bernanke chairing; remarks concern statement wording, not a policy position; supports adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I think the program has had a modest but positive impact on financial conditions, and it may deserve some credit for diminishing market anxiety about deflation.",
+  "quote_ok": true,
+  "note": "Yellen's remarks on the policy action: she is comfortable with the stance and the $600B purchases; the quote is from Bernanke-numbered text.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thus, as I suggested a moment ago, this question of tools for use outside regulated institutions could become quite significant over time.",
+  "quote_ok": true,
+  "note": "Speaker discusses economy, euro zone, credit, and ethics; no explicit position on the adopted asset-purchase action or rates.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "",
+  "quote_ok": false,
+  "note": "Remarks concern the outlook and communications/ethics guidelines, not the policy action; no stance on the adopted action expressed.",
+  "voter": true,
+  "words": 2500
+ },
+ "fisher": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I think we need a few more months of evidence to support my convictions before reducing or stopping the additions to our balance sheet.",
+  "quote_ok": true,
+  "note": "Fisher favored alternative B but voiced concern about QE2 inflation risks and liquidity, leaning hawkish; he said he would have opposed QE2.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think policy should remain accommodative long after economic growth picks up to a more robust pace.",
+  "quote_ok": true,
+  "note": "Supports adopted action and extended accommodation, though signals some concern about inflation expectations; no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "kocherlakota": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "In my view, the expected paths of all three of these measures of inflationary pressures would point to a need for policy tightening by the end of the year.",
+  "quote_ok": true,
+  "note": "Argues inflation pressures will build, implying tightening by end-2011; supported adopted action but with hawkish reservations about the program.",
+  "voter": true,
+  "words": 2500
+ },
+ "plosser": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I don't think it would be prudent to begin curtailing the LSAP program today, even though I wasn't in favor of instituting it in the first place.",
+  "quote_ok": true,
+  "note": "Plosser opposed the LSAP program and favors removing accommodation sooner; he accepted the action only reluctantly, so disagreed is true.",
+  "voter": true,
+  "words": 2500
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think we are going to live up to our word and do the $600 billion, but the markets are still questioning what happens next.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; leans hawkish on the pivot, flagging inflation risks and future exit.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B.",
+  "quote_ok": true,
+  "note": "Speaker favored alternative B, matching the adopted $600 billion purchase action; remarks on language and communications, no dovish or hawkish push.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I continue to be troubled by the failure of financial institutions to address comprehensively the underlying causes of mortgage documentation and related servicing problems.",
+  "quote_ok": true,
+  "note": "Speaker on Jan 2011 meeting; leans toward accommodation via housing/state concerns, no explicit policy vote view, but supports the adopted action as the Committee's, reservations focus on non-policy issues.",
+  "voter": true,
+  "words": 2059
+ }
+}

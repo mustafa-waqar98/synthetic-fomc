@@ -1,0 +1,45 @@
+{
+ "member": "barr",
+ "date": "2023-03-09",
+ "source": "corpus/speeches/barr/20230309a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our overall stance is that, at this stage of the development, banks should take a careful and cautious approach to engaging in crypto-asset related activities and the crypto sector.",
+   "note": "Speaker favors a cautious bank approach to crypto activities at this stage."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Any entity issuing money denominated in the U.S. dollar and drawing on the trust of the Federal Reserve needs to be subject to federal prudential regulation and supervision.",
+   "note": "Speaker insists dollar stablecoin issuers must face federal prudential supervision."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "An unregulated, unsupervised, deposit-like asset could create tremendous disruptions, not just for financial institutions but for people who might rely on the coin if it were to get wide adoption.",
+   "note": "Speaker sees unregulated stablecoins as a systemic risk if widely adopted."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Experience has shown that crypto-assets can face the same fundamental liquidity and credit risks as traditional assets, and can be highly correlated with other traditional risks, rather than being hedges against such risks.",
+   "note": "Speaker judges crypto assets are not genuine hedges and carry familiar risks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The preamble to the statement made clear that we would likely view it as unsafe and unsound for banks to directly own crypto-assets on their balance sheets.",
+   "note": "Speaker signals direct bank crypto holdings would likely be unsafe and unsound."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we need to be careful lest regulation lock in the power of incumbents or stifle innovation.",
+   "note": "Speaker warns against overregulation that entrenches incumbents or stifles innovation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

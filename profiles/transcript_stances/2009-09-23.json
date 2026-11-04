@@ -1,0 +1,92 @@
+{
+ "kohn": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So I would certainly keep the \u201cup to\u201d for the agencies. With respect to the MBS, I would taper that also, but in the context of announcing that we\u2019ll complete the program.",
+  "quote_ok": true,
+  "note": "Leans dovish: wants to keep \u201cup to\u201d for agencies, stresses no tightening, but supports the adopted action with reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "bernanke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I'm reluctant to have us essentially be the housing lender of last resort.",
+  "quote_ok": true,
+  "note": "Wary of expanding MBS holdings beyond need; supports adopted action, but leans hawkish on balance sheet and exit.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I would be substantially more comfortable with alternative B if it states in more or less\u2014and I say \u201cmore or less\u201d given that we are a central bank\u2014explicit fashion that we are prepared to respond to changing economic conditions.",
+  "quote_ok": true,
+  "note": "Supports adopted action; wants explicit language that the asset-purchase end is not a high hurdle to future easing.",
+  "voter": true,
+  "words": 1238
+ },
+ "evans": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I would prefer a more definitive choice. Because of that, I guess I'll make it five and five\u2014I would take out the \"up to.\"",
+  "quote_ok": true,
+  "note": "Supports adopted action but wants more definite MBS/agency purchase commitment; leans dovish on timing and size.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": -2,
+  "disagreed": false,
+  "quote": "My view is that not only should we do the entire $1\u00bc trillion, I think we should commit to doing that $1\u00bc trillion at this meeting for three reasons.",
+  "quote_ok": true,
+  "note": "Argues for full MBS purchase commitment, opposing any reduction; clearly more accommodation than adopted language.",
+  "voter": true,
+  "words": 2389
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "From my perspective, every additional purchase from here on out represents additional monetary stimulus, and it's as if we were continuing to cut interest rates.",
+  "quote_ok": true,
+  "note": "Argues further MBS purchases may be unwarranted and would prefer avoiding commitments to amounts; hawkish reservations about the adopted action.",
+  "voter": true,
+  "words": 1872
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I do support alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted action but leans hawkish, citing reserve buildup and tapering risks; no serious reservations stated.",
+  "voter": true,
+  "words": 2121
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I can support alternative B today, but I do so reluctantly.",
+  "quote_ok": true,
+  "note": "Supports adopted action reluctantly, wants more easing via communication and MBS completion; leans dovish, so stance is on the hawkish side only for expansion limits.",
+  "voter": true,
+  "words": 2226
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So many have said that the recovery is under way but fragile or tentative, so I think it is still appropriate to be cautious about that.",
+  "quote_ok": true,
+  "note": "Supports alternative B, the adopted stay-the-course action; minor wording reservations about \"wide\" but no serious objection.",
+  "voter": true,
+  "words": 1420
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think the Treasury market won't get slowly but surely uncomfortable with these debt-to-GDP ratios, but rather that it might come in a hurry.",
+  "quote_ok": false,
+  "note": "Supports adopted action; leans hawkish on fiscal risks and inflation crosscurrents, but no serious reservations about the action itself.",
+  "voter": true,
+  "words": 2500
+ }
+}

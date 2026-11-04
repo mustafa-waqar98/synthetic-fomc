@@ -1,0 +1,83 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Well, with the caveats that were raised, I still believe that there was a general view that we ought to go ahead with the longer-term projections as part of the summary that will be published along with the minutes.",
+  "quote_ok": true,
+  "note": "Speaker is Bernanke himself, chairing; remarks concern statement wording and communications, supporting the adopted alternative B.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I fully support the expansion that we have engineered in our monetary liabilities.",
+  "quote_ok": true,
+  "note": "Supports expanding balance sheet but opposes TALF targeted credit; dissents, preferring Treasury purchases.",
+  "voter": true,
+  "words": 2500
+ },
+ "kohn": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I am comfortable with not doing anything now, as we have under alternative B, but working very, very hard on new initiatives as we see where we can be useful.",
+  "quote_ok": true,
+  "note": "Kohn supports holding rates and the adopted action, with interest in future Treasury purchases.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I do have a preferen ce for alternative A today.",
+  "quote_ok": true,
+  "note": "Supports the adopted action (alternative A) with some uncertainty; no clear hawkish or dovish lean stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "I think the TALF expansion really is probably our next and best escalation option, but we are not prepared to do that quite at this time because we have to do that hand in hand with the Treasury.",
+  "quote_ok": true,
+  "note": "Leans dovish: wants more easing and stresses downside risks; supports the adopted action without stated reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Thank you, Mr. Chairman. In my view, the worrisome recent developments in the financial markets, combined with the current self-reinforcing interplay of bank news, economic data, and deteriorating public confidence, call for another increment of action in advance of the Administration's proposals with their inherent unpredictability.",
+  "quote_ok": true,
+  "note": "Calls for more action (alternative A, more insurance), but says he could accept alternative B; mild dovish lean, not serious reservation.",
+  "voter": true,
+  "words": 1507
+ },
+ "yellen": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I favor alternative B.",
+  "quote_ok": true,
+  "note": "Supports the adopted action; wants purchases deferred and proposes adding inflation-risk sentence, a mild dovish tweak.",
+  "voter": true,
+  "words": 1819
+ },
+ "duke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I could be perfectly happy with B.",
+  "quote_ok": true,
+  "note": "Supports the adopted action (option B); expresses no reservations about the decision, only uncertainty about future steps.",
+  "voter": true,
+  "words": 2338
+ },
+ "warsh": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I like alternative B as written.",
+  "quote_ok": true,
+  "note": "Supports adopted action; prefers less risk-taking and a more conditional Treasury purchase sentence, leaning hawkish on balance-sheet commitments.",
+  "voter": true,
+  "words": 2500
+ }
+}

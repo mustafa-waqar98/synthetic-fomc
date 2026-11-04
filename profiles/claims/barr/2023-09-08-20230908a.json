@@ -1,0 +1,39 @@
+{
+ "member": "barr",
+ "date": "2023-09-08",
+ "source": "corpus/speeches/barr/20230908a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I remain deeply concerned about stablecoin issuance without strong federal oversight.",
+   "note": "Strong concern that stablecoins need federal prudential oversight; not a monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If non-federally regulated stablecoins were to become a widespread means of payment and store of value, they could pose significant risks to financial stability, monetary policy, and the U.S. payments system.",
+   "note": "Sees widespread unregulated stablecoins as a risk to monetary policy and financial stability."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve has made no decision on issuing a CBDC and would only proceed with the issuance of a CBDC with clear support from the executive branch and authorizing legislation from Congress.",
+   "note": "Conditions any CBDC issuance on executive and congressional support; no decision made."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Payments are essential for everyday life, and too often, low- and moderate-income households and small businesses don't have access to the payments services they need at a reasonable cost.",
+   "note": "Priority on payments access and financial inclusion for low- and moderate-income households."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is important to get the legislative and regulatory framework right before significant risks emerge.",
+   "note": "Favors getting stablecoin regulatory framework in place proactively before risks grow."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

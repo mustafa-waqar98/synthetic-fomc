@@ -1,0 +1,69 @@
+{
+ "member": "waller",
+ "date": "2024-02-22",
+ "source": "corpus/speeches/waller/20240222a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "this means there is no rush to begin cutting interest rates to normalize monetary policy.",
+   "note": "Favors holding rates for now; no rush to cut."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "As I consider all these aspects of inflation, I have to say that I see predominately upside risks to my general expectation that inflation will continue to move toward the FOMC's 2 percent goal.",
+   "note": "Sees upside inflation risks, though still expects progress toward target."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Unemployment was steady at 3.7 percent, nearly as low as it has been in 50 years.",
+   "note": "Labor market viewed as strong, not a worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "And, with most data indicating solid economic fundamentals, the risk of waiting a little longer to ease policy is lower than the risk of acting too soon and possibly halting or reversing the progress we've made on inflation.",
+   "note": "Sees little risk from waiting; policy restraint is appropriate for now."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I see little reason to expect that inflation will run below 2 percent for an extended period given the strong economic fundamentals we are observing in GDP and employment.",
+   "note": "Economy strong enough that inflation falling below target is unlikely."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "This one month of data may have been driven by some odd seasonal factors or outsized increases in housing costs, or it may be a signal that inflation is stickier than we thought",
+   "note": "Treats January CPI jump as possibly noise; wants more data before reacting."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I still expect it will be appropriate sometime this year to begin easing monetary policy, but the start of policy easing and number of rate cuts will depend on the incoming data.",
+   "note": "Signals expected timing of easing while stressing data dependence."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Commentators often argue that by delaying rate cuts for a meeting or two we run the risk of having overtight policy that can cause a recession in the near term.",
+   "note": "Rejects the view that brief delay risks recession; supports patience."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My conjecture is that, in the absence of a major economic shock, delaying rate cuts by a few months should not have a substantial impact on the real economy in the near term.",
+   "note": "Believes short delays in cuts carry little real-economy cost absent a shock."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I still consider them to be somewhat elevated to achieve our 2 percent goal.",
+   "note": "Wages still somewhat elevated relative to what 2 percent inflation requires."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,21 @@
+{
+ "member": "cook",
+ "date": "2024-10-10",
+ "source": "corpus/speeches/cook/20241010a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "When the pace of productivity growth increases, it allows for economic activity and wage growth to be robust while also being consistent with price stability.",
+   "note": "Productivity gains can support growth without generating inflation pressure."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "whatever productivity gains we may reap in coming years as a result may help ease tradeoffs with inflation as well.",
+   "note": "Sees possible productivity gains from startups easing inflation-employment tradeoffs; speculative."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

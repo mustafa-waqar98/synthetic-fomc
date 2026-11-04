@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2020-10-01",
+ "source": "corpus/speeches/bowman/20201001a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "While a strong recovery has begun, it is clear that there is still a way to go before we are back to the robust economy we experienced at the beginning of the year.",
+   "note": "Sees the recovery as incomplete, though not a major labor-market alarm."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "While many of these requirements have contributed to a safer and more consumer-friendly mortgage market, they have also introduced significant paperwork and delays that can present roadblocks for many borrowers.",
+   "note": "Favors reducing mortgage rules' burden while acknowledging their benefits."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Taking steps to simplify and lower this regulatory burden for small community banks and their customers would help to ensure that homeowners can stay in their homes during times of stress, like the one we are facing currently due to COVID-19.",
+   "note": "Supports simplifying regulation for community banks to aid borrowers; deregulatory stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Therefore, I am very pleased that the Independent Community Bankers of America is engaged in ongoing conversations and activities to address the more burdensome aspects of this requirement on community banks while importantly retaining key consumer protections.",
+   "note": "Backs targeted TRID relief while keeping consumer protections intact."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

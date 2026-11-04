@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2024-04-02",
+ "source": "corpus/speeches/bowman/20240402a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am concerned that the broad-based and insufficiently focused reform agenda has become a growing source of risk to the banking system",
+   "note": "Views current regulatory reform agenda as a risk to the banking system, not monetary policy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we should not engage in \"regulation by application.\"",
+   "note": "Opposes using merger approval conditions to impose rules outside formal rulemaking"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We must not foreclose bank merger activities that are permitted by law and that are necessary to maintain a healthy banking system.",
+   "note": "Favors preserving bank M&A permitted by statute"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I continue to be concerned about the decline in the number of banks in the U.S.",
+   "note": "Concerned about falling bank count and need for de novo formation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The timeframe for receiving all of the required regulatory approvals to open for business often takes well in excess of a year.",
+   "note": "Sees long approval delays as a major obstacle to new banks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Instead, we should focus on ensuring that we can improve the speed and timeliness of regulatory decisionmaking, applying review standards that are reasonable and consistent with the statutory framework.",
+   "note": "Prioritizes faster, statute-consistent merger review over new standards"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am concerned that many of these actions may actually undermine the long-term viability of banks.",
+   "note": "Believes many current regulatory actions harm long-term bank viability"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

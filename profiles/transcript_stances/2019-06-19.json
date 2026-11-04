@@ -1,0 +1,101 @@
+{
+ "powell": {
+  "stance": 2,
+  "disagreed": false,
+  "quote": "I believe that the case for additional accommodation has strengthened, and I believe that there is broad, if not universal, agreement around this table on that.",
+  "quote_ok": true,
+  "note": "Argued the case for easing had strengthened and signaled readiness to move; adopted action was hold, so stance is hawkish-opposite.",
+  "voter": true,
+  "words": 2500
+ },
+ "bullard": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "I propose that we cut the policy rate today by 25 basis points along the lines suggested in alternative A.",
+  "quote_ok": true,
+  "note": "Bullard dissented, arguing for an immediate 25bp cut to re-center inflation expectations and insure against slowdown.",
+  "voter": true,
+  "words": 2500
+ },
+ "evans": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I view the wording in alt-B as something that I can agree to. I wouldn't necessarily have written it down exactly this way myself.",
+  "quote_ok": true,
+  "note": "Supports adopted hold but favors more inflation emphasis; leans toward accommodation via earlier cuts, not dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "kashkari": {
+  "stance": -2,
+  "disagreed": true,
+  "quote": "So my proposal is a 50 basis point cut combined with language that commits us not to raise rates until we actually achieve our 2 percent target\u2014core inflation of 2 percent on a sustained basis.",
+  "quote_ok": true,
+  "note": "Kashkari argued for a 50bp cut plus commitment guidance, clearly more accommodative than the adopted hold; he did not vote, but expressed dissent.",
+  "voter": false,
+  "words": 2327
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Williams explicitly supports the adopted statement, but the remarks are mostly discussion and do not show dovish leaning beyond it.",
+  "voter": true,
+  "words": 2500
+ },
+ "brainard": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "So basic principles of risk management, particularly in a low neutral rate environment with compressed conventional policy space, would suggest that the increase in downside risks warrants a downward adjustment to the modal path of the policy rate.",
+  "quote_ok": true,
+  "note": "Leans toward easing: favors a downward path for rates, supports adopted statement, no serious reservations.",
+  "voter": true,
+  "words": 2500
+ },
+ "rosengren": {
+  "stance": 1,
+  "disagreed": true,
+  "quote": "I fear that the actions taken by larger firms to manage their supply chains will have some unfortunate economic consequences.",
+  "quote_ok": true,
+  "note": "Speaker doubts the easing lean; warns the statement reads as a promise of cuts and favors less forward guidance.",
+  "voter": true,
+  "words": 2366
+ },
+ "clarida": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "And, importantly, I think a facility including banks would keep the Federal Reserve's role in financial markets more circumscribed than would be the case under a broader facility.",
+  "quote_ok": true,
+  "note": "Speaker's remarks mostly on balance sheet and repo facilities; no explicit rate position. Leans hawkish on balance sheet size, no dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "george": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "Whether a policy response will be needed in the months ahead remains unclear to me, and I would not want our communication to solidify expectations for a rate cut at our next meeting.",
+  "quote_ok": true,
+  "note": "Supports alternative B and the adopted hold; wary of signaling a cut, though notes downside risks.",
+  "voter": true,
+  "words": 1686
+ },
+ "quarles": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I'm comfortable with alternative B as written.",
+  "quote_ok": true,
+  "note": "Quarles's remarks cover the repo facility design, not the rate decision; the rate-related comments are in a different speaker's section.",
+  "voter": true,
+  "words": 2489
+ },
+ "bowman": {
+  "stance": -1,
+  "disagreed": false,
+  "quote": "And, of course, the labor market remains very strong.",
+  "quote_ok": true,
+  "note": "Leaned dovish: said we have room to consider accommodation, though supported holding rates for now.",
+  "voter": true,
+  "words": 1208
+ }
+}

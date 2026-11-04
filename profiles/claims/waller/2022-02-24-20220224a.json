@@ -1,0 +1,75 @@
+{
+ "member": "waller",
+ "date": "2022-02-24",
+ "source": "corpus/speeches/waller/20220224a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "my greatest concern is continued elevated inflation. Inflation is too high, and I think concerted action is needed to rein it in.",
+   "note": "Speaker calls inflation his greatest concern and wants concerted action."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "after the latest inflation numbers, I think we all should be alarmed.",
+   "note": "Explicitly alarmed by inflation levels."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "I now believe we have achieved the FOMC's objective of maximum employment.",
+   "note": "Sees labor market at maximum employment, not a worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I believe the Fed needs to act promptly to begin tightening monetary policy.",
+   "note": "Strongly favors immediate rate hikes."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "my preference is to increase the target range 100 basis points by the middle of this year.",
+   "note": "Wants roughly 100bp of hikes by mid-2022."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "Consequently, should the data break against us in the coming weeks, we need to be prepared to hike the policy rate by 50-basis points.",
+   "note": "Open to a 50bp March hike if data run hot."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "That would be a bit below where rates were at the outbreak of the pandemic, when inflation was considerably lower, and before we more than doubled the Fed's balance sheet, so I consider this a necessary and prudent start to tightening policy.",
+   "note": "Sees policy as still accommodative, needing tightening toward neutral."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "I support starting this process no later than the July FOMC meeting.",
+   "note": "Wants balance sheet runoff to begin by July, with larger caps."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "In terms of the appropriate size of the caps, I believe they can be larger than last time for several reasons.",
+   "note": "Favors faster, larger balance sheet reduction than 2017-18."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Nevertheless, the path of inflation is the biggest risk to my outlook.",
+   "note": "Inflation persistence, including from geopolitical price effects, is a key risk."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "Financial conditions are tighter, I believe, because of the credible, forward guidance policymakers have communicated to the public.",
+   "note": "Values credible forward guidance as a policy tool."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

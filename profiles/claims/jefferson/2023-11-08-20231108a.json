@@ -1,0 +1,39 @@
+{
+ "member": "jefferson",
+ "date": "2023-11-08",
+ "source": "corpus/speeches/jefferson/20231108a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "If expectations were to begin to drift, the reality or expectation of a weak monetary policy response would exacerbate the problem.",
+   "note": "Warns that unanchoring inflation expectations call for a forceful policy response, not a cautious one."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In other words, to protect against uncertainty, the appropriate response may be a quick and strong monetary policy response.",
+   "note": "Favors a quick, strong response under uncertainty over gradualism, though framed as context-dependent."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In this situation, words like \"we will do whatever it takes\" will likely be more effective than \"we will take cautious steps.\"",
+   "note": "Prefers forceful communication when averting severe adverse events such as a financial crisis."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Of course, the right response to uncertainty is probably context specific and thus varies over time.",
+   "note": "Declines a fixed rule; the appropriate policy response depends on circumstances."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I do not foresee that some all-powerful artificial intelligence will be able to perfectly balance the risks of doing too little or too much.",
+   "note": "Believes policy judgment under uncertainty will remain necessary and cannot be automated."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

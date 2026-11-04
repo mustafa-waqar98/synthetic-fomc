@@ -1,0 +1,15 @@
+{
+ "member": "powell",
+ "date": "2024-09-26",
+ "source": "corpus/speeches/powell/20240926a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is essential that our Treasury markets are able to efficiently transform Treasury securities into cash, even at times of elevated stress.",
+   "note": "Ceremonial speech; stresses Treasury market functioning under stress, no policy-direction signal"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

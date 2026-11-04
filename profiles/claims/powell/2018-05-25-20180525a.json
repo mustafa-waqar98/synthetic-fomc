@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2018-05-25",
+ "source": "corpus/speeches/powell/20180525a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "public transparency and accountability around both financial stability and monetary policy have become all the more important in light of the extraordinary actions taken by central banks",
+   "note": "Strongly favors transparency and accountability for both financial stability and monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Financial stability promotes sustainable economic growth, and a stable, well-functioning financial system is an effective transmission channel for monetary policy. Indeed, there can be no macroeconomic stability without financial stability.",
+   "note": "Treats financial stability as a precondition for macroeconomic stability."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In this environment, central banks cannot take our measure of independence for granted.",
+   "note": "Sees central bank independence as under threat and needing defense."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "for a quarter century, inflation has been low and inflation expectations anchored.",
+   "note": "Describes inflation as low and expectations anchored, not a current worry."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "research suggests that a degree of independence in regulatory and financial stability matters improves the stability of the banking system and leads to better outcomes.",
+   "note": "Supports regulatory and financial stability independence for better outcomes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the case for independence weakens to the extent that central banks stray into issues that the legislature has not assigned to us.",
+   "note": "Central banks should stay within legislatively assigned mandates."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "this transparency both enhances public confidence and holds banking regulators accountable for their judgments.",
+   "note": "Stress test transparency seen as building confidence and accountability."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the standards adopted over the past decade can undoubtedly be improved.",
+   "note": "Acknowledges post-crisis regulatory standards have room for improvement."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

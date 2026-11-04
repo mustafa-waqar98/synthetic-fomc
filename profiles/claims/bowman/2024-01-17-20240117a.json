@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-01-17",
+ "source": "corpus/speeches/bowman/20240117a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "Increasing capital requirements as initially proposed could result in significant harm to the U.S. economy through the impact on U.S. businesses, while failing to achieve the intended goals of improving safety and soundness and promoting financial stability.",
+   "note": "Views proposed capital increase as far too tight, harmful to economy."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "we should appropriately adjust the excessive calibrations and eliminate regulatory overreach in the proposed rule.",
+   "note": "Strongly wants the Basel proposal substantially recalibrated downward."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "the aggregate calibration is simply too high to accomplish the goals of capturing baseline risks and tail risks.",
+   "note": "Argues overall capital calibration is excessive relative to risk."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Earlier efforts on the Basel proposal would have resulted in something closer to \"capital neutrality\"\u2014with essentially minimal top-line change in aggregate capital requirements across the U.S. banking system.",
+   "note": "Prefers capital-neutral aggregate outcome as a target."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "the failure to apply tailoring is a fundamental flaw of the Basel capital reforms as proposed, and one that must be addressed.",
+   "note": "Strongly opposes one-size-fits-all application to smaller banks."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "I have still not seen compelling evidence that removing tailoring is a productive regulatory approach.",
+   "note": "Rejects case for abandoning tailored capital framework."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I consider reform of the eSLR to fall in the category of \"fixing what is broken.\"",
+   "note": "Strongly supports reforming the enhanced supplementary leverage ratio."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": null,
+   "quote": "the eSLR can disrupt banks' ability to engage in Treasury market intermediation, which we saw occur in the early days of market stress during the pandemic.",
+   "note": "Concern that leverage rules impede Treasury market intermediation; links to balance sheet capacity."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

@@ -1,0 +1,69 @@
+{
+ "member": "jefferson",
+ "date": "2023-10-09",
+ "source": "corpus/speeches/jefferson/20231009a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Thus, regardless of its source, my objective is to return inflation to the FOMC's 2 percent target.",
+   "note": "Firm commitment to 2 percent inflation target regardless of source"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I am particularly attentive to upside risks to inflation, such as those associated with the economy and labor market remaining too strong to achieve further disinflation",
+   "note": "Sees upside inflation risks as the main concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Even so, the labor market remains tight.",
+   "note": "Views labor market as still tight, not a major worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Since energy prices are volatile, I tend to look through changes in energy prices and focus more on core inflation in my deliberations.",
+   "note": "Tends to look through energy price changes"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "my view is that the FOMC is in a position to proceed carefully in assessing the extent of any additional policy firming that may be necessary.",
+   "note": "Leans toward possible further hikes, but cautiously"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "The balancing of these two risks was a good reason for holding the policy rate constant at our most recent FOMC meeting.",
+   "note": "Supports holding rates at the recent meeting"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "a restrictive stance of monetary policy may be needed for longer than previously thought in order to return inflation to 2 percent.",
+   "note": "Sees policy as restrictive and possibly needed longer"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "it may be too soon to say confidently that we've tightened enough to return inflation to our 2 percent target.",
+   "note": "Doubts that policy is yet tight enough"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "We are in a sensitive period of risk management, where we have to balance the risk of not having tightened enough, against the risk of policy being too restrictive.",
+   "note": "Sees the two policy risks as roughly balanced"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I will be taking financial market developments into account along with the totality of incoming data in assessing the economic outlook and the risks surrounding the outlook",
+   "note": "Decisions tied to incoming data, not explicit guidance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

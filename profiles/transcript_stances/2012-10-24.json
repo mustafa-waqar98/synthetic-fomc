@@ -1,0 +1,110 @@
+{
+ "bernanke": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "So in that spirit, we have undertaken a couple of exercises to try to see how it might work.",
+  "quote_ok": true,
+  "note": "Remarks concern consensus forecast process and communications, not the adopted policy action; no policy position stated.",
+  "voter": true,
+  "words": 2500
+ },
+ "williams": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B.",
+  "quote_ok": true,
+  "note": "Speaker backed the adopted action (alternative B), with forward-looking comments but no hawkish or dovish reservation on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "tarullo": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I would support the proposal in one of the unadopted alternative policy statements from the September meeting\u2014that is to say, substituting the thresholds of 6.5 percent unemployment and 2.5 percent projected inflation for the mid-2015 date, thresholds that the staff memo explains to be roughly consistent with the accommodation provided by the inclusion of that date in our statement.",
+  "quote_ok": true,
+  "note": "Speaker discusses forward-guidance thresholds vs. date, not the adopted asset purchases; favors thresholds and suggests they are no less accommodative, with some hawkish caution about overshooting accommodation.",
+  "voter": true,
+  "words": 2500
+ },
+ "lacker": {
+  "stance": 2,
+  "disagreed": true,
+  "quote": "I cannot support additional asset purchases at this time.",
+  "quote_ok": true,
+  "note": "Opposed additional MBS purchases and objected to the 'considerable time' guidance as implying too much stimulus; argued for tighter policy.",
+  "voter": true,
+  "words": 2500
+ },
+ "stein": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "So my thinking is that, in a world where Treasury and MBS purchases are relatively close substitutes, and where all that really matters is the amount of duration that you are taking out of the market, the two options should be roughly similar.",
+  "quote_ok": true,
+  "note": "Supports adopted alternative B but flags concern about balance sheet size and future pace; leans cautious, no outright dissent.",
+  "voter": true,
+  "words": 2500
+ },
+ "lockhart": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I would support the suggestions made by the staff in the memo, for the most part.",
+  "quote_ok": true,
+  "note": "Speaker discusses communications and SEP/consensus forecast design, not the adopted policy action; no clear policy stance.",
+  "voter": true,
+  "words": 2500
+ },
+ "pianalto": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "Regardless of whether we use thresholds or dates, the macroeconomic efficacy of our monetary policy depends critically on what reaction function or rule we use after we begin increasing rates.",
+  "quote_ok": true,
+  "note": "Remarks concern forward guidance design (thresholds, reaction rule); prefers Taylor-type rule with inertia, implying a hawkish-leaning, later-liftoff tilt relative to adopted language, but no direct policy-action stance.",
+  "voter": true,
+  "words": 2500
+ },
+ "dudley": {
+  "stance": 0,
+  "disagreed": false,
+  "quote": "I support alternative B as written.",
+  "quote_ok": true,
+  "note": "Speaker explicitly supported the adopted action, with reservations only about walking it back.",
+  "voter": true,
+  "words": 2500
+ },
+ "yellen": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I, therefore, think that at our December meeting, we must be prepared to continue our MBS program and undertake additional longer-term asset purchases to replace those now associated with our maturity extension program.",
+  "quote_ok": true,
+  "note": "Supports adopted action; leans toward more accommodation going forward but no reservations about this statement's action.",
+  "voter": true,
+  "words": 2500
+ },
+ "duke": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I think it is actually more productive to hold rates at the same low level long enough to work through the refinance pipeline.",
+  "quote_ok": true,
+  "note": "Speaker favors holding rates; opposes lowering them further but says he doesn't favor raising them. Supports the action with some hawkish lean.",
+  "voter": true,
+  "words": 2500
+ },
+ "raskin": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I'm wondering if you could elaborate a little bit on that decision, especially given the fact that in the go-round we actually heard very little about higher energy prices.",
+  "quote_ok": true,
+  "note": "Speaker questioned energy-price language; remarks focus on household sector, no clear policy stance on the adopted action.",
+  "voter": true,
+  "words": 2500
+ },
+ "powell": {
+  "stance": 1,
+  "disagreed": false,
+  "quote": "I hold these views tentatively because I feel as though I'm still evolving on this, but I believe there may be some benefit, some merit, in quantitative thresholds.",
+  "quote_ok": true,
+  "note": "Remarks concern forward guidance and SEP communication, not the adopted asset-purchase action; leans hawkish on thresholds, no explicit vote view on the action.",
+  "voter": true,
+  "words": 2500
+ }
+}

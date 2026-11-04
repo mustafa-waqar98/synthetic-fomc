@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2021-09-28",
+ "source": "corpus/speeches/bowman/20210928a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe supervision works best when supervisors clearly communicate their expectations with banks\u2014there shouldn't be any \"surprises\" about our expectations during an exam.",
+   "note": "Supervisory transparency view; not a monetary policy signal"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we needed to avoid overreacting and instead approach supervision in a more measured way that allowed banks the flexibility to work with their customers.",
+   "note": "Favors measured, non-overreactive supervisory approach"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We must move even further beyond the \"one size fits all\" supervisory model that defined our approach in the past.",
+   "note": "Supports tailoring supervision to institution risk"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Had we not tailored our supervisory approach during the pandemic, I believe the impact on our banks, our economy, and on consumers would have been much more severe.",
+   "note": "Credits pandemic-era tailored supervision with averting harm"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

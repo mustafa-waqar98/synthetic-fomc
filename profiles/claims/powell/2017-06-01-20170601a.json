@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2017-06-01",
+ "source": "corpus/speeches/powell/20170601a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Nonetheless, it is important that the Committee assess incoming inflation data carefully and continue to demonstrate a strong commitment to achieving our symmetric 2 percent objective.",
+   "note": "Wants vigilance on inflation but sees it still below target; moderate concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "inflation has been below target for five years and has moved up only slowly toward 2 percent, which argues for continued patience, especially if that progress slows or stalls.",
+   "note": "Inflation below target argues for patience, not urgency"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "the economy is close to full employment",
+   "note": "Labor market near full employment; some risk of overheating noted"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "the labor market should continue to tighten, exerting some upward pressure on wages and prices",
+   "note": "Expects tightening labor market to be a continuing pressure"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If the economy performs about as expected, I would view it as appropriate to continue to gradually raise rates.",
+   "note": "Favors gradual further rate hikes, conditional on outlook"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "This decline in the long-run neutral rate, and an even larger decline in the short-run neutral rate, imply that even the very low rates of recent years may be providing less support to the economy than may appear.",
+   "note": "Views policy as still supportive, far from restrictive"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "I would also see it as appropriate to begin the process of reducing the size of the balance sheet later this year.",
+   "note": "Supports starting balance sheet runoff in 2017"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Some of the recent weakness can be explained by transitory factors.",
+   "note": "Treats recent inflation softness as transitory rather than a persistent shock"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "The Committee has been patient in raising rates, and that patience has paid dividends.",
+   "note": "Favors a patient, signaled, well-communicated path for normalization"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

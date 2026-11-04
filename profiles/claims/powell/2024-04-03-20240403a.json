@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2024-04-03",
+ "source": "corpus/speeches/powell/20240403a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "While this progress is welcome, the job of sustainably restoring 2 percent inflation is not yet done.",
+   "note": "Inflation progress welcome but not finished; moderately concerned"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "most FOMC participants see it as likely to be appropriate to begin lowering the policy rate at some point this year.",
+   "note": "Expects rate cuts this year, but only once confidence builds"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "We do not expect that it will be appropriate to lower our policy rate until we have greater confidence that inflation is moving sustainably down toward 2 percent.",
+   "note": "Holding rates steady until inflation confidence improves"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Tight monetary policy continues to weigh on demand, particularly in interest-sensitive spending categories.",
+   "note": "Views current policy as restrictive, weighing on demand"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The recent data do not, however, materially change the overall picture, which continues to be one of solid growth, a strong but rebalancing labor market",
+   "note": "Sees labor market as strong, rebalancing, not a worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "On inflation, it is too soon to say whether the recent readings represent more than just a bump.",
+   "note": "Uncertain whether hot readings are persistent"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Reducing rates too soon or too much could result in a reversal of the progress we have seen on inflation and ultimately require even tighter policy to get inflation back to 2 percent.",
+   "note": "Explicitly weighs risk of premature cuts against late cuts"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "We are making decisions meeting by meeting, and we will do everything we can to achieve our maximum-employment and price-stability goals.",
+   "note": "Avoids firm commitments; decides meeting by meeting"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "This combination of outcomes reflects significant improvements in supply that offset to some extent the effects on demand of tighter financial conditions.",
+   "note": "Credits supply improvements easing inflation pressure"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

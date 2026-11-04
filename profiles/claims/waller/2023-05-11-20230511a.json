@@ -1,0 +1,51 @@
+{
+ "member": "waller",
+ "date": "2023-05-11",
+ "source": "corpus/speeches/waller/20230511a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Climate change is real, but I do not believe it poses a serious risk to the safety and soundness of large banks or the financial stability of the United States.",
+   "note": "Sees climate change as not a serious financial stability risk for large banks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I don't see a need for special treatment for climate-related risks in our financial stability monitoring and policies.",
+   "note": "Opposes special treatment of climate risk in financial stability policy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Risks are risks. There is no need for us to focus on one set of risks in a way that crowds out our focus on others.",
+   "note": "Prefers a general resilience approach over risk-specific focus"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the Federal Reserve should focus on more near-term and material risks in keeping with our mandate.",
+   "note": "Wants Fed attention on near-term, material risks rather than climate"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But my role is not to be a climate policymaker.",
+   "note": "Sees limits on the Fed's role in climate policy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Transition risks are generally neither near-term nor likely to be material given their slow-moving nature and the ability of economic agents to price transition costs into contracts.",
+   "note": "Judges transition risks slow-moving and manageable by markets"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But they are not material enough to pose an outsized risk to the overall U.S. economy.",
+   "note": "Views physical climate risks as not outsized for the economy"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

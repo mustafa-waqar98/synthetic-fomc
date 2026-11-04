@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2021-03-29",
+ "source": "corpus/speeches/waller/20210329a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Deficit financing and debt servicing issues play no role in our policy decisions and never will.",
+   "note": "Stresses policy is set on mandate goals, not debt financing; no directional bias stated"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I have long been a strong believer in the virtues of central bank independence, and today I will devote my remarks to that topic.",
+   "note": "Strong personal commitment to central bank independence"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "But the independence of the Federal Reserve is in the nation's best interest and should be valued and protected by all.",
+   "note": "Strongly defends Fed independence as essential"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "it is imperative that the central bank remain independent from the fiscal authority. There are sizable costs if cooperation turns into fiscal control.",
+   "note": "Views fiscal control of monetary policy as a major cost to avoid"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "The Federal Reserve's holdings of U.S. government debt has risen to around $7 trillion",
+   "note": "Notes large balance sheet growth but does not state a preferred size"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "The Federal Reserve took a host of actions, including lowering its policy rate to zero and purchasing securities to support market functioning and provide monetary accommodation.",
+   "note": "Describes accommodative stance taken during the crisis; implicitly supports it"
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

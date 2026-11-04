@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2024-01-16",
+ "source": "corpus/speeches/waller/20240116a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "It is restrictive and should continue to put downward pressure on demand to allow us to continue to see moderate inflation readings.",
+   "note": "Views current policy as restrictive and appropriately set."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "As long as inflation doesn't rebound and stay elevated, I believe the FOMC will be able to lower the target range for the federal funds rate this year.",
+   "note": "Expects rate cuts in 2024 conditional on inflation staying contained."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "When the time is right to begin lowering rates, I believe it can and should be lowered methodically and carefully.",
+   "note": "Favors gradual, careful cuts once the time is right."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I am becoming more confident that we are within striking distance of achieving a sustainable level of 2 percent PCE inflation.",
+   "note": "Growing confidence inflation is returning sustainably to target."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The short version is that I see the surprises in the December jobs report as largely noise against a trend of ongoing moderation that supports progress toward 2 percent inflation.",
+   "note": "Sees labor market as cooling gradually, not weakening sharply."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Today, I view the risks to our employment and inflation mandates as being more closely balanced.",
+   "note": "Sees employment and inflation risks as roughly balanced."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Clearly, the timing of cuts and the actual number of cuts in 2024 will depend on the incoming data.",
+   "note": "Data-dependent approach, no firm commitment on the path."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I see no reason to move as quickly or cut as rapidly as in the past.",
+   "note": "Expects a slower, less aggressive easing cycle than historically."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

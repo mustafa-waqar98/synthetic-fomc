@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2024-10-14",
+ "source": "corpus/speeches/waller/20241014a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Whatever happens in the near term, my baseline still calls for reducing the policy rate gradually over the next year.",
+   "note": "Still favors gradual cuts as the baseline path"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I view the totality of the data as saying monetary policy should proceed with more caution on the pace of rate cuts than was needed at the September meeting.",
+   "note": "Wants slower cuts after hot recent data"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "For me, the central question is how much and how fast to reduce the target for the federal funds rate, which I believe is currently set at a restrictive level.",
+   "note": "Sees current policy as clearly restrictive"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "While job creation has moderated and the unemployment rate has risen over the past year, the labor market remains quite healthy.",
+   "note": "Sees labor market as healthy, not deteriorating"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "The FOMC's inflation goal is an average of 2 percent over the longer run and there are some good reasons to think that price increases will be modest going forward.",
+   "note": "Expects inflation to stay modest despite recent uptick"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Whether or not this month's inflation reading is just noise or if it signals ongoing increases, is yet to be seen.",
+   "note": "Mild concern that the September uptick could persist"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "In this circumstance, as long as the labor market isn't deteriorating, we can pause rate cuts until progress resumes and uncertainty diminishes.",
+   "note": "Would pause cuts if inflation rises from demand or supply shocks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "So, while policy rules serve as a good check on discretionary policy, there are times when discretion is needed.",
+   "note": "Treats rules as rules of thumb, not binding guides"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

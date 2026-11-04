@@ -1,0 +1,27 @@
+{
+ "member": "cook",
+ "date": "2023-10-18",
+ "source": "corpus/speeches/cook/20231018a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "unemployment has now returned to its pre-pandemic lows, even as we have worked to return inflation to our 2 percent objective.",
+   "note": "Describes the labor market as strong, with inflation still the focus."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the past three decades have shown that unemployment can fall well below the levels that economists once predicted would overheat the economy.",
+   "note": "Suggests low unemployment has not produced the overheating once feared."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Fed policymakers recognize that the maximum level of employment is not directly measurable and that it changes over time as the structure of our economy evolves.",
+   "note": "Shows uncertainty about the natural rate of unemployment, a caution against rigid targets."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,39 @@
+{
+ "member": "powell",
+ "date": "2017-06-23",
+ "source": "corpus/speeches/powell/20170623a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, the calibration of the enhanced supplementary leverage ratio (SLR) for the U.S. global systemically important banks (G-SIBs) should be reconsidered from this perspective.",
+   "note": "Favors easing leverage-ratio constraints that discourage bank central clearing; not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Liquidity problems can occur in central clearing even if all counterparties have the financial resources to meet their obligations, if they are unable to convert those resources into cash quickly enough.",
+   "note": "Emphasizes liquidity risk distinct from solvency; clearing-infrastructure view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Allowing DFMUs to deposit balances at the Federal Reserve helps them avoid some of the risk involved in holding balances with their clearing members.",
+   "note": "Supports expanding Fed account access for designated utilities."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A similar exercise here in the United States should be seriously considered.",
+   "note": "Supports cross-CCP liquidity stress testing in the US."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "splintering central clearing by currency area would fragment liquidity and reduce netting opportunities",
+   "note": "Opposes fragmenting clearing across currency areas; favors cooperative cross-border solutions."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

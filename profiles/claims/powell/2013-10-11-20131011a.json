@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2013-10-11",
+ "source": "corpus/speeches/powell/20131011a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Despite strong, ongoing headwinds from fiscal policy, there has been significant progress in the labor market.",
+   "note": "Sees meaningful labor market progress, though not fully healed"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I believe that the market is now prepared for a reduction in purchases when the economic outlook and the broader situation support it.",
+   "note": "Favors tapering purchases once data support it, leaning toward reduction"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "The path of purchases is entirely data dependent, as numerous FOMC participants have emphasized in public remarks.",
+   "note": "Supports gradual reduction in purchases, conditional on data"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "In all likelihood, policy will remain highly accommodative for quite a while longer--as long as needed to support an economy that still struggles to shake off the lingering effects of the financial crisis.",
+   "note": "Views policy as highly accommodative, not restrictive"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Short term rates have fallen back since the September meeting, and are now better aligned with the Committee's forward rate guidance. This is particularly important because, as the Chairman stressed in September, the Committee views rate policy as its stronger and more reliable tool.",
+   "note": "Values explicit rate forward guidance as the reliable tool"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Economic conditions have improved since the program was launched.",
+   "note": "No explicit inflation worry expressed; focuses on labor market"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "For me, the decision was a close call, and I would have been comfortable with a small reduction in purchases.",
+   "note": "Personally leaned toward modest tapering at September meeting"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2023-03-03",
+ "source": "corpus/speeches/bowman/20230303a.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "A further consideration is how to construct and communicate an exit strategy to reduce the enlarged balance sheet over time.",
+   "note": "Favors reducing the enlarged balance sheet over time via an exit strategy."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "When appropriately calibrated, lending programs can help promote market functioning but limit the Federal Reserve's overall footprint in financial markets in the longer term.",
+   "note": "Prefers facilities that limit the Fed's long-run footprint in markets."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "A related issue is how to minimize the Fed's footprint and amount of asset purchases needed to restore market functioning.",
+   "note": "Wants to minimize asset purchases and the Fed's footprint, even in crises."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The pandemic experience demonstrated the effectiveness of lending programs designed to serve as backstops to support market functioning and the flow of credit in times of stress.",
+   "note": "Favors short-term, penalty-rate lending backstops over asset purchases for crisis response."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

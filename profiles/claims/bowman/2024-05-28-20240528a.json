@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2024-05-28",
+ "source": "corpus/speeches/bowman/20240528a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "My own view is that the FOMC would likely have benefited from an earlier discussion and decision to begin tapering and subsequently end asset purchases in 2021 given the signs of emerging inflationary pressures.",
+   "note": "Regrets not tapering earlier in 2021 due to inflation signs."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "While a robust and rapid response by the FOMC was appropriate in 2020, I think it is worth asking whether such a robust response for so long was appropriate.",
+   "note": "Questions whether pandemic-era accommodation lasted too long."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Doing so would have allowed the FOMC the option to have begun to tighten monetary policy earlier by raising the target range for the federal funds rate.",
+   "note": "Prefers earlier tightening through rate hikes."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "In my view, it is important to continue to reduce the size of the balance sheet to reach ample reserves as soon as possible and while the economy is still strong.",
+   "note": "Strongly favors faster balance sheet reduction now."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "In light of these conditions, I would have supported either waiting to slow the pace of balance sheet runoff to a later point in time or implementing a more tapered slowing in the pace of runoff.",
+   "note": "Opposed slowing QT runoff pace at the May 2024 decision."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "when the Federal Reserve purchases securities for such purposes, it should communicate that those purchases will be temporary and subsequently unwound when financial market conditions have normalized.",
+   "note": "Wants crisis-era purchases clearly temporary and reversed."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "It will be important to communicate that any future changes to balance sheet runoff do not reflect a change in the FOMC's monetary policy stance.",
+   "note": "Favors clear communication separating runoff from rate stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Policymakers must also consider the risks of \"doing too little\" in balance with the risks of \"doing too much\" as they pursue their monetary policy mandates.",
+   "note": "Balanced view of risks from under- and over-tightening."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
