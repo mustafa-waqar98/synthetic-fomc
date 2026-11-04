@@ -89,3 +89,19 @@ rises with the number of dovish ones. This uses signed returns only after the re
 Same rules as above: OLS with HC1 errors, permutation test within VIX terciles (10,000 shuffles), Holm across H4 and H5, all results reported.
 The same pre-2020 and 2020 onward split is shown for stability only. Meetings without clean intraday data are dropped and counted, not imputed.
 The code is written and frozen before the data is loaded; the test is run once.
+
+### Addendum 2 (2026-11-03, written before any intraday data has been loaded)
+
+Why: the WRDS account is not subscribed to the TAQ millisecond tables from 2018 onward (permission denied for schema taqm_2018), so SPY
+minute bars are not available for the full sample. The ES futures one-minute bars (Databento, ES.v.0) were already downloaded for the FIN552 project and cover June 2010 onward.
+
+Changes to Addendum 1, and nothing else:
+
+- Instrument: ES futures (front contract by volume), not SPY. The release time, windows (R30, RV30, signed return), baseline (the same clock window on the previous
+  60 ordinary days), predictors, tests and decision rules are exactly as in Addendum 1.
+- Sample: meetings from June 2010 onward (about 130), not from 2006.
+- Roll rule: a window is dropped if the futures contract id changes between one minute before the release and 30 minutes after it. The same rule applies to baseline days.
+- Release times: the calendar lists 14:15 for all 2006 to 2012 meetings and marks every time unverified. Before the test is run, `--check-times` compares each listed time with the
+  minute of peak ES volume (volume only, no returns). Any meeting where the two disagree by more than three minutes is reviewed against the Fed's own release timestamp
+  and corrected or dropped. Corrections are made before the test is run and logged here.
+- SPY from WRDS is not used. The code for it stays in the repo, unused.

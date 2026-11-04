@@ -18,3 +18,4 @@ outputs/*
 # licensed intraday data and downloaded prices
 data/events/spy_minutes/
 data/events/prices.csv
+data/events/es_minutes/

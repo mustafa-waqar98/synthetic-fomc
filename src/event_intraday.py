@@ -4,7 +4,7 @@
     python src/event_intraday.py --check-times        which meetings' release time disagrees with the trade-count spike (uses volume only)
     python src/event_intraday.py                      the real test, run once, after the code is frozen in git
 
-Needs data/events/spy_minutes/*.csv (from src/wrds_spy_minutes.py), data/events/fomc_release_times.csv and data/events/prices.csv (for VIX).
+Needs data/events/es_minutes/*.csv (from src/databento_es_minutes.py; Addendum 2) or spy_minutes (src/wrds_spy_minutes.py), data/events/fomc_release_times.csv and data/events/prices.csv (for VIX).
 Nothing before the release is used as an outcome. Prices before the release only serve as the starting price of the window.
 """
 import argparse
@@ -22,22 +22,29 @@ RNG = np.random.default_rng(9)
 M0, M1 = 12 * 60, 15 * 60 + 50            # minute-of-day range pulled
 
 
-def load_minutes():
-    files = sorted((EV / "spy_minutes").glob("spy_minutes_*.csv"))
+def load_minutes(instrument):
+    folder, stem = ("es_minutes", "es_minutes") if instrument == "es" else ("spy_minutes", "spy_minutes")
+    files = sorted((EV / folder).glob(f"{stem}_*.csv"))
     if not files:
-        raise SystemExit("No data/events/spy_minutes/*.csv. Run src/wrds_spy_minutes.py on WRDS and copy the output here.")
+        raise SystemExit(f"No data/events/{folder}/*.csv. For ES run src/databento_es_minutes.py; for SPY run src/wrds_spy_minutes.py.")
     d = pd.concat([pd.read_csv(f) for f in files])
-    px = d.pivot_table(index="date", columns="mn", values="px", aggfunc="last")
-    n = d.pivot_table(index="date", columns="mn", values="n", aggfunc="last")
-    px.index, n.index = pd.to_datetime(px.index), pd.to_datetime(n.index)
     cols = range(M0, M1)
-    return px.reindex(columns=cols).ffill(axis=1), n.reindex(columns=cols)
+    wide = {}
+    for v in ("px", "n") + (("iid",) if "iid" in d.columns else ()):
+        w = d.pivot_table(index="date", columns="mn", values=v, aggfunc="last")
+        w.index = pd.to_datetime(w.index)
+        wide[v] = w.reindex(columns=cols)
+    iid = wide.get("iid")
+    return wide["px"].ffill(axis=1), wide["n"], (iid.ffill(axis=1) if iid is not None else None)
 
 
-def window(px_row, r):
-    """P_k = price at r + k minutes = last bar labelled r+k-1, k = 0..30. Returns (R30 in bp, RV30 in bp, signed ret30 in bp) or None."""
+def window(px_row, r, iid_row=None):
+    """P_k = price at r + k minutes = last bar labelled r+k-1, k = 0..30. Returns (R30 in bp, RV30 in bp, signed ret30 in bp) or None.
+    Windows that span a futures contract roll (instrument id changes) are dropped."""
     p = px_row.loc[r - 1: r + 29].values.astype(float)
     if len(p) != 31 or np.isnan(p).any():
+        return None
+    if iid_row is not None and iid_row.loc[r - 1: r + 29].nunique() != 1:
         return None
     lr = np.diff(np.log(p))
     return abs(np.log(p[-1] / p[0])) * 1e4, np.sqrt((lr ** 2).sum()) * 1e4, np.log(p[-1] / p[0]) * 1e4
@@ -64,7 +71,7 @@ def synthetic(m, cal):
     return pxdf, pd.DataFrame(1, index=days, columns=pxdf.columns)
 
 
-def build(px, m, cal, vix):
+def build(px, m, cal, vix, iid=None):
     cal = cal.assign(date=pd.to_datetime(cal["decision_date"]), r=lambda c: c["release_time"].str.slice(0, 2).astype(int) * 60 + c["release_time"].str.slice(3, 5).astype(int))
     mm = m.merge(cal[["date", "r"]], on="date", how="inner")
     meet = set(mm["date"])
@@ -76,12 +83,12 @@ def build(px, m, cal, vix):
             short += 1
             continue
         i = idx.get_loc(r["date"])
-        w = window(px.iloc[i], int(r["r"]))
+        w = window(px.iloc[i], int(r["r"]), iid.iloc[i] if iid is not None else None)
         base = []
         for j in range(i - 1, max(i - 90, 0), -1):          # previous ordinary days, up to 60
             if idx[j] in meet:
                 continue
-            b = window(px.iloc[j], int(r["r"]))
+            b = window(px.iloc[j], int(r["r"]), iid.iloc[j] if iid is not None else None)
             if b:
                 base.append(b)
             if len(base) == 60:
@@ -128,14 +135,16 @@ def main():
     ap.add_argument("--synthetic", action="store_true")
     ap.add_argument("--check-times", action="store_true")
     ap.add_argument("--perms", type=int, default=10000)
+    ap.add_argument("--instrument", choices=["es", "spy"], default="es", help="es: Databento ES futures (default, Addendum 2); spy: WRDS TAQ")
     a = ap.parse_args()
     m = es.meetings()
     cal = pd.read_csv(EV / "fomc_release_times.csv")
     if a.synthetic:
         px, n = synthetic(m, cal)
+        iid = None
         vix = None
     else:
-        px, n = load_minutes()
+        px, n, iid = load_minutes(a.instrument)
         pr = pd.read_csv(EV / "prices.csv", index_col=0, parse_dates=True)
         vix = pr["vix"]
     if a.check_times:
@@ -144,7 +153,7 @@ def main():
         for b in bad:
             print("  ", b[0], "listed", b[1], "busiest minute", b[2])
         return
-    df, dropped, short = build(px, m, cal, vix)
+    df, dropped, short = build(px, m, cal, vix, iid)
     if a.synthetic:
         df["logvix"] = RNG.normal(3, 0.3, len(df))
     full = tests(df)
