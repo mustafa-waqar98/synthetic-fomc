@@ -1,5 +1,5 @@
 {
- "built": "2026-11-04 11:42",
+ "built": "2026-11-04 11:44",
  "cutoff": "2026-11-03",
  "model": {
   "v4": {
@@ -86,6 +86,7 @@
   "The engines disagree on dissents: v4 expects 1.9, v5 expects 0.9. Treat the dissent view as uncertain."
  ],
  "caveats": [
+  "The history-only model says about an 80% chance of a hike at every meeting this year, including the July and October holds, so it has no signal of its own. Where it lands near the market is not evidence for the market.",
   "Dissent counts did not predict the market reaction in the daily or the intraday test, so the event view uses the decision outcome, not the vote split.",
   "The window between the expiries holds more than the FOMC: with these expiries it also covers the December jobs report and CPI. Closer-in weekly expiries (Dec 8 and 10) would isolate the meeting once they are listed.",
   "Scenario moves come from few meetings, and only a handful of cuts, so the event comparison is rough.",
@@ -93,6 +94,13 @@
   "The model side comes from average realized moves, and markets usually charge more than realized moves (a variance premium). So a 'rich' read is the default, not a finding, until we have a history of implied event moves to calibrate against.",
   "Illustrative only: ignores bid/ask, contract mechanics and intermeeting moves. Not a recommendation."
  ],
+ "expected_hikes": {
+  "v4": 0.42029999999999995,
+  "v5_fused": 0.4851666666666667,
+  "v5_llm_only": 0.33366666666666667,
+  "v5_history_only": 1.3127,
+  "market": 0.795
+ },
  "vix": 17.22,
  "vix_percentile": {
   "2y": 53,

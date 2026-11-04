@@ -128,7 +128,7 @@ def build():
     if abs(e4 - e5) >= 0.5:
         note["flags"].append(f"The engines disagree on dissents: v4 expects {e4:.1f}, v5 expects {e5:.1f}. Treat the dissent view as uncertain.")
     note["caveats"] = [
-        "The history-only model says about an 80% chance of a hike at every meeting this year, including the July and October holds, so it has no signal of its own. Where it lands near the market is not evidence for the market.","
+        "The history-only model says about an 80% chance of a hike at every meeting this year, including the July and October holds, so it has no signal of its own. Where it lands near the market is not evidence for the market.",
         "Dissent counts did not predict the market reaction in the daily or the intraday test, so the event view uses the decision outcome, not the vote split.",
         "The window between the expiries holds more than the FOMC: with these expiries it also covers the December jobs report and CPI. Closer-in weekly expiries (Dec 8 and 10) would isolate the meeting once they are listed.",
         "Scenario moves come from few meetings, and only a handful of cuts, so the event comparison is rough.",
