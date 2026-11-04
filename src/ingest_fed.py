@@ -73,6 +73,31 @@ def split_names(chunk):
     return out
 
 
+def split_clauses(text):
+    """Split a dissent line into one clause per group of dissenters.
+    Clauses are separated by ';' or by ' and ' once the previous clause already has its 'who preferred ...' part.
+    """
+    pieces = re.split(r"(;\s*(?:and\s+)?|,?\s+and\s+)", text)
+    clauses, cur = [], ""
+    i = 0
+    while i < len(pieces):
+        tok = pieces[i]
+        is_sep = i % 2 == 1
+        if is_sep:
+            nxt = pieces[i + 1] if i + 1 < len(pieces) else ""
+            if tok.startswith(";") or (" who " in cur and nxt[:1].isupper()):
+                clauses.append(cur)
+                cur = ""
+            else:
+                cur += tok
+        else:
+            cur += tok
+        i += 1
+    if cur:
+        clauses.append(cur)
+    return clauses
+
+
 def parse_minutes_votes(text):
     """The minutes carry two lines, each on its own line in the extracted text:
       'Voting for this action: A, Chair; B; ...'
@@ -91,9 +116,9 @@ def parse_minutes_votes(text):
             against_text = re.split(r"\. (?:Consistent|The Board|It was agreed)", m.group(1))[0].strip().rstrip(".").strip()
     dissents = []
     if against_text and not against_text.lower().startswith("none"):
-        for piece in against_text.split(";"):
+        for piece in split_clauses(against_text):
             piece = re.sub(r"^\s*and\s+", "", piece.strip())
-            m = re.match(r"(.*?),? who (preferred .*?)\.?$", piece)
+            m = re.match(r"(.*?),? who ((?:preferred|supported) .*?)\.?$", piece)
             who, pref = (m.group(1), m.group(2)) if m else (piece, "")
             for name in split_names(who):
                 dissents.append({"name": name, "preferred": pref})
@@ -109,9 +134,9 @@ def parse_statement_dissents(text):
     m = re.search(r"Voting against (?:the monetary policy action|this action) (?:were|was) (.*?)(?:\. For |\. Implementation|$)", flat)
     out = []
     if m:
-        for piece in m.group(1).split(";"):
+        for piece in split_clauses(m.group(1)):
             piece = re.sub(r"^\s*and\s+", "", piece.strip())
-            mm = re.match(r"(.*?),? who (preferred .*?)\.?$", piece)
+            mm = re.match(r"(.*?),? who ((?:preferred|supported) .*?)\.?$", piece)
             who, pref = (mm.group(1), mm.group(2)) if mm else (piece, "")
             for name in split_names(who):
                 out.append({"name": name, "preferred": pref})
