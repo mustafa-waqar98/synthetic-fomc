@@ -113,6 +113,8 @@ def build():
         note["event_vol"] = out
     if inp.get("vix") is not None:
         note["vix"] = inp["vix"]
+    if inp.get("vix_percentile"):
+        note["vix_percentile"] = inp["vix_percentile"]
     if inp.get("vix9d") is not None:
         note["vix9d"] = inp["vix9d"]
     if inp.get("move_index") is not None:
