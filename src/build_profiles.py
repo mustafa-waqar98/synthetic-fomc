@@ -43,11 +43,29 @@ def load_claims(member, asof):
     return out
 
 
+import re
+
+
+def decision_label(meeting):
+    """hold / hike 25bp / cut 50bp ... read from that meeting's FOMC statement."""
+    f = ROOT / "corpus" / "statements" / f"{meeting}.txt"
+    if not f.exists():
+        return "unknown"
+    t = re.sub(r"\s+", " ", f.read_text(encoding="utf-8"))
+    m = re.search(r"decided to (maintain|raise|lower|leave)", t)
+    if not m:
+        return "unknown"
+    if m.group(1) in ("maintain", "leave"):
+        return "hold"
+    amt = "50bp" if re.search(r"1/2 percentage point", t) else "25bp"
+    return ("hike " if m.group(1) == "raise" else "cut ") + amt
+
+
 def vote_history(member, asof):
     if not VOTES.exists():
-        return {"meetings": 0, "dissents": []}
+        return {"meetings": 0, "dissents": [], "recent": []}
     votes = json.loads(VOTES.read_text())
-    meetings, dissents = 0, []
+    meetings, dissents, seq = 0, [], []
     for d, v in sorted(votes.items()):
         if d >= asof:
             continue
@@ -55,10 +73,12 @@ def vote_history(member, asof):
         if member not in names:
             continue
         meetings += 1
-        for a in v["against"]:
-            if a["name"].split()[-1].lower() == member:
-                dissents.append({"meeting": d, "preferred": a.get("preferred", "")})
-    return {"meetings": meetings, "dissents": dissents}
+        mine = [a for a in v["against"] if a["name"].split()[-1].lower() == member]
+        for a in mine:
+            dissents.append({"meeting": d, "preferred": a.get("preferred", "")})
+        seq.append({"meeting": d, "decision": decision_label(d),
+                    "vote": "dissented" if mine else "voted with the majority"})
+    return {"meetings": meetings, "dissents": dissents, "recent": seq[-6:]}
 
 
 def build(member, asof):

@@ -113,6 +113,10 @@ def short_card(member, asof):
              f"{len(p['votes']['dissents'])} dissents."]
     for d in p["votes"]["dissents"]:
         lines.append(f"  Dissented {d['meeting']}: {d['preferred'] or 'direction not recorded'}")
+    if p["votes"]["recent"]:
+        lines.append("Most recent meetings (decision, and how this member voted):")
+        for r in p["votes"]["recent"]:
+            lines.append(f"  {r['meeting']}: Committee decision {r['decision']}; {r['vote']}")
     for dim in bp.DIMS:
         x = p["dimensions"][dim]
         if x["score"] is None:
