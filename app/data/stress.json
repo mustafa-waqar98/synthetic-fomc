@@ -1,0 +1,206 @@
+{
+ "asof": "2026-12-09",
+ "market_p_hike": 0.795,
+ "run_to_run": [
+  {
+   "file": "2026-12-09_nohedge__02b74e3713.json",
+   "created": "2026-11-03 20:19:10",
+   "cutoff": "2026-11-03",
+   "samples_per_voter": 8,
+   "p_hike": 0.373225,
+   "e_hikes": 0.413225,
+   "e_dissents": 1.893025
+  },
+  {
+   "file": "2026-12-09_nohedge__9ef9ee5b17.json",
+   "created": "2026-11-04 04:01:04",
+   "cutoff": "2026-11-04",
+   "failed": true,
+   "replies_rejected": 72
+  },
+  {
+   "file": "2026-12-09_nohedge__3e0322cd23.json",
+   "created": "2026-11-04 04:07:28",
+   "cutoff": "2026-11-04",
+   "samples_per_voter": 6,
+   "p_hike": 0.343625,
+   "e_hikes": 0.380825,
+   "e_dissents": 1.9136
+  }
+ ],
+ "beta": {
+  "0.0": {
+   "p_hike": 0.36795,
+   "e_hikes": 0.400775,
+   "e_dissents": 1.950925
+  },
+  "0.5": {
+   "p_hike": 0.373225,
+   "e_hikes": 0.413225,
+   "e_dissents": 1.893025
+  },
+  "1.0": {
+   "p_hike": 0.3936,
+   "e_hikes": 0.440425,
+   "e_dissents": 1.859625
+  }
+ },
+ "fusion_weight": {
+  "0.0": {
+   "p_hike": 0.7917083333333333,
+   "e_hikes": 1.2929166666666667,
+   "e_dissents": 1.3605416666666668
+  },
+  "0.25": {
+   "p_hike": 0.7838333333333334,
+   "e_hikes": 1.2552083333333333,
+   "e_dissents": 1.2436666666666667
+  },
+  "0.5": {
+   "p_hike": 0.761875,
+   "e_hikes": 1.1467916666666667,
+   "e_dissents": 1.1458333333333333
+  },
+  "0.75": {
+   "p_hike": 0.6730416666666666,
+   "e_hikes": 0.8389166666666666,
+   "e_dissents": 1.020125
+  },
+  "0.93": {
+   "p_hike": 0.4412083333333333,
+   "e_hikes": 0.46579166666666666,
+   "e_dissents": 0.943375
+  },
+  "1.0": {
+   "p_hike": 0.3415,
+   "e_hikes": 0.32779166666666665,
+   "e_dissents": 0.9199166666666667
+  }
+ },
+ "what_it_takes": {
+  "base_avg_voter_move_steps": 0.5813541666666667,
+  "reaches_market_at": {
+   "t": 1.7000000000000002,
+   "avg_voter_move_steps": 1.1844620432097284,
+   "p_hike": 0.8008,
+   "e_hikes": 1.103075,
+   "e_dissents": 1.284725
+  },
+  "curve": [
+   {
+    "t": 0.0,
+    "avg_voter_move_steps": 0.5813541666666667,
+    "p_hike": 0.373225,
+    "e_hikes": 0.413225,
+    "e_dissents": 1.893025
+   },
+   {
+    "t": 0.30000000000000004,
+    "avg_voter_move_steps": 0.6897584784170289,
+    "p_hike": 0.45075,
+    "e_hikes": 0.51505,
+    "e_dissents": 1.740475
+   },
+   {
+    "t": 0.6000000000000001,
+    "avg_voter_move_steps": 0.7950978431011212,
+    "p_hike": 0.5306,
+    "e_hikes": 0.62645,
+    "e_dissents": 1.59985
+   },
+   {
+    "t": 0.9,
+    "avg_voter_move_steps": 0.8998781850433047,
+    "p_hike": 0.61245,
+    "e_hikes": 0.749725,
+    "e_dissents": 1.4751
+   },
+   {
+    "t": 1.2000000000000002,
+    "avg_voter_move_steps": 1.0056144262443545,
+    "p_hike": 0.690425,
+    "e_hikes": 0.88055,
+    "e_dissents": 1.37905
+   },
+   {
+    "t": 1.5,
+    "avg_voter_move_steps": 1.1127036238509447,
+    "p_hike": 0.759625,
+    "e_hikes": 1.013475,
+    "e_dissents": 1.314575
+   },
+   {
+    "t": 1.8,
+    "avg_voter_move_steps": 1.220256393621519,
+    "p_hike": 0.819575,
+    "e_hikes": 1.146425,
+    "e_dissents": 1.270175
+   },
+   {
+    "t": 2.1,
+    "avg_voter_move_steps": 1.326185849111628,
+    "p_hike": 0.869575,
+    "e_hikes": 1.2738,
+    "e_dissents": 1.2458
+   },
+   {
+    "t": 2.4000000000000004,
+    "avg_voter_move_steps": 1.4277231757853892,
+    "p_hike": 0.90945,
+    "e_hikes": 1.391675,
+    "e_dissents": 1.23145
+   },
+   {
+    "t": 2.7,
+    "avg_voter_move_steps": 1.522166494222822,
+    "p_hike": 0.9391,
+    "e_hikes": 1.499825,
+    "e_dissents": 1.236025
+   },
+   {
+    "t": 3.0,
+    "avg_voter_move_steps": 1.6074647454068522,
+    "p_hike": 0.96065,
+    "e_hikes": 1.594975,
+    "e_dissents": 1.238375
+   }
+  ]
+ },
+ "chair": {
+  "chair": "warsh",
+  "forced": {
+   "hike": {
+    "p_hike": 1.0,
+    "e_hikes": 1.0,
+    "e_dissents": 0.308125
+   },
+   "hold": {
+    "p_hike": 0.036775,
+    "e_hikes": 0.036775,
+    "e_dissents": 2.679575
+   }
+  },
+  "own_reading_p_hike": 0.34625000000000006,
+  "chair_sample_range": [
+   0.30000000000000004,
+   0.37
+  ],
+  "others_mean_p_hike": 0.5926136363636364
+ },
+ "pivotal": {
+  "base_p_hike": 0.373225,
+  "delta_if_voter_forced_to_hike": {
+   "bowman": -2.4999999999997247e-05,
+   "powell": -0.0010749999999999926,
+   "jefferson": -0.005599999999999994,
+   "paulson": -0.006249999999999978,
+   "barr": -0.006749999999999978,
+   "williams": -0.009575,
+   "waller": -0.010224999999999984,
+   "hammack": -0.011574999999999946,
+   "cook": -0.011824999999999974,
+   "kashkari": -0.012024999999999952,
+   "logan": -0.012124999999999997
+  }
+ }
+}

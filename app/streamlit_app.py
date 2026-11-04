@@ -575,3 +575,32 @@ with tabs[5]:
                     "- Speech tone is a weak guide to action in 2026: talk is more hawkish than the votes.\n"
                     "- Reserve Bank presidents' records are thinner than Governors', and transcripts stop in 2020.\n"
                     f"- LLM spend logged by the ledger: ${status['ledger_spend']:.2f} (earlier runs are in the API console).")
+
+    # ---------------------------------------------------------------- stress tests
+    try:
+        sx = load("stress")
+    except Exception:
+        sx = None
+    if sx:
+        section("Stress tests", "Same December forecast, one thing changed at a time. No new AI calls, nothing registered or overwritten")
+        ok = [r for r in sx["run_to_run"] if not r.get("failed")]
+        bad = [r for r in sx["run_to_run"] if r.get("failed")]
+        pct = lambda v: f"{v:.0%}"  # noqa: E731
+        fw, bt = sx["fusion_weight"], sx["beta"]
+        hit = sx["what_it_takes"]["reaches_market_at"]
+        pv = sx["pivotal"]["delta_if_voter_forced_to_hike"]
+        rows = [
+            ["Same prompts, different runs (v4)", " / ".join(pct(r["p_hike"]) for r in ok), f"{len(ok)} runs agree within {100 * (max(r['p_hike'] for r in ok) - min(r['p_hike'] for r in ok)):.0f} points" + (f"; {len(bad)} failed run rejected by the validator" if bad else "")],
+            ["Committee-wide shock 0 / 0.5 / 1.0 (v4)", " / ".join(pct(bt[k]["p_hike"]) for k in ("0.0", "0.5", "1.0")), "Barely matters"],
+            ["Weight on the AI reading, 0 / 50 / 75 / 93 / 100% (v5)", " / ".join(pct(fw[k]["p_hike"]) for k in ("0.0", "0.5", "0.75", "0.93", "1.0")), "The v5 number is very sensitive to this weight"],
+            [f"Chair ({sx['chair']['chair'].title()}) forced to hike / hold", f"{pct(sx['chair']['forced']['hike']['p_hike'])} / {pct(sx['chair']['forced']['hold']['p_hike'])}", f"His own reading is {pct(sx['chair']['own_reading_p_hike'])} for a hike"],
+            ["Any one other voter forced to hike", f"+{max(0, max(pv.values())) * 100:.0f} points at most", "No other single voter moves the decision"],
+        ]
+        if hit:
+            rows.append(["Every voter's reading shifted toward hawkish until it matches the market", f"{sx['what_it_takes']['base_avg_voter_move_steps']:+.1f} to {hit['avg_voter_move_steps']:+.1f} steps", "The average wanted move would have to roughly double (a step is 25bp)"])
+        st.markdown(table(["Test", "P(hike)", "Read"], rows), unsafe_allow_html=True)
+        st.markdown(f"<div class='note'><b>What this says.</b> The decision in the model is mostly the Chair. The AI reads {sx['chair']['chair'].title()} at about "
+                    f"{pct(sx['chair']['own_reading_p_hike'])} for a hike, steadily across its samples ({pct(sx['chair']['chair_sample_range'][0])} to {pct(sx['chair']['chair_sample_range'][1])}), "
+                    f"while the other eleven voters' readings average about {pct(sx['chair']['others_mean_p_hike'])}. "
+                    "So the gap to the market is largely the gap in how the AI reads one person, and the v5 headline depends heavily on how much weight the "
+                    "20-year model gets. Those are the two places to look first when December comes in.</div>", unsafe_allow_html=True)
