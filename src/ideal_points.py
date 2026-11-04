@@ -41,6 +41,8 @@ import build_profiles as bp  # noqa: E402
 
 ROOT = bp.ROOT
 CENTER = False   # re-centering members each sweep inflated the drift estimate in the synthetic test, so it is off
+ERA_SPLIT = "2025-01-01"   # dissent norms are allowed to shift for the current committee (2025 onward)
+S2GAP = 0.25     # noise (variance) in how far a named-size dissent sits from gamma * gap
 CUTS = np.array([-np.inf, -1.5, -0.5, 0.5, 1.5, np.inf])
 SPEECH_DIMS = ["policy_bias", "inflation_concern", "labor_concern"]
 
@@ -75,6 +77,27 @@ def rate_move(text):
         return sign * 4
     if re.search(r"to 0 to 1/4|0 to 1/4 percent", seg):
         return sign * 4
+    return float(sign)
+
+
+def preferred_move(pref):
+    """Rate move a dissenter said they preferred, in 25bp steps; None if it is not about the rate."""
+    t = re.sub(r"\s+", " ", (pref or "").lower())
+    if not t or not re.search(r"federal funds|target range|target for the|basis points|percentage point|rate", t):
+        return None
+    if re.search(r"\b(maintain|leave|keep|no change|unchanged)\b", t) and not re.search(r"\b(raise|lower|increase|reduce|cut)\b", t):
+        return 0.0
+    m = re.search(r"\b(raise|increase|lower|reduce|cut|decrease)\b", t)
+    if not m:
+        return None
+    sign = 1 if m.group(1) in ("raise", "increase") else -1
+    seg = t[m.start(): m.start() + 200]
+    b = re.search(r"(\d+)\s*basis points?", seg)
+    if b:
+        return sign * int(b.group(1)) / 25
+    for frac, n in (("3/4", 3), ("1/2", 2), ("1/4", 1)):
+        if frac in seg:
+            return float(sign * n)
     return float(sign)
 
 
@@ -127,12 +150,18 @@ def build_data(asof, cutoff):
             keys.add((last(n), d))
         for a in v["against"]:
             keys.add((last(a["name"]), d))
-    vote_of = {}
+    vote_of, gap = {}, {}
     for d, v in votes.items():
         for n in v["for"]:
             vote_of[(last(n), d)] = 0
         for a in v["against"]:
             vote_of[(last(a["name"]), d)] = {"hawk": 1, "dove": -1}.get(a.get("direction"), None)
+            pm = preferred_move(a.get("preferred", ""))
+            if pm is not None and d in idx:
+                k = pm - dr[idx[d]]
+                # keep only gaps consistent with the labelled direction
+                if k != 0 and np.sign(k) == {"hawk": 1, "dove": -1}.get(a.get("direction"), 0):
+                    gap[(last(a["name"]), d)] = k
     for who, d in sorted(keys):
         s = trans.get((who, d))
         tlo, thi = (CUTS[s + 2], CUTS[s + 3]) if s is not None else (-np.inf, np.inf)
@@ -143,7 +172,7 @@ def build_data(asof, cutoff):
             continue
         if vote is None and s is None:
             continue
-        obs.append((who, idx[d], tlo, thi, vote))
+        obs.append((who, idx[d], tlo, thi, vote, gap.get((who, d), np.nan)))
         members.add(who)
 
     speech = []     # (member, t, dim, value)
@@ -166,7 +195,9 @@ def build_data(asof, cutoff):
     mi = {m: i for i, m in enumerate(members)}
     O = {"m": np.array([mi[o[0]] for o in obs], int), "t": np.array([o[1] for o in obs], int),
          "tlo": np.array([o[2] for o in obs]), "thi": np.array([o[3] for o in obs]),
-         "vote": np.array([np.nan if o[4] is None else o[4] for o in obs], float)}
+         "vote": np.array([np.nan if o[4] is None else o[4] for o in obs], float),
+         "k": np.array([o[5] for o in obs], float),
+         "era": np.array([int(meetings[o[1]] >= ERA_SPLIT) for o in obs], int)}
     S = {"m": np.array([mi[s[0]] for s in speech], int), "t": np.array([s[1] for s in speech], int),
          "d": np.array([s[2] for s in speech], int), "y": np.array([s[3] for s in speech])}
     first = np.full(len(members), T - 1)
@@ -178,6 +209,7 @@ def build_data(asof, cutoff):
             "first": first, "last": lastt, "asof": asof, "cutoff": cutoff,
             "n_transcript": int(np.isfinite(O["tlo"]).sum() + np.isfinite(O["thi"]).sum() > 0 and
                                 int((np.isfinite(O["tlo"]) | np.isfinite(O["thi"])).sum())),
+            "n_sized": int(np.isfinite(O["k"]).sum()),
             "n_votes": int(np.isfinite(O["vote"]).sum()), "n_dissents": int((np.abs(np.nan_to_num(O["vote"])) == 1).sum()),
             "n_speech": len(speech)}
 
@@ -208,8 +240,8 @@ def ffbs(Y, P, q, m0, C0, rho=1.0, drift=None, rng=None):
     return x
 
 
-def tn(lo, hi, mu, rng):
-    out = truncnorm.rvs(lo - mu, hi - mu, loc=mu, scale=1.0, random_state=rng)
+def tn(lo, hi, mu, rng, sd=1.0):
+    out = truncnorm.rvs((lo - mu) / sd, (hi - mu) / sd, loc=mu, scale=sd, random_state=rng)
     return np.where(np.isfinite(out), out, np.clip(mu, lo, hi))
 
 
@@ -236,8 +268,11 @@ def gibbs(D, iters=3000, burn=1000, thin=5, seed=1, verbose=True):
     u = np.zeros((M, T))
     c = np.zeros(T)
     mv = np.zeros(T)
-    tau = np.full(M, 1.5)
-    mu_tau, s2_tau = np.log(1.5), 0.25
+    era = O.get("era", np.zeros(len(om), int))
+    tau2 = np.full((M, 2), 1.5)          # threshold per member and era (before 2025, from 2025)
+    b = np.zeros(M)
+    mu_tau, s2_tau, delta, s2_e = np.log(1.5), 0.25, 0.0, 0.1
+    tau = tau2[:, 1]
     alpha, lam, om2 = np.zeros(3), np.array([0.6, 0.4, -0.3]), np.ones(3)
     gamma, s2nu, s2u, s2c, rho = 0.5, 0.05, 0.01, 0.3, 0.8
     active = np.zeros((M, T), bool)
@@ -246,7 +281,7 @@ def gibbs(D, iters=3000, burn=1000, thin=5, seed=1, verbose=True):
     active[:, -1] = True
     known = np.arange(T) < T - 1          # the final meeting has no votes yet
 
-    keep = {k: [] for k in ("u_T", "c_T", "tau", "gamma", "s2u", "s2c", "rho", "s2nu", "mu_tau", "s2_tau", "alpha", "lam", "om2")}
+    keep = {k: [] for k in ("u_T", "c_T", "tau", "tau_old", "delta", "gamma", "s2u", "s2c", "rho", "s2nu", "mu_tau", "s2_tau", "alpha", "lam", "om2")}
     acc = {k: np.zeros((M, T)) for k in ("pos", "pos2")}
     acc_c = np.zeros(T)
     acc_c2 = np.zeros(T)
@@ -255,13 +290,18 @@ def gibbs(D, iters=3000, burn=1000, thin=5, seed=1, verbose=True):
     for it in range(iters):
         # 1. z: what each member wanted relative to the decision, inside the band their transcript and vote allow
         mu = u[om, ot] + c[ot] - mv[ot]
-        tm = tau[om]
+        tm = tau2[om, era]
         vlo = np.where(has_vote, np.where(vote == 1, tm, np.where(vote == -1, -np.inf, -tm)), -np.inf)
         vhi = np.where(has_vote, np.where(vote == 1, np.inf, np.where(vote == -1, -tm, tm)), np.inf)
         lo, hi = np.maximum(O["tlo"], vlo), np.minimum(O["thi"], vhi)
         bad = lo >= hi
         lo, hi = np.where(bad, vlo, lo), np.where(bad, vhi, hi)
-        z = tn(lo, hi, mu, rng)
+        # dissents that name the move they wanted (e.g. "a 25bp hike" against a hold) also say how far
+        # z sat from the decision: z = gamma * gap + noise. This ties the latent scale to rate steps.
+        hk = np.isfinite(O["k"])
+        zmu = np.where(hk, (mu + gamma * np.nan_to_num(O["k"]) / S2GAP) / (1 + 1 / S2GAP), mu)
+        zsd = np.where(hk, np.sqrt(1 / (1 + 1 / S2GAP)), 1.0)
+        z = tn(lo, hi, zmu, rng, zsd)
 
         ok = np.abs(lam[S["d"]]) > 0.05
         sv = om2[S["d"]] / lam[S["d"]] ** 2
@@ -304,26 +344,41 @@ def gibbs(D, iters=3000, burn=1000, thin=5, seed=1, verbose=True):
 
         # 5. gamma and nu
         x, y = dr[known], mv[known]
-        p = 1.0 + (x ** 2).sum() / s2nu
-        gamma = max(rng.normal((0.5 + (x * y).sum() / s2nu) / p, 1 / np.sqrt(p)), 0.02)
+        kk, zk = O["k"][hk], z[hk]
+        p = 1.0 + (x ** 2).sum() / s2nu + (kk ** 2).sum() / S2GAP
+        gamma = max(rng.normal((0.5 + (x * y).sum() / s2nu + (kk * zk).sum() / S2GAP) / p, 1 / np.sqrt(p)), 0.02)
         s2nu = inv_gamma(3 + known.sum() / 2, 0.05 + ((y - gamma * x) ** 2).sum() / 2, rng)
 
-        # 6. dissent thresholds (hierarchical)
-        L = np.zeros(M)
-        U = np.full(M, np.inf)
-        yes = has_vote & (vote == 0)
-        np.maximum.at(L, om[yes], np.abs(z[yes]))
-        hd, dd = has_vote & (vote == 1), has_vote & (vote == -1)
-        np.minimum.at(U, om[hd], z[hd])
-        np.minimum.at(U, om[dd], -z[dd])
-        lo_t = np.log(np.maximum(L, 0.05))
-        hi_t = np.log(np.maximum(U, np.exp(lo_t) + 1e-6))
-        sd = np.sqrt(s2_tau)
-        tau = np.exp(truncnorm.rvs((lo_t - mu_tau) / sd, (hi_t - mu_tau) / sd, loc=mu_tau, scale=sd, random_state=rng))
-        lt = np.log(tau)
-        v = 1 / (1 + M / s2_tau)
-        mu_tau = rng.normal(v * (np.log(1.5) + lt.sum() / s2_tau), np.sqrt(v))
-        s2_tau = inv_gamma(3 + M / 2, 0.5 + ((lt - mu_tau) ** 2).sum() / 2, rng)
+        # 6. dissent thresholds, per member and era:  log tau[i, e] = mu + delta * (e is 2025+) + b_i + noise
+        #    b_i is the member's own steadiness (shared across eras), delta the shift in dissent norms
+        for e in (0, 1):
+            L = np.zeros(M)
+            U = np.full(M, np.inf)
+            inera = era == e
+            yes = has_vote & (vote == 0) & inera
+            np.maximum.at(L, om[yes], np.abs(z[yes]))
+            hd, dd = has_vote & (vote == 1) & inera, has_vote & (vote == -1) & inera
+            np.minimum.at(U, om[hd], z[hd])
+            np.minimum.at(U, om[dd], -z[dd])
+            lo_t = np.log(np.maximum(L, 0.05))
+            hi_t = np.log(np.maximum(U, np.exp(lo_t) + 1e-6))
+            mean = mu_tau + delta * e + b
+            sd = np.sqrt(s2_e)
+            tau2[:, e] = np.exp(truncnorm.rvs((lo_t - mean) / sd, (hi_t - mean) / sd, loc=mean, scale=sd, random_state=rng))
+        lt = np.log(tau2)
+        resid = lt - mu_tau - delta * np.array([0, 1])[None, :]
+        pb = 1 / s2_tau + 2 / s2_e
+        b = rng.normal((resid.sum(1) / s2_e) / pb, 1 / np.sqrt(pb))
+        r1 = lt[:, 1] - mu_tau - b
+        pdl = 1 + M / s2_e
+        delta = rng.normal((r1.sum() / s2_e) / pdl, 1 / np.sqrt(pdl))
+        r0 = lt - delta * np.array([0, 1])[None, :] - b[:, None]
+        pm = 1 + 2 * M / s2_e
+        mu_tau = rng.normal((np.log(1.5) + r0.sum() / s2_e) / pm, 1 / np.sqrt(pm))
+        s2_tau = inv_gamma(3 + M / 2, 0.5 + (b ** 2).sum() / 2, rng)
+        e_res = lt - mu_tau - delta * np.array([0, 1])[None, :] - b[:, None]
+        s2_e = inv_gamma(3 + M, 0.2 + (e_res ** 2).sum() / 2, rng)
+        tau = tau2[:, 1]
 
         # 7. speech loadings
         xs = u[S["m"], S["t"]] + c[S["t"]]
@@ -352,6 +407,8 @@ def gibbs(D, iters=3000, burn=1000, thin=5, seed=1, verbose=True):
             keep["u_T"].append(u[:, -1].copy())
             keep["c_T"].append(c[-1])
             keep["tau"].append(tau.copy())
+            keep["tau_old"].append(tau2[:, 0].copy())
+            keep["delta"].append(delta)
             for k, val_ in (("gamma", gamma), ("s2u", s2u), ("s2c", s2c), ("rho", rho), ("s2nu", s2nu),
                             ("mu_tau", mu_tau), ("s2_tau", s2_tau)):
                 keep[k].append(val_)
@@ -365,7 +422,7 @@ def gibbs(D, iters=3000, burn=1000, thin=5, seed=1, verbose=True):
             n_acc += 1
         if verbose and (it + 1) % 500 == 0:
             print(f"  iteration {it + 1}/{iters}  gamma {gamma:.2f}  member drift sd {np.sqrt(s2u):.3f}  "
-                  f"rho {rho:.2f}  median threshold {np.median(tau):.2f}  ({time.time() - t0:.0f}s)")
+                  f"rho {rho:.2f}  median threshold {np.median(tau):.2f}  era shift {delta:+.2f}  ({time.time() - t0:.0f}s)")
     post = {k: np.array(v) for k, v in keep.items()}
     post["u_mean"] = acc["pos"] / n_acc
     post["u_sd"] = np.sqrt(np.maximum(acc["pos2"] / n_acc - post["u_mean"] ** 2, 0))
@@ -402,14 +459,18 @@ def synthetic(seed=3, M=30, T=120):
                     tlo, thi = CUTS[s + 2], CUTS[s + 3]
                 else:
                     tlo, thi = -np.inf, np.inf
-                obs.append((i, t, tlo, thi, vote))
+                kk = np.nan
+                if vote != 0 and rng.random() < 0.5:
+                    kk = float(np.sign(zz) * max(1, round(abs(zz) / gamma)))
+                    zz_obs = zz  # noqa: F841
+                obs.append((i, t, tlo, thi, vote, kk))
             if rng.random() < 0.3:
                 x = u[i, t] + c[t]
                 for k, (a, l) in enumerate([(0.1, 0.7), (0.5, 0.4), (0.2, -0.3)]):
                     speech.append((i, t, k, float(np.clip(np.round(a + l * x + rng.normal(0, 0.6)), -2, 2))))
     O = {"m": np.array([o[0] for o in obs]), "t": np.array([o[1] for o in obs]),
          "tlo": np.array([o[2] for o in obs]), "thi": np.array([o[3] for o in obs]),
-         "vote": np.array([o[4] for o in obs], float)}
+         "vote": np.array([o[4] for o in obs], float), "k": np.array([o[5] for o in obs], float)}
     S = {"m": np.array([s[0] for s in speech]), "t": np.array([s[1] for s in speech]),
          "d": np.array([s[2] for s in speech]), "y": np.array([s[3] for s in speech])}
     D = {"members": [f"m{i}" for i in range(M)], "T": T, "dr": dr, "O": O, "S": S,
@@ -455,7 +516,7 @@ def main():
           f"({D['meetings'][0]} to {D['meetings'][-2]}), {len(D['members'])} people")
     print(f"observations: {len(D['O']['m'])} member-meetings ({D['n_votes']} votes with {D['n_dissents']} dissents of known "
           f"direction, {D['n_transcript']} transcript scores), {D['n_speech']} speech readings")
-    print(f"rate moves found in statements: {int((D['dr'] != 0).sum())}")
+    print(f"rate moves found in statements: {int((D['dr'] != 0).sum())}; dissents that name the size of the move they wanted: {D['n_sized']}")
     post = gibbs(D, iters=args.iters, burn=args.burn)
 
     out = ROOT / "outputs" / "ideal"

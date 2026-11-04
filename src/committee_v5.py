@@ -47,11 +47,11 @@ def load_history(asof):
 
 
 def history_draws(H, members, n_per, rng):
-    """Draws of (want in steps, threshold in steps, nu in steps) for each voter, per posterior draw."""
+    """Per posterior draw: each voter's conviction z0 = u + c_T + e (latent units, relative to no change),
+    their dissent threshold tau (latent), and the common non-rate shock nu (latent)."""
     names = list(H["members"])
     S = len(H["gamma"])
-    g = H["gamma"][:, None]
-    want = np.empty((S, n_per, len(members)))
+    z0 = np.empty((S, n_per, len(members)))
     tau = np.empty((S, len(members)))
     for j, m in enumerate(members):
         if m in names:
@@ -59,16 +59,15 @@ def history_draws(H, members, n_per, rng):
             u, t = H["u_T"][:, i], H["tau"][:, i]
         else:   # no record at all: draw from the population of members
             u = rng.normal(0, 1, S)
-            t = np.exp(rng.normal(H["mu_tau"], np.sqrt(H["s2_tau"])))
-        e = rng.standard_normal((S, n_per))
-        want[:, :, j] = (u[:, None] + H["c_T"][:, None] + e) / g
-        tau[:, j] = t / H["gamma"]
-    nu = rng.normal(0, 1, (S, n_per)) * np.sqrt(H["s2nu"])[:, None] / g
-    return want, tau, nu
+            t = np.exp(rng.normal(H["mu_tau"] + H["delta"], np.sqrt(H["s2_tau"])))
+        z0[:, :, j] = u[:, None] + H["c_T"][:, None] + rng.standard_normal((S, n_per))
+        tau[:, j] = t
+    nu = rng.normal(0, 1, (S, n_per)) * np.sqrt(H["s2nu"])[:, None]
+    return z0, tau, nu
 
 
 def llm_draws(store, members, shape, rng):
-    """Continuous 'wanted move' draws from the elicited action probabilities (mixture over samples)."""
+    """Continuous 'wanted move' draws (25bp steps) from the elicited action probabilities."""
     out = np.empty(shape + (len(members),))
     means, vars_ = {}, {}
     for j, m in enumerate(members):
@@ -83,12 +82,13 @@ def llm_draws(store, members, shape, rng):
     return out, means, vars_
 
 
-def vote(want, tau, nu, chair):
-    """want: (N, M) wanted move in steps, tau: (N, M) thresholds in steps, nu: (N,) common non-rate shock."""
+def vote(want, conv, gamma, tau, nu, chair):
+    """want: (N, M) wanted move in steps. conv: (N, M) latent conviction about the decision that would be
+    at 'no change' (z if the Committee held). Distance from decision a in latent units = conv - gamma*a - nu.
+    A member votes yes on a if that distance is within their threshold tau, or if a is their own preference."""
     N, M = want.shape
     pref = np.clip(np.rint(want), -2, 2).astype(int) + 2
-    # distance from each possible decision, on the scale the thresholds were estimated on
-    dist = want[:, :, None] - STEP[None, None, :] - nu[:, None, None]
+    dist = conv[:, :, None] - gamma[:, None, None] * STEP[None, None, :] - nu[:, None, None]
     support = np.abs(dist) <= tau[:, :, None]
     support |= pref[:, :, None] == np.arange(5)[None, None, :]
     support[:, chair, :] = True
@@ -110,11 +110,13 @@ def vote(want, tau, nu, chair):
 
 
 def run(source, H, store, members, chair, n_per, rng):
-    want_h, tau, nu = history_draws(H, members, n_per, rng)
-    S = want_h.shape[0]
+    z0, tau, nu = history_draws(H, members, n_per, rng)
+    S = z0.shape[0]
+    g = np.broadcast_to(H["gamma"][:, None], (S, n_per))
+    want_h = z0 / g[..., None]
+    weights = {m: 0.0 for m in members}
     if source == "history":
-        want = want_h
-        weights = {m: 0.0 for m in members}
+        want, conv = want_h, z0
     else:
         want_l, lm, lv = llm_draws(store, members, (S, n_per), rng)
         if source == "llm":
@@ -125,21 +127,24 @@ def run(source, H, store, members, chair, n_per, rng):
             w = np.array([hv[j] / (hv[j] + lv[m]) for j, m in enumerate(members)])
             want = (1 - w) * want_h + w * want_l
             weights = dict(zip(members, w.round(3).tolist()))
+        # conviction: the wanted move on the latent scale, plus the member-meeting conviction noise
+        # the history model estimated (e ~ N(0, 1)), which is what makes some members dissent and others not
+        conv = g[..., None] * want + rng.standard_normal(want.shape)
     tau_b = np.broadcast_to(tau[:, None, :], want.shape)
-    dec, dis, pref = vote(want.reshape(-1, len(members)), tau_b.reshape(-1, len(members)), nu.reshape(-1), chair)
+    dec, dis, pref = vote(want.reshape(-1, len(members)), conv.reshape(-1, len(members)), g.reshape(-1),
+                          tau_b.reshape(-1, len(members)), nu.reshape(-1), chair)
     res = mc4.summarize(dec, dis, members)
-    # parameter uncertainty: spread of P(decision) across posterior draws, in 20 groups
     grp = np.array_split(np.arange(S), 20)
     dec_s = dec.reshape(S, n_per)
     dis_s = dis.reshape(S, n_per, -1).sum(-1)
-    gp = np.array([[(dec_s[g] == a).mean() for a in range(5)] + [(dec_s[g] >= 3).mean(), dis_s[g].mean()] for g in grp])
+    gp = np.array([[(dec_s[g_] == a).mean() for a in range(5)] + [(dec_s[g_] >= 3).mean(), dis_s[g_].mean()] for g_ in grp])
     q = lambda col: [float(np.percentile(gp[:, col], 5)), float(np.percentile(gp[:, col], 95))]  # noqa: E731
     res["decision_ci90"] = {a: q(i) for i, a in enumerate(ACTIONS)}
     res["p_hike_ci90"] = q(5)
     res["expected_dissents_ci90"] = q(6)
     pr = pref.reshape(S * n_per, -1)
     res["member_pref"] = {m: {a: float((pr[:, j] == i).mean()) for i, a in enumerate(ACTIONS)} for j, m in enumerate(members)}
-    res["member_tau_steps"] = {m: float(np.median(tau[:, j])) for j, m in enumerate(members)}
+    res["member_tau_latent"] = {m: float(np.median(tau[:, j])) for j, m in enumerate(members)}
     res["llm_weight"] = weights
     return res
 
