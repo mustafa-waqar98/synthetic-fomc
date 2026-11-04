@@ -230,6 +230,8 @@ def main():
     print(f"meeting {args.asof}: {len(members)} voters {members}")
     print(f"context {toks_ctx} tokens, cards avg {sum(toks_card.values()) // len(members)} tokens, pack: {'found' if Path(pack).exists() else 'MISSING'}")
     print(f"estimated cost for {args.runs} runs: ${est:.2f}  (prices ${PRICE_IN}/M in, ${PRICE_OUT}/M out; check them)")
+    if Path(pack).exists() and "__" in Path(pack).read_text():
+        print("WARNING: the data pack still has blanks (__). Fill them from Bloomberg before a real run.")
     if args.dry_run:
         return
     if not args.mock:
