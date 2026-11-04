@@ -86,12 +86,17 @@ def main():
         avg = sum(n_dis) / N
         rate = {mem: sum(1 for r in runs if mem in r["dissenters"]) / N for mem in members}
         ranked = sorted(rate, key=lambda x: -rate[x])
-        hit = len(set(ranked[:len(dis)]) & set(dis)) if dis else None
+        # top-k hits; members tied at the k-th rate all count, and the tie is flagged
+        hit = None
+        if dis:
+            kth = sorted(rate.values(), reverse=True)[len(dis) - 1]
+            top = [mem for mem in rate if rate[mem] >= kth]
+            hit = len(set(top) & set(dis))
         brier = sum((rate[mem] - (1 if mem in dis else 0)) ** 2 for mem in members) / len(members)
         tot["brier"] += brier
         tot["bn"] += 1
         lines.append(f"Dissent: simulated average {avg:.1f} per meeting vs actual {len(dis)}. "
-                     f"Top-{len(dis)} ranked dissenters hit {hit}/{len(dis)} of the real ones. Brier {brier:.3f} "
+                     f"Real dissenters inside the top-{len(dis)} by simulated rate (ties included, so generous): {hit}/{len(dis)}. Brier {brier:.3f} "
                      f"(always saying 'no dissent' scores {len(dis) / len(members):.3f}).")
         lines.append("")
         lines.append("| member | simulated dissent rate | actual |")
