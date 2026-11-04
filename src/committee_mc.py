@@ -42,11 +42,14 @@ BETAS = [0.0, 0.5, 1.0]
 
 
 def load(asof, tag):
-    files = sorted((ROOT / "outputs" / "elicit").glob(f"{asof}{tag}__*.json"), key=lambda f: f.stat().st_mtime)
+    def order(f):   # newest information cutoff first, then creation time (file times are useless after a git checkout)
+        m = json.loads(f.read_text())["meta"]
+        return (m.get("cutoff", ""), m.get("created", ""))
+    files = sorted((ROOT / "outputs" / "elicit").glob(f"{asof}{tag}__*.json"), key=order)
     if not files:
         sys.exit(f"No elicitation found for {asof}{tag}. Run: python src/elicit.py --asof {asof}")
     if len(files) > 1:
-        print(f"note: {len(files)} elicitation files with different input fingerprints; using the newest, {files[-1].name}")
+        print(f"note: {len(files)} elicitation files with different input fingerprints; using the latest cutoff, {files[-1].name}")
     return json.loads(files[-1].read_text()), files[-1].name
 
 
