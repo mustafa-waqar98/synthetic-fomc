@@ -313,8 +313,9 @@ with tabs[0]:
 
     st.markdown(f"<div class='note'><b>Reading it.</b> Both engines lean toward a hold with a meaningful chance of a 25bp hike. "
                 f"The likely dissenters are the same hawks who dissented in July and October, plus Cook. The 20-year model on its own, "
-                f"which has not read this month's data, calls for a hike ({v5h['p_hike']:.0%}): 2026 speeches are far more hawkish than "
-                f"what the Committee has actually done. That gap between talk and action is one of the findings.</div>", unsafe_allow_html=True)
+                f"which has not read this month's data, says a hike ({v5h['p_hike']:.0%}), but it also said about 80% at every 2026 meeting, "
+                f"including the July and October holds, so it carries little signal by itself. The market, at about 80% for a hike, sits well "
+                f"above both engines; the desk note tab shows the gap.</div>", unsafe_allow_html=True)
 
 # ------------------------------------------------------------------ The committee
 with tabs[1]:
