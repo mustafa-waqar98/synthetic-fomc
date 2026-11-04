@@ -178,6 +178,7 @@ EVIDENCE ON {name} (built only from public statements and votes before the meeti
 
 A_FORMAT = """Reply with JSON only and nothing else: {"preferred":"<one option>","confidence":<0 to 1>,"rationale":"<max 40 words: the likely reasoning, tied to their stated views>","would_change_mind":"<max 20 words>"}"""
 B_FORMAT = """Forecast what the Chair will propose to the Committee: the action the Chair believes the Committee can support, given where everyone stands. Reply with JSON only and nothing else: {"proposal":"<one option>","reason":"<max 30 words>"}"""
+B_FORMAT_V2 = """Forecast what the Chair will propose to the Committee. A Chair wants a proposal that a majority of the voting members will support, and rarely puts forward an action that most voters oppose, because a proposal that loses the vote costs the Chair credibility. At the same time, the Chair has real influence and weighs their own stated reasoning. Use the head count above together with the Chair's own record. Reply with JSON only and nothing else: {"proposal":"<one option>","reason":"<max 30 words>"}"""
 C_FORMAT = """Forecast this member's vote on the proposal. Reply with JSON only and nothing else: {"vote":"support" or "dissent","preferred_if_dissent":"<one option, or null if you support>","reason":"<max 25 words>"}"""
 
 
@@ -185,7 +186,7 @@ def clean(opt):
     return opt if opt in ACTIONS else None
 
 
-def run_once(i, asof, members, ctx, cards, model, mock, prior=''):
+def run_once(i, asof, members, ctx, cards, model, mock, prior='', variant='v2'):
     rng = random.Random(i)
     chair = "warsh" if "warsh" in members else members[0]
     # A. independent preferences
@@ -204,12 +205,15 @@ def run_once(i, asof, members, ctx, cards, model, mock, prior=''):
         A[m] = res
     # B. chair proposal
     tally = "\n".join(f"- {FULL[m]}: {A[m]['preferred']} ({A[m].get('rationale', '')})" for m in members if m != chair)
+    if variant == "v2":
+        counts = Counter(A[m]["preferred"] for m in members)
+        tally += "\nHead count of preferred actions (all voters including the Chair): " + ", ".join(f"{k}: {v}" for k, v in counts.most_common())
     if mock:
         c = Counter(a["preferred"] for a in A.values()).most_common(1)[0][0]
         proposal = c
     else:
         sysmsg = PERSONA.format(name=FULL[chair], role=ROLES[chair], asof=asof, card=cards[chair][0])
-        res = api(sysmsg, ctx + f"\nThe Chair's own preferred action (forecast above): {A[chair]['preferred']}.\nWhere the others stand:\n{tally}\n\n" + B_FORMAT, model)
+        res = api(sysmsg, ctx + f"\nThe Chair's own preferred action (forecast above): {A[chair]['preferred']}.\nWhere the others stand:\n{tally}\n\n" + (B_FORMAT_V2 if variant == "v2" else B_FORMAT), model)
         if not res or not clean(res.get("proposal")):
             return None
         proposal = res["proposal"]
@@ -249,6 +253,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--mock", action="store_true")
     ap.add_argument("--no-dissent-prior", action="store_true", help="ablation: do not tell the agents the dissent base rate")
+    ap.add_argument("--variant", default="v2", choices=["v1", "v2"], help="v2 = Chair sees the head count and aims for a majority; v1 = original")
     args = ap.parse_args()
 
     pack = args.pack or str(ROOT / "data" / "packs" / f"{args.asof}.md")
@@ -275,7 +280,7 @@ def main():
             sys.exit("No ANTHROPIC_API_KEY in .env")
 
     prior = "" if args.no_dissent_prior else dissent_prior(args.asof)
-    tag = "_nopriors" if args.no_dissent_prior else ""
+    tag = ("_nopriors" if args.no_dissent_prior else "") + ("_v2" if args.variant == "v2" else "")
     out = ROOT / "outputs" / f"sim_{args.asof}{tag}{'_mock' if args.mock else ''}.jsonl"
     out.parent.mkdir(exist_ok=True)
     done = set()
@@ -287,7 +292,7 @@ def main():
     def job(i):
         if spent["stop"]:
             return None
-        r = run_once(i, args.asof, members, ctx, cards, args.model, args.mock, prior)
+        r = run_once(i, args.asof, members, ctx, cards, args.model, args.mock, prior, args.variant)
         if r:
             with lock:
                 with out.open("a") as f:
