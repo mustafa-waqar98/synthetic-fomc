@@ -1,0 +1,344 @@
+{
+  "2025-01-29": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Susan M. Collins",
+      "Lisa D. Cook",
+      "Austan D. Goolsbee",
+      "Philip N. Jefferson",
+      "Adriana D. Kugler",
+      "Alberto G. Musalem",
+      "Jeffrey R. Schmid",
+      "Christopher J. Waller"
+    ],
+    "against": [],
+    "source": "minutes"
+  },
+  "2025-03-19": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Susan M. Collins",
+      "Lisa D. Cook",
+      "Austan D. Goolsbee",
+      "Philip N. Jefferson",
+      "Adriana D. Kugler",
+      "Alberto G. Musalem",
+      "Jeffrey R. Schmid"
+    ],
+    "against": [
+      {
+        "name": "Christopher J. Waller",
+        "preferred": ""
+      }
+    ],
+    "source": "minutes"
+  },
+  "2025-05-07": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Susan M. Collins",
+      "Lisa D. Cook",
+      "Austan D. Goolsbee",
+      "Philip N. Jefferson",
+      "Neel Kashkari",
+      "Adriana D. Kugler",
+      "Alberto G. Musalem",
+      "Christopher J. Waller"
+    ],
+    "against": [],
+    "source": "minutes"
+  },
+  "2025-06-18": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Susan M. Collins",
+      "Lisa D. Cook",
+      "Austan D. Goolsbee",
+      "Philip N. Jefferson",
+      "Adriana D. Kugler",
+      "Alberto G. Musalem",
+      "Jeffrey R. Schmid",
+      "Christopher J. Waller"
+    ],
+    "against": [],
+    "source": "minutes"
+  },
+  "2025-07-30": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Susan M. Collins",
+      "Lisa D. Cook",
+      "Austan D. Goolsbee",
+      "Philip N. Jefferson",
+      "Alberto G. Musalem",
+      "Jeffrey R. Schmid"
+    ],
+    "against": [
+      {
+        "name": "Michelle W. Bowman",
+        "preferred": ""
+      },
+      {
+        "name": "Christopher J. Waller",
+        "preferred": ""
+      }
+    ],
+    "source": "minutes"
+  },
+  "2025-09-17": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Susan M. Collins",
+      "Lisa D. Cook",
+      "Austan D. Goolsbee",
+      "Philip N. Jefferson",
+      "Alberto G. Musalem",
+      "Jeffrey R. Schmid",
+      "Christopher J. Waller"
+    ],
+    "against": [
+      {
+        "name": "Stephen I. Miran",
+        "preferred": ""
+      }
+    ],
+    "source": "minutes"
+  },
+  "2025-10-29": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Susan M. Collins",
+      "Lisa D. Cook",
+      "Austan D. Goolsbee",
+      "Philip N. Jefferson",
+      "Alberto G. Musalem",
+      "Christopher J. Waller"
+    ],
+    "against": [
+      {
+        "name": "Stephen I. Miran",
+        "preferred": "preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting"
+      },
+      {
+        "name": "Jeffrey R. Schmid",
+        "preferred": "preferred no change to the target range for the federal funds rate at this meeting"
+      }
+    ],
+    "source": "minutes"
+  },
+  "2025-12-10": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Susan M. Collins",
+      "Lisa D. Cook",
+      "Philip N. Jefferson",
+      "Alberto G. Musalem",
+      "Christopher J. Waller"
+    ],
+    "against": [
+      {
+        "name": "Stephen I. Miran",
+        "preferred": "preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting"
+      },
+      {
+        "name": "Austan D. Goolsbee",
+        "preferred": "preferred no change to the target range for the federal funds rate at this meeting"
+      },
+      {
+        "name": "Jeffrey R. Schmid",
+        "preferred": "preferred no change to the target range for the federal funds rate at this meeting"
+      }
+    ],
+    "source": "minutes"
+  },
+  "2026-01-28": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Lisa D. Cook",
+      "Beth M. Hammack",
+      "Philip N. Jefferson",
+      "Neel Kashkari",
+      "Lorie K. Logan",
+      "Anna Paulson"
+    ],
+    "against": [
+      {
+        "name": "Stephen I. Miran",
+        "preferred": ""
+      },
+      {
+        "name": "Christopher J. Waller",
+        "preferred": ""
+      }
+    ],
+    "source": "minutes"
+  },
+  "2026-03-18": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Lisa D. Cook",
+      "Beth M. Hammack",
+      "Philip N. Jefferson",
+      "Neel Kashkari",
+      "Lorie K. Logan",
+      "Anna Paulson",
+      "Christopher J. Waller"
+    ],
+    "against": [
+      {
+        "name": "Stephen I. Miran",
+        "preferred": ""
+      }
+    ],
+    "source": "minutes"
+  },
+  "2026-04-29": {
+    "for": [
+      "Jerome H. Powell",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Lisa D. Cook",
+      "Philip N. Jefferson",
+      "Anna Paulson",
+      "Christopher J. Waller"
+    ],
+    "against": [
+      {
+        "name": "Stephen I. Miran",
+        "preferred": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting"
+      },
+      {
+        "name": "Beth M. Hammack",
+        "preferred": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time"
+      },
+      {
+        "name": "Neel Kashkari",
+        "preferred": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time"
+      },
+      {
+        "name": "Lorie K. Logan",
+        "preferred": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time"
+      }
+    ],
+    "source": "minutes"
+  },
+  "2026-06-17": {
+    "for": [
+      "Kevin Warsh",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Lisa D. Cook",
+      "Beth M. Hammack",
+      "Philip N. Jefferson",
+      "Neel Kashkari",
+      "Lorie K. Logan",
+      "Anna Paulson",
+      "Jerome H. Powell",
+      "Christopher J. Waller"
+    ],
+    "against": [],
+    "source": "minutes"
+  },
+  "2026-07-29": {
+    "for": [
+      "Kevin Warsh",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Lisa D. Cook",
+      "Philip N. Jefferson",
+      "Anna Paulson",
+      "Jerome H. Powell",
+      "Christopher J. Waller"
+    ],
+    "against": [
+      {
+        "name": "Beth M. Hammack",
+        "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting"
+      },
+      {
+        "name": "Neel Kashkari",
+        "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting"
+      },
+      {
+        "name": "Lorie K. Logan",
+        "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting"
+      }
+    ],
+    "source": "minutes"
+  },
+  "2026-09-16": {
+    "for": [
+      "Kevin Warsh",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Lisa D. Cook",
+      "Beth M. Hammack",
+      "Philip N. Jefferson",
+      "Neel Kashkari",
+      "Lorie K. Logan",
+      "Anna Paulson",
+      "Jerome H. Powell",
+      "Christopher J. Waller"
+    ],
+    "against": [],
+    "source": "minutes"
+  },
+  "2026-10-28": {
+    "for": [
+      "Kevin Warsh",
+      "John C. Williams",
+      "Michael S. Barr",
+      "Michelle W. Bowman",
+      "Philip N. Jefferson",
+      "Neel Kashkari",
+      "Lorie K. Logan",
+      "Anna Paulson",
+      "Jerome H. Powell",
+      "Christopher J. Waller"
+    ],
+    "against": [
+      {
+        "name": "Lisa D. Cook",
+        "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting"
+      },
+      {
+        "name": "Beth M. Hammack",
+        "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting"
+      }
+    ],
+    "source": "statement dissenters + previous meeting roster (minutes not out yet)"
+  }
+}
