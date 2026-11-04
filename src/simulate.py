@@ -98,6 +98,10 @@ def context(asof, pack_path):
         chair = " ".join(ec.chair_only(pc.read_text(encoding="utf-8")).split()[:700])
     pack = Path(pack_path).read_text(encoding="utf-8") if pack_path and Path(pack_path).exists() else \
         "(No data pack supplied. Rely on the last statement and the profile.)"
+    auto = ROOT / "data" / "packs" / "auto" / f"{asof}.md"
+    if auto.exists():
+        # numbers come from the point-in-time file, so drop the unfilled "__" lines from the hand pack
+        pack = "\n".join(l for l in pack.splitlines() if "__" not in l) + "\n\n" + auto.read_text(encoding="utf-8")
     return (f"MEETING DATE: {asof}\n\n=== DATA AND NEWS KNOWN BEFORE THE MEETING ===\n{pack}\n\n"
             f"=== LAST FOMC STATEMENT ({st.stem if st else 'n/a'}) ===\n{statement}\n\n"
             f"=== OPENING OF THE CHAIR'S LAST PRESS CONFERENCE ({pc.stem if pc else 'n/a'}) ===\n{chair}\n")
@@ -255,7 +259,8 @@ def main():
     print(f"meeting {args.asof}: {len(members)} voters {members}")
     print(f"context {toks_ctx} tokens, cards avg {sum(toks_card.values()) // len(members)} tokens, pack: {'found' if Path(pack).exists() else 'MISSING'}")
     print(f"estimated cost for {args.runs} runs: ${est:.2f}  (prices ${PRICE_IN}/M in, ${PRICE_OUT}/M out; check them)")
-    if Path(pack).exists() and "__" in Path(pack).read_text():
+    auto_exists = (ROOT / "data" / "packs" / "auto" / f"{args.asof}.md").exists()
+    if Path(pack).exists() and "__" in Path(pack).read_text() and not auto_exists:
         print("WARNING: the data pack still has blanks (__). Fill them from Bloomberg before a real run.")
     if args.dry_run:
         return
