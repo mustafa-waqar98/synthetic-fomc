@@ -74,6 +74,9 @@ def main():
     if not key:
         sys.exit("No FRED_API_KEY in .env")
     OUT.mkdir(parents=True, exist_ok=True)
+    if args.drift_repo and not (Path(args.drift_repo) / "data" / "raw" / "daily_series" / "dev" / "crsp_sp500.csv").exists():
+        print("The drift repo folder does not have the CRSP/CBOE files; downloading everything instead.")
+        args.drift_repo = None
     if args.drift_repo:
         sp, vix = from_drift_repo(args.drift_repo)
         vix = vix.combine_first(fred("VIXCLS", key))        # FRED fills any days the CBOE file lacks
