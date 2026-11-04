@@ -46,14 +46,40 @@ def sp500():
     return close.rename("sp")
 
 
+def from_drift_repo(repo):
+    """S&P returns (CRSP) and VIX (CBOE) already cleaned in the pre-FOMC drift repo, read as raw prices only.
+    CRSP stops at 2024-12-31, so later days come from Stooq/Yahoo returns."""
+    base = Path(repo) / "data" / "raw" / "daily_series"
+    ret, vix = [], []
+    for part in ("dev", "holdout"):
+        c = pd.read_csv(base / part / "crsp_sp500.csv", parse_dates=["date"]).set_index("date")["sprtrn"]
+        v = pd.read_csv(base / part / "cboe_vix.csv", parse_dates=["date"]).set_index("date")["vix"]
+        ret.append(c)
+        vix.append(v)
+    ret, vix = pd.concat(ret).sort_index(), pd.concat(vix).sort_index()
+    ext = sp500().pct_change().dropna()
+    ret = pd.concat([ret, ext[ext.index > ret.index[-1]]])
+    level = (1 + ret).cumprod() * 1000
+    return level.rename("sp"), vix.rename("vix")
+
+
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--drift-repo", help="path to your pre-fomc-drift checkout; reuse its CRSP S&P and CBOE VIX files")
+    args = ap.parse_args()
     from dotenv import load_dotenv
     load_dotenv(ROOT / ".env")
     key = os.getenv("FRED_API_KEY")
     if not key:
         sys.exit("No FRED_API_KEY in .env")
     OUT.mkdir(parents=True, exist_ok=True)
-    df = pd.concat([fred("VIXCLS", key).rename("vix"), fred("DGS2", key).rename("dgs2"), fred("DGS10", key).rename("dgs10"), sp500()], axis=1)
+    if args.drift_repo:
+        sp, vix = from_drift_repo(args.drift_repo)
+        vix = vix.combine_first(fred("VIXCLS", key))        # FRED fills any days the CBOE file lacks
+        df = pd.concat([vix.rename("vix"), fred("DGS2", key).rename("dgs2"), fred("DGS10", key).rename("dgs10"), sp], axis=1)
+    else:
+        df = pd.concat([fred("VIXCLS", key).rename("vix"), fred("DGS2", key).rename("dgs2"), fred("DGS10", key).rename("dgs10"), sp500()], axis=1)
     df = df.dropna(subset=["vix", "dgs2", "sp"]).sort_index()
     df.index.name = "date"
     df.to_csv(OUT / "prices.csv")
