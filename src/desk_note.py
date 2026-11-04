@@ -120,10 +120,13 @@ def build():
     hv = ROOT / "data" / "human_view.json"
     if hv.exists():                       # the analyst's own registered view, shown next to the engines (never fed into them)
         h = json.loads(hv.read_text())
-        hp = clean_probs(h["probs"])
-        note["human"] = {"name": h.get("name", "Analyst"), "probs": hp, "registered": h.get("registered"), "source": h.get("source"),
-                         "expected_hikes": eh(hp)}
-        note["expected_hikes"]["human"] = eh(hp)
+        entry = {"name": h.get("name", "Analyst"), "registered": h.get("registered"), "source": h.get("source"), "call": h.get("call")}
+        if h.get("probs"):
+            hp = clean_probs(h["probs"])
+            entry["probs"] = hp
+            entry["expected_hikes"] = eh(hp)
+            note["expected_hikes"]["human"] = eh(hp)
+        note["human"] = entry
     if inp.get("vix") is not None:
         note["vix"] = inp["vix"]
     if inp.get("vix_percentile"):
