@@ -1,0 +1,45 @@
+# Reserve Bank presidents: seed URLs (found by search) and listing pages to crawl.
+# Format:  last<TAB>url           a page to download
+#          LIST<TAB>last<TAB>listing url<TAB>regex for links to follow
+# Lines starting with # are ignored.
+
+hammack	https://www.clevelandfed.org/collections/speeches/2026/sp-20260602-it-takes-two-to-make-an-economy-go-right
+hammack	https://www.clevelandfed.org/collections/speeches/2026/sp-20261012-trimming-the-sails-communicating-my-reaction-function
+hammack	https://www.clevelandfed.org/collections/speeches/2026/sp-20260501-statement-regarding-april-fomc-meeting-vote
+hammack	https://www.clevelandfed.org/collections/speeches/2026/sp-20260210-recipe-for-a-thriving-us-economy
+hammack	https://www.clevelandfed.org/-/media/project/clevelandfedtenant/clevelandfedsite/collections/speeches/sp-20260306-on-the-safe-haven-status-of-the-dollar.pdf
+
+logan	https://www.dallasfed.org/news/speeches/logan/2026/lkl260210
+logan	https://www.dallasfed.org/news/speeches/logan/2026/lkl260402
+logan	https://www.dallasfed.org/news/releases/2026/nr260501dissent
+logan	https://www.dallasfed.org/news/speeches/logan/2026/lkl260527
+logan	https://www.dallasfed.org/news/speeches/logan/2026/lkl260603
+logan	https://www.dallasfed.org/news/speeches/logan/2026/lkl260709
+logan	https://www.dallasfed.org/news/speeches/logan/2026/lkl260716
+logan	https://www.dallasfed.org/news/speeches/logan/2026/lkl261001
+logan	https://www.dallasfed.org/news/speeches/logan/2026/lkl261030
+
+kashkari	https://www.minneapolisfed.org/article/2026/statement-on-my-fomc-dissent
+kashkari	https://www.minneapolisfed.org/article/2026/why-i-dissented
+kashkari	https://www.minneapolisfed.org/article/2025/three-questions
+kashkari	https://www.minneapolisfed.org/speeches/2026/neel-kashkari-at-2026-bank-of-korea-international-conference
+kashkari	https://www.minneapolisfed.org/speeches/2026/neel-kashkari-at-the-aspen-ideas-festival-2026
+kashkari	https://www.minneapolisfed.org/speeches/2025/neel-kashkari-remarks-at-the-bank-of-japans-institute-for-monetary-and-economic-studies-conference
+
+williams	https://www.newyorkfed.org/newsevents/speeches/2026/wil260112
+williams	https://www.newyorkfed.org/newsevents/speeches/2026/wil260303
+williams	https://www.newyorkfed.org/newsevents/speeches/2026/wil260330
+williams	https://www.newyorkfed.org/newsevents/speeches/2026/wil260416
+williams	https://www.newyorkfed.org/newsevents/speeches/2026/wil260504
+williams	https://www.newyorkfed.org/newsevents/speeches/2026/wil260715
+williams	https://www.newyorkfed.org/newsevents/speeches/2026/wil260929
+
+paulson	https://www.philadelphiafed.org/the-economy/monetary-policy/251013-economic-outlook
+paulson	https://www.philadelphiafed.org/the-economy/monetary-policy/260327-macroeconomics-and-monetary-policy-conference
+paulson	https://www.philadelphiafed.org/the-economy/monetary-policy/260519-2026-financial-markets-conference
+paulson	https://www.philadelphiafed.org/-/media/FRBP/Assets/Institutional/speeches/paulson/2026/260103-ASSA-Thoughts-on-the-US-Economy.pdf
+paulson	https://www.philadelphiafed.org/-/media/FRBP/Assets/Institutional/speeches/paulson/2026/260924-fintech-speech.pdf
+
+LIST	logan	https://www.dallasfed.org/news/speeches/logan	/news/speeches/logan/202[56]/lkl\d{6}
+LIST	williams	https://www.newyorkfed.org/newsevents/speeches	/newsevents/speeches/202[56]/wil\d{6}
+LIST	hammack	https://www.clevelandfed.org/collections/speeches	/collections/speeches/202[56]/sp-\d{8}-[a-z0-9-]+
