@@ -152,7 +152,12 @@ def call_model(client, model, text, who, date, mock):
                     break          # retrying will not help
                 time.sleep(3 * (attempt + 1))
                 continue
-            raw = r.json()["content"][0]["text"]
+            body = r.json()
+            raw = "".join(blk.get("text", "") for blk in body.get("content", []) if blk.get("type") == "text")
+            if not raw.strip():
+                err = f"no text in reply (stop_reason={body.get('stop_reason')}, blocks={[b.get('type') for b in body.get('content', [])]})"
+                time.sleep(2 * (attempt + 1))
+                continue
             a, b = raw.find("{"), raw.rfind("}")
             return json.loads(raw[a:b + 1])
         except Exception as e:
