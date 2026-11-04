@@ -11,3 +11,6 @@ outputs/*
 !outputs/elicit/
 !outputs/spend_ledger.jsonl
 !outputs/.gitkeep
+
+# macOS / iCloud sync duplicates ("file 2.txt")
+* 2.*

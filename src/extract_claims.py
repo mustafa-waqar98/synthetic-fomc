@@ -92,14 +92,23 @@ def header_date(text, fallback):
     return m.group(1) if m else fallback
 
 
+def is_copy(path):
+    """macOS / iCloud sync conflicts create 'name 2.txt' copies; never treat them as new documents."""
+    return " " in path.stem
+
+
 def list_docs(members):
     docs = []
     for d in sorted((CORPUS / "speeches").glob("*/*.txt")):
+        if is_copy(d):
+            continue
         who = d.parent.name
         m = re.match(r"(\d{4})(\d{2})(\d{2})", d.stem)
         if who in members and m:
             docs.append((who, f"{m.group(1)}-{m.group(2)}-{m.group(3)}", d, "speech"))
     for d in sorted((CORPUS / "bank").glob("*/*.txt")):
+        if is_copy(d):
+            continue
         who = d.parent.name
         if who in members:
             text = d.read_text(encoding="utf-8")
