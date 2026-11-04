@@ -22,11 +22,18 @@ ROOT = Path(__file__).resolve().parent.parent
 API = "https://api.stlouisfed.org/fred/series/observations"
 
 
-def observations(series, known_on, key, start="2024-01-01", session=requests):
-    """Observations of a series as known on a date. Returns list of (date, float)."""
-    r = session.get(API, params={"series_id": series, "api_key": key, "file_type": "json",
-                                 "realtime_start": known_on, "realtime_end": known_on,
-                                 "observation_start": start}, timeout=40)
+def observations(series, known_on, key, start="2024-01-01", session=requests, vintage=True):
+    """Observations of a series as known on a date. Returns list of (date, float).
+
+    vintage=True asks ALFRED for the data as it stood on that date (for revised economic series).
+    vintage=False is for market prices, which are never revised: plain FRED, cut off at the date.
+    """
+    params = {"series_id": series, "api_key": key, "file_type": "json", "observation_start": start}
+    if vintage:
+        params.update({"realtime_start": known_on, "realtime_end": known_on})
+    else:
+        params["observation_end"] = known_on
+    r = session.get(API, params=params, timeout=40)
     if r.status_code != 200:
         raise RuntimeError(f"{series}: HTTP {r.status_code} {r.text[:150]}")
     out = []
@@ -98,7 +105,8 @@ def build(meeting, known_on, key, session=requests):
 
     def market(series, name, fmt="{:.2f}"):
         def f():
-            o = observations(series, known_on, key, start=(date.fromisoformat(known_on) - timedelta(days=60)).isoformat(), session=session)
+            o = observations(series, known_on, key, start=(date.fromisoformat(known_on) - timedelta(days=60)).isoformat(),
+                             session=session, vintage=False)
             d, v = o[-1]
             extra = ""
             if series in ("SP500", "DCOILWTICO"):
