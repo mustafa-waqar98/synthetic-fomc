@@ -197,6 +197,14 @@ with desk:
         else:
             kpi(c, "P(hike), market", "waiting", "needs WIRP from Bloomberg", MUTED)
             kpi(d, "Hike spread edge", "waiting", "needs the market probability", MUTED)
+        eh_ = dn.get("expected_hikes")
+        if eh_ and eh_.get("market") is not None:
+            section("Expected size of the move", "Expected number of 25bp hikes. WIRP reports this directly, so it is the cleanest comparison")
+            a, b, c, d = st.columns(4)
+            kpi(a, "Market (WIRP)", f"{eh_['market']:+.2f}", "25bp hikes priced for Dec 9", ORANGE)
+            kpi(b, "v4", f"{eh_['v4']:+.2f}", "LLM per-voter + committee simulation", BLUE)
+            kpi(c, "v5 fused", f"{eh_['v5_fused']:+.2f}", "LLM readings + 20-year model", AQUA)
+            kpi(d, "20-year model alone", f"{eh_['v5_history_only']:+.2f}", "predicted a hike at every 2026 meeting, so it carries little signal", MUTED)
         section("Model vs market", "Probability of each December outcome")
         fig = go.Figure()
         labels = [l for _, l in OUTS]
