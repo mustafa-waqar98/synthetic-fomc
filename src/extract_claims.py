@@ -226,7 +226,7 @@ def main():
     client = None
     if not args.mock:
         from dotenv import load_dotenv
-        load_dotenv(ROOT / ".env")
+        load_dotenv(ROOT / ".env", override=True)
         if not os.getenv("ANTHROPIC_API_KEY"):
             sys.exit("No ANTHROPIC_API_KEY found in .env")
         client = os.getenv("ANTHROPIC_API_KEY")   # passed through as the API key

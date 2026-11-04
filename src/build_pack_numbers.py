@@ -57,7 +57,7 @@ def build(meeting, known_on, key, session=requests):
         try:
             lines.append(fn())
         except Exception as e:
-            lines.append(f"- {label}: unavailable ({str(e)[:80]})")
+            lines.append(f"- {label}: unavailable ({str(e)[:300]})")
 
     def infl(series, name):
         def f():
@@ -124,7 +124,7 @@ def main():
     args = ap.parse_args()
     known_on = args.known_on or (date.fromisoformat(args.meeting) - timedelta(days=1)).isoformat()
     from dotenv import load_dotenv
-    load_dotenv(ROOT / ".env")
+    load_dotenv(ROOT / ".env", override=True)
     key = os.getenv("FRED_API_KEY")
     if not key:
         sys.exit("No FRED_API_KEY in .env. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html")
