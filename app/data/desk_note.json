@@ -1,5 +1,5 @@
 {
- "built": "2026-11-04 11:30",
+ "built": "2026-11-04 11:35",
  "cutoff": "2026-11-03",
  "model": {
   "v4": {
@@ -50,13 +50,44 @@
   "v4_edge_bp": -10.370000000000001,
   "v5_edge_bp": -8.440833333333334
  },
- "event_vol": null,
+ "event_vol": {
+  "asof": "2026-11-04",
+  "market_move_pct": 1.3896509860442288,
+  "market_straddle_pct": 1.1087810666691682,
+  "market_move_low_pct": 0.3999597450766254,
+  "scenario_excess_bp": {
+   "hold": 10.916931078784907,
+   "hike": 34.17784553536369,
+   "cut": 8.46883106547229
+  },
+  "scenario_n": {
+   "hold": 136,
+   "hike": 20,
+   "cut": 8
+  },
+  "expiries": [
+   "2026-11-30",
+   "2026-12-18",
+   "2026-12-31"
+  ],
+  "forward_vol_pct": 14.788699427915592,
+  "v4": {
+   "model_move_pct": 0.6949937511151874,
+   "ratio": 0.5001210793895465
+  },
+  "v5": {
+   "model_move_pct": 0.7283858930526234,
+   "ratio": 0.5241502365468338
+  },
+  "read": "no clear gap"
+ },
  "flags": [
   "Both engines put the chance of a hike below the market by at least 10%.",
   "The engines disagree on dissents: v4 expects 1.9, v5 expects 0.9. Treat the dissent view as uncertain."
  ],
  "caveats": [
   "Dissent counts did not predict the market reaction in the daily or the intraday test, so the event view uses the decision outcome, not the vote split.",
+  "The window between the expiries holds more than the FOMC: with these expiries it also covers the December jobs report and CPI. Closer-in weekly expiries (Dec 8 and 10) would isolate the meeting once they are listed.",
   "Scenario moves come from few meetings, and only a handful of cuts, so the event comparison is rough.",
   "The market beat the model on past decisions, mostly in September, so a gap to WIRP is a question to check, not a trade.",
   "The model side comes from average realized moves, and markets usually charge more than realized moves (a variance premium). So a 'rich' read is the default, not a finding, until we have a history of implied event moves to calibrate against.",

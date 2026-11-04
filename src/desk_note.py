@@ -18,7 +18,7 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from event_variance import event_jump   # noqa: E402
+from event_variance import event_jump, event_jump_far   # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "data"
@@ -90,16 +90,24 @@ def build():
         mkt = event_jump(s["iv_front"], s["expiry_front"], s["iv_back"], s["expiry_back"], inp["event_date"], inp["asof"])
         excess, n = scenario_excess_bp(ev)
         out = {"asof": inp["asof"], "market_move_pct": mkt["event_move_pct"], "market_straddle_pct": mkt["event_straddle_pct"],
-               "scenario_excess_bp": excess, "scenario_n": n}
+               "market_move_low_pct": mkt["event_move_pct"], "scenario_excess_bp": excess, "scenario_n": n,
+               "expiries": [s["expiry_front"], s["expiry_back"]]}
+        if s.get("iv_far") is not None:
+            far = event_jump_far(s["iv_front"], s["expiry_front"], s["iv_back"], s["expiry_back"], s["iv_far"], s["expiry_far"], inp["asof"])
+            out["market_move_low_pct"] = min(far["event_move_pct"], mkt["event_move_pct"])
+            out["market_move_pct"] = max(far["event_move_pct"], mkt["event_move_pct"])
+            out["forward_vol_pct"] = far["forward_vol_pct"]
+            out["expiries"].append(s["expiry_far"])
         for name, p in (("v4", v4), ("v5", v5)):
             m = model_event_move(p, s["iv_front"], excess)
             out[name] = {"model_move_pct": m["event_move_pct"],
                          "ratio": (m["event_move_pct"] / mkt["event_move_pct"]) if mkt["event_move_pct"] > 0 else None}
-        r = [out[k]["ratio"] for k in ("v4", "v5") if out[k]["ratio"] is not None]
-        if r and all(x > 1 + BAND for x in r):
-            out["read"] = "market looks cheap"
-        elif r and all(x < 1 - BAND for x in r):
+        hi, lo = out["market_move_pct"], out["market_move_low_pct"]
+        mv = [out["v4"]["model_move_pct"], out["v5"]["model_move_pct"]]
+        if all(x < lo * (1 - BAND) for x in mv):
             out["read"] = "market looks rich"
+        elif all(x > hi * (1 + BAND) for x in mv):
+            out["read"] = "market looks cheap"
         else:
             out["read"] = "no clear gap"
         note["event_vol"] = out
@@ -111,6 +119,7 @@ def build():
         note["flags"].append(f"The engines disagree on dissents: v4 expects {e4:.1f}, v5 expects {e5:.1f}. Treat the dissent view as uncertain.")
     note["caveats"] = [
         "Dissent counts did not predict the market reaction in the daily or the intraday test, so the event view uses the decision outcome, not the vote split.",
+        "The window between the expiries holds more than the FOMC: with these expiries it also covers the December jobs report and CPI. Closer-in weekly expiries (Dec 8 and 10) would isolate the meeting once they are listed.",
         "Scenario moves come from few meetings, and only a handful of cuts, so the event comparison is rough.",
         "The market beat the model on past decisions, mostly in September, so a gap to WIRP is a question to check, not a trade.",
         "The model side comes from average realized moves, and markets usually charge more than realized moves (a variance premium). So a 'rich' read is the default, not a finding, until we have a history of implied event moves to calibrate against.",
@@ -126,7 +135,7 @@ def main():
     print("market inputs:", "yes" if note["market"] else "waiting for WIRP", "| event vol:", "yes" if note["event_vol"] else "waiting for SPX vols")
     if note["event_vol"]:
         e = note["event_vol"]
-        print(f"event move: market {e['market_move_pct']:.2f}%  model v4 {e['v4']['model_move_pct']:.2f}%  v5 {e['v5']['model_move_pct']:.2f}%  -> {e['read']}")
+        print(f"event move: market {e['market_move_low_pct']:.2f} to {e['market_move_pct']:.2f}%  model v4 {e['v4']['model_move_pct']:.2f}%  v5 {e['v5']['model_move_pct']:.2f}%  -> {e['read']}")
     for f in note["flags"]:
         print("flag:", f)
 

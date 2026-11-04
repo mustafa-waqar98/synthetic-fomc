@@ -211,10 +211,11 @@ with desk:
         ev_ = dn.get("event_vol")
         if ev_:
             a, b, c, d = st.columns(4)
-            kpi(a, "Market-implied event move", f"{ev_['market_move_pct']:.2f}%", "S&P 500, from the two expiries around Dec 9", ORANGE)
-            kpi(b, "Model event move, v4", f"{ev_['v4']['model_move_pct']:.2f}%", f"ratio to market {ev_['v4']['ratio']:.2f}", BLUE)
-            kpi(c, "Model event move, v5", f"{ev_['v5']['model_move_pct']:.2f}%", f"ratio to market {ev_['v5']['ratio']:.2f}", AQUA)
-            kpi(d, "Read", ev_["read"].capitalize(), "called only if both are 25% off", YELLOW)
+            lo_, hi_ = ev_["market_move_low_pct"], ev_["market_move_pct"]
+            kpi(a, "Market-implied event move", f"{lo_:.2f} to {hi_:.2f}%" if hi_ - lo_ > 0.005 else f"{hi_:.2f}%", "S&P 500; range depends on the baseline vol used", ORANGE)
+            kpi(b, "Model event move, v4", f"{ev_['v4']['model_move_pct']:.2f}%", "inside the market range" if lo_ <= ev_['v4']['model_move_pct'] <= hi_ else ("below the market range" if ev_['v4']['model_move_pct'] < lo_ else "above the market range"), BLUE)
+            kpi(c, "Model event move, v5", f"{ev_['v5']['model_move_pct']:.2f}%", "inside the market range" if lo_ <= ev_['v5']['model_move_pct'] <= hi_ else ("below the market range" if ev_['v5']['model_move_pct'] < lo_ else "above the market range"), AQUA)
+            kpi(d, "Read", ev_["read"].capitalize(), "called only if both are 25% outside the range", YELLOW)
         else:
             st.markdown("<div class='note'>Waiting for the SPX implied vols for the expiries on either side of December 9. "
                         "The comparison uses the model's outcome probabilities and the average S&P move seen at past meetings for each outcome.</div>", unsafe_allow_html=True)

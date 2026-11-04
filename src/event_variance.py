@@ -33,6 +33,16 @@ def event_jump(iv1, t1, iv2, t2, event, asof):
             "event_straddle_pct": 100 * math.sqrt(2 / math.pi) * math.sqrt(max(J, 0.0))}
 
 
+def event_jump_far(iv1, t1, iv2, t2, iv3, t3, asof):
+    """Same idea with a third expiry after the second. The variance between t2 and t3 has no event in it, so its forward vol
+    is used as the ordinary-day vol between t1 and t2. With an upward-sloping vol curve this gives a smaller event than using the front vol."""
+    T1, T2, T3 = yearfrac(asof, t1), yearfrac(asof, t2), yearfrac(asof, t3)
+    w1, w2, w3 = (iv1 / 100) ** 2 * T1, (iv2 / 100) ** 2 * T2, (iv3 / 100) ** 2 * T3
+    fwd_var = (w3 - w2) / (T3 - T2)
+    J = w2 - w1 - fwd_var * (T2 - T1)
+    return {"forward_vol_pct": 100 * math.sqrt(max(fwd_var, 0.0)), "event_variance": J, "event_move_pct": 100 * math.sqrt(max(J, 0.0))}
+
+
 def model_straddle(probs, scen_abs):
     """probs and scen_abs are dicts keyed by scenario; scen_abs in the same units you want back (e.g. bp)."""
     tot = sum(probs.values())
