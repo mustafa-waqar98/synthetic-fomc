@@ -121,7 +121,6 @@ def build(meeting, known_on, key, session=requests):
     add("WTI", market("DCOILWTICO", "WTI crude, $/bbl"))
     add("SP500", market("SP500", "S&P 500", "{:,.0f}"))
     lines.append("")
-    lines.append("(Market-implied probabilities for the meeting are listed in the hand-written pack, from news reports.)")
     return "\n".join(lines) + "\n"
 
 

@@ -109,7 +109,16 @@ def context(asof, pack_path):
 
 def short_card(member, asof):
     p = bp.build(member, asof)
-    lines = [f"Voting record in the last two years: {p['votes']['meetings']} meetings, "
+    claims = bp.load_claims(member, asof)
+    docs = {(c["date"], c["source"]) for c in claims}
+    latest = max((c["date"] for c in claims), default=None)
+    gap = (bp.d2(asof) - bp.d2(latest)).days if latest else None
+    thin = len(docs) < 8 or (gap is not None and gap > 60)
+    lines = [f"Evidence coverage: {len(claims)} verified claims from {len(docs)} documents; most recent dated "
+             f"{latest or 'n/a'}" + (f" ({gap} days before this information cutoff)" if gap is not None else "") + "."
+             + (" The record is THIN or STALE, so views may have shifted unobserved; keep the forecast less certain."
+                if thin else ""),
+             f"Voting record in the last two years: {p['votes']['meetings']} meetings, "
              f"{len(p['votes']['dissents'])} dissents."]
     for d in p["votes"]["dissents"]:
         lines.append(f"  Dissented {d['meeting']}: {d['preferred'] or 'direction not recorded'}")

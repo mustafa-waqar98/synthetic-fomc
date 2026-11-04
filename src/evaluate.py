@@ -1,29 +1,32 @@
-"""Score the simulated committee against what actually happened, and against the market.
+"""Score the simulated committee against what actually happened, against the market, and against
+simple baselines that any model has to beat to be worth anything.
 
-    python src/evaluate.py                      # the three holdout meetings
-    python src/evaluate.py --suffix _nopriors   # the ablation runs
+    python src/evaluate.py --engine mc                 # v4: elicitation + Monte Carlo (outputs/mc_<asof>.json)
+    python src/evaluate.py --engine chat --suffix _v3  # chat-style runs (outputs/sim_<asof>_v3.jsonl)
 
 Holdouts are the meetings after the model's June 2026 knowledge cutoff, so it cannot have
-memorized the outcomes.
+memorized the outcomes. Note: the chat engine's Chair and voting rules were changed after
+looking at these same meetings, so they are not a clean test. The December forecast is.
 
 Scores:
-  decision      probability the model gave to what the Committee actually did, next to the market's
-  log loss      -ln(probability on the actual outcome); lower is better, 0.69 = a coin flip
-  dissent count average simulated dissents per meeting vs the actual count
-  dissent rank  did the real dissenters rank at the top of the model's dissent probabilities
-  dissent Brier squared error of each member's simulated dissent probability vs what happened (0/1)
+  decision log loss  -ln(probability given to what the Committee did); lower is better
+  dissent Brier      mean over voters of (simulated dissent probability - actual 0/1)^2
+Baselines:
+  market             news-reported FedWatch probability of a hike (replace with Bloomberg WIRP)
+  no-dissent         every voter gets 0% dissent
+  history            every voter gets their own dissent frequency over the previous meetings
 """
 import argparse
 import csv
 import json
 import math
 from collections import Counter
-from pathlib import Path
 
-import build_profiles as bp  # noqa: E402  (sys.path set by running from repo root with src on path)
+import build_profiles as bp  # run from src/
 
 ROOT = bp.ROOT
 HOLDOUTS = ["2026-07-29", "2026-09-16", "2026-10-28"]
+EPS = 0.02
 
 
 def actual(meeting):
@@ -33,87 +36,130 @@ def actual(meeting):
     return bp.decision_label(meeting).replace("bp", "").replace(" ", "_"), dissenters, members
 
 
+def history_rates(meeting, members):
+    votes = json.loads((ROOT / "corpus" / "votes.json").read_text())
+    rate = {}
+    for m in members:
+        n = d = 0
+        for day, v in votes.items():
+            if day >= meeting:
+                continue
+            names = [x.split()[-1].lower() for x in v["for"]] + [a["name"].split()[-1].lower() for a in v["against"]]
+            if m in names:
+                n += 1
+                d += any(a["name"].split()[-1].lower() == m for a in v["against"])
+        rate[m] = d / n if n else 0.0
+    return rate
+
+
 def market_probs():
-    """Market-implied probability of a hike at each meeting (from news reports of CME FedWatch)."""
     f = ROOT / "data" / "market_probs.csv"
-    out = {}
-    if f.exists():
-        for row in csv.DictReader(f.open()):
-            out[row["meeting"]] = float(row["hike_prob"])
-    return out
+    return {r["meeting"]: float(r["hike_prob"]) for r in csv.DictReader(f.open())} if f.exists() else {}
+
+
+def load_chat(m, suffix):
+    f = ROOT / "outputs" / f"sim_{m}{suffix}.jsonl"
+    if not f.exists():
+        return None
+    runs = [json.loads(l) for l in f.read_text().splitlines() if l.strip()]
+    N = len(runs)
+    dc = Counter(r["decision"] for r in runs)
+    members = runs[0]["final"].keys()
+    return {"probs": {k: v / N for k, v in dc.items()}, "ci": {}, "n": f"{N} runs",
+            "rate": {mem: sum(mem in r["dissenters"] for r in runs) / N for mem in members},
+            "exp_dis": sum(len(r["dissenters"]) for r in runs) / N}
+
+
+def load_mc(m, suffix):
+    f = ROOT / "outputs" / f"mc_{m}{suffix}.json"
+    if not f.exists():
+        return None
+    x = json.loads(f.read_text())
+    r = x["result"]
+    return {"probs": r["decision_probs"], "ci": r["decision_ci90"], "n": f"{r['draws']:,} draws",
+            "rate": r["dissent_rate"], "exp_dis": r["expected_dissents"], "exp_ci": r["expected_dissents_ci90"],
+            "sens": x.get("sensitivity_beta", {}), "ev": x["meta"].get("evidence_verified_rate")}
+
+
+def brier(rate, dis, members):
+    return sum((rate.get(m, 0) - (m in dis)) ** 2 for m in members) / len(members)
 
 
 def main():
-    import argparse
     ap = argparse.ArgumentParser()
+    ap.add_argument("--engine", choices=["mc", "chat"], default="mc")
     ap.add_argument("--suffix", default="")
     ap.add_argument("--meetings", nargs="*", default=HOLDOUTS)
     args = ap.parse_args()
     mk = market_probs()
+    loader = load_mc if args.engine == "mc" else load_chat
 
-    lines = ["# Holdout scorecard", ""]
-    tot = {"model_ll": 0, "mkt_ll": 0, "n": 0, "brier": 0, "bn": 0}
+    L = ["# Holdout scorecard", ""]
+    T = Counter()
     for m in args.meetings:
-        f = ROOT / "outputs" / f"sim_{m}{args.suffix}.jsonl"
-        if not f.exists():
-            lines.append(f"{m}: no runs found ({f.name})")
+        res = loader(m, args.suffix)
+        if not res:
+            L.append(f"{m}: no results for engine {args.engine}{args.suffix}\n")
             continue
-        runs = [json.loads(l) for l in f.read_text().splitlines() if l.strip()]
         dec, dis, members = actual(m)
-        N = len(runs)
-        dcount = Counter(r["decision"] for r in runs)
-        p_true = dcount.get(dec, 0) / N
-        hike_p_model = sum(v for k, v in dcount.items() if k.startswith("hike")) / N
-        actual_hike = dec.startswith("hike")
-        lines.append(f"## {m}   actual: {dec.replace('_', ' ')}, {len(dis)} dissent(s): {', '.join(dis) or 'none'}   ({N} runs)")
-        lines.append("")
-        lines.append("| | P(hike) | P(actual decision) | log loss |")
-        lines.append("|---|---|---|---|")
-        eps = 0.02
-        ll_m = -math.log(max(p_true, eps))
-        lines.append(f"| Simulated committee | {hike_p_model:.0%} | {p_true:.0%} | {ll_m:.2f} |")
+        p_true = res["probs"].get(dec, 0)
+        p_hike = sum(v for k, v in res["probs"].items() if k.startswith("hike"))
+        ci = res["ci"].get(dec)
+        L.append(f"## {m}   actual: {dec.replace('_', ' ')}, {len(dis)} dissent(s): {', '.join(dis) or 'none'}   ({res['n']})")
+        L.append("")
+        L.append("| | P(hike) | P(actual decision) | log loss |")
+        L.append("|---|---|---|---|")
+        ll = -math.log(max(p_true, EPS))
+        L.append(f"| Simulated committee | {p_hike:.0%} | {p_true:.0%}"
+                 + (f" (90%: {ci[0]:.0%} to {ci[1]:.0%})" if ci else "") + f" | {ll:.2f} |")
+        T["model_ll"] += ll
+        T["n"] += 1
         if m in mk:
-            p_mkt_true = mk[m] if actual_hike else 1 - mk[m]
-            ll_k = -math.log(max(p_mkt_true, eps))
-            lines.append(f"| Market (news-reported FedWatch) | {mk[m]:.0%} | {p_mkt_true:.0%} | {ll_k:.2f} |")
-            tot["mkt_ll"] += ll_k
-        tot["model_ll"] += ll_m
-        tot["n"] += 1
-        lines.append("")
+            pk = mk[m] if dec.startswith("hike") else 1 - mk[m]
+            llk = -math.log(max(pk, EPS))
+            L.append(f"| Market (news-reported FedWatch) | {mk[m]:.0%} | {pk:.0%} | {llk:.2f} |")
+            T["mkt_ll"] += llk
+            T["mkt_n"] += 1
+        L.append("")
+        hist = history_rates(m, members)
+        b_model, b_none, b_hist = brier(res["rate"], dis, members), brier({}, dis, members), brier(hist, dis, members)
+        T["b_model"] += b_model
+        T["b_none"] += b_none
+        T["b_hist"] += b_hist
+        kth = sorted(res["rate"].get(x, 0) for x in members)[-len(dis)] if dis else None
+        hits = sum(res["rate"].get(x, 0) >= kth for x in dis) if dis else None
+        L.append(f"Dissents: expected {res['exp_dis']:.1f}"
+                 + (f" (90%: {res['exp_ci'][0]:.1f} to {res['exp_ci'][1]:.1f})" if res.get("exp_ci") else "")
+                 + f" vs actual {len(dis)}. Real dissenters in the model's top {len(dis)} (ties count): {hits if dis else 'n/a'}"
+                 + (f"/{len(dis)}" if dis else "") + ".")
+        L.append(f"Dissent Brier: model {b_model:.3f}, no-dissent baseline {b_none:.3f}, own-history baseline {b_hist:.3f}.")
+        L.append("")
+        L.append("| member | model dissent prob | own history | actual |")
+        L.append("|---|---|---|---|")
+        for x in sorted(members, key=lambda y: -res["rate"].get(y, 0)):
+            L.append(f"| {x} | {res['rate'].get(x, 0):.0%} | {hist[x]:.0%} | {'DISSENTED' if x in dis else ''} |")
+        if res.get("sens"):
+            L.append("")
+            L.append("Sensitivity to the common-shock strength: " + "; ".join(
+                f"beta {b}: P(actual) {s['decision_probs'].get(dec, 0):.0%}, dissents {s['expected_dissents']:.1f}"
+                for b, s in res["sens"].items()))
+        if res.get("ev") is not None:
+            L.append(f"Evidence quotes verified word for word: {res['ev']:.0%}.")
+        L.append("")
 
-        # dissent
-        n_dis = [len(r["dissenters"]) for r in runs]
-        avg = sum(n_dis) / N
-        rate = {mem: sum(1 for r in runs if mem in r["dissenters"]) / N for mem in members}
-        ranked = sorted(rate, key=lambda x: -rate[x])
-        # top-k hits; members tied at the k-th rate all count, and the tie is flagged
-        hit = None
-        if dis:
-            kth = sorted(rate.values(), reverse=True)[len(dis) - 1]
-            top = [mem for mem in rate if rate[mem] >= kth]
-            hit = len(set(top) & set(dis))
-        brier = sum((rate[mem] - (1 if mem in dis else 0)) ** 2 for mem in members) / len(members)
-        tot["brier"] += brier
-        tot["bn"] += 1
-        lines.append(f"Dissent: simulated average {avg:.1f} per meeting vs actual {len(dis)}. "
-                     f"Real dissenters inside the top-{len(dis)} by simulated rate (ties included, so generous): {hit}/{len(dis)}. Brier {brier:.3f} "
-                     f"(always saying 'no dissent' scores {len(dis) / len(members):.3f}).")
-        lines.append("")
-        lines.append("| member | simulated dissent rate | actual |")
-        lines.append("|---|---|---|")
-        for mem in ranked:
-            lines.append(f"| {mem} | {rate[mem]:.0%} | {'DISSENTED' if mem in dis else ''} |")
-        lines.append("")
-
-    if tot["n"]:
-        lines.insert(2, f"Average decision log loss, simulated committee: {tot['model_ll'] / tot['n']:.2f}"
-                        + (f"; market: {tot['mkt_ll'] / tot['n']:.2f}" if tot["mkt_ll"] else "")
-                        + f"; average dissent Brier {tot['brier'] / max(tot['bn'], 1):.3f}. "
-                        + "Three meetings is a very small sample, so treat all of this as descriptive.")
-        lines.insert(3, "")
-    text = "\n".join(lines)
+    if T["n"]:
+        n = T["n"]
+        head = [f"Engine: {args.engine}{args.suffix}. Meetings scored: {n}. This is a tiny sample; read it as descriptive.", "",
+                "| | decision log loss | dissent Brier |", "|---|---|---|",
+                f"| Simulated committee | {T['model_ll'] / n:.2f} | {T['b_model'] / n:.3f} |"]
+        if T["mkt_n"]:
+            head.append(f"| Market | {T['mkt_ll'] / T['mkt_n']:.2f} | n/a |")
+        head += [f"| No-dissent baseline | n/a | {T['b_none'] / n:.3f} |",
+                 f"| Own-history baseline | n/a | {T['b_hist'] / n:.3f} |", ""]
+        L[2:2] = head
+    text = "\n".join(L)
     print(text)
-    out = ROOT / "outputs" / f"holdout_report{args.suffix}.md"
+    out = ROOT / "outputs" / f"holdout_report_{args.engine}{args.suffix}.md"
     out.write_text(text, encoding="utf-8")
     print("\nsaved", out)
 
