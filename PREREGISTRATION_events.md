@@ -116,3 +116,10 @@ Replacement, still using volume only and no returns: for each meeting, the volum
 in the 35 minutes before) is computed at the three candidate times 12:30, 14:00 and 14:15. A meeting is confirmed if the listed time has the sharpest spike and the ratio is at least 3.
 It is changed if another candidate has a ratio of at least 3 and at least 1.5 times the listed one; the detected time is then used. Otherwise it is unclear and the meeting is dropped.
 The test code applies this automatically and reports how many meetings were confirmed, changed and dropped. Nothing else in the registered design changes.
+
+### Addendum 4 (2026-11-03, written after seeing the release-time check output, which used volume only, and before any return data was used)
+
+The check in Addendum 3 confirmed the listed time for 112 of 130 meetings and showed that several 2012 meetings were released at 12:30 rather than 14:15. It also showed that 14:00 and
+14:15 cannot be told apart by a volume spike (the two windows are 15 minutes apart), and two post-2013 meetings (2018-11-08, 2026-03-18) were moved to 14:15 on thin margins.
+Refinement: for meetings from 2013-03-01 onward the only candidate is 14:00 (statements have been at 2:00 pm since the 2013 change); such a meeting is confirmed if its spike ratio is at least 3 and
+unclear, so dropped, otherwise. Before March 2013 the three candidates and the rule of Addendum 3 apply unchanged. Nothing else changes.

@@ -133,7 +133,8 @@ def check_times(n, cal, meetings_df):
         if d not in n.index or d not in cal.index:
             continue
         listed = cal.loc[d, "release_time"]
-        ratios = {k: spike_ratio(n.loc[d], v) for k, v in CANDIDATES.items()}
+        cands = CANDIDATES if d < pd.Timestamp("2013-03-01") else {"14:00": CANDIDATES["14:00"]}   # Addendum 4: 14:00 only from March 2013
+        ratios = {k: spike_ratio(n.loc[d], v) for k, v in cands.items()}
         best = max(ratios, key=lambda k: -1 if np.isnan(ratios[k]) else ratios[k])
         rl, rb = ratios.get(listed, np.nan), ratios[best]
         if best == listed and rb >= 3:
