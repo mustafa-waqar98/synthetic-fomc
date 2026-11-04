@@ -1,5 +1,5 @@
 {
- "built": "2026-11-04 12:31",
+ "built": "2026-11-04 12:46",
  "cutoff": "2026-11-03",
  "model": {
   "v4": {
@@ -100,6 +100,12 @@
   "v5_llm_only": 0.33366666666666667,
   "v5_history_only": 1.3127,
   "market": 0.795
+ },
+ "human": {
+  "name": "MW",
+  "registered": "2026-11-04",
+  "source": "MM #8 on the F(R)ED Substack, draft v15, publishing Nov 5",
+  "call": "hike_25"
  },
  "vix": 17.22,
  "vix_percentile": {
