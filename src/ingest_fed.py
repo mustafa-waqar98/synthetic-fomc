@@ -74,18 +74,24 @@ def split_names(chunk):
 
 
 def parse_minutes_votes(text):
-    """The minutes carry two clean lines:
+    """The minutes carry two lines, each on its own line in the extracted text:
       'Voting for this action: A, Chair; B; ...'
       'Voting against this action: X, who preferred to ...; and Y and Z, who preferred ...'
-    Returns names for, and a list of dissents with what each preferred.
+    (the colon sometimes has a space before it, and the 'against' line can have more
+    text after it). Returns names for, and a list of dissents with what each preferred.
     """
-    flat = re.sub(r"\s+", " ", text)
-    m_for = re.search(r"Voting for this action: (.*?)\. Voting against", flat)
-    m_ag = re.search(r"Voting against this action: (.*?)(?:\. (?:Consistent|The Board|It was agreed)|$)", flat)
-    voted_for = split_names(m_for.group(1)) if m_for else []
+    voted_for, against_text = [], ""
+    for line in text.splitlines():
+        line = line.strip()
+        m = re.match(r"Voting for this action\s*:\s*(.*)$", line)
+        if m:
+            voted_for = split_names(m.group(1).rstrip(". "))
+        m = re.match(r"Voting against this action\s*:\s*(.*)$", line)
+        if m:
+            against_text = re.split(r"\. (?:Consistent|The Board|It was agreed)", m.group(1))[0].strip().rstrip(".").strip()
     dissents = []
-    if m_ag and not m_ag.group(1).strip().lower().startswith("none"):
-        for piece in m_ag.group(1).split(";"):
+    if against_text and not against_text.lower().startswith("none"):
+        for piece in against_text.split(";"):
             piece = re.sub(r"^\s*and\s+", "", piece.strip())
             m = re.match(r"(.*?),? who (preferred .*?)\.?$", piece)
             who, pref = (m.group(1), m.group(2)) if m else (piece, "")
@@ -134,7 +140,7 @@ def main():
     args = ap.parse_args()
 
     votes_path = CORPUS / "votes.json"
-    votes = json.loads(votes_path.read_text()) if votes_path.exists() else {}
+    votes = {}
     missing = []
     stmt_dissents = {}
 
