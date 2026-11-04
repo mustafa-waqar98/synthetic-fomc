@@ -73,6 +73,7 @@ def main():
     key = os.getenv("FRED_API_KEY")
     if not key:
         sys.exit("No FRED_API_KEY in .env")
+    key = key.strip().strip("\"'")[:32]      # FRED keys are exactly 32 characters; drops any junk glued on the end
     OUT.mkdir(parents=True, exist_ok=True)
     if args.drift_repo and not (Path(args.drift_repo) / "data" / "raw" / "daily_series" / "dev" / "crsp_sp500.csv").exists():
         print("The drift repo folder does not have the CRSP/CBOE files; downloading everything instead.")

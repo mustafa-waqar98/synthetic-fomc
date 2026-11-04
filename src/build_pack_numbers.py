@@ -132,7 +132,7 @@ def main():
     known_on = args.known_on or (date.fromisoformat(args.meeting) - timedelta(days=1)).isoformat()
     from dotenv import load_dotenv
     load_dotenv(ROOT / ".env", override=True)
-    key = os.getenv("FRED_API_KEY")
+    key = (os.getenv("FRED_API_KEY") or "").strip().strip("\"'")[:32] or None   # FRED keys are 32 characters
     if not key:
         sys.exit("No FRED_API_KEY in .env. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html")
     text = build(args.meeting, known_on, key)
