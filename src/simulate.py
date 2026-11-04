@@ -127,6 +127,10 @@ def api(system, user, model, max_tokens=500):
                 spent["out"] += body["usage"]["output_tokens"]
             raw = "".join(b.get("text", "") for b in body["content"] if b.get("type") == "text")
             a, b = raw.find("{"), raw.rfind("}")
+            if a < 0 or b < a:
+                err = f"reply was not JSON (stop_reason={body.get('stop_reason')}): {raw[:300]!r}"
+                time.sleep(2)
+                continue
             return json.loads(raw[a:b + 1])
         except Exception as e:
             err = repr(e)[:150]
@@ -135,18 +139,18 @@ def api(system, user, model, max_tokens=500):
     return None
 
 
-PERSONA = """You are {name}, {role}, a voting member of the Federal Open Market Committee, deciding at the {asof} meeting.
-Behave as THIS person would, using their own words and reaction function below, not as a generic economist.
+PERSONA = """You are a monetary-policy forecasting analyst. Your job is to predict how {name} ({role}) will vote at the {asof} FOMC meeting, based only on the evidence below: their own public statements, their voting record, and the information available before the meeting.
+This is a research forecast about a public official's likely behavior, not an impersonation. Predict what they are most likely to prefer given how they have actually reasoned and voted, even if you would decide differently.
 Use only the information given. Treat it as everything known on the meeting date. If you think you remember what actually happened at or after this meeting, ignore that memory.
 Policy options: cut_50, cut_25, hold, hike_25, hike_50 (changes to the federal funds target range).
 
-YOUR PROFILE (built only from your public statements and votes before the meeting):
+EVIDENCE ON {name} (built only from public statements and votes before the meeting):
 {card}
 """
 
-A_FORMAT = """Reply with JSON only: {"preferred":"<one option>","confidence":<0 to 1>,"rationale":"<max 40 words, in your own voice>","would_change_mind":"<max 20 words>"}"""
-B_FORMAT = """You are the Chair. Having read where everyone stands, propose the action you will put to a vote, the one you believe the Committee can support. Reply with JSON only: {"proposal":"<one option>","reason":"<max 30 words>"}"""
-C_FORMAT = """Reply with JSON only: {"vote":"support" or "dissent","preferred_if_dissent":"<one option, or null if you support>","reason":"<max 25 words>"}"""
+A_FORMAT = """Reply with JSON only and nothing else: {"preferred":"<one option>","confidence":<0 to 1>,"rationale":"<max 40 words: the likely reasoning, tied to their stated views>","would_change_mind":"<max 20 words>"}"""
+B_FORMAT = """Forecast what the Chair will propose to the Committee: the action the Chair believes the Committee can support, given where everyone stands. Reply with JSON only and nothing else: {"proposal":"<one option>","reason":"<max 30 words>"}"""
+C_FORMAT = """Forecast this member's vote on the proposal. Reply with JSON only and nothing else: {"vote":"support" or "dissent","preferred_if_dissent":"<one option, or null if you support>","reason":"<max 25 words>"}"""
 
 
 def clean(opt):
@@ -177,7 +181,7 @@ def run_once(i, asof, members, ctx, cards, model, mock):
         proposal = c
     else:
         sysmsg = PERSONA.format(name=FULL[chair], role=ROLES[chair], asof=asof, card=cards[chair][0])
-        res = api(sysmsg, ctx + f"\nYour own preferred action: {A[chair]['preferred']}.\nWhere the others stand:\n{tally}\n\n" + B_FORMAT, model)
+        res = api(sysmsg, ctx + f"\nThe Chair's own preferred action (forecast above): {A[chair]['preferred']}.\nWhere the others stand:\n{tally}\n\n" + B_FORMAT, model)
         if not res or not clean(res.get("proposal")):
             return None
         proposal = res["proposal"]
@@ -191,7 +195,7 @@ def run_once(i, asof, members, ctx, cards, model, mock):
             final[m] = proposal if A[m]["preferred"] == proposal or rng.random() < 0.8 else A[m]["preferred"]
             continue
         sysmsg = PERSONA.format(name=FULL[m], role=ROLES[m], asof=asof, card=cards[m][0])
-        res = api(sysmsg, ctx + f"\nThe Chair proposes: {proposal}.\nYour own earlier preference: {A[m]['preferred']}.\n\n" + C_FORMAT, model)
+        res = api(sysmsg, ctx + f"\nThe Chair proposes: {proposal}.\nThis member's own earlier preferred action (forecast above): {A[m]['preferred']}.\n\n" + C_FORMAT, model)
         if not res:
             return None
         v = clean(res.get("preferred_if_dissent")) if res.get("vote") == "dissent" else None
@@ -267,6 +271,8 @@ def main():
                 n += 1
                 if n % 10 == 0:
                     print(f"  {n} runs, spent ${cost():.2f}")
+    if not out.exists():
+        sys.exit("\nNo runs completed. See the 'call failed' lines above for the reason.")
     allr = [json.loads(l) for l in out.read_text().splitlines() if l.strip()]
     dec = Counter(r["decision"] for r in allr)
     nd = Counter(len(r["dissenters"]) for r in allr)
