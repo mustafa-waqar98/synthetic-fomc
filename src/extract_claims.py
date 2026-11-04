@@ -143,7 +143,8 @@ def call_model(client, model, text, who, date, mock):
         except Exception as e:
             time.sleep(2 * (attempt + 1))
             err = e
-    print("  failed:", who, date, str(err)[:100])
+    cause = repr(getattr(err, "__cause__", None))[:160]
+    print("  failed:", who, date, str(err)[:100], "| cause:", cause)
     return None
 
 
