@@ -214,7 +214,9 @@ with desk:
                             unsafe_allow_html=True)
             else:
                 lab = {"hike_25": "a 25bp hike", "hold": "a hold", "cut_25": "a 25bp cut"}.get(hu.get("call"), hu.get("call"))
-                st.markdown(f"<div class='note'><b>{hu['name']}'s own call</b> is {lab}, registered {hu['registered']} ({hu.get('source', 'published')}). "
+                st.markdown(f"<div class='note'><b>{hu['name']}'s own call</b> is {lab}, registered {hu['registered']} ("
+                            + (f"<a href='{hu['url']}' target='_blank' style='color:#3987e5'>{hu.get('source', 'published')}</a>" if hu.get("url") else hu.get("source", "published"))
+                            + "). "
                             "It is a direction call with no probability attached, so it is graded as a hit or a miss, not scored like the engines. "
                             "It is written separately and never fed into the engines.</div>", unsafe_allow_html=True)
         section("Model vs market", "Probability of each December outcome")

@@ -1,5 +1,5 @@
 {
- "built": "2026-11-04 12:46",
+ "built": "2026-11-04 13:59",
  "cutoff": "2026-11-03",
  "model": {
   "v4": {
@@ -104,8 +104,9 @@
  "human": {
   "name": "MW",
   "registered": "2026-11-04",
-  "source": "MM #8 on the F(R)ED Substack, draft v15, publishing Nov 5",
-  "call": "hike_25"
+  "source": "MM #8, Cheaper Oil, Same Hike (F(R)ED Substack), published Nov 4 2026",
+  "call": "hike_25",
+  "url": "https://macromicrostrucutre.substack.com/p/cheaper-oil-same-hike"
  },
  "vix": 17.22,
  "vix_percentile": {
