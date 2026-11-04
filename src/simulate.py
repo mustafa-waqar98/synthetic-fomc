@@ -205,7 +205,7 @@ def run_once(i, asof, members, ctx, cards, model, mock, prior='', variant='v2'):
         A[m] = res
     # B. chair proposal
     tally = "\n".join(f"- {FULL[m]}: {A[m]['preferred']} ({A[m].get('rationale', '')})" for m in members if m != chair)
-    if variant == "v2":
+    if variant in ("v2", "v3"):
         counts = Counter(A[m]["preferred"] for m in members)
         tally += "\nHead count of preferred actions (all voters including the Chair): " + ", ".join(f"{k}: {v}" for k, v in counts.most_common())
     if mock:
@@ -213,7 +213,7 @@ def run_once(i, asof, members, ctx, cards, model, mock, prior='', variant='v2'):
         proposal = c
     else:
         sysmsg = PERSONA.format(name=FULL[chair], role=ROLES[chair], asof=asof, card=cards[chair][0])
-        res = api(sysmsg, ctx + f"\nThe Chair's own preferred action (forecast above): {A[chair]['preferred']}.\nWhere the others stand:\n{tally}\n\n" + (B_FORMAT_V2 if variant == "v2" else B_FORMAT), model)
+        res = api(sysmsg, ctx + f"\nThe Chair's own preferred action (forecast above): {A[chair]['preferred']}.\nWhere the others stand:\n{tally}\n\n" + (B_FORMAT if variant == "v1" else B_FORMAT_V2), model)
         if not res or not clean(res.get("proposal")):
             return None
         proposal = res["proposal"]
@@ -225,6 +225,10 @@ def run_once(i, asof, members, ctx, cards, model, mock, prior='', variant='v2'):
             continue
         if mock:
             final[m] = proposal if A[m]["preferred"] == proposal or rng.random() < 0.8 else A[m]["preferred"]
+            continue
+        if variant == "v3" and A[m]["preferred"] == proposal:
+            final[m] = proposal        # nobody dissents from the action they themselves preferred
+            why[m] = "preferred the proposal"
             continue
         sysmsg = PERSONA.format(name=FULL[m], role=ROLES[m], asof=asof, card=cards[m][0])
         res = api(sysmsg, ctx + f"\nThe Chair proposes: {proposal}.\nThis member's own earlier preferred action (forecast above): {A[m]['preferred']}.\n{prior}\n" + C_FORMAT, model)
@@ -253,7 +257,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--mock", action="store_true")
     ap.add_argument("--no-dissent-prior", action="store_true", help="ablation: do not tell the agents the dissent base rate")
-    ap.add_argument("--variant", default="v2", choices=["v1", "v2"], help="v2 = Chair sees the head count and aims for a majority; v1 = original")
+    ap.add_argument("--variant", default="v3", choices=["v1", "v2", "v3"], help="v2 = Chair sees the head count and aims for a majority; v3 = v2 plus members who preferred the proposal support it; v1 = original")
     args = ap.parse_args()
 
     pack = args.pack or str(ROOT / "data" / "packs" / f"{args.asof}.md")
@@ -280,7 +284,7 @@ def main():
             sys.exit("No ANTHROPIC_API_KEY in .env")
 
     prior = "" if args.no_dissent_prior else dissent_prior(args.asof)
-    tag = ("_nopriors" if args.no_dissent_prior else "") + ("_v2" if args.variant == "v2" else "")
+    tag = ("_nopriors" if args.no_dissent_prior else "") + ("" if args.variant == "v1" else "_" + args.variant)
     out = ROOT / "outputs" / f"sim_{args.asof}{tag}{'_mock' if args.mock else ''}.jsonl"
     out.parent.mkdir(exist_ok=True)
     done = set()
