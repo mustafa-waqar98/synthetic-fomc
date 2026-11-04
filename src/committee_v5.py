@@ -43,7 +43,21 @@ def load_history(asof):
     if not f.exists():
         sys.exit(f"No fitted model for {asof}. Run: python src/ideal_points.py --asof {asof}")
     z = np.load(f, allow_pickle=False)
-    return {k: z[k] for k in z.files}
+    H = {k: z[k] for k in z.files}
+    # guardrail: a fit made by an older version of ideal_points.py lacks newer fields; refuse to mix versions
+    need = {"delta", "tau_old", "u_T", "c_T", "gamma", "tau", "s2nu"}
+    if need - set(H):
+        sys.exit(f"{f.name} was fitted by an older version of the model (missing {sorted(need - set(H))}). "
+                 f"Refit: python src/ideal_points.py --asof {asof}" + (" --cutoff <date>" if asof >= "2026-12" else ""))
+    return H
+
+
+def code_version():
+    import subprocess
+    try:
+        return subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    except Exception:
+        return "unknown"
 
 
 def history_draws(H, members, n_per, rng):
@@ -156,6 +170,7 @@ def main():
     ap.add_argument("--per-draw", type=int, default=60, help="simulated meetings per posterior draw")
     ap.add_argument("--seed", type=int, default=11)
     ap.add_argument("--register", action="store_true")
+    ap.add_argument("--name", default="v5", help="label for the registered file, forecasts/<asof>_<name>.json")
     args = ap.parse_args()
 
     H = load_history(args.asof)
@@ -170,7 +185,9 @@ def main():
         r = run(source, H, store, members, chair, args.per_draw, rng)
         out = {"meta": {"asof": args.asof, "source": source, "elicitation_file": fname,
                         "model_fit": f"outputs/ideal/{args.asof}.npz", "computed": time.strftime("%Y-%m-%d %H:%M:%S"),
-                        "cutoff": store["meta"]["cutoff"]}, "result": r}
+                        "cutoff": store["meta"]["cutoff"], "code_version": code_version(),
+                        "fit": {"gamma": float(H["gamma"].mean()), "era_shift": float(H["delta"].mean()),
+                                "draws": int(len(H["gamma"]))}}, "result": r}
         (ROOT / "outputs" / f"mc5_{args.asof}_{source}.json").write_text(json.dumps(out, indent=1))
         out_all[source] = out
         p = r["decision_probs"]
@@ -181,7 +198,7 @@ def main():
     print("\nfused, most likely dissenters:", ", ".join(f"{m} {v:.0%}" for m, v in sorted(f["dissent_rate"].items(), key=lambda x: -x[1])[:5]))
     print("weight on the LLM reading, by member:", f["llm_weight"])
     if args.register:
-        reg = ROOT / "forecasts" / f"{args.asof}_v5.json"
+        reg = ROOT / "forecasts" / f"{args.asof}_{args.name}.json"
         reg.parent.mkdir(exist_ok=True)
         if reg.exists():
             sys.exit(f"{reg.relative_to(ROOT)} already exists; registered forecasts are never overwritten.")
