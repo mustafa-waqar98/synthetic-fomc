@@ -1,0 +1,20 @@
+{
+  "_help": "Copy this file to data/desk_inputs.json, fill in the numbers from Bloomberg, then run: python src/desk_note.py",
+  "asof": "2026-12-02",
+  "event_date": "2026-12-09",
+  "spx": {
+    "expiry_front": "2026-12-08",
+    "iv_front": null,
+    "expiry_back": "2026-12-10",
+    "iv_back": null
+  },
+  "wirp_december": {
+    "cut_50": null,
+    "cut_25": null,
+    "hold": null,
+    "hike_25": null,
+    "hike_50": null
+  },
+  "vix": null,
+  "move_index": null
+}

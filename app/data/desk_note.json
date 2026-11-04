@@ -1,0 +1,38 @@
+{
+ "built": "2026-11-03 23:13",
+ "cutoff": "2026-11-03",
+ "model": {
+  "v4": {
+   "cut_50": 0.0,
+   "cut_25": 0.0027,
+   "hold": 0.6171,
+   "hike_25": 0.3374,
+   "hike_50": 0.0428
+  },
+  "v5": {
+   "cut_50": 0.0059,
+   "cut_25": 0.0322,
+   "hold": 0.5045333333333333,
+   "hike_25": 0.38556666666666667,
+   "hike_50": 0.0718
+  },
+  "expected_dissents": {
+   "v4": 1.86565,
+   "v5": 0.9009
+  }
+ },
+ "market": null,
+ "gap": null,
+ "hike_spread": null,
+ "event_vol": null,
+ "flags": [
+  "The engines disagree on dissents: v4 expects 1.9, v5 expects 0.9. Treat the dissent view as uncertain."
+ ],
+ "caveats": [
+  "Dissent counts did not predict the market reaction in the daily or the intraday test, so the event view uses the decision outcome, not the vote split.",
+  "Scenario moves come from few meetings, and only a handful of cuts, so the event comparison is rough.",
+  "The market beat the model on past decisions, mostly in September, so a gap to WIRP is a question to check, not a trade.",
+  "The model side comes from average realized moves, and markets usually charge more than realized moves (a variance premium). So a 'rich' read is the default, not a finding, until we have a history of implied event moves to calibrate against.",
+  "Illustrative only: ignores bid/ask, contract mechanics and intermeeting moves. Not a recommendation."
+ ]
+}

@@ -168,7 +168,61 @@ st.markdown(f"<div class='pills'><span class='pill'>Information cutoff <b>{mem['
             f"<span class='pill'>Forecast registered in git <b>before the meeting</b></span>"
             f"<span class='pill'>Data exported <b>{status['exported']}</b></span></div>", unsafe_allow_html=True)
 
-tabs = st.tabs(["December call", "The committee", "Twenty years", "Track record", "Trade ideas", "Method and limits"])
+_all = st.tabs(["Desk note", "December call", "The committee", "Twenty years", "Track record", "Trade ideas", "Method and limits"])
+desk, tabs = _all[0], _all[1:]
+
+# ------------------------------------------------------------------ Desk note
+with desk:
+    try:
+        dn = load("desk_note")
+    except Exception:
+        dn = None
+    if not dn:
+        st.info("The desk note has not been built yet.")
+    else:
+        OUTS = [("cut_50", "Cut 50"), ("cut_25", "Cut 25"), ("hold", "Hold"), ("hike_25", "Hike 25"), ("hike_50", "Hike 50")]
+        m4, m5, mk = dn["model"]["v4"], dn["model"]["v5"], dn.get("market")
+        ph4, ph5 = m4["hike_25"] + m4["hike_50"], m5["hike_25"] + m5["hike_50"]
+        st.markdown("<div class='note'><b>What this is.</b> One page for the December meeting: what the model says, what the market says, "
+                    "where they differ, and what it would cost to act on the difference. It rebuilds from the registered forecasts and the numbers typed in from Bloomberg.</div>",
+                    unsafe_allow_html=True)
+        a, b, c, d = st.columns(4)
+        kpi(a, "P(hike), v4", f"{ph4:.0%}", "per-voter probabilities + committee simulation", BLUE)
+        kpi(b, "P(hike), v5 fused", f"{ph5:.0%}", "adds the 20-year model", AQUA)
+        if mk:
+            pm = mk["hike_25"] + mk["hike_50"]
+            kpi(c, "P(hike), market", f"{pm:.0%}", "from WIRP", ORANGE)
+            hs = dn["hike_spread"]
+            kpi(d, "Hike spread edge", f"{hs['v4_edge_bp']:+.1f} / {hs['v5_edge_bp']:+.1f} bp", f"v4 / v5, {hs['width_bp']}bp wide spread", YELLOW)
+        else:
+            kpi(c, "P(hike), market", "waiting", "needs WIRP from Bloomberg", MUTED)
+            kpi(d, "Hike spread edge", "waiting", "needs the market probability", MUTED)
+        section("Model vs market", "Probability of each December outcome")
+        fig = go.Figure()
+        labels = [l for _, l in OUTS]
+        fig.add_bar(name="v4", x=labels, y=[m4[o] for o, _ in OUTS], marker_color=BLUE, marker_line_width=0)
+        fig.add_bar(name="v5 fused", x=labels, y=[m5[o] for o, _ in OUTS], marker_color=AQUA, marker_line_width=0)
+        if mk:
+            fig.add_bar(name="Market (WIRP)", x=labels, y=[mk[o] for o, _ in OUTS], marker_color=ORANGE, marker_line_width=0)
+        fig.update_layout(barmode="group", bargap=0.35)
+        fig.update_yaxes(title="Probability", tickformat=".0%")
+        show(fig, 320, legend=True)
+        section("Event volatility", "Is the meeting priced right? The extra variance in the SPX expiry after Dec 9, against what the model expects")
+        ev_ = dn.get("event_vol")
+        if ev_:
+            a, b, c, d = st.columns(4)
+            kpi(a, "Market-implied event move", f"{ev_['market_move_pct']:.2f}%", "S&P 500, from the two expiries around Dec 9", ORANGE)
+            kpi(b, "Model event move, v4", f"{ev_['v4']['model_move_pct']:.2f}%", f"ratio to market {ev_['v4']['ratio']:.2f}", BLUE)
+            kpi(c, "Model event move, v5", f"{ev_['v5']['model_move_pct']:.2f}%", f"ratio to market {ev_['v5']['ratio']:.2f}", AQUA)
+            kpi(d, "Read", ev_["read"].capitalize(), "called only if both are 25% off", YELLOW)
+        else:
+            st.markdown("<div class='note'>Waiting for the SPX implied vols for the expiries on either side of December 9. "
+                        "The comparison uses the model's outcome probabilities and the average S&P move seen at past meetings for each outcome.</div>", unsafe_allow_html=True)
+        for f_ in dn.get("flags", []):
+            st.markdown(f"<div class='note'><b>Flag.</b> {f_}</div>", unsafe_allow_html=True)
+        section("Limits you should know before using this")
+        st.markdown("".join(f"<div class='note'>{c_}</div>" for c_ in dn.get("caveats", [])), unsafe_allow_html=True)
+        st.caption(f"Built {dn['built']} · information cutoff {dn['cutoff']}")
 
 # ------------------------------------------------------------------ December call
 with tabs[0]:

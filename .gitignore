@@ -19,3 +19,6 @@ outputs/*
 data/events/spy_minutes/
 data/events/prices.csv
 data/events/es_minutes/
+
+# typed-in Bloomberg numbers for the desk note (the example file is committed)
+data/desk_inputs.json
