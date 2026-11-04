@@ -8,4 +8,6 @@ data/bloomberg_raw/*
 .streamlit/secrets.toml
 corpus/transcripts/
 outputs/*
+!outputs/elicit/
+!outputs/spend_ledger.jsonl
 !outputs/.gitkeep

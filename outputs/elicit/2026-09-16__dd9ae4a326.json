@@ -1,0 +1,1987 @@
+{
+ "meta": {
+  "asof": "2026-09-16",
+  "cutoff": "2026-09-15",
+  "chair": "warsh",
+  "members": [
+   "warsh",
+   "williams",
+   "barr",
+   "bowman",
+   "cook",
+   "hammack",
+   "jefferson",
+   "kashkari",
+   "logan",
+   "paulson",
+   "powell",
+   "waller"
+  ],
+  "model": "claude-haiku-5-5",
+  "fingerprint": "dd9ae4a326",
+  "dissent_prior": true,
+  "with_market": false,
+  "pack": "data/packs/2026-09-16.md",
+  "created": "2026-11-03 20:13:18"
+ },
+ "members": {
+  "warsh": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.5,
+     "hike_25": 0.41,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.12,
+     "hike_25": 0.04,
+     "hike_50": 0.25
+    },
+    "evidence": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+    "evidence_ok": true,
+    "rationale": "Warsh's hawkish inflation focus (PCE 3.7%, PPI hot, oil surge) favors tightening, but he has held with the majority and framed rate moves as a future option. Hold is most likely; a 25bp hike is a real possibility given his stated 'work to do' standard.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.56,
+     "hike_25": 0.36,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.03,
+     "hike_25": 0.03,
+     "hike_50": 0.12
+    },
+    "evidence": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+    "evidence_ok": true,
+    "rationale": "Warsh's record is hawkish on prices (PCE 3.7%, rising oil, PPI 5.4%) and dismissive of restrictiveness, but he has held with the majority and avoids forward guidance. Hold is most likely; a hike is a real possibility given his stated standard.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.46,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.03,
+     "hike_50": 0.25
+    },
+    "evidence": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+    "evidence_ok": true,
+    "rationale": "Warsh's hawkish inflation focus (PCE 3.7%, PPI hot, oil surge) favors tightening, but he has repeatedly voted with the majority and dislikes forward guidance and hikes amid supply shocks, so hold and a 25bp hike are close; cuts are very unlikely.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.56,
+     "hike_25": 0.36,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.02,
+     "hike_25": 0.02,
+     "hike_50": 0.25
+    },
+    "evidence": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+    "evidence_ok": true,
+    "rationale": "Warsh stresses price stability, PCE at 3.7%, and rising commodity risks, but his past emphasis on sparing use of tools and restrictiveness views favors holding for now, with a meaningful hike chance given oil and PPI pressure.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.45,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.2,
+     "hike_25": 0.05,
+     "hike_50": 0.1
+    },
+    "evidence": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+    "evidence_ok": true,
+    "rationale": "Warsh's hawkish inflation focus, 3.7% PCE and an oil shock, points toward hikes, but his stated reluctance to tighten financial conditions and his balance-sheet preference for restraint keep hold competitive. Thin, stale record adds uncertainty.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.45,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.2,
+     "hike_25": 0.1,
+     "hike_50": 0.15
+    },
+    "evidence": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+    "evidence_ok": true,
+    "rationale": "Warsh's stated focus is price stability (PCE 3.7%, PPI 5.4%) with stable labor and loose conditions, favoring hawkish action. Yet he has held with majority and avoids guidance, and the thin, stale record leaves hold versus hike close; dissent risk is highest against cuts.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.46,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.03,
+     "hike_50": 0.2
+    },
+    "evidence": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+    "evidence_ok": true,
+    "rationale": "Warsh is hawkish on inflation (PCE 3.7%, PPI 5.4%) and opposes accommodation, but labor is stable and he prefers gradual, non-forecast-driven action. Hold vs. hike_25 is close; cuts would draw dissent.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.42,
+     "hike_25": 0.45,
+     "hike_50": 0.1
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.7,
+     "hold": 0.15,
+     "hike_25": 0.05,
+     "hike_50": 0.3
+    },
+    "evidence": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+    "evidence_ok": true,
+    "rationale": "Warsh's record shows hawkish inflation concern (PCE 3.7%, rising commodities) and reluctance to call policy restrictive, favoring a hike or hold. Thin, stale evidence and labor softness keep hold competitive; cuts are very unlikely.",
+    "clipped": 0
+   }
+  ],
+  "williams": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.67,
+     "hike_25": 0.25,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.5,
+     "cut_25": 0.2,
+     "hold": 0.0,
+     "hike_25": 0.05,
+     "hike_50": 0.3
+    },
+    "evidence": "Inflation is unquestionably too high at about 4 percent",
+    "evidence_ok": true,
+    "rationale": "Williams is a centrist who has voted with the majority on every recent decision. With PCE inflation at 3.7% and headline strength, he likely backs holding, with a hike possible if inflation stays elevated. Thin, stale record lowers confidence.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.72,
+     "hike_25": 0.22,
+     "hike_50": 0.02
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.5,
+     "hold": 0.02,
+     "hike_25": 0.1,
+     "hike_50": 0.25
+    },
+    "evidence": "Inflation is unquestionably too high at about 4 percent",
+    "evidence_ok": true,
+    "rationale": "Williams is a consistent majority voter with zero dissents and a hawkish inflation stance, but his record is stale and thin. He most likely prefers holding while watching energy shock persistence.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.72,
+     "hike_25": 0.2,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.5,
+     "cut_25": 0.2,
+     "hold": 0.02,
+     "hike_25": 0.12,
+     "hike_50": 0.45
+    },
+    "evidence": "Inflation is unquestionably too high at about 4 percent",
+    "evidence_ok": true,
+    "rationale": "Williams has voted with the majority for 13 meetings and favors a well-positioned stance; inflation is well above target, but he stresses dual-mandate balance, so hold is most likely with a modest hike chance. Thin, stale record adds uncertainty.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.3,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.5,
+     "cut_25": 0.2,
+     "hold": 0.02,
+     "hike_25": 0.1,
+     "hike_50": 0.3
+    },
+    "evidence": "Inflation is unquestionably too high at about 4 percent",
+    "evidence_ok": true,
+    "rationale": "Williams is a centrist who has voted with the majority in all 13 meetings and holds policy steady. Inflation is high (PCE core 3.3%), but he calls the labor market solid and sees policy as well positioned. Thin, stale record adds uncertainty.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.31,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.5,
+     "cut_25": 0.3,
+     "hold": 0.02,
+     "hike_25": 0.12,
+     "hike_50": 0.3
+    },
+    "evidence": "Inflation is unquestionably too high at about 4 percent",
+    "evidence_ok": true,
+    "rationale": "Williams is a centrist who rates inflation highly but has never dissented and emphasizes balance of risks. Persistent energy-driven inflation and a PCE core of 3.3% argue for hold with meaningful hike risk; his thin, stale record adds uncertainty.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.32,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.6,
+     "hold": 0.02,
+     "hike_25": 0.04,
+     "hike_50": 0.25
+    },
+    "evidence": "Inflation is unquestionably too high at about 4 percent",
+    "evidence_ok": true,
+    "rationale": "Williams has voted with majorities for 13 meetings and stresses inflation as too high, but his stated view is that current policy is well positioned. Record is stale, so hold is most likely, with hike possible given rising inflation and oil.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.3,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.5,
+     "cut_25": 0.25,
+     "hold": 0.03,
+     "hike_25": 0.1,
+     "hike_50": 0.35
+    },
+    "evidence": "Inflation is unquestionably too high at about 4 percent",
+    "evidence_ok": true,
+    "rationale": "Williams has voted with the majority on every recent meeting and stresses that the current stance is well positioned. Inflation concern is high, so a hike is plausible, but he has shown no appetite for dissent. Record is stale.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.31,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.5,
+     "cut_25": 0.2,
+     "hold": 0.0,
+     "hike_25": 0.1,
+     "hike_50": 0.3
+    },
+    "evidence": "Inflation is unquestionably too high at about 4 percent",
+    "evidence_ok": true,
+    "rationale": "Williams has voted with the majority throughout and emphasizes data-dependence and a well-positioned stance; inflation is high and rising, so a hold is most likely, with hike and cut tails. Record is stale.",
+    "clipped": 0
+   }
+  ],
+  "barr": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.42,
+     "hike_25": 0.47,
+     "hike_50": 0.07
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.6,
+     "hold": 0.12,
+     "hike_25": 0.02,
+     "hike_50": 0.06
+    },
+    "evidence": "However, if inflation appears not to be moderating sufficiently, then I think we should act decisively to raise rates.",
+    "evidence_ok": true,
+    "rationale": "Barr stresses inflation above target and watches price pressures closely, leaning hawkish, yet has consistently voted with majorities and favors gradual assessment; hike_25 vs hold is close.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.6,
+     "hike_25": 0.33,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.02,
+     "hike_50": 0.15
+    },
+    "evidence": "\"But inflation remains too high\u2014and has been for over five years.\"",
+    "evidence_ok": true,
+    "rationale": "Barr's inflation concern is high and rising, with PCE core at 3.3% and oil shocks; he favors acting decisively if inflation fails to moderate. Yet he prefers waiting, so hold is most likely, with a meaningful hike share.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.45,
+     "hike_25": 0.46,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.25,
+     "hike_25": 0.02,
+     "hike_50": 0.1
+    },
+    "evidence": "\"But inflation remains too high\u2014and has been for over five years.\"",
+    "evidence_ok": true,
+    "rationale": "Barr's inflation concern is high and rising, with recent hawkish signals ready to act if inflation fails to moderate. Yet he historically favors holding steady and avoids dissent, so hold versus a 25bp hike is close.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.42,
+     "hike_50": 0.08
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.25,
+     "hike_25": 0.05,
+     "hike_50": 0.12
+    },
+    "evidence": "\"But inflation remains too high\u2014and has been for over five years.\" (2026-09-01)",
+    "evidence_ok": true,
+    "rationale": "Barr is hawkish on inflation and watching shocks closely, but has consistently favored holding while assessing data. Hike is plausible given PCE core 3.3% and oil shock; hold remains his most consistent stance.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.42,
+     "hike_50": 0.08
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.55,
+     "hold": 0.08,
+     "hike_25": 0.03,
+     "hike_50": 0.25
+    },
+    "evidence": "But inflation remains too high\u2014and has been for over five years.",
+    "evidence_ok": true,
+    "rationale": "Barr stresses inflation persistence and watches for broader pressures, favoring decisive hikes if inflation fails to moderate. Yet he also prefers patience and guidance restraint, so hold versus hike_25 is close.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.5,
+     "hike_25": 0.4,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.02,
+     "hike_50": 0.15
+    },
+    "evidence": "But inflation remains too high\u2014and has been for over five years.",
+    "evidence_ok": true,
+    "rationale": "Barr's inflation concern is high and rising (PCE core 3.3%, PPI hot), so cuts are unlikely. He has favored holding while assessing data, but with inflation this persistent a 25bp hike is a real possibility; he would dissent from cuts.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.5,
+     "hike_25": 0.4,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.1,
+     "hike_25": 0.03,
+     "hike_50": 0.25
+    },
+    "evidence": "But inflation remains too high\u2014and has been for over five years.",
+    "evidence_ok": true,
+    "rationale": "Barr's inflation concern is high (+2.0 recent) and he signals readiness to hike if inflation doesn't moderate, but he favors waiting on data and gradualism, so hold is most likely with a meaningful chance of a 25bp hike.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.5,
+     "hike_25": 0.42,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.55,
+     "hold": 0.05,
+     "hike_25": 0.02,
+     "hike_50": 0.15
+    },
+    "evidence": "But inflation remains too high\u2014and has been for over five years.",
+    "evidence_ok": true,
+    "rationale": "Barr stresses inflation far above target and watches price-pressure risks closely, favoring possible hikes if inflation fails to moderate; but he values waiting and assessing data, so hold is most likely with a meaningful hike chance.",
+    "clipped": 0
+   }
+  ],
+  "bowman": [
+   {
+    "probs": {
+     "cut_50": 0.02,
+     "cut_25": 0.08,
+     "hold": 0.72,
+     "hike_25": 0.15,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.5,
+     "cut_25": 0.15,
+     "hold": 0.02,
+     "hike_25": 0.1,
+     "hike_50": 0.45
+    },
+    "evidence": "Reacting to temporarily elevated energy price inflation would add unwarranted policy restraint, weighing unnecessarily on economic activity and labor market conditions.",
+    "evidence_ok": true,
+    "rationale": "Bowman favors looking through energy shocks and leans dovish, but inflation at 3.7% PCE and oil surging argue against cutting now; hold most likely, with a cut or hike less likely. Evidence is stale.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.02,
+     "cut_25": 0.13,
+     "hold": 0.7,
+     "hike_25": 0.13,
+     "hike_50": 0.02
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.35,
+     "hold": 0.03,
+     "hike_25": 0.15,
+     "hike_50": 0.6
+    },
+    "evidence": "Reacting to temporarily elevated energy price inflation would add unwarranted policy restraint, weighing unnecessarily on economic activity and labor market conditions.",
+    "evidence_ok": true,
+    "rationale": "Bowman favors looking through energy shocks but has repeatedly voted with majorities and preferred gradual moves. Headline PCE at 3.7% and oil surge argue against cutting now; she'd likely hold, with thin recent evidence adding uncertainty.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.02,
+     "cut_25": 0.08,
+     "hold": 0.8,
+     "hike_25": 0.09,
+     "hike_50": 0.01
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.45,
+     "hold": 0.03,
+     "hike_25": 0.1,
+     "hike_50": 0.5
+    },
+    "evidence": "I appreciated and supported keeping the language from the March post-meeting statement about additional policy rate adjustments.",
+    "evidence_ok": true,
+    "rationale": "Bowman is dovish on labor and looks through energy shocks, but inflation (PCE 3.7%, core 3.3%) and oil spikes argue against cutting; she has voted with majority holds since 2026. Hold most likely; leans against hikes.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.02,
+     "cut_25": 0.08,
+     "hold": 0.8,
+     "hike_25": 0.08,
+     "hike_50": 0.02
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.45,
+     "hold": 0.03,
+     "hike_25": 0.05,
+     "hike_50": 0.3
+    },
+    "evidence": "I appreciated and supported keeping the language from the March post-meeting statement about additional policy rate adjustments.",
+    "evidence_ok": true,
+    "rationale": "Bowman is dovish on labor and looks through energy shocks, but inflation is hot (PCE core 3.3%, PPI 5.4%) and yields surging; she has voted with majority holds recently. Thin, stale record adds uncertainty.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.02,
+     "cut_25": 0.08,
+     "hold": 0.72,
+     "hike_25": 0.15,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.35,
+     "hold": 0.02,
+     "hike_25": 0.15,
+     "hike_50": 0.6
+    },
+    "evidence": "Reacting to temporarily elevated energy price inflation would add unwarranted policy restraint, weighing unnecessarily on economic activity and labor market conditions.",
+    "evidence_ok": true,
+    "rationale": "Bowman favors looking through energy shocks but sees labor fragility; with inflation (PCE 3.7%) and oil surging, holding is most likely. Thin, 64-day-stale record adds uncertainty about shifted views.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.02,
+     "cut_25": 0.08,
+     "hold": 0.72,
+     "hike_25": 0.15,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.35,
+     "hold": 0.02,
+     "hike_25": 0.1,
+     "hike_50": 0.6
+    },
+    "evidence": "Reacting to temporarily elevated energy price inflation would add unwarranted policy restraint, weighing unnecessarily on economic activity and labor market conditions.",
+    "evidence_ok": true,
+    "rationale": "Bowman favors looking through energy shocks and leaning dovish, but recent PCE and oil spikes, plus stale record, argue for hold most likely; a hike is unlikely given her profile.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.02,
+     "cut_25": 0.08,
+     "hold": 0.8,
+     "hike_25": 0.08,
+     "hike_50": 0.02
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.35,
+     "hold": 0.02,
+     "hike_25": 0.1,
+     "hike_50": 0.6
+    },
+    "evidence": "I appreciated and supported keeping the language from the March post-meeting statement about additional policy rate adjustments.",
+    "evidence_ok": true,
+    "rationale": "Bowman's dovish record favors easing bias, but with PCE inflation at 3.7% and oil-driven pressures rising, she likely holds while pressing for cuts; a hold is the most probable outcome, with cuts possible if labor weakens.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.02,
+     "cut_25": 0.08,
+     "hold": 0.78,
+     "hike_25": 0.11,
+     "hike_50": 0.01
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.35,
+     "hold": 0.02,
+     "hike_25": 0.03,
+     "hike_50": 0.3
+    },
+    "evidence": "Reacting to temporarily elevated energy price inflation would add unwarranted policy restraint, weighing unnecessarily on economic activity and labor market conditions.",
+    "evidence_ok": true,
+    "rationale": "Bowman favors looking through energy shocks and leaning toward neutral, but with PCE inflation at 3.7%, oil surging and a jobs rebound, holding is most likely; a cut is unlikely, and hikes remain a tail risk.",
+    "clipped": 0
+   }
+  ],
+  "cook": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.45,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.25,
+     "hike_25": 0.05,
+     "hike_50": 0.3
+    },
+    "evidence": "\"As such, I am prepared to act by raising rates, if necessary.\"",
+    "evidence_ok": true,
+    "rationale": "Cook's recent statements stress inflation risks over labor, and she has said she is prepared to hike. Given PCE core at 3.3% and oil shock pressures, a hike is plausible, but she voted with the majority through several holds, so hold remains close.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.36,
+     "hike_25": 0.55,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.6,
+     "hold": 0.2,
+     "hike_25": 0.02,
+     "hike_50": 0.25
+    },
+    "evidence": "\"As such, I am prepared to act by raising rates, if necessary.\"",
+    "evidence_ok": true,
+    "rationale": "Cook's hawkish turn (inflation too high, risks skewed to inflation, prepared to hike) with PCE core 3.3%, oil shock and rising yields favors a hike, though a hold remains plausible given stable unemployment and her wait-and-see guidance.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.02,
+     "hold": 0.38,
+     "hike_25": 0.55,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.2,
+     "hike_25": 0.02,
+     "hike_50": 0.15
+    },
+    "evidence": "\"As such, I am prepared to act by raising rates, if necessary.\"",
+    "evidence_ok": true,
+    "rationale": "Cook's recent statements stress inflation as the bigger risk and openness to hiking; with PCE inflation at 3.7% and oil surging, she likely favors a 25bp hike, with hold as the main alternative. Cuts would draw strong dissent.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.47,
+     "hike_25": 0.45,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.03,
+     "hike_50": 0.25
+    },
+    "evidence": "\"As such, I am prepared to act by raising rates, if necessary.\"",
+    "evidence_ok": true,
+    "rationale": "Cook's recent statements stress inflation risks outweigh labor risks and she is prepared to hike if disinflation fails. Oil shock and hot PPI push toward hike, but she has held with the majority and may wait given weak payrolls.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.37,
+     "hike_25": 0.55,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.7,
+     "hold": 0.15,
+     "hike_25": 0.02,
+     "hike_50": 0.1
+    },
+    "evidence": "I consider the risks to the inflation side of the dual mandate higher than the risks to the employment side at this point.",
+    "evidence_ok": true,
+    "rationale": "Cook's August statements stress inflation risks and readiness to hike if disinflation fails; PPI, PCE core at 3.3%, and oil shock support hike_25, though a hold remains plausible given she has never dissented.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.42,
+     "hike_25": 0.52,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.08,
+     "hike_25": 0.02,
+     "hike_50": 0.25
+    },
+    "evidence": "Inflation is too high. Thus, while we might be able to afford to wait for longer in a different environment, we do not have that luxury in this one.",
+    "evidence_ok": false,
+    "rationale": "Cook's August statements stress inflation risks outweighing employment and say she is prepared to raise rates. Hot PPI and oil shock support hike_25, though a hold remains plausible given her wait-and-see wording.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.01,
+     "hold": 0.24,
+     "hike_25": 0.7,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.25,
+     "hike_25": 0.02,
+     "hike_50": 0.3
+    },
+    "evidence": "I consider the risks to the inflation side of the dual mandate higher than the risks to the employment side at this point.",
+    "evidence_ok": true,
+    "rationale": "Cook has repeatedly stressed inflation risks, said she is prepared to raise rates, and called the luxury of waiting unavailable. With PCE core at 3.3% and oil shocks, a 25bp hike is most likely; hold is the alternative.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.42,
+     "hike_25": 0.5,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.7,
+     "hold": 0.15,
+     "hike_25": 0.02,
+     "hike_50": 0.25
+    },
+    "evidence": "\"As such, I am prepared to act by raising rates, if necessary.\"",
+    "evidence_ok": true,
+    "rationale": "Cook's August statements stress inflation risks over labor and openly say she is prepared to hike. Energy shock and hot PPI favor hike_25, but holding is plausible given core CPI and stated restrictiveness.",
+    "clipped": 0
+   }
+  ],
+  "hammack": [
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.01,
+     "hold": 0.14,
+     "hike_25": 0.74,
+     "hike_50": 0.11
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.0,
+     "hike_50": 0.05
+    },
+    "evidence": "Inflation is too high and is moving higher. Headline PCE inflation was 3.8 percent in April, well above our 2 percent objective.",
+    "evidence_ok": true,
+    "rationale": "Hammack dissented twice for hikes and her latest views stress rising inflation and insufficient restriction. With PCE at 3.7%, PPI hot and oil surging, she likely prefers a 25bp hike; hold is plausible if she sees the Fed as already moving.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.01,
+     "hold": 0.14,
+     "hike_25": 0.7,
+     "hike_50": 0.15
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.0,
+     "hike_50": 0.05
+    },
+    "evidence": "Inflation is too high and is moving higher. Headline PCE inflation was 3.8 percent in April, well above our 2 percent objective.",
+    "evidence_ok": true,
+    "rationale": "Hammack dissented for a 25bp hike in July and has pushed inflation hawkishness; with PCE core at 3.3%, PPI hot, and oil surging, a hike is most likely, though a hold or larger move remains possible given thin recent evidence.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.0,
+     "hold": 0.18,
+     "hike_25": 0.7,
+     "hike_50": 0.12
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.25,
+     "hike_25": 0.0,
+     "hike_50": 0.08
+    },
+    "evidence": "Based on the data, I\u2019m more concerned about the growing risks of persistently elevated inflation than the risks to full employment and also that monetary policy may not be sufficiently restrictive to bring inflation down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Hammack dissented for a hike in July; inflation has risen further (PCE 3.7%, PPI 5.4%, oil up 27%) with unemployment steady at 4.1%. Hike_25 most likely; hold possible if she accepts a pause, cuts strongly opposed.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.01,
+     "hold": 0.14,
+     "hike_25": 0.7,
+     "hike_50": 0.15
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.0,
+     "hike_50": 0.08
+    },
+    "evidence": "Based on the data, I\u2019m more concerned about the growing risks of persistently elevated inflation than the risks to full employment and also that monetary policy may not be sufficiently restrictive to bring inflation down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Hammack dissented for a hike in July and her inflation concern is intensifying: PCE core 3.3%, oil up 27% in 30 days, real rates falling. A 25bp hike is most likely; hold dissent plausible.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.01,
+     "hold": 0.14,
+     "hike_25": 0.7,
+     "hike_50": 0.15
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.0,
+     "hike_50": 0.05
+    },
+    "evidence": "Based on the data, I\u2019m more concerned about the growing risks of persistently elevated inflation than the risks to full employment and also that monetary policy may not be sufficiently restrictive",
+    "evidence_ok": true,
+    "rationale": "Hammack dissented for a hike in July and her June statement stresses inflation far above target and insufficient restriction. With PCE core at 3.3% and oil surging, a 25bp hike is most likely; hold is the main alternative.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.01,
+     "hold": 0.14,
+     "hike_25": 0.72,
+     "hike_50": 0.13
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.0,
+     "hike_50": 0.05
+    },
+    "evidence": "Inflation is too high and is moving higher. Headline PCE inflation was 3.8 percent in April, well above our 2 percent objective.",
+    "evidence_ok": true,
+    "rationale": "Hammack dissented for a hike in July and her June statements stress inflation risks and insufficient restriction. With PPI at 5.4%, oil surging, and PCE core at 3.3%, a 25bp hike is most likely; hold is a plausible alternative given thin, stale record.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.0,
+     "hold": 0.15,
+     "hike_25": 0.7,
+     "hike_50": 0.15
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.0,
+     "hike_50": 0.05
+    },
+    "evidence": "Based on the data, I\u2019m more concerned about the growing risks of persistently elevated inflation than the risks to full employment and also that monetary policy may not be sufficiently restrictive to bring inflation down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Hammack dissented for a hike in July; PCE core 3.3%, PPI hot, oil up 27% and real rates falling favor a 25bp hike. Thin, 106-day-old record adds uncertainty; hold is the main alternative.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.0,
+     "cut_25": 0.0,
+     "hold": 0.12,
+     "hike_25": 0.8,
+     "hike_50": 0.08
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.1,
+     "hike_25": 0.0,
+     "hike_50": 0.25
+    },
+    "evidence": "Based on the data, I\u2019m more concerned about the growing risks of persistently elevated inflation than the risks to full employment and also that monetary policy may not be sufficiently restrictive to bring inflation down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Hammack dissented for a hike in July; inflation has since risen (PCE 3.7%, PPI 5.4%, oil up 27%) and she prefers restrictive policy. Hike 25bp most likely; hold possible given thin, stale record and labor resilience.",
+    "clipped": 0
+   }
+  ],
+  "jefferson": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.3,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.1,
+     "hike_50": 0.35
+    },
+    "evidence": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+    "evidence_ok": true,
+    "rationale": "Jefferson is a steady Chair ally with zero dissents, but his July language flags possible reconsideration if inflation persists; PCE core 3.3% and PPI 5.4% push toward hold with hike tail. Record is stale, so uncertain.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.62,
+     "hike_25": 0.31,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.55,
+     "hold": 0.05,
+     "hike_25": 0.08,
+     "hike_50": 0.3
+    },
+    "evidence": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+    "evidence_ok": true,
+    "rationale": "Jefferson is a consistent centrist who votes with the majority; with PCE core at 3.3% and PPI hot, he leans toward holding while openly contemplating tightening if inflation stays sticky, with hike-25 a real possibility and cuts unlikely.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.31,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.25,
+     "hike_25": 0.05,
+     "hike_50": 0.15
+    },
+    "evidence": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+    "evidence_ok": true,
+    "rationale": "Jefferson is a steady centrist who has voted with the majority throughout. Inflation at 3.7% PCE and oil shock argue for hawkish tilt, but he expects supply effects to fade. Hold most likely; hike possible if inflation persists.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.6,
+     "hike_25": 0.33,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.12,
+     "hike_25": 0.04,
+     "hike_50": 0.25
+    },
+    "evidence": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+    "evidence_ok": true,
+    "rationale": "Jefferson is a steady centrist who has voted with the majority throughout. PCE core at 3.3% and PPI hot argue for hawkish tilt, but he emphasized data dependence and an expected oil-shock fade. Hold most likely; a hike is plausible if inflation persists. Record is thin, so uncertainty is high.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.68,
+     "hike_25": 0.25,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.08,
+     "hike_50": 0.3
+    },
+    "evidence": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+    "evidence_ok": true,
+    "rationale": "Jefferson's record is uniformly with the majority and he emphasizes data dependence. Inflation is well above target (PCE core 3.3%) and he has signaled readiness to reconsider stance if inflation persists, so hold is most likely with a meaningful hike tilt; cuts are very unlikely. Evidence is thin and stale.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.6,
+     "hike_25": 0.33,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.5,
+     "hold": 0.05,
+     "hike_25": 0.03,
+     "hike_50": 0.2
+    },
+    "evidence": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+    "evidence_ok": true,
+    "rationale": "Jefferson's record is uniformly with the majority, and he has leaned toward holding while stressing data dependence. Rising PCE inflation and oil shock raise hike odds, though he has been expecting energy effects to fade. Record thin evidence adds uncertainty.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.62,
+     "hike_25": 0.31,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.15,
+     "hike_50": 0.25
+    },
+    "evidence": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+    "evidence_ok": true,
+    "rationale": "Jefferson's record is uniformly with the majority and he has stressed data dependence. With PCE core at 3.3% and oil shock ongoing, he leans hold but signals willingness to tighten if inflation fails to cool, so hike_25 gets meaningful weight; cuts are very unlikely.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.32,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.5,
+     "hold": 0.05,
+     "hike_25": 0.08,
+     "hike_50": 0.3
+    },
+    "evidence": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+    "evidence_ok": true,
+    "rationale": "Inflation is well above target with PCE core at 3.3% and a hot PPI, pointing toward hawkish tilt, but he consistently stresses data dependence and muted supply-shock demand effects, favoring hold as most likely with a real hike chance. Record is thin and stale.",
+    "clipped": 0
+   }
+  ],
+  "kashkari": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.22,
+     "hike_25": 0.62,
+     "hike_50": 0.13
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.8,
+     "hold": 0.45,
+     "hike_25": 0.02,
+     "hike_50": 0.05
+    },
+    "evidence": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+    "evidence_ok": true,
+    "rationale": "Kashkari dissented for a 25bp hike in July with inflation still elevated and energy shock intensifying; a hike is most likely. Hold possible given thin, stale record and labor softness; cuts very unlikely.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.21,
+     "hike_25": 0.7,
+     "hike_50": 0.06
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.55,
+     "hike_25": 0.02,
+     "hike_50": 0.08
+    },
+    "evidence": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+    "evidence_ok": true,
+    "rationale": "Kashkari dissented for a 25bp hike at July's meeting, citing elevated inflation and entrenchment risk; PCE core at 3.3% and hotter PPI reinforce that. Hold is plausible given thin, stale record and labor softness, so spread probability. Cuts are strongly opposed.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.22,
+     "hike_25": 0.6,
+     "hike_50": 0.15
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.02,
+     "hike_50": 0.08
+    },
+    "evidence": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+    "evidence_ok": true,
+    "rationale": "Kashkari dissented for a 25bp hike in July and cites entrenched-inflation risk; PPI at 5.4% and PCE core 3.3% support hiking again. Record for the record is thin and somewhat stale, so hold retains meaningful weight.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.22,
+     "hike_25": 0.71,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.75,
+     "hold": 0.45,
+     "hike_25": 0.02,
+     "hike_50": 0.08
+    },
+    "evidence": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+    "evidence_ok": true,
+    "rationale": "Kashkari dissented for a 25bp hike at the July meeting and has argued for incremental tightening against entrenched supply-shock inflation. With PCE core at 3.3%, PPI hot, and oil surging, a 25bp hike is most likely; hold is the main alternative given thin, stale evidence.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.17,
+     "hike_25": 0.7,
+     "hike_50": 0.1
+    },
+    "dissent_if": {
+     "cut_50": 0.95,
+     "cut_25": 0.85,
+     "hold": 0.45,
+     "hike_25": 0.02,
+     "hike_50": 0.03
+    },
+    "evidence": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+    "evidence_ok": true,
+    "rationale": "Kashkari dissented for a 25bp hike in July and cites entrenched-inflation risk; PCE core 3.3% and oil shock support hiking again. Thin, 48-day-old record and hold-vs-hike uncertainty keep some weight on hold.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.22,
+     "hike_25": 0.65,
+     "hike_50": 0.1
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.02,
+     "hike_50": 0.05
+    },
+    "evidence": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+    "evidence_ok": true,
+    "rationale": "Kashkari dissented for a 25bp hike at July's meeting, cites entrenched-inflation risk, and inflation has worsened (PCE core 3.3%, PPI 5.4%, oil up 27%). Hold is plausible given thin, stale record; cuts are very unlikely.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.22,
+     "hike_25": 0.65,
+     "hike_50": 0.1
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.55,
+     "hike_25": 0.02,
+     "hike_50": 0.12
+    },
+    "evidence": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+    "evidence_ok": true,
+    "rationale": "Kashkari dissented for a 25bp hike in July and consistently prefers tightening against entrenched inflation. Hot PPI and PCE, oil shock, and weak labor data leave hike_25 most likely, with hold possible given thin, stale record.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.12,
+     "hike_25": 0.7,
+     "hike_50": 0.15
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.7,
+     "hold": 0.45,
+     "hike_25": 0.02,
+     "hike_50": 0.05
+    },
+    "evidence": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+    "evidence_ok": true,
+    "rationale": "Kashkari dissented for a 25bp hike at the July meeting, cites elevated inflation and entrenchment risk, and favors incremental tightening. Inflation data and oil shock reinforce this. Thin, somewhat stale record and labor-weakness concern leave room for hold.",
+    "clipped": 0
+   }
+  ],
+  "logan": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.23,
+     "hike_25": 0.68,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.6,
+     "hike_25": 0.02,
+     "hike_50": 0.1
+    },
+    "evidence": "I am increasingly concerned that higher interest rates could be necessary later this year to fully restore price stability",
+    "evidence_ok": true,
+    "rationale": "Logan dissented in July for a 25bp hike; inflation remains far above target (PCE core 3.3%, PPI hot) and policy is seen as not restraining. Thin, 62-day-old record adds uncertainty; hold is a plausible alternative.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.22,
+     "hike_25": 0.7,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.02,
+     "hike_50": 0.08
+    },
+    "evidence": "I am increasingly concerned that higher interest rates could be necessary later this year to fully restore price stability",
+    "evidence_ok": true,
+    "rationale": "Logan dissented for a 25bp hike at July meeting; PCE core 3.3% and PPI hot. Strong hawkish lean, but thin, stale record and possible shifts leave hold plausible.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.2,
+     "hike_25": 0.7,
+     "hike_50": 0.06
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.55,
+     "hike_25": 0.02,
+     "hike_50": 0.05
+    },
+    "evidence": "I am increasingly concerned that higher interest rates could be necessary later this year to fully restore price stability",
+    "evidence_ok": true,
+    "rationale": "Logan dissented for a 25bp hike in July; PCE core 3.3%, PPI 5.4%, oil surging, labor firm. Hike_25 most likely; hold possible given thin, stale record and her pattern of preferring hikes now.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.22,
+     "hike_25": 0.7,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.02,
+     "hike_50": 0.05
+    },
+    "evidence": "I am increasingly concerned that higher interest rates could be necessary later this year to fully restore price stability",
+    "evidence_ok": true,
+    "rationale": "Logan dissented for a 25bp hike at July meeting; PCE core 3.3% and PPI 5.4% reinforce hawkish view. Hold is main alternative; record is thin and stale, so uncertainty is elevated.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.24,
+     "hike_25": 0.68,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.55,
+     "hike_25": 0.02,
+     "hike_50": 0.08
+    },
+    "evidence": "I am increasingly concerned that higher interest rates could be necessary later this year to fully restore price stability",
+    "evidence_ok": true,
+    "rationale": "Logan dissented for a hike in July, cites PCE core 3.3% and persistent overshoot, and sees policy not restraining. Hike 25bp most likely; hold possible given Warsh's cautious stance and thin, stale record.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.22,
+     "hike_25": 0.7,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.55,
+     "hike_25": 0.02,
+     "hike_50": 0.08
+    },
+    "evidence": "I am increasingly concerned that higher interest rates could be necessary later this year to fully restore price stability",
+    "evidence_ok": true,
+    "rationale": "Logan dissented for a 25bp hike at July meeting, cites inflation too high and policy not restrictive. Inflation worsened (PPI, PCE core 3.3%), oil up sharply. Hike 25 most likely; hold possible given thin, stale record.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.22,
+     "hike_25": 0.7,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.0,
+     "hike_50": 0.02
+    },
+    "evidence": "I currently believe modestly higher interest rates would better balance the outlook and risks for the FOMC\u2019s maximum employment and price stability goals.",
+    "evidence_ok": true,
+    "rationale": "Logan dissented in July for a 25bp hike, citing inflation too high for too long; August PPI, PCE core 3.3%, and oil shock reinforce that. Hold is plausible given Warsh's caution and thin recent record.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.23,
+     "hike_25": 0.68,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.97,
+     "cut_25": 0.9,
+     "hold": 0.45,
+     "hike_25": 0.02,
+     "hike_50": 0.08
+    },
+    "evidence": "I am increasingly concerned that higher interest rates could be necessary later this year to fully restore price stability",
+    "evidence_ok": true,
+    "rationale": "Logan dissented for a hike in July and cites inflation too high for too long; PCE core 3.3% and oil shock argue for hike_25. Thin, 62-day-stale record adds uncertainty; hold is the main alternative.",
+    "clipped": 0
+   }
+  ],
+  "paulson": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.42,
+     "hike_25": 0.5,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.6,
+     "hold": 0.08,
+     "hike_25": 0.02,
+     "hike_50": 0.3
+    },
+    "evidence": "Policy is mildly restrictive and that restrictiveness is helping to keep inflation pressures in check while the labor market remains stable.",
+    "evidence_ok": true,
+    "rationale": "Paulson has stated inflation is too high, views policy as only mildly restrictive, and wants sustained inflation progress before cuts. Record shows hold votes. Hiking is plausible given PCE core 3.3%, oil shock, and dissenting colleagues, but evidence is stale, so hold and hike are close.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.45,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.02,
+     "hike_50": 0.25
+    },
+    "evidence": "Inflation is too high.\" (2026-05-19) \"After five years of elevated inflation and a series of supply shocks, this is a real concern.",
+    "evidence_ok": true,
+    "rationale": "Paulson's stated inflation concern is strong and she views policy as mildly restrictive, so she favors holding or tightening rather than cuts. Her record is thin and stale, so a hike is near-even with hold.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.52,
+     "hike_25": 0.4,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.55,
+     "hold": 0.03,
+     "hike_25": 0.1,
+     "hike_50": 0.35
+    },
+    "evidence": "I view the current level of the funds rate as still a little restrictive.",
+    "evidence_ok": true,
+    "rationale": "Paulson has voted with the majority for five meetings and calls policy only mildly restrictive. With PCE core at 3.3%, PPI hot, and oil surging, a hike is plausible, but she favors caution and gradualism. Record is thin and stale.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.02,
+     "hold": 0.62,
+     "hike_25": 0.33,
+     "hike_50": 0.02
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.55,
+     "hold": 0.02,
+     "hike_25": 0.25,
+     "hike_50": 0.45
+    },
+    "evidence": "Policy is mildly restrictive and that restrictiveness is helping to keep inflation pressures in check while the labor market remains stable.",
+    "evidence_ok": true,
+    "rationale": "Record shows inflation as the dominant concern and a preference for mildly restrictive policy; with PCE core at 3.3% and oil shock ongoing, hold most likely, hike a substantial alternative. Thin, stale record lowers confidence.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.45,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.03,
+     "hike_50": 0.3
+    },
+    "evidence": "Policy is mildly restrictive and that restrictiveness is helping to keep inflation pressures in check while the labor market remains stable.",
+    "evidence_ok": true,
+    "rationale": "Paulson shows strong inflation concern and views policy as mildly restrictive, so cuts are unlikely. Hold versus hike is close given PPI and PCE pressures; her record is consistently with the majority, so dissent is unlikely except against a cut. Evidence is thin and stale.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.55,
+     "hike_25": 0.35,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.02,
+     "hike_25": 0.1,
+     "hike_50": 0.3
+    },
+    "evidence": "Policy is mildly restrictive and that restrictiveness is helping to keep inflation pressures in check while the labor market remains stable.",
+    "evidence_ok": true,
+    "rationale": "Paulson's stated inflation concern (+1.2) and view that policy is mildly restrictive favor holding; with PCE core at 3.3% and PPI hot, hike risk is material, but her record shows no dissents. Thin, stale evidence widens uncertainty.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.46,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.03,
+     "hike_50": 0.25
+    },
+    "evidence": "Policy is mildly restrictive and that restrictiveness is helping to keep inflation pressures in check while the labor market remains stable.",
+    "evidence_ok": true,
+    "rationale": "Paulson's hawkish inflation concern and view that policy is only mildly restrictive, plus hot PPI/PCE and oil shock, favor hold or a hike; her record is uniform with the majority, so a hike is roughly as likely as hold, with thin, stale evidence adding uncertainty.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.45,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.03,
+     "hike_50": 0.25
+    },
+    "evidence": "Policy is mildly restrictive and that restrictiveness is helping to keep inflation pressures in check while the labor market remains stable.",
+    "evidence_ok": true,
+    "rationale": "Paulson has voted with the majority five times and emphasizes restrictive policy, but PCE core 3.3% and oil shock argue hawkish tilt; hold versus hike is close. Record stale, so uncertain.",
+    "clipped": 0
+   }
+  ],
+  "powell": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.33,
+     "hike_50": 0.02
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.03,
+     "hike_25": 0.15,
+     "hike_50": 0.45
+    },
+    "evidence": "we're a full percentage point above 2 percent for some time. And that's a concern. We need to get back down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Powell's stated inflation concern and mildly restrictive read favor hold, with hike risk given 3.7% PCE and oil shock; evidence is stale, so uncertainty stays wide.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.31,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.1,
+     "hike_50": 0.35
+    },
+    "evidence": "we're a full percentage point above 2 percent for some time. And that's a concern. We need to get back down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Powell's record shows inflation concern and a hold bias with mildly restrictive stance, but PCE core at 3.3% and hot PPI make a hike plausible. Evidence is stale, so uncertainty is high.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.31,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.02,
+     "hike_25": 0.05,
+     "hike_50": 0.3
+    },
+    "evidence": "we\u2019re a full percentage point above 2 percent for some time. And that\u2019s a concern. We need to get back down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Powell's stated inflation concern and 'mildly restrictive' framing, plus energy-driven PPI and PCE pressure, favor hold with hike risk; cuts are unlikely. Evidence is stale and thin.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.3,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.05,
+     "hike_25": 0.1,
+     "hike_50": 0.35
+    },
+    "evidence": "we\u2019re a full percentage point above 2 percent for some time. And that\u2019s a concern. We need to get back down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Powell's record shows inflation concern and reluctance to cut amid elevated inflation; with PCE core 3.3% and energy shock, hold is most likely, hike plausible given hawkish drift. Evidence thin and stale, so spread probability.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.32,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.02,
+     "hike_25": 0.08,
+     "hike_50": 0.5
+    },
+    "evidence": "\"inflation is kind of misbehaving.\" (2026-04-29)",
+    "evidence_ok": true,
+    "rationale": "Powell's record is hawkish-leaning on inflation, but he is labor-sensitive and cautious about supply shocks; with PCE core at 3.3% and labor balanced, hold most likely, hike possible. Evidence stale; uncertain.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.3,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.02,
+     "hike_25": 0.05,
+     "hike_50": 0.3
+    },
+    "evidence": "we\u2019re a full percentage point above 2 percent for some time. And that\u2019s a concern. We need to get back down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Powell's stated inflation concern and mildly restrictive view, with headline PCE at 3.7% and oil shock ongoing, favor holding and tilt toward hikes; labor data is mixed. Thin, stale record lowers confidence.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.05,
+     "hold": 0.58,
+     "hike_25": 0.33,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.55,
+     "hold": 0.03,
+     "hike_25": 0.06,
+     "hike_50": 0.25
+    },
+    "evidence": "we're a full percentage point above 2 percent for some time. And that's a concern. We need to get back down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Powell's record shows inflation concern and cautious, meeting-by-meeting judgment; with PCE core at 3.3% and oil shock ongoing, hold most likely, hike a substantial second option. Evidence is stale, so uncertainty is high.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.6,
+     "hike_25": 0.33,
+     "hike_50": 0.02
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.5,
+     "hold": 0.03,
+     "hike_25": 0.05,
+     "hike_50": 0.25
+    },
+    "evidence": "we're a full percentage point above 2 percent for some time. And that's a concern. We need to get back down to 2 percent.",
+    "evidence_ok": true,
+    "rationale": "Powell's stated inflation concern and mildly restrictive view favor hold; hike-leaning colleagues and hot PPI/PCE raise hike odds. Evidence is stale (108 days), so uncertainty is high.",
+    "clipped": 0
+   }
+  ],
+  "waller": [
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.46,
+     "hike_50": 0.04
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.12,
+     "hike_25": 0.03,
+     "hike_50": 0.1
+    },
+    "evidence": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+    "evidence_ok": true,
+    "rationale": "Waller's Sept 3 remarks signal conditional openness to a hike if August inflation data disappoint; labor is stable and he sees policy only slightly restrictive. Hold and hike_25 are close; cuts are very unlikely given inflation concerns.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.45,
+     "hike_25": 0.45,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.1,
+     "hike_25": 0.02,
+     "hike_50": 0.25
+    },
+    "evidence": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+    "evidence_ok": true,
+    "rationale": "Waller's Sept 3 remarks signal conditional openness to a hike if August inflation data disappoint; headline PCE at 3.7% and hot PPI support that, but the 2.4% core CPI and his view that policy is only slightly restrictive argue for holding.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.46,
+     "hike_25": 0.45,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.5,
+     "hold": 0.05,
+     "hike_25": 0.02,
+     "hike_50": 0.15
+    },
+    "evidence": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+    "evidence_ok": true,
+    "rationale": "Waller's Sept 3 statement flags a possible hike if August data show disinflation was fleeting; August PPI hot and oil surged, but CPI core is 2.4% and he sees policy only slightly restrictive. Hold versus hike is close.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.36,
+     "hike_25": 0.55,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.55,
+     "hold": 0.12,
+     "hike_25": 0.02,
+     "hike_50": 0.25
+    },
+    "evidence": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+    "evidence_ok": true,
+    "rationale": "Waller's Sept 3 remarks signal conditional readiness to hike if August inflation data disappoint; PCE core at 3.3% and hot PPI support that, though energy shock worries and modest restrictiveness argue for hold.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.42,
+     "hike_25": 0.5,
+     "hike_50": 0.03
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.55,
+     "hold": 0.12,
+     "hike_25": 0.02,
+     "hike_50": 0.25
+    },
+    "evidence": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+    "evidence_ok": true,
+    "rationale": "Waller's recent statements flag possible hikes if August disinflation proves fleeting; PCE core 3.3%, PPI hot, oil surge support hawkish tilt, but he has said policy is only slightly restrictive, keeping hold competitive.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.36,
+     "hike_25": 0.52,
+     "hike_50": 0.08
+    },
+    "dissent_if": {
+     "cut_50": 0.9,
+     "cut_25": 0.6,
+     "hold": 0.25,
+     "hike_25": 0.02,
+     "hike_50": 0.15
+    },
+    "evidence": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+    "evidence_ok": true,
+    "rationale": "Waller's September 3 remarks explicitly flagged a possible hike at this meeting if inflation data disappointed; PCE core at 3.3%, PPI 5.4%, and an oil spike support a hike, though his view that policy is only slightly restrictive keeps hold plausible.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.04,
+     "hold": 0.42,
+     "hike_25": 0.47,
+     "hike_50": 0.06
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.5,
+     "hold": 0.08,
+     "hike_25": 0.02,
+     "hike_50": 0.25
+    },
+    "evidence": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+    "evidence_ok": true,
+    "rationale": "Waller's September 3 remarks explicitly flag a possible hike at this meeting if August data show disinflation was fleeting. Oil spike, hot PPI, and PCE core at 3.3% support that conditional tilt, but he has also called policy only slightly restrictive, so hold remains a close alternative.",
+    "clipped": 0
+   },
+   {
+    "probs": {
+     "cut_50": 0.01,
+     "cut_25": 0.03,
+     "hold": 0.36,
+     "hike_25": 0.55,
+     "hike_50": 0.05
+    },
+    "dissent_if": {
+     "cut_50": 0.85,
+     "cut_25": 0.6,
+     "hold": 0.2,
+     "hike_25": 0.02,
+     "hike_50": 0.1
+    },
+    "evidence": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+    "evidence_ok": true,
+    "rationale": "Waller's 2026-09-03 statement explicitly flagged a September hike if August data showed disinflation was fleeting; August PPI was hot, oil surged, and PCE core is 3.3%. Hold remains a close second given his view policy is only slightly restrictive.",
+    "clipped": 0
+   }
+  ]
+ },
+ "rejected": {
+  "warsh": [],
+  "williams": [],
+  "barr": [],
+  "bowman": [],
+  "cook": [],
+  "hammack": [],
+  "jefferson": [],
+  "kashkari": [],
+  "logan": [],
+  "paulson": [],
+  "powell": [],
+  "waller": []
+ }
+}
