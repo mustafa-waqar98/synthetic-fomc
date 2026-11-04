@@ -1,0 +1,117 @@
+{
+ "member": "warsh",
+ "date": "2008-05-21",
+ "source": "corpus/speeches/warsh/20080521a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Even if the economy were to weaken somewhat further, we should be inclined to resist expected, reflexive calls to trot out the hammer again.",
+   "note": "Resists further rate cuts even if growth weakens; leans toward holding."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has been elevated for some time and prices of commodities are surging.",
+   "note": "Describes elevated inflation and surging commodity prices as a concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "As a result, a benign forecast for inflation carries considerable upside risk.",
+   "note": "Sees inflation risks skewed to the upside despite some moderation hopes."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "It is far more challenging still when the financial architecture is in the early stages of redesign, the economy is adjusting to the aftermath of a credit bubble (witnessed most acutely in the housing markets), and inflation risks are evident.",
+   "note": "Explicitly flags inflation risks as evident and complicating policy."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "If the Fed were deemed too accommodative for too long, credibility could be undermined, threatening to create a persistent inflation problem that would have to be corrected, no doubt at great cost.",
+   "note": "Warns that prolonged accommodation risks credibility and inflation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "until this process is more advanced, the economy is unlikely, in my view, to return to sustainable trend-rate growth.",
+   "note": "Expects weak growth to persist until financial repair advances."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "The federal funds rate, I maintain, will generally need to be lowered, and by more than in normal circumstances, to achieve an operative monetary policy rate that helps to restore the economy expeditiously to equilibrium.",
+   "note": "During financial turmoil, favors lower rates than normal, a mixed signal."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "The lending facilities created and employed by the Fed are likely proving useful in this regard.",
+   "note": "Supports the expanded liquidity and lending facilities as useful tools."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation has been elevated for some time and prices of commodities are surging. I find these trends particularly vexing at a time when global demand growth, most likely, has slowed.",
+   "note": "Strongly worried about elevated inflation and commodity surge"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The public could mistakenly see the stance of policy as a sign that our commitment to long-term price stability has wavered. That is not a perception we will countenance.",
+   "note": "Firm commitment to price stability; will not tolerate credibility loss"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Nonetheless, futures markets assessments of these prices have been wrong for awhile. As a result, a benign forecast for inflation carries considerable upside risk.",
+   "note": "Sees upside inflation risks despite steady core inflation"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "The federal funds rate, I maintain, will generally need to be lowered, and by more than in normal circumstances, to achieve an operative monetary policy rate that helps to restore the economy expeditiously to equilibrium.",
+   "note": "Favors lower rates for real economy during financial turmoil"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Should markedly higher doses of monetary medicine (read: lower rates) be proffered to compensate fully for the reduced efficacy of the transmission channels?",
+   "note": "Questions fully offsetting impaired transmission with large cuts"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Financial turmoil lowers real activity expected to accompany a given level of the federal funds rate. Such a development is equivalent to a fall in the neutral rate.",
+   "note": "Concerned about weakening real activity from financial turmoil"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "These short-run tensions arise, for example, if shocks to energy prices hit the economy, boosting overall inflation while simultaneously weakening output and employment.",
+   "note": "Recognizes energy shock tradeoffs; concerned about inflation pass-through"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "Thus, peering into the future and acting on what we think we see will invariably lead to some mistakes, certainly with the benefit of hindsight. Ignoring the future altogether, however, hardly seems the wisest course.",
+   "note": "Favors forward-looking policy while acknowledging forecast uncertainty"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "The lending facilities created and employed by the Fed are likely proving useful in this regard.",
+   "note": "Supportive of Fed liquidity facilities as tools beyond rate cuts"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "In my judgment, the changes in credit availability during the past six years have less to do with the prevailing stance of policy and more to do with changes in financial markets and financial intermediaries.",
+   "note": "Argues policy stance is not the main driver of credit conditions"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
