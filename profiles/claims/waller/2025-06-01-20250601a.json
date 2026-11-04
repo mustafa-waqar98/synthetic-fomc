@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2025-06-01",
+ "source": "corpus/speeches/waller/20250601a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I would be supporting \"good news\" rate cuts later this year.",
+   "note": "Conditionally favors rate cuts later in 2025 if tariffs and inflation cooperate."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "I have argued that I believe the tariff-induced inflation will be transitory and we should look through it when setting policy as long as longer-term inflation expectations are anchored.",
+   "note": "Explicitly favors looking through tariff-driven inflation while expectations stay anchored."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Today I don't see factors like the three I have described here reinforcing the inflationary effects of higher tariffs.",
+   "note": "Sees tariff inflation as unlikely to become persistent, so limited concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "As of today, I see downside risks to economic activity and employment and upside risks to inflation in the second half of 2025",
+   "note": "Acknowledges near-term upside inflation risk from tariffs in second half of 2025."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I do expect tariffs will result in an increase in the unemployment rate that will, all else equal, probably linger.",
+   "note": "Expects tariffs to raise unemployment persistently, a moderate labor worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Fortunately, the strong labor market and progress on inflation through April gives me additional time",
+   "note": "Views the labor market as strong, giving room to wait on policy."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "our policy rate is north of 4 percent instead of being at the effective lower bound.",
+   "note": "Implies policy is meaningfully restrictive relative to the lower bound."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I prefer to look at market-based measures of inflation compensation and professional forecasters' expectations because they have money on the line.",
+   "note": "Gives more weight to market and professional expectations than household surveys."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

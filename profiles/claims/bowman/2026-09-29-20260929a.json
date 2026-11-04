@@ -1,0 +1,15 @@
+{
+ "member": "bowman",
+ "date": "2026-09-29",
+ "source": "corpus/speeches/bowman/20260929a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That's why we continue to tailor our approach to IT examinations to consider risk profile and emerging threats and risks.",
+   "note": "Supervisory, not monetary policy; shows tailoring of IT exams to bank risk profile."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

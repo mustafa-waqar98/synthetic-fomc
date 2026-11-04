@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2025-10-14",
+ "source": "corpus/speeches/powell/20251014a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "In this less dynamic and somewhat softer labor market, the downside risks to employment appear to have risen.",
+   "note": "Sees rising downside risks to employment as the key concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Rising downside risks to employment have shifted our assessment of the balance of risks.",
+   "note": "Labor risks drove the shift in his risk assessment."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "As a result, we judged it appropriate to take another step toward a more neutral policy stance at our September meeting.",
+   "note": "Views policy as restrictive and supports moving toward neutral."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Meanwhile, 12-month core PCE inflation was 2.9 percent in August, up slightly from earlier this year, as rising core goods inflation has outpaced continued disinflation in housing services.",
+   "note": "Notes inflation above target and drifting up, but not alarmed."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Available data and surveys continue to show that goods price increases primarily reflect tariffs rather than broader inflationary pressures.",
+   "note": "Treats tariff-driven goods inflation as a one-off, not broad inflation."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "We will set policy based on the evolution of the economic outlook and the balance of risks, rather than following a predetermined path.",
+   "note": "Rejects a predetermined rate path; strictly meeting-by-meeting."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "Our long-stated plan is to stop balance sheet runoff when reserves are somewhat above the level we judge consistent with ample reserve conditions.",
+   "note": "Favors ending runoff near ample reserves, implying a smaller balance sheet."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "With the clarity of hindsight, we could have\u2014and perhaps should have\u2014stopped asset purchases sooner.",
+   "note": "Regrets past asset purchases lasting too long; leans toward less balance sheet use."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

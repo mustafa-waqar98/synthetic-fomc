@@ -1,0 +1,111 @@
+{
+ "member": "powell",
+ "date": "2025-10-29",
+ "source": "corpus/pressconf/2025-10-29.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "we think policy is still modestly restrictive in my telling.",
+   "note": "Views policy as modestly restrictive, still above neutral."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I wouldn\u2019t say that they\u2019re accommodative right now, but they\u2019re meaningfully less tight than they were.",
+   "note": "Rates now meaningfully less tight, not accommodative; moving toward neutral."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has eased significantly from its highs in mid-2022 but remains somewhat elevated relative to our 2 percent longer-run goal.",
+   "note": "Inflation still somewhat elevated, but easing; moderate concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "In this less dynamic and somewhat softer labor market, the downside risks to employment appear to have risen in recent months.",
+   "note": "Downside employment risks have risen; concern about labor weakness."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "A further reduction in the policy rate at the December meeting is not a foregone conclusion\u2014far from it.",
+   "note": "Leans toward further cuts but openly uncertain; December undecided."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "we all agree that we want to move more in the direction of a balance sheet that more closely reflects the outstanding Treasuries, and that means a shorter-duration balance sheet.",
+   "note": "Favors shifting composition to shorter duration and Treasuries; balance sheet frozen."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "We will continue to determine the appropriate stance of monetary policy based on the incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Data-dependent approach; avoids committing to a preset path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If the two goals are sort of equally at risk, then you ought to be at neutral, because one of them is calling for you to hike, and one of them is calling for you to cut.",
+   "note": "Explains policy should move toward neutral when risks to goals balance."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "And so we think there\u2019s something there\u2014so.",
+   "note": "Placeholder; not informative."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I think it would not be appropriate to just ignore or assume away the inflation issue.",
+   "note": "Takes inflation seriously, though not calling for a forceful response"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "At the same time, I think the risk of higher, more persistent inflation has declined significantly since April.",
+   "note": "Sees inflation risks as having eased notably since April"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But in terms of our policy, we have upside risks to inflation, downside risks to employment.",
+   "note": "Explicitly flags downside employment risk as a live concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But job creation is very low. And the job-finding rate for people who are unemployed is very low.",
+   "note": "Sees hiring weakness despite a low unemployment rate"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "These are not big increases, though.",
+   "note": "Tariff effects judged modest and one-time, so largely looked through"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "if we do wind up resuming rate cuts at some point\u2014we will at some point\u2014I think we\u2019re trying to get to the end",
+   "note": "Expects rate cuts to resume, aiming for a good labor market at cycle end"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I hope by the time of the December meeting, we\u2019re getting a better flow of data.",
+   "note": "Decisions hinge on incoming data rather than explicit guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "no 25 basis point or even 50 basis point hike is going to be a dispositive thing.",
+   "note": "Views individual rate moves as having limited economic impact"
+  }
+ ],
+ "dropped_unverified": 2,
+ "complete": true
+}

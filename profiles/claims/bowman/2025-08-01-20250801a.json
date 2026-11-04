@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2025-08-01",
+ "source": "corpus/speeches/bowman/20250801a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I preferred to lower the target range for the federal funds rate by 25 basis points.",
+   "note": "Dissented in favor of an immediate 25bp rate cut."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "I see that upside risks to price stability have diminished as I gain even greater confidence that tariffs will not present a persistent shock to inflation.",
+   "note": "Sees inflation risks as diminished; tariff effects temporary."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "With tariff-related price increases likely representing a one-time effect, it is appropriate to look through temporarily elevated inflation readings.",
+   "note": "Explicitly advises looking through tariff price effects."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "the labor market has become less dynamic and shows increasing signs of fragility.",
+   "note": "Strong concern about labor market weakness and fragility."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I saw it as appropriate to begin gradually moving our moderately restrictive policy stance toward a neutral setting.",
+   "note": "Views current policy as moderately restrictive, needing easing."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I think that we should start putting more weight on risks to our employment mandate.",
+   "note": "Shifts emphasis toward employment risks, favoring easing."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Taking a proactive approach in moving closer to neutral would avoid an unnecessary erosion in labor market conditions and reduce the chance that the Committee will have to carry out a significantly larger policy correction at a future date.",
+   "note": "Argues for front-loading easing to avoid larger later cuts."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": null,
+   "quote": "In my view, it is also important that the Committee's approach to monetary policy decision making is consistent over time\u2014especially when we are facing shifting economic conditions.",
+   "note": "Values consistency in policy decision-making approach."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2025-06-23",
+ "source": "corpus/speeches/bowman/20250623a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I am certainly attentive to these inflation risks, but I am not yet seeing a major concern, as some retailers seem unwilling to raise prices for essentials due to high price sensitivity among low-income consumers and as supply chains appear to be largely unaffected so far.",
+   "note": "Attentive to tariff inflation risks but not seeing a major concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Should inflation pressures remain contained, I would support lowering the policy rate as soon as our next meeting in order to bring it closer to its neutral setting and to sustain a healthy labor market.",
+   "note": "Favors near-term rate cut if inflation stays contained"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "With inflation on a sustained trajectory toward 2 percent, softness in aggregate demand, and signs of fragility in the labor market, I think that we should put more weight on downside risks to our employment mandate going forward.",
+   "note": "Growing concern about downside risks to employment"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Further, should we see effects on inflation this year, I expect that increased slack in the economy will limit this to a small, one-off impact.",
+   "note": "Expects tariff price effects to be small and one-off, looking through them"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "If inflation remains near its current level or continues to move closer to our target, or if the data show signs of weakening in labor market conditions, it would be appropriate to consider lowering the policy rate, moving it closer to a neutral setting.",
+   "note": "Sees current policy rate as restrictive, above neutral"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think it is likely that the impact of tariffs on inflation may take longer, be more delayed, and have a smaller effect than initially expected, especially because many firms front-loaded their stocks of inventories.",
+   "note": "Tariff inflation impact expected smaller and more delayed than thought"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "I supported this decision because the data shows a solid labor market and I would like to see further confirmation that inflation is close to our 2 percent target on a sustained basis.",
+   "note": "Supports continued securities runoff; wants more inflation confirmation before easing"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Before our next meeting in July, we will have received one additional month of employment and inflation data. If upcoming data show inflation continuing to evolve favorably",
+   "note": "Signals data-dependent path with explicit conditions for July move"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

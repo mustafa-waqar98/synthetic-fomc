@@ -1,0 +1,27 @@
+{
+ "member": "williams",
+ "date": "2025-01-14",
+ "source": "corpus/bank/williams/2025-01-14-wil250114.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "We more than recovered the jobs lost during the pandemic.",
+   "note": "Describes the labor market as having fully recovered, though not a monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "With regard to housing, demand far exceeds the available supply, contributing to high costs and limiting the ability of our region\u2019s economy to reach its potential.",
+   "note": "Frames housing as a supply shortfall; no direct monetary policy stance expressed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Imbalances between supply and demand not only affect inflation and employment, but also access to housing, healthcare, childcare, and broadband.",
+   "note": "Broad supply-demand framing; the speech gives no rate or balance sheet signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

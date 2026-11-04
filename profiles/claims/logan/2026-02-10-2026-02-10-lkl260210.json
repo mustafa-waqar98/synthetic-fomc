@@ -1,0 +1,51 @@
+{
+ "member": "logan",
+ "date": "2026-02-10",
+ "source": "corpus/bank/logan/2026-02-10-lkl260210.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "But right now, I am more worried about inflation remaining stubbornly high.",
+   "note": "Inflation risk is the main concern now, though not framed as urgent."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "But I am not yet fully confident inflation is heading all the way back to 2 percent.",
+   "note": "Doubts that inflation will return to target on the expected timeline."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "So in my judgment, holding rates steady at our first meeting this year was the appropriate decision.",
+   "note": "Supports holding rates steady at the current level."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "If so, this would tell me that our current policy stance is appropriate and no further rate cuts are needed to achieve our dual mandate goals.",
+   "note": "Hold is the baseline; cuts only if labor cools materially."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "All of this suggests to me that our current stance of policy may be very close to neutral and providing little restraint on economic activity and inflation.",
+   "note": "Sees policy near neutral with little restraint, not clearly tight."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the labor market now appears to be stabilizing, and the downside risks appear to have meaningfully dissipated.",
+   "note": "Labor downside risks have faded; labor market seen as stabilizing."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "In view of these money market conditions, and in anticipation of a sharp decline in reserves given seasonal tax payments this spring, I viewed it as appropriate to resume growing our balance sheet.",
+   "note": "Supports reserve management purchases as a technical step."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

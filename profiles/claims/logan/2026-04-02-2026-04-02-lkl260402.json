@@ -1,0 +1,63 @@
+{
+ "member": "logan",
+ "date": "2026-04-02",
+ "source": "corpus/bank/logan/2026-04-02-lkl260402.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "So, I favor an approach that reduces banks\u2019 need for reserves and shifts the demand curve inward.",
+   "note": "Favors shrinking reserve demand, not returning to scarce reserves; a moderate shrink preference."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "I believe shifting the demand curve inward through steps like these holds substantial promise for reducing reserves while maintaining the benefits of the ample reserves framework.",
+   "note": "Believes reserves can be reduced while keeping the ample framework."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "That\u2019s an inefficient use of the Fed\u2019s balance sheet, and one we could do without.",
+   "note": "Views liquidity-rule-driven reserve buffers as wasteful balance sheet space to eliminate."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Pressing banks to economize on reserves would only increase risk in the financial system.",
+   "note": "Opposes forcing banks to economize on reserves; sees the ample framework as safe."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It would be inefficient to make banks pay a cost\u2014the spread between market rates and IORB\u2014to obtain an asset the Fed can provide so cheaply.",
+   "note": "Opposes returning to scarce reserves that make banks pay a spread."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "but quotas are a form of central planning. The government would be allocating a valuable resource among private firms instead of letting the free market speak.",
+   "note": "Opposes reserve quotas as central planning."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Balance sheet growth isn\u2019t bad if it serves the public, but neither should we waste balance sheet space and let it become a distraction from our mission.",
+   "note": "Balance sheet size judged by whether it serves the public, not by size alone."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I\u2019d emphasize that any changes in the balance sheet should be gradual and planned carefully.",
+   "note": "Any balance sheet shrinkage should be gradual and carefully planned."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Reserve holdings that make the banking system safer represent an efficient and effective use of the Fed\u2019s balance sheet. I wouldn\u2019t want to discourage that.",
+   "note": "Supports reserve holdings tied to genuine safety and liquidity needs."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

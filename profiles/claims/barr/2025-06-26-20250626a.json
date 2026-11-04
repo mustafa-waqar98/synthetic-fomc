@@ -1,0 +1,45 @@
+{
+ "member": "barr",
+ "date": "2025-06-26",
+ "source": "corpus/speeches/barr/20250626a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Low-income households can ill afford increases in prices, and that's why it is so important that we bring inflation back down to our target.",
+   "note": "Emphasizes need to bring inflation down; concern about price increases."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Looking forward, however, I expect tariffs will put upward pressure on inflation. Higher short-term inflation expectations, supply chain adjustments, and second-round effects may cause some inflation persistence.",
+   "note": "Expects tariffs to raise inflation persistently, a worry about the shock."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "At the same time, tariffs may cause the economy to slow and unemployment to rise. Low-income workers are often hit the hardest when the job market weakens.",
+   "note": "Sees meaningful downside risk to employment from tariffs."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Monetary policy is well positioned to allow us to wait and see how economic conditions unfold.",
+   "note": "Supports holding policy steady while uncertainty about tariffs resolves."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "The economy is currently on a sound footing, with low and steady unemployment, and disinflation having continued at a gradual, albeit uneven, pace toward our 2 percent target.",
+   "note": "Describes economy as sound; no clear view on policy stance here."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "There is still considerable uncertainty about tariff policies and their effects.",
+   "note": "Acknowledges high uncertainty, supporting a data-dependent, wait-and-see approach."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,158 @@
+{
+ "member": "kashkari",
+ "asof": "2026-10-28",
+ "n_claims": 34,
+ "dimensions": {
+  "inflation_concern": {
+   "score": 1.42,
+   "n": 8,
+   "recent": 2.0,
+   "quotes": [
+    {
+     "quote": "Inflation has been elevated relative to our 2 percent target for more than five years.",
+     "date": "2026-07-30",
+     "stance": 2
+    },
+    {
+     "quote": "With inflation having been elevated for almost six years and counting, I believe the FOMC would have to take very seriously the risk of an unanchoring of long-run inflation expectations.",
+     "date": "2026-05-01",
+     "stance": 2
+    },
+    {
+     "quote": "Even in this more benign scenario, Blue Chip forecasters expect core inflation (PCE) to be 3 percent this year",
+     "date": "2026-05-01",
+     "stance": 1
+    }
+   ]
+  },
+  "labor_concern": {
+   "score": 1.2,
+   "n": 3,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "Such a meaningful inflation shock could put downward pressure on spending in the U.S. as consumers are forced to cut back on less-essential purchasing, potentially pressuring the U.S. labor market.",
+     "date": "2026-05-01",
+     "stance": 1
+    },
+    {
+     "quote": "For me the more likely risk is a rapid further weakening of the labor market.",
+     "date": "2025-09-01",
+     "stance": 2
+    },
+    {
+     "quote": "The labor market appears to be weakening. The last four payroll employment numbers have been especially weak",
+     "date": "2025-09-01",
+     "stance": 1
+    }
+   ]
+  },
+  "supply_shock_response": {
+   "score": 1.07,
+   "n": 6,
+   "recent": 1.5,
+   "quotes": [
+    {
+     "quote": "to manage against the risk that high inflation could become entrenched, I would rather tighten policy incrementally as we gather more data on the path of inflation and employment.",
+     "date": "2026-07-30",
+     "stance": 2
+    },
+    {
+     "quote": "I largely subscribe to that view, but I increasingly believe that monetary policy does have an important role to play in addressing a series of successive supply shocks that might lead to entrenched higher inflation.",
+     "date": "2026-07-30",
+     "stance": 1
+    },
+    {
+     "quote": "Hence, we likely would have to follow through with a strong policy response to vindicate those expectations.",
+     "date": "2026-05-01",
+     "stance": 1
+    }
+   ]
+  },
+  "policy_bias": {
+   "score": 1.19,
+   "n": 5,
+   "recent": 2.0,
+   "quotes": [
+    {
+     "quote": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+     "date": "2026-07-30",
+     "stance": 2
+    },
+    {
+     "quote": "Federal funds rate increases, potentially a series of them, could be warranted, even at the risk of further weakness to the labor market.",
+     "date": "2026-05-01",
+     "stance": 1
+    },
+    {
+     "quote": "Putting these questions and their potential answers together led me to support cutting the federal funds rate at this week's FOMC meeting.",
+     "date": "2025-09-01",
+     "stance": -1
+    }
+   ]
+  },
+  "policy_restrictiveness": {
+   "score": -0.53,
+   "n": 4,
+   "recent": -1.0,
+   "quotes": [
+    {
+     "quote": "The economy today is in a much, much better place than it was then: Unemployment is lower and inflation is much lower.",
+     "date": "2026-07-30",
+     "stance": -1
+    },
+    {
+     "quote": "Given that I viewed policy as mildly restrictive, some further cuts to the federal funds rate would likely be appropriate over time.",
+     "date": "2026-05-01",
+     "stance": 0
+    },
+    {
+     "quote": "The implication of this reassessment is that monetary policy has likely not been as tight as I previously understood.",
+     "date": "2025-09-01",
+     "stance": -1
+    }
+   ]
+  },
+  "guidance_preference": {
+   "score": -0.47,
+   "n": 4,
+   "recent": 1.0,
+   "quotes": [
+    {
+     "quote": "If inflation remains elevated, in my view, a potential series of small policy moves would be better than waiting and eventually concluding that even bolder actions were necessary.",
+     "date": "2026-07-30",
+     "stance": 1
+    },
+    {
+     "quote": "I consider this language a form of forward guidance about the likely direction for monetary policy. Given recent economic and geopolitical developments and the high level of uncertainty about the outlook, I do not believe such forward guidance is appropriate at this time.",
+     "date": "2026-05-01",
+     "stance": -2
+    },
+    {
+     "quote": "Forward guidance is itself an instrument of monetary policy: It can influence financial conditions today, potentially slowing or hastening the achievement of our dual mandate goals.",
+     "date": "2026-05-01",
+     "stance": -1
+    }
+   ]
+  },
+  "balance_sheet": {
+   "score": null,
+   "n": 0,
+   "recent": null,
+   "quotes": []
+  }
+ },
+ "votes": {
+  "meetings": 7,
+  "dissents": [
+   {
+    "meeting": "2026-04-29",
+    "preferred": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time"
+   },
+   {
+    "meeting": "2026-07-29",
+    "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting"
+   }
+  ]
+ }
+}

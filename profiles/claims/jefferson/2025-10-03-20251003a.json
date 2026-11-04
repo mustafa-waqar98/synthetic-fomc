@@ -1,0 +1,63 @@
+{
+ "member": "jefferson",
+ "date": "2025-10-03",
+ "source": "corpus/speeches/jefferson/20251003a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "I see the risks to employment as tilted to the downside and risks to inflation to the upside. It follows that both sides of our mandate are under pressure.",
+   "note": "Sees labor downside risks rising and labor market softening"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation, however, remains somewhat above our 2 percent target, and the tariffs that have been announced and implemented so far are showing up in some goods prices.",
+   "note": "Inflation above target, but views it as moderating"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "While tariff-related inflation is apparent in the prices of goods, tariff increases typically represent a one-time change in the price level.",
+   "note": "Treats tariff inflation as a one-time level shift, leaning toward looking through"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "To balance the risk of persistent above-target inflation and the risk of a deteriorating labor market, I supported a 25 basis point cut in our target range at the last FOMC meeting.",
+   "note": "Supported recent cut; favors easing given labor risks"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "This change moved our policy rate closer to a more neutral stance while maintaining a balanced approach to promoting our dual-mandate objectives.",
+   "note": "Sees policy moving toward neutral, not restrictive"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "With respect to the path of the policy rate going forward, I will continue to evaluate the appropriate stance of monetary policy based on the incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Declines to pre-commit; data-dependent approach to future path"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "The available data from both government and private-sector sources point out that labor supply and demand are slowing together, as reflected in the ratio of job openings to unemployed Americans seeking work.",
+   "note": "Describes labor market as balanced with V/U near 1"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "As such, I expect the disinflation process to resume after this year and inflation to return to the 2 percent target in the coming years.",
+   "note": "Expects inflation to return to target, confident in anchored expectations"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The flexible inflation-targeting strategy outlined in our revised framework allows us to take a balanced approach in promoting our goals by considering the extent of departures from them.",
+   "note": "Endorses balanced, flexible approach to the dual mandate"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

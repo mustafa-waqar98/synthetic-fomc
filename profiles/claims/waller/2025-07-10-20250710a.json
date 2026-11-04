@@ -1,0 +1,51 @@
+{
+ "member": "waller",
+ "date": "2025-07-10",
+ "source": "corpus/speeches/waller/20250710a.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "I agree that the balance sheet needs to shrink but, as I will show, not by as much as some believe it should.",
+   "note": "Supports shrinking the balance sheet, but less than critics want."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "I believe we can likely continue to let a share of maturing and prepaying securities roll off our balance sheet for some time, reducing reserve balances.",
+   "note": "Favors continued passive runoff of securities holdings."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "I would add a buffer to the 8 percent of GDP that I cited earlier and assume 9 percent is the threshold below which reserves would not be ample.",
+   "note": "Sets an ample-reserves threshold implying a smaller balance sheet target near 19% of GDP."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "So, the Fed can provide all the liquidity that banks need at zero marginal cost, which makes me wonder why some want to make reserves scarce.",
+   "note": "Opposes making reserves scarce; favors adequate reserve supply."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "We have far too many long-term assets on our balance sheet relative to my arguments for how to structure the balance sheet.",
+   "note": "Strongly favors shortening the maturity structure of the portfolio."
+  },
+  {
+   "dimension": "other",
+   "stance": -2,
+   "quote": "If the Fed moved forward with a maturity-matching strategy as I suggest, it would hold about half of its Treasury securities in shorter-dated bills.",
+   "note": "Wants substantial shift of Treasury holdings into bills."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "As we do so, we should do it gradually and predictably, so the markets and public are fully aware of our actions.",
+   "note": "Favors predictable, well-communicated balance sheet adjustments."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

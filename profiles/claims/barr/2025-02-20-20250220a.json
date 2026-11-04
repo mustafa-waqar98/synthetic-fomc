@@ -1,0 +1,81 @@
+{
+ "member": "barr",
+ "date": "2025-02-20",
+ "source": "corpus/speeches/barr/20250220a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I urge regulators to finish the job of implementing the final plank of the Global Financial Crisis reforms\u2014and not to dismantle the hard-fought resilience that banks have built up in the process.",
+   "note": "Opposes weakening post-crisis reforms; wants Basel III endgame finished."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "capital requirements should be aligned with the risks that banks take.",
+   "note": "Supports risk-sensitive capital requirements that are not loosened."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should take those comments on the Fed's models seriously and adjust the models as appropriate, but we should be careful not to overcorrect and lower bank capital requirements in ways that underestimate aggregate risk.",
+   "note": "Wary of stress test changes that would lower capital requirements."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I support moving forward to finalize it with those adjustments.",
+   "note": "Backs finalizing long-term debt requirement for large banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But we need to be careful to preserve and enhance the ability of supervisors to act with speed, force, and agility as appropriate to the risk.",
+   "note": "Wants supervisors to keep the ability to act forcefully and quickly."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "With crypto-assets, investors do not currently have the structural protections they have relied on for many decades in other financial markets.",
+   "note": "Sees crypto-asset investor protections as inadequate; wants guardrails."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the central clearing mandate for Treasury market trading is an important step in supporting the resilience of this market.",
+   "note": "Supports Treasury clearing mandate to address hedge fund basis trade risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve has an important but narrow role to play with respect to climate change, and that is to focus on risks from climate change to bank safety and soundness and financial stability.",
+   "note": "Sees Fed's climate role as narrow, limited to bank safety and financial stability"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "as risks arising from more severe weather events become a driver of financial risk for specific firms and the broader economy.",
+   "note": "Views severe weather as a growing source of financial risk, a concern about shocks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We need to be humble about our ability to predict shocks to the financial system, and how they will propagate through vulnerabilities in the system.",
+   "note": "Emphasizes humility about forecasting financial shocks and their propagation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That is why it is so important to have strong regulation and supervision as shock absorbers to protect households and businesses from risks emanating from the financial system.",
+   "note": "Favors strong regulation and supervision as buffers against financial shocks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve has an essential role in maintaining the strength and resilience of the U.S. economy, including through its vigilance about the risks I discussed today.",
+   "note": "Stresses vigilance on financial risks as core to Fed's role"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

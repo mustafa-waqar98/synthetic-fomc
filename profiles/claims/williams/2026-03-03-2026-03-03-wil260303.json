@@ -1,0 +1,51 @@
+{
+ "member": "williams",
+ "date": "2026-03-03",
+ "source": "corpus/bank/williams/2026-03-03-wil260303.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Growth is solid, the labor market is showing signs of stabilizing, and while inflation remains above our 2 percent target, recent data have been reassuring.",
+   "note": "Inflation above target, but he is reassured by recent data"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Given the lack of second-round effects and well-anchored inflation expectations, I expect the tariffs largely to have one-off effects on prices.",
+   "note": "Treats tariff price effects as one-off, not persistent"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "These measures have not yet shown the same signs of stabilization in recent months that the other indicators I mentioned have, and they provide a cautionary signal that I will continue to monitor.",
+   "note": "Flags labor-market caution from survey measures"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Monetary policy is currently well positioned to support the stabilization of the labor market and return inflation to our 2 percent goal.",
+   "note": "Sees current policy as roughly appropriate, not too tight"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Looking further ahead, if inflation follows the path I expect, further reductions in the federal funds rate will eventually be warranted to prevent monetary policy from inadvertently becoming more restrictive.",
+   "note": "Favors further cuts eventually, not imminently"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "With these actions, the risks to achieving our maximum employment and price stability goals are now in better balance.",
+   "note": "Risks now balanced after prior cuts, supporting a hold for now"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "my view, as always, will be based on the totality of the data, the economic outlook, and the balance of risks to achieving both sides of our dual mandate goals.",
+   "note": "Data-dependent approach, no explicit forward path"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

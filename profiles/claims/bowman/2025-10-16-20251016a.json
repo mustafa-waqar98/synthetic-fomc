@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2025-10-16",
+ "source": "corpus/speeches/bowman/20251016a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These actions are part of a broader set of capital-related measures designed to right-size and recalibrate the regulatory framework to better balance safety and soundness with the role of the financial system in promoting economic growth.",
+   "note": "Frames capital and stress-test reforms as right-sizing toward growth, a deregulatory supervisory stance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We look forward to working with all of our stakeholders to improve our stress test and reduce the year-over-year volatility in the stress testing results.",
+   "note": "Prioritizes reducing year-to-year volatility in stress test results"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This proposal seeks to ensure that any substantive changes are informed by public input prior to their adoption.",
+   "note": "Commits to public comment before substantive stress test changes are adopted"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

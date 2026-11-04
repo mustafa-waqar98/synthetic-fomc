@@ -1,0 +1,27 @@
+{
+ "member": "waller",
+ "date": "2026-05-08",
+ "source": "corpus/speeches/waller/20260508a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "So I proposed centralizing and standardizing back-office functions and having the Reserve Banks focus on the things they uniquely provide to their Districts.",
+   "note": "Speech concerns Reserve Bank operations, not monetary policy votes; no policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Bank presidents and first vice presidents need to adopt a \"System first, Bank second\" mindset.",
+   "note": "Governance view on operations; no bearing on rate or balance sheet votes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While striving for consensus is a great model for making difficult policy decision, it is not obviously successful when running complex and critical operations.",
+   "note": "Favors non-consensus decisionmaking for operations; implies nothing on policy votes."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

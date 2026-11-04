@@ -1,0 +1,63 @@
+{
+ "member": "jefferson",
+ "date": "2026-05-27",
+ "source": "corpus/speeches/jefferson/20260527a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I am firmly committed to returning inflation to the Federal Open Market Committee's (FOMC) 2 percent target",
+   "note": "Firm commitment to 2% target signals meaningful inflation concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I view risks around my inflation outlook as tilted to the upside.",
+   "note": "Inflation risks skewed up; leans toward caution on prices"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "I expect inflation to decline later this year as the effects of tariffs and the energy shock wane",
+   "note": "Expects temporary shocks to fade, suggesting some looking through"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I see risks to the labor market as somewhat skewed to the downside.",
+   "note": "Mild labor-weakness concern, though not alarmed"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The U.S. labor market is broadly stable, with both hiring and firing at relatively low levels.",
+   "note": "Current labor market described as stable, not a pressing worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The rise in crude oil prices poses downside risks to growth and upside risks to inflation around the globe.",
+   "note": "Sees energy shock as a real risk to both growth and inflation"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "I believe this policy stance leaves us well positioned to respond to economic developments based on the incoming data",
+   "note": "Views current rate stance as appropriate, neither tight nor loose"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I have not prejudged the next meeting and look forward to engaging with my colleagues about the policy necessary to best achieve our dual-mandate goals.",
+   "note": "No stated preference for hold, cut, or hike at next meeting"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As a central banker, I am optimistic about AI's promise to drive productivity and growth, though I am also monitoring its effects on the labor market and inflation.",
+   "note": "Optimistic on AI productivity but watching labor and inflation effects"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

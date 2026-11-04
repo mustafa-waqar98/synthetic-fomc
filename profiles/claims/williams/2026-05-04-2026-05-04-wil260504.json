@@ -1,0 +1,63 @@
+{
+ "member": "williams",
+ "date": "2026-05-04",
+ "source": "corpus/bank/williams/2026-05-04-wil260504.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I expect inflation to remain elevated and above the FOMC\u2019s longer-run 2 percent goal for the next few quarters, largely due to those two factors.",
+   "note": "Expects elevated inflation for several quarters; clearly concerned about price pressures."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "the current stance of monetary policy is well positioned to balance the risks to our maximum employment and price stability goals.",
+   "note": "Views current policy stance as appropriate, neither too tight nor too loose."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "the FOMC decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+   "note": "Supports holding rates steady; no signal of cuts or hikes."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Thus, the conflict could result in a larger and broader-based supply shock that has more severe adverse consequences for inflation and economic activity.",
+   "note": "Worried about broadening supply shocks, though tariff effects expected to fade."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Together, these indicators suggest increasing labor market slack.",
+   "note": "Soft data point to rising slack; hard data stable, so moderate concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Unlike then, the labor market is not adding to inflation pressures, as seen in the New York Fed\u2019s Labor Market Tightness Index",
+   "note": "Sees labor market not driving inflation; second-round effects absent."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Inflation expectations have remained well anchored despite the deluge of shocks.",
+   "note": "Expectations anchored, reducing need for forceful response to shocks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I anticipate the pass-through of current tariffs to prices to be mostly completed in the next few months and therefore their effects on the inflation rate to fade.",
+   "note": "Expects tariff inflation to fade, supporting a patient stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am steadfastly committed to supporting maximum employment and bringing inflation down to our 2 percent longer-run goal on a sustained basis.",
+   "note": "Strong commitment to returning inflation to 2 percent on a sustained basis."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

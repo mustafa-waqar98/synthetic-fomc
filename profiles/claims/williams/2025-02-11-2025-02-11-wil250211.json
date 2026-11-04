@@ -1,0 +1,57 @@
+{
+ "member": "williams",
+ "date": "2025-02-11",
+ "source": "corpus/bank/williams/2025-02-11-wil250211.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "While inflation remains somewhat elevated, and the path to 2 percent has been bumpy at times, we have made significant strides since June of 2022",
+   "note": "Inflation still somewhat elevated but progress made; measured, not alarmed."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "And from where we are now, a number of signs indicate that inflation will continue to move toward our 2 percent longer-run goal\u2014although it will take time before we can achieve that target on a sustained basis.",
+   "note": "Confident inflation is trending down, but patient on timing."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In short, the labor market is not a source of inflationary pressure today.",
+   "note": "Sees labor market in balance, not a source of inflation."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The modestly restrictive stance of policy should support the return to 2 percent inflation while sustaining solid economic growth and labor market conditions.",
+   "note": "Views policy as modestly restrictive, appropriately so."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "the FOMC decided at its most recent meeting in January to leave the target range for the federal funds rate unchanged at 4-1/4 to 4-1/2 percent.",
+   "note": "Describes hold, and states policy is well positioned, implying no urgency to move."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "But it\u2019s important to note that the economic outlook remains highly uncertain, particularly around potential fiscal, trade, immigration, and regulatory policies.",
+   "note": "Flags trade and policy uncertainty as key risks to the outlook."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "In terms of the Fed\u2019s balance sheet, the process of gradually reducing our securities holdings is proceeding smoothly.",
+   "note": "Supports continued balance sheet runoff, favoring a smaller balance sheet."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "I remain strongly committed to bringing inflation back to our 2 percent target on a sustained basis, while being watchful to risks to both sides of our dual mandate.",
+   "note": "Strong commitment to 2 percent, balanced watchfulness on both mandates."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

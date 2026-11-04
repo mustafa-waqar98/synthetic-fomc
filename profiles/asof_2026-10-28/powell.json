@@ -1,0 +1,165 @@
+{
+ "member": "powell",
+ "asof": "2026-10-28",
+ "n_claims": 246,
+ "dimensions": {
+  "inflation_concern": {
+   "score": 0.89,
+   "n": 43,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "You know, inflation is the thing we need to work on.",
+     "date": "2026-04-29",
+     "stance": 2
+    },
+    {
+     "quote": "we\u2019re a full percentage point above 2 percent for some time.  And that\u2019s a concern.  We need to get back down to 2 percent.",
+     "date": "2026-03-18",
+     "stance": 2
+    },
+    {
+     "quote": "Inflation has moved up and is elevated, in part reflecting the recent increase in global energy prices.",
+     "date": "2026-04-29",
+     "stance": 1
+    }
+   ]
+  },
+  "labor_concern": {
+   "score": 0.2,
+   "n": 36,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "The labor market shows more and more signs of stability, whereas inflation is kind of misbehaving.",
+     "date": "2026-04-29",
+     "stance": -1
+    },
+    {
+     "quote": "in a sense, the labor market is in balance, but it\u2019s an unusual and uncomfortable kind of a balance",
+     "date": "2026-04-29",
+     "stance": -1
+    },
+    {
+     "quote": "But, nonetheless, it\u2019s, it\u2019s something we\u2019re watching carefully and are concerned about.",
+     "date": "2026-03-18",
+     "stance": 1
+    }
+   ]
+  },
+  "supply_shock_response": {
+   "score": 0.06,
+   "n": 34,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "I think we're going to be very cautious about that. It's\u2014but the, you know, the question about looking through energy really is not in front of us right now. It hasn't even peaked yet.",
+     "date": "2026-04-29",
+     "stance": 1
+    },
+    {
+     "quote": "trying to get there really quickly could be very costly in terms of job loss and things like that.",
+     "date": "2026-04-29",
+     "stance": -1
+    },
+    {
+     "quote": "you worry that that\u2019s the kind of thing that can, can, you know, cause trouble for inflation expectations, and so we worry a lot about that.",
+     "date": "2026-03-18",
+     "stance": 1
+    }
+   ]
+  },
+  "policy_bias": {
+   "score": -0.34,
+   "n": 34,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "And that, that conceivably could come as soon as the next meeting.",
+     "date": "2026-04-29",
+     "stance": 1
+    },
+    {
+     "quote": "the rate forecast is conditional on the performance of the economy.  So if we don\u2019t see that progress, then you won\u2019t see the rate cut.",
+     "date": "2026-03-18",
+     "stance": -1
+    },
+    {
+     "quote": "it isn't anybody\u2019s base case right now\u2014anybody\u2019s base case\u2014that the next move will be a rate hike.",
+     "date": "2026-01-28",
+     "stance": -1
+    }
+   ]
+  },
+  "policy_restrictiveness": {
+   "score": 0.49,
+   "n": 24,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "We're right kind of at the high end of neutral or perhaps mildly restrictive.",
+     "date": "2026-04-29",
+     "stance": 1
+    },
+    {
+     "quote": "you can characterize it as in the high end of neutral, or you can characterize it as perhaps mildly restrictive, even modestly restrictive.",
+     "date": "2026-03-18",
+     "stance": 1
+    },
+    {
+     "quote": "it's hard to look at the incoming data and say that policy's significantly restrictive at this time.",
+     "date": "2026-01-28",
+     "stance": -1
+    }
+   ]
+  },
+  "guidance_preference": {
+   "score": -0.86,
+   "n": 20,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "there\u2019s a lot of signaling going on when you change guidance like that.",
+     "date": "2026-04-29",
+     "stance": -1
+    },
+    {
+     "quote": "Monetary policy is not on a preset course, and we\u2019ll make our decisions on a meeting-by-meeting basis.",
+     "date": "2026-03-18",
+     "stance": -1
+    },
+    {
+     "quote": "We should just keep doing it.",
+     "date": "2026-03-18",
+     "stance": 1
+    }
+   ]
+  },
+  "balance_sheet": {
+   "score": -1.05,
+   "n": 10,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "we all agree that we want to move more in the direction of a balance sheet that more closely reflects the outstanding Treasuries, and that means a shorter-duration balance sheet.",
+     "date": "2025-10-29",
+     "stance": -1
+    },
+    {
+     "quote": "Our long-stated plan is to stop balance sheet runoff when reserves are somewhat above the level we judge consistent with ample reserve conditions.",
+     "date": "2025-10-14",
+     "stance": -1
+    },
+    {
+     "quote": "With the clarity of hindsight, we could have\u2014and perhaps should have\u2014stopped asset purchases sooner.",
+     "date": "2025-10-14",
+     "stance": -1
+    }
+   ]
+  }
+ },
+ "votes": {
+  "meetings": 14,
+  "dissents": []
+ }
+}

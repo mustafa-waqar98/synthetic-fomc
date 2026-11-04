@@ -1,0 +1,21 @@
+{
+ "member": "barr",
+ "date": "2026-07-14",
+ "source": "corpus/speeches/barr/20260714a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Of course, these policies are not within the remit of the Federal Reserve but rather for other policymakers to consider and decide.",
+   "note": "Says AI inequality policy lies outside the Fed's remit, so no monetary stance is implied."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "As of right now, there has been little evidence of economy-wide job displacement from AI.",
+   "note": "Sees little AI-driven job displacement so far, while flagging future risk."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

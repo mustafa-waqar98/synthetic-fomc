@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2026-07-13",
+ "source": "corpus/speeches/bowman/20260713a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To implement effective modernization, we must move decisively away from a \"more is better\" approach toward targeted, risk-based oversight.",
+   "note": "Favors targeted, risk-based supervision over high volume of supervisory findings."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The lesson is that more findings do not equal better supervision.",
+   "note": "Argues supervisory findings volume is not a measure of supervisory effectiveness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A community bank offering only traditional lending products does not present the same risks as a multi-trillion-dollar institution with global operations and complex trading activities.",
+   "note": "Supports tailoring rules to each institution's risk profile and size."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The goal is to maintain robust capital levels while reducing regulatory barriers that constrain credit availability without providing corresponding benefits.",
+   "note": "Sees some capital and regulatory requirements as constraining credit without clear benefit."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Efforts to prescribe and enforce strict rules that are not suitable for the diversity of institutions and authorities within individual jurisdictions ultimately erodes the FSB's effectiveness.",
+   "note": "Opposes one-size-fits-all strict international rules; favors flexibility across jurisdictions."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we are working to address long outdated fixed asset thresholds that ignore economic growth and inflation.",
+   "note": "Wants regulatory dollar thresholds indexed so requirements do not rise automatically."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

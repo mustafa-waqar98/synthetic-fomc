@@ -1,0 +1,15 @@
+{
+ "member": "powell",
+ "date": "2025-12-01",
+ "source": "corpus/speeches/powell/20251201a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Just to be clear, I will not address current economic conditions or monetary policy.",
+   "note": "Speaker explicitly declines to signal current policy views in this speech."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

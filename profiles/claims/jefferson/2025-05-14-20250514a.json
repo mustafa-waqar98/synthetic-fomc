@@ -1,0 +1,63 @@
+{
+ "member": "jefferson",
+ "date": "2025-05-14",
+ "source": "corpus/speeches/jefferson/20250514a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Over the past several meetings, the rate has been held at what I view as a moderately restrictive level.",
+   "note": "Views current policy rate as moderately restrictive, not too loose."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Last week I supported the FOMC's decision to hold the federal funds rate at current levels as the best policy to achieve our dual mandate of maximum employment and price stability.",
+   "note": "Supports holding rates steady; no bias toward cutting or hiking."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "If the increases in tariffs announced so far are sustained, they are likely to interrupt progress on disinflation and generate at least a temporary rise in inflation.",
+   "note": "Concerned tariffs will interrupt disinflation, though possibly temporary."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "At the same time, higher tariffs could lead to higher inflation this year. It is uncertain whether inflationary pressures would be temporary or persistent.",
+   "note": "Tariff inflation risk is taken seriously but persistence is uncertain."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Looking ahead, I am watching for signs that the labor market could cool as tariff increases begin to weigh on economic activity.",
+   "note": "Watching for labor cooling from tariffs; labor market currently solid."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Turning to the labor market, conditions continue to be solid.",
+   "note": "Describes labor market as solid, not a current worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I view the current stance of policy as well positioned to respond to developments that may arise.",
+   "note": "Sees policy as well positioned, leaning toward being appropriately restrictive."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "With the increased risks to both sides of our mandate, I believe that the current stance of monetary policy is well positioned to respond in a timely way to potential economic developments.",
+   "note": "Sees risks on both sides of mandate; favors waiting and watching."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "most measures of longer-run inflation expectations have been largely stable, suggesting that the American people understand the Federal Reserve's commitment to return inflation to our 2 percent target.",
+   "note": "Long-run inflation expectations stable, reducing concern about de-anchoring."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

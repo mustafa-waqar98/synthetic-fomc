@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2025-05-15",
+ "source": "corpus/speeches/powell/20250515a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Anchored expectations are critical to everything we do, and we remain fully committed to the 2 percent target today.",
+   "note": "Strong commitment to 2 percent target and anchored expectations"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "There was nothing intentional or moderate about the inflation that arrived a few months after we announced our changes to the consensus statement.",
+   "note": "Regrets the 2021-22 inflation surge, which shaped current caution"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In a welcome and historically unusual result, this disinflation has come without the sharp increase in unemployment that has often accompanied a campaign of rate hikes to reduce inflation.",
+   "note": "Labor market seen as resilient during disinflation"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "We may be entering a period of more frequent, and potentially more persistent, supply shocks\u2014a difficult challenge for the economy and for central banks.",
+   "note": "Concern that supply shocks may become more frequent and persistent"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The change to shortfalls was not a commitment to permanently forswear preemption or to ignore labor market tightness.",
+   "note": "Preserves room to preempt labor tightness if inflation pressure builds"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Although getting stuck at the lower bound is no longer the base case, it is only prudent that the framework continue to address that risk.",
+   "note": "Framework should still guard against effective lower bound risk"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "effective communication requires that we convey the uncertainty that surrounds our understanding of the economy and the outlook.",
+   "note": "Favors more explicit communication of forecast uncertainty"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

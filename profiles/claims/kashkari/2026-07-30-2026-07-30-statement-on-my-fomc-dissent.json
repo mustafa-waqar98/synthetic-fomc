@@ -1,0 +1,51 @@
+{
+ "member": "kashkari",
+ "date": "2026-07-30",
+ "source": "corpus/bank/kashkari/2026-07-30-statement-on-my-fomc-dissent.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I dissented against the FOMC\u2019s policy action this week because I preferred to raise the target range for the federal funds rate by 0.25 percentage point.",
+   "note": "Explicitly prefers a rate hike now, dissenting against hold."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation has been elevated relative to our 2 percent target for more than five years.",
+   "note": "Views inflation as persistently elevated well above target."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I largely subscribe to that view, but I increasingly believe that monetary policy does have an important role to play in addressing a series of successive supply shocks that might lead to entrenched higher inflation.",
+   "note": "Mostly looks through shocks but worried about successive shocks becoming entrenched."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 2,
+   "quote": "to manage against the risk that high inflation could become entrenched, I would rather tighten policy incrementally as we gather more data on the path of inflation and employment.",
+   "note": "Favors tightening in small steps to prevent entrenchment."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "The economy today is in a much, much better place than it was then: Unemployment is lower and inflation is much lower.",
+   "note": "Implies current policy is not yet tight enough to need a stronger response."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "If inflation remains elevated, in my view, a potential series of small policy moves would be better than waiting and eventually concluding that even bolder actions were necessary.",
+   "note": "Favors a stepwise path of moves conditioned on incoming data."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The massive investment in data centers has also added a new demand element to the high inflation Americans are experiencing.",
+   "note": "Sees AI data-center investment as adding demand-side inflation pressure."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

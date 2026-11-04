@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2026-02-19",
+ "source": "corpus/speeches/bowman/20260219a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we will focus on those that can lead to a deterioration in financial condition or a bank's failure, rather than paying excessive attention to processes, procedures, and documentation.",
+   "note": "Supervision should prioritize material financial risk over documentation and procedural compliance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Where MRAs do not meet standards, we will downgrade them to nonbinding supervisory observations.",
+   "note": "Supports downgrading existing supervisory findings that focus on procedural issues."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Finalizing Basel III reduces uncertainty and provides clarity for bank capital standards, enabling banks to make better business decisions.",
+   "note": "Favors finalizing Basel III to reduce regulatory uncertainty for banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The existing approach has reduced bank participation in mortgage lending and has limited access to credit from banks.",
+   "note": "Argues the current capital treatment of mortgages should be changed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The surcharge must balance safety and soundness with economic growth, ensuring that banks can continue to support the businesses and consumers, thereby supporting the broader economy.",
+   "note": "Frames G-SIB surcharge calibration as a tradeoff favoring credit and growth."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Cybersecurity, for example, remains a top priority.",
+   "note": "Says nonfinancial risks like cybersecurity stay a supervisory priority."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

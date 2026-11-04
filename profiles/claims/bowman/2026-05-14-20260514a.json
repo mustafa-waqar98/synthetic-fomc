@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2026-05-14",
+ "source": "corpus/speeches/bowman/20260514a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The current expected credit loss (CECL) accounting framework requires sophisticated modeling that is more appropriate for large complex institutions.",
+   "note": "Argues CECL burdens community banks; favors tailoring away from one-size-fits-all rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The supervisory approach to Regulation O compliance appears to have evolved in a manner that can treat minor technical violations and inadvertent errors with a degree of severity more comparable to substantive violations.",
+   "note": "Criticizes examiners for overly severe treatment of technical Regulation O violations."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Traditional supervisory approaches often ask, \"Why should we allow this?\" rather than \"Why shouldn't we?\"",
+   "note": "Opposes a default-to-restriction supervisory posture; favors openness to innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This isn't about lowering standards; it's about focusing supervisory attention on what matters most\u2014what leads a bank to fail\u2014and identifying as early as possible significant threats to safety and soundness.",
+   "note": "Supports focusing supervision on material financial risks rather than procedure."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Cybersecurity and operational resilience remain essential supervisory concerns. Banks must maintain robust defenses against these evolving threats.",
+   "note": "Maintains that cyber and operational risk stay high supervisory priorities."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These changes offer enhanced flexibility without compromising robust capital standards, better positioning community banks to focus on their primary mission to serve the businesses and families in their communities.",
+   "note": "Supports easing community bank leverage ratio while keeping capital standards robust."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

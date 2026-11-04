@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2025-07-17",
+ "source": "corpus/speeches/waller/20250717a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I believe that the Federal Open Market Committee (FOMC) should reduce our policy rate by 25 basis points at our next meeting.",
+   "note": "Explicitly advocates a 25bp rate cut at the next meeting."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Standard central banking practice is to \"look through\" such price-level effects as long as inflation expectations are anchored, which they are.",
+   "note": "Tariff inflation seen as temporary; looks through it given anchored expectations."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "As I have said many times, tariff increases are a one-time boost to prices that do not sustainably increase inflation.",
+   "note": "Strongly favors looking through tariff price-level shocks."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "private-sector payroll growth is near stall speed, and other data suggest that the downside risks to the labor market have increased.",
+   "note": "Very worried about labor market downside risks."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "the policy rate should be around neutral, which the median of FOMC participants estimates is 3 percent, and not where we are\u20141.25 to 1.50 percentage points above 3 percent.",
+   "note": "Sees current policy as far too restrictive relative to neutral."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I do not see any concern for forces driving it persistently higher.",
+   "note": "Underlying inflation near target; no persistent inflation concern."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "In June, a majority of FOMC participants believed it would be appropriate to reduce our policy rate at least two times in 2025, and there are four meetings left.",
+   "note": "Refers to the path of cuts, mildly favoring a rate path framing."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the risks to the economy are weighted toward cutting sooner rather than later.",
+   "note": "Argues risks skew toward earlier easing; waiting risks falling behind the curve."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I believe these data reflect some modest effect from tariff increases, which began in February, and I believe there are further tariff-induced increases to inflation to come later this year.",
+   "note": "Acknowledges near-term tariff-driven inflation increases."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

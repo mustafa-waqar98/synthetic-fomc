@@ -1,0 +1,57 @@
+{
+ "member": "cook",
+ "date": "2025-01-06",
+ "source": "corpus/speeches/cook/20250106a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "I continue to see inflation as gradually\u2014if unevenly\u2014returning over time to our goal of 2 percent in a sustainable manner.",
+   "note": "Sees inflation progressing; not alarmed, but not declaring victory."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Thus, I do not see the labor market as a source of significant inflationary pressure.",
+   "note": "Labor market cooled but solid; no major weakness concern."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Thus, I think we can afford to proceed more cautiously with further cuts.",
+   "note": "Favors slowing the pace of further cuts, near hold."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "the 100 basis points of rate cuts since September have notably reduced the restrictiveness of monetary policy.",
+   "note": "Sees policy as less restrictive now, still above neutral."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Over time, I still think it will likely be appropriate to move the policy rate toward a more neutral stance.",
+   "note": "Expects further easing over time toward neutral, supporting gradual cuts."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Policy is not on a preset course. The magnitude and timing of future changes to policy rates will depend on incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Data-dependent approach; no strong stance on shocks."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Policy is not on a preset course. The magnitude and timing of future changes to policy rates will depend on incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Prefers data dependence over explicit guidance on the rate path."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "since September, the labor market has been somewhat more resilient, while inflation has been stickier than I assumed at that time.",
+   "note": "Concerned inflation is stickier than expected, motivating caution."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

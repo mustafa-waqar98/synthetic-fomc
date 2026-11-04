@@ -1,0 +1,63 @@
+{
+ "member": "logan",
+ "date": "2025-11-21",
+ "source": "corpus/bank/logan/2025-11-21-lkl251121.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "While inflation has come down significantly from the post-pandemic peak, it\u2019s still not convincingly headed all the way back to 2 percent.",
+   "note": "Inflation still well above target; sees trajectory as insufficiently convergent."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation remains too high, taxing the budgets of businesses and families, and appears likely to exceed the FOMC\u2019s 2 percent target for too much longer.",
+   "note": "Explicitly calls inflation too high and persistent."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market has remained roughly balanced and cooling slowly.",
+   "note": "Views labor market as balanced, not a major worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The risks to the labor market do lie mainly to the downside.",
+   "note": "Sees downside labor risks, though not yet warranting action."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I would have preferred to hold rates steady at our October meeting.",
+   "note": "Prefers holding rates after two cuts; no further easing."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Put another way, with inflation running persistently above target, a fed funds rate close to 4 percent isn\u2019t nearly as restrictive as you might have thought.",
+   "note": "Views current policy as less restrictive than it appears; leans too loose."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "The remaining risks to employment are ones the FOMC can monitor closely and respond to if they are becoming more likely to materialize, not ones that currently warrant further preemptive action.",
+   "note": "Favors reacting to incoming data rather than preemptive moves."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "In the absence of clear evidence that justifies further easing, holding rates steady for a time would allow the FOMC to better assess the degree of restriction from current policy.",
+   "note": "Wants a pause to assess policy's effect; reluctant to cut further."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "I expect it will not be long before it is appropriate to resume balance sheet growth so that money market rates can average close to, but perhaps slightly below, IORB.",
+   "note": "Supports resuming reserve management purchases as technical steps."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

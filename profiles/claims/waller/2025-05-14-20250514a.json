@@ -1,0 +1,21 @@
+{
+ "member": "waller",
+ "date": "2025-05-14",
+ "source": "corpus/speeches/waller/20250514a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our decisions will be better if we hire motivated and well-trained economists and let them work on the big questions that economics seeks to answer.",
+   "note": "Views on research staffing; no monetary policy stance expressed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Good directed research requires academic research.",
+   "note": "Argues academic research underpins reactive policy analysis; no policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

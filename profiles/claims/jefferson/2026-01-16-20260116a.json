@@ -1,0 +1,63 @@
+{
+ "member": "jefferson",
+ "date": "2026-01-16",
+ "source": "corpus/speeches/jefferson/20260116a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "inflation remains at a level that is above readings consistent with our inflation target.",
+   "note": "Inflation still above target, but he expects it to return toward 2 percent."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "In this less dynamic and somewhat softer labor market, the downside risks to employment appear to have risen.",
+   "note": "Sees employment downside risks as having risen; a clear labor worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "That said, the labor market is not deteriorating rapidly, as layoffs remain low; however, hiring remains low as well.",
+   "note": "Labor market is soft but not deteriorating rapidly."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "It is a reasonable base case that the effects of tariffs on inflation will not be long-lasting\u2014effectively, a one-time shift in the price level.",
+   "note": "Leans toward looking through tariff price effects as one-time."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "the current policy stance leaves us well positioned to determine the extent and timing of additional adjustments to our policy rate based on the incoming data",
+   "note": "Favors holding and waiting before any further cuts."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "In my view, those moves have brought the federal funds rate into a range consistent with the neutral rate",
+   "note": "Sees current policy rate as roughly neutral, neither tight nor loose."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I will continue to watch incoming data carefully so that we can set policy to achieve our mandated goals",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "the FOMC must expand its balance sheet commensurately with the public's demand for its liabilities.",
+   "note": "Supports reserve management purchases to keep reserves ample, not QE."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "standing repo operations are a critical tool that helps provide a ceiling on money market rates.",
+   "note": "Views standing repo as key to controlling money market rates."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

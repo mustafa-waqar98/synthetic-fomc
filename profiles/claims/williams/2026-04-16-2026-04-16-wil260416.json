@@ -1,0 +1,57 @@
+{
+ "member": "williams",
+ "date": "2026-04-16",
+ "source": "corpus/bank/williams/2026-04-16-wil260416.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I expect overall inflation to come in between 2-3/4 and 3 percent this year",
+   "note": "Inflation running well above target this year, with energy pass-through; not alarmed."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "the conflict could also result in a large supply shock with pronounced effects that simultaneously raises inflation",
+   "note": "Worried about the Middle East supply shock, though expects partial reversal."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But in a low-hire, low-fire labor market, it's not so good if you are looking for a job or worried you may need one soon.",
+   "note": "Sees labor softness for job seekers despite stable hard data."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "the New York Fed's survey measure may foreshadow a further decline in job-finding rates in coming months",
+   "note": "Expects job-finding rates to fall further; labor risk to the downside."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "the current stance of monetary policy is well positioned to balance the risks to our maximum employment and price stability goals.",
+   "note": "Views current policy as appropriately calibrated, neither too tight nor too loose."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "the FOMC decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent",
+   "note": "Supports holding rates steady; no clear directional bias stated."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "my views, as always, will be based on the evolution of the totality of the data, the economic outlook, and the balance of risks",
+   "note": "Explicitly data-dependent; no forward guidance on the rate path."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 0,
+   "quote": "The system has proven to work very well and to be flexible as the environment changes.",
+   "note": "Satisfied with ample reserves framework; no push for larger or smaller balance sheet."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

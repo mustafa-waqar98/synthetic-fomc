@@ -1,0 +1,129 @@
+{
+ "member": "powell",
+ "date": "2025-07-30",
+ "source": "corpus/pressconf/2025-07-30.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has been running somewhat above our 2 percent longer-run objective.",
+   "note": "Inflation is above target, a concern but not alarm"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "So let me say, my own estimate is modestly restrictive.",
+   "note": "Views current policy as modestly restrictive, not very tight"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market is at or near maximum employment.",
+   "note": "Labor market seen as solid, near maximum employment"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "All that said, there\u2019s also downside risk to the labor market.",
+   "note": "Flags downside labor risk as a live concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "A reasonable base case is that the effects on inflation could be short lived\u2014reflecting a one-time shift in the price level.",
+   "note": "Leans toward looking through tariff-driven price effects"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "But it is also possible that the inflationary effects could instead be more persistent, and that is a risk to be assessed and managed.",
+   "note": "Takes persistence risk from tariffs seriously"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "the next\u2014the next steps that we take are likely to be in that direction.",
+   "note": "Signals next move is toward neutral, i.e. easing"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I don\u2019t think we have a preset course.",
+   "note": "Rejects a preset rate path, prefers data-dependence"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "and to continue reducing the size of our balance sheet.",
+   "note": "Supports continued balance sheet runoff"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If you move too late, you might do too\u2014unnecessary damage to the labor market.",
+   "note": "Frames timing risk: moving late could hurt employment"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think that having an independent central bank has been an institutional arrangement that has served the public well.",
+   "note": "Strongly defends Fed independence from political influence"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "the majority view was, was still what it has been, which is that inflation is running above target, maximum employment is right at target.",
+   "note": "Inflation above target is the central concern; employment at goal."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation is above target. Even ignoring tariffs, it's a little bit above target.",
+   "note": "Inflation above target, partly due to tariffs, though moderately."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "So the labor market is actually still quite solid.",
+   "note": "Sees labor market as solid, not a major worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But I think you have to see that there are downside risks.",
+   "note": "Acknowledges downside labor risks, watching closely."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "You have risks to both your employment mandate and your inflation. That's the nature of a supply shock.",
+   "note": "Tariff-driven supply shock creates two-sided risks; not fully looking through it."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "That means policy, policy should be a little bit restrictive, somewhat restrictive, because we want\u2014we want inflation to, to move all the way back to its target.",
+   "note": "Policy somewhat restrictive and appropriate for now."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "If you came to the view that the risks to the two were more in balance, that would imply that policy shouldn't be restrictive, it should be more neutral",
+   "note": "Holds rates now; would ease toward neutral only if risks balance."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "No one knows exactly where that is. So that's\u2014that's the framework I think I'd be taking. And, you know, we'll just have to see.",
+   "note": "Data-dependent; reluctant to commit to a specific path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we're going to make a judgment based on all of the data and based on that balance-of-risks analysis that I mentioned.",
+   "note": "Decisions based on balance-of-risks framework across all data."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

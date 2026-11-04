@@ -1,0 +1,63 @@
+{
+ "member": "williams",
+ "date": "2025-04-11",
+ "source": "corpus/bank/williams/2025-04-11-wil250411.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "But we are still not at our 2 percent goal, and I remain committed to bringing inflation back to that goal on a sustained basis.",
+   "note": "Inflation still above target; committed to returning it to 2 percent."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "the current modestly restrictive stance of monetary policy is entirely appropriate given the solid labor market and inflation still above our 2 percent goal.",
+   "note": "Views policy as modestly restrictive and appropriate, not overly tight."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Monetary policy is in the right place to manage those risks as best we can.",
+   "note": "Supports holding rates steady; no stated bias toward cutting or hiking."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I expect the unemployment rate to rise from its current level of 4.2 percent to between 4-1/2 and 5 percent over the next year.",
+   "note": "Expects meaningful labor market weakening over the next year."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "a wide range of labor market indicators, including the unemployment rate, have stabilized at levels consistent with a solid labor market.",
+   "note": "Currently sees the labor market as solid, not a major worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "A key question is the extent to which this year's higher inflation spills over into subsequent years and how that may affect expectations.",
+   "note": "Concerned tariff-driven inflation could spill into later years."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "its policy decisions will be based on a careful assessment of the incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Emphasizes data dependence rather than explicit forward guidance."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "This is a natural next step to smooth the transition from abundant reserves to a level that is somewhat above ample.",
+   "note": "Supports continued runoff, though slowed, toward a smaller balance sheet."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "It is critically important to keep inflation expectations well anchored as we pursue our goals of maximum employment and returning inflation to our 2 percent longer-run objective.",
+   "note": "Places high priority on keeping longer-run inflation expectations anchored."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

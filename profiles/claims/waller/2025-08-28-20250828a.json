@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2025-08-28",
+ "source": "corpus/speeches/waller/20250828a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I believe the data on economic activity, the labor market, and inflation support moving policy toward a neutral setting.",
+   "note": "Strongly favors rate cuts now, moving toward neutral."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "Returning to the labor market, risks are continuing to build.",
+   "note": "Very worried about labor market deterioration and downside risks."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "I believe that monetary policy should look through the tariff effects on inflation.",
+   "note": "Discounts tariff-driven inflation; underlying inflation seen near target."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "I believe that monetary policy should look through the tariff effects on inflation.",
+   "note": "Explicitly advises looking through tariff price effects."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "My eagerness to move now is supported by my view that monetary policy is moderately restrictive.",
+   "note": "Sees policy as restrictive, about 1-1/4 to 1-1/2 points above neutral."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "I believe that any decline in labor supply is only masking weakening demand in the labor market.",
+   "note": "Views labor demand as weakening despite low unemployment."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "one way to signal that I don't intend to allow that happen is to talk about where we go after September.",
+   "note": "Favors signaling the policy path via forward guidance."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I don't believe that a cut of larger than 25 basis points is needed in September.",
+   "note": "Supports a 25bp cut, not a larger one, at September meeting."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I anticipate additional cuts over the next three to six months, and the pace of rate cuts will be driven by the incoming data.",
+   "note": "Expects several further cuts, data-dependent pace."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

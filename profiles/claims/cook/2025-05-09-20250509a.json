@@ -1,0 +1,63 @@
+{
+ "member": "cook",
+ "date": "2025-05-09",
+ "source": "corpus/speeches/cook/20250509a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Productivity growth has been surprisingly strong in recent years, and this has influenced my view of the appropriate stance of monetary policy.",
+   "note": "Strong productivity shapes her view that policy stance should ease."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "a rise in potential output lessens the need to use monetary policy to slow demand.",
+   "note": "Higher potential output reduces need for restrictive policy."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "it also lowers the risk of a policy overshoot that could cause the unemployment rate to rise.",
+   "note": "Worries about labor market damage from overtightening."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Therefore, all else equal, lower productivity could cause me to support keeping rates at a higher level for longer.",
+   "note": "Would hold rates higher if trade policy lowers productivity."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "A reduction in potential GDP means less slack in the economy, which, in turn, means greater inflationary pressure.",
+   "note": "Sees trade-driven supply reductions as inflationary, warranting response."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I believe that keeping inflation expectations credibly anchored is essential.",
+   "note": "Emphasizes anchoring inflation expectations as essential."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "If potential output expands too rapidly, it could leave slack in the economy and the labor market.",
+   "note": "Flags labor slack risk from rapid AI-driven potential growth."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I view this emerging technology as likely to have a significant positive effect on productivity growth.",
+   "note": "Optimistic that AI will substantially raise productivity growth."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Firms contemplating large investments might observe conditions that could hold under the paradox of thrift, wondering whether they could get a better deal if they just wait.",
+   "note": "Trade uncertainty expected to depress business investment and productivity."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

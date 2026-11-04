@@ -1,0 +1,21 @@
+{
+ "member": "barr",
+ "date": "2026-04-14",
+ "source": "corpus/speeches/barr/20260414a.txt",
+ "claims": [
+  {
+   "dimension": "supply_shock_response",
+   "stance": null,
+   "quote": "Most recently, supplies and prices for fertilizer have been affected by conflict in the Middle East.",
+   "note": "Describes an energy and input supply shock but states no policy response."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Given rapidly changing circumstances, it is too early to know the path for prices as events in the Middle East unfold.",
+   "note": "Signals high uncertainty about the inflation path from Middle East events; no policy stance given."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

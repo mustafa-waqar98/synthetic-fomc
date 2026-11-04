@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2026-03-12",
+ "source": "corpus/speeches/bowman/20260312a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "When capital requirements become excessive, they impair the banking system's fundamental function of providing credit to the real economy.",
+   "note": "Views excessive bank capital as harmful to credit and growth; supports easing capital rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Continuously increasing capital levels without a specific purpose imposes real economic cost.",
+   "note": "Opposes ratcheting up capital requirements without a clear purpose."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Changes to the G-SIB surcharge based on underlying risk are appropriate but increases driven mainly by real economic growth and inflation do not reflect increases in systemic risk.",
+   "note": "Rejects inflation- and growth-driven surcharge increases; wants them tied to risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The cumulative impact serves as a sensible recalibration reflecting the recent growth of regulatory capital requirements for the largest banks.",
+   "note": "Frames the net effect as a modest recalibration, not a tightening."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Experience shows this duplication creates burden without providing corresponding benefits.",
+   "note": "Favors removing duplicative calculations that add cost without safety gains."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,27 @@
+{
+ "member": "barr",
+ "date": "2025-11-11",
+ "source": "corpus/speeches/barr/20251111a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But survey respondents also report that AI has led firms to scale back hiring, a development that may be contributing to the recent low levels of job creation in the U.S. economy, a concern for many workers and particularly for newer entrants to the job market.",
+   "note": "Sees AI-driven hiring cutbacks as possibly weighing on recent weak job creation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "If the AI changes happen gradually, workers and firms will have time to adjust, but if they happen rapidly, there may be significant dislocations in the short term.",
+   "note": "Worries that rapid AI change could cause short-term labor dislocation."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Investment in capital generally raises labor productivity and offers the potential for higher output growth without pressure on inflation over the longer term.",
+   "note": "Sees AI-related investment as a potential non-inflationary productivity boost."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

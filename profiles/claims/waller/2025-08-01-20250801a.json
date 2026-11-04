@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2025-08-01",
+ "source": "corpus/speeches/waller/20250801a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I concluded that cutting the policy rate by 25 basis points was the appropriate stance of policy.",
+   "note": "Explicitly favors a 25bp rate cut now, dissenting for it."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "tariffs are one-off increases in the price level and do not cause inflation beyond a temporary increase.",
+   "note": "Views tariff effects as temporary; would look through them."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "Standard central banking practice is to \"look through\" such price-level effects as long as inflation expectations are anchored, which they are.",
+   "note": "Not worried about tariff-driven inflation given anchored expectations."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "a host of data argues that monetary policy should now be close to neutral, not restrictive.",
+   "note": "Judges current policy to be restrictive, roughly 1.25 to 1.5 points above neutral."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "private-sector payroll growth is near stall speed, and other data suggest that the downside risks to the labor market have increased.",
+   "note": "Sees labor market as weaker than headline data suggest, with rising downside risks."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "But I see no reason that we should hold the policy rate at its current level and risk a sudden decline in the labor market.",
+   "note": "Opposes holding rates steady; wants to move down now."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "My position does not mean I believe the FOMC should reduce the policy rate along a predetermined path.",
+   "note": "Rejects a predetermined easing path; prefers data-dependent decisions."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "With underlying inflation near target and the upside risks to inflation limited, we should not wait until the labor market deteriorates before we cut the policy rate.",
+   "note": "Sees limited upside inflation risk, so cutting is preferred over waiting."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

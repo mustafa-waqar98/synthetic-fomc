@@ -1,0 +1,45 @@
+{
+ "member": "barr",
+ "date": "2026-03-24",
+ "source": "corpus/speeches/barr/20260324a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "it is my view that we may need to keep rates steady for some time as we assess economic conditions.",
+   "note": "Supports holding the policy rate steady for an extended period."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "We continue to contend with inflation notably above the FOMC's 2 percent goal.",
+   "note": "Concerned that inflation remains well above target."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I would like to see evidence that goods and services price inflation is sustainably retreating before considering reducing the policy rate further, provided labor market conditions remain stable.",
+   "note": "Requires evidence of sustained disinflation before any cut."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "After cooling last year, the labor market appears to be stabilizing with low levels of job creation, and also low levels of people entering our workforce.",
+   "note": "Sees labor market as stabilizing, not a major worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Higher oil prices tend to pass through pretty quickly to gasoline prices, and higher gasoline prices can be particularly painful for low- and moderate-income families.",
+   "note": "Concerned about energy price shock from Middle East conflict."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "While I am hopeful that inflation will fall as the effects of tariffs on prices wane later this year",
+   "note": "Expects tariff price effects to fade, a partial look-through view."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

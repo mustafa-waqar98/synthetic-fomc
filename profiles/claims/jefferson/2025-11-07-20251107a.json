@@ -1,0 +1,69 @@
+{
+ "member": "jefferson",
+ "date": "2025-11-07",
+ "source": "corpus/speeches/jefferson/20251107a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I supported last week's decision to reduce our policy rate by a quarter percentage point.",
+   "note": "Backed a recent rate cut, leaning toward easing."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Given this, it makes sense to proceed slowly as we approach the neutral rate.",
+   "note": "Favors gradual further easing toward neutral."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I see the balance of risks as having shifted in recent months as downside risks to employment have increased.",
+   "note": "Growing concern about downside risks to employment."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "while labor market conditions appear to be consistent with a gradually cooling.",
+   "note": "Sees labor market gradually cooling, a mild worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I remain firmly committed to returning inflation to the Fed's 2 percent target.",
+   "note": "Committed to 2 percent, but not alarmed; expectations well anchored."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "The lack of progress on headline inflation appears to be due to tariff effects, with signs that underlying inflation may be continuing to make progress to 2 percent.",
+   "note": "Attributes inflation stall to tariffs, watches underlying trend."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The current policy stance is still somewhat restrictive, but we have moved it closer to its neutral level that neither restricts nor stimulates the economy.",
+   "note": "Sees policy as still somewhat restrictive, nearing neutral."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "I always take a meeting-by-meeting approach.",
+   "note": "Avoids forward guidance; decides meeting by meeting."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "AI could help the economy achieve higher growth through increased productivity while reducing inflationary pressures.",
+   "note": "Sees AI productivity as possibly disinflationary, a structural factor."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "a productivity-induced boost to the growth rate of potential output could imply that monetary policy will not need to react strongly to what would have previously been perceived as tightness in the labor market.",
+   "note": "Productivity may allow less policy reaction to labor tightness."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

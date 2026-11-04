@@ -1,0 +1,45 @@
+{
+ "member": "williams",
+ "date": "2025-10-03",
+ "source": "corpus/bank/williams/2025-10-03-wil251003.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "These are not \u201cemergency,\u201d \u201ccrisis,\u201d or \u201cbreak-the-glass\u201d policies, but those that are well within the long tradition of monetary theory and practice.",
+   "note": "Treats balance sheet and forward guidance tools as ordinary, not exceptional, policy options."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Transparency around the factors that influence policy decisions can, in turn, improve the public\u2019s understanding of the policy reaction function, thereby enhancing the effectiveness of policy.",
+   "note": "Favors openness about the policy reaction function, a mild lean toward explicit guidance."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "For households and businesses, an explicit and credible inflation target helps take some of the uncertainty off the table so they can focus on planning for their future.",
+   "note": "Supports an explicit numerical inflation target as a communication anchor."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Well-anchored inflation expectations short-circuit so-called second-round effects in wage and price setting that exacerbate and prolong the impacts of the kinds of shocks we saw during the 1970s.",
+   "note": "Stresses anchored expectations to prevent second-round effects; general, not a current read."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But this is a matter of tactics and implementation, not of principle or strategy.",
+   "note": "Tools like forward guidance and asset purchases are a tactical choice, not a matter of principle."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It\u2019s important to be nimble in execution even as one is steady in strategy.",
+   "note": "Favors a steady strategy with flexible execution, rather than a fixed playbook."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2025-10-09",
+ "source": "corpus/speeches/bowman/20251009b.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A one-size-fits-all approach that pushes down requirements from the larger banks to the smallest ones results in overregulation and excessive supervision that is not appropriate for the size, risk, complexity, and business model of community banks.",
+   "note": "Opposes applying large-bank standards to community banks; favors tailoring, not a monetary policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A simple fix would be for policymakers to adjust the community bank and other thresholds based on growth\u2014and apply that adjusted threshold consistently\u2014indexed to adjust for future growth.",
+   "note": "Supports indexing regulatory asset thresholds to growth; a regulatory, not monetary, view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, this approach failed to achieve the relief Congress intended, and more fundamentally, failed to answer the critical questions we must consider in the rulemaking process.",
+   "note": "Criticizes the CBLR calibration method as too narrow; regulatory design view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The remedy is simple\u2014regulatory application review should be effective, timely, and efficient.",
+   "note": "Calls for timelier, clearer regulatory application processes; not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We need to ensure that supervisory practices are appropriately calibrated so that a bank's supervisory ratings reflect its financial condition and material financial risks.",
+   "note": "Favors supervision focused on material financial risk; no monetary policy signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

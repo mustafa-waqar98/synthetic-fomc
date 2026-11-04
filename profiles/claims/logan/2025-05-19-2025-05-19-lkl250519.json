@@ -1,0 +1,51 @@
+{
+ "member": "logan",
+ "date": "2025-05-19",
+ "source": "corpus/bank/logan/2025-05-19-lkl250519.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Buildups of NBFI leverage in trades such as the cash-futures basis can, therefore, be cause for concern if the risks are not managed appropriately.",
+   "note": "Sees NBFI leveraged basis trades as a potential concern if risks are unmanaged."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "it was reassuring to see that the basis trade did not materially amplify the market volatility we experienced in early April.",
+   "note": "Relieved that basis trades did not amplify April volatility."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Broader central clearing will ensure risk management is stronger, more uniform and therefore more resilient.",
+   "note": "Strongly supports broader central clearing of Treasury repo."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Central clearing of SRF operations would also make the facility more attractive and enhance rate control.",
+   "note": "Supports centrally clearing Standing Repo Facility operations."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The ceiling tools have proven their effectiveness over time. However, I see some opportunities to strengthen them further.",
+   "note": "Believes standing ceiling facilities work but should be strengthened."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "We should also continue to emphasize that borrowing from the window is an appropriate way for healthy banks to meet short-term funding needs",
+   "note": "Wants discount window use destigmatized for healthy banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The fed funds market is small. And the FOMC's desired stance of monetary policy must transmit smoothly into larger and broader markets\u2014especially the repo market.",
+   "note": "Emphasizes repo market as key channel for policy transmission."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

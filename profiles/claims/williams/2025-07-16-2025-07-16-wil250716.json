@@ -1,0 +1,51 @@
+{
+ "member": "williams",
+ "date": "2025-07-16",
+ "source": "corpus/bank/williams/2025-07-16-wil250716.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Overall, I expect tariffs to boost inflation by about 1 percentage point over the second half of this year and the first part of next year.",
+   "note": "Expects tariffs to add about a point to inflation, a clear inflation worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I am committed to supporting maximum employment and returning inflation to our 2 percent longer-run goal.",
+   "note": "Inflation return to target is a stated priority, though not a forceful call."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Overall, labor supply and demand are well balanced and there are no signs that the labor market is adding inflationary pressures.",
+   "note": "Sees labor market as balanced and solid, not a current worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "All in all, although we are only seeing relatively modest effects of tariffs in the hard aggregate data so far, I expect those effects to increase in coming months.",
+   "note": "Does not look through tariffs; expects their inflation effects to grow."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Maintaining this modestly restrictive stance of monetary policy is entirely appropriate to achieve our maximum employment and price stability goals.",
+   "note": "Views current policy as modestly restrictive and appropriate."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "It allows for time to closely analyze incoming data, assess the evolving outlook, and evaluate the balance of risks to achieving our dual mandate goals.",
+   "note": "Supports holding rates steady while data arrive."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "In addition, the FOMC continues to reduce its holdings of Treasury securities and agency debt and agency mortgage-backed securities. That process continues to go very smoothly.",
+   "note": "Endorses continued balance sheet runoff."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

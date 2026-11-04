@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2025-04-14",
+ "source": "corpus/speeches/waller/20250414a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I see the economy growing modestly with a labor market that was still solid and inflation that was still too high but was making slow progress toward our goal of 2 percent.",
+   "note": "Inflation seen as still too high, though progressing slowly."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In light of the continuing strength of the labor market and factors that probably temporarily lowered GDP growth, I think the U.S. economy was in good shape in the first quarter.",
+   "note": "Labor market viewed as strong and economy in good shape."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "While the tariffs after April 9 were very large, I still believe they would have only a temporary effect on inflation.",
+   "note": "Inclined to look through tariff-driven inflation as temporary."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I do expect inflation to rise significantly, but if inflation expectations remain well anchored, I also expect inflation to return to a more moderate level in 2026.",
+   "note": "Expects a significant but temporary inflation rise under large tariffs."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "So I don't think expectations have become unanchored.",
+   "note": "Market-based inflation expectations seen as still anchored."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I expect the unemployment rate, which was 4.2 percent in March, would rise by several tenths of a percentage point this year and approach 5 percent next year.",
+   "note": "Under large-tariff scenario, expects notable labor market weakening."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I continue to believe that monetary policy is meaningfully restricting economic activity",
+   "note": "Sees current policy as meaningfully restrictive."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "With a rapidly slowing economy, even if inflation is running well above 2 percent, I expect the risk of recession would outweigh the risk of escalating inflation, especially if the effects of tariffs in raising inflation are expected to be short lived.",
+   "note": "Under large tariffs, would favor cutting rates if slowdown threatens recession."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I would support a limited monetary policy response.",
+   "note": "Under smaller-tariff scenario, supports only a limited easing response."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2026-09-28",
+ "source": "corpus/speeches/waller/20260928a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "These concerns are well founded.",
+   "note": "Waller takes AI-driven cyberattack risk seriously, not dismissively."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Nearly every week we see new model releases pushing the boundaries of cybersecurity or AI agents escaping their test environments and breaching external systems.",
+   "note": "Cites frequent frontier-AI security incidents as a real, ongoing concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That asymmetry is precisely why the industry must move deliberately to leverage AI in strengthening the safety of our trusted payment systems.",
+   "note": "Urges deliberate, cautious AI adoption in payments given defensive asymmetry."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Open systems support buyer choice and an active environment for developing new agentic commerce solutions.",
+   "note": "Views open agentic commerce systems favorably for competition and choice."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The biggest barrier to scaling agentic commerce, particularly the agent-delegated model, is building sufficient trust among buyers and sellers.",
+   "note": "Identifies trust, not technology, as the key constraint on agentic commerce."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Given the velocity of modern payment systems, I expect LLMs to augment, rather than replace, faster, more traditional anomaly detection methods.",
+   "note": "Expects LLMs to complement rather than replace existing fraud detection tools."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

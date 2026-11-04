@@ -1,0 +1,45 @@
+{
+ "member": "cook",
+ "date": "2026-09-30",
+ "source": "corpus/speeches/cook/20260930a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Regardless of whether you are in a rural or urban area, the fact remains that inflation has been too high for too long.",
+   "note": "Strong concern that inflation has persisted too long"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "On a national level, it has exceeded the Fed's 2 percent target for more than five years.",
+   "note": "Stresses the length of the overshoot above target"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "As you know, I voted along with the rest of the FOMC to raise rates 25 basis points at the recent September meeting.",
+   "note": "Supports the recent hike; tightening bias, not signaling more"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I am committed to returning inflation to our objective while preserving the strength in the labor market.",
+   "note": "Describes labor market as strong and worth preserving"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Nationwide, the labor market is largely stable.",
+   "note": "Views the national labor market as stable, not a concern"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In terms of housing costs, during and in the first years after the pandemic, home-price trends deviated from their pattern over previous decades and rose much faster in rural areas and lower-density areas than in cities.",
+   "note": "Housing costs as a key inflation driver; no direct vote signal"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

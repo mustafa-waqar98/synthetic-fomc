@@ -1,0 +1,99 @@
+{
+ "member": "powell",
+ "date": "2026-03-18",
+ "source": "corpus/pressconf/2026-03-18.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "we\u2019re a full percentage point above 2 percent for some time.  And that\u2019s a concern.  We need to get back down to 2 percent.",
+   "note": "Calls sustained inflation above target a concern requiring a return to 2 percent."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But, nonetheless, it\u2019s, it\u2019s something we\u2019re watching carefully and are concerned about.",
+   "note": "Concerned about very low job creation and downside labor risk, though not alarmed."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "you worry that that\u2019s the kind of thing that can, can, you know, cause trouble for inflation expectations, and so we worry a lot about that.",
+   "note": "Worried that repeated supply shocks could unanchor inflation expectations."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "the question of \u201clooking through,\u201d when it does arise, will be one to approach not lightly",
+   "note": "Looking through energy shocks is conditional on anchored expectations and elevated inflation context."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "you can characterize it as in the high end of neutral, or you can characterize it as perhaps mildly restrictive, even modestly restrictive.",
+   "note": "Sees current policy rate at or slightly above neutral, mildly restrictive."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "The vast majority of participants don\u2019t see that as their base case, and, of course, we don\u2019t take things off the table.",
+   "note": "Hike possibility discussed but not base case; policy stance is hold."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "the rate forecast is conditional on the performance of the economy.  So if we don\u2019t see that progress, then you won\u2019t see the rate cut.",
+   "note": "Expects further cuts later in the year if tariff-driven inflation eases."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Monetary policy is not on a preset course, and we\u2019ll make our decisions on a meeting-by-meeting basis.",
+   "note": "Emphasizes meeting-by-meeting decisions rather than explicit forward guidance."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "So I don\u2019t have tons of confidence on that.",
+   "note": "Expresses humility about how long tariff effects take to pass through."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "they\u2019re big effects in headline inflation, but things like that leak into core as well.",
+   "note": "Oil and diesel price effects can leak into core inflation, so they are watched closely."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "it makes us even more committed, if that\u2019s possible, to getting inflation back to 2 percent on a sustained basis.",
+   "note": "Stays firmly committed to returning inflation to 2 percent."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "So we take it very seriously, we don\u2019t dismiss it at all.",
+   "note": "Takes public concern about prices seriously, though not a forceful call."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In addition, it probably raises the neutral rate in, in the near term.",
+   "note": "AI data center buildout likely pushes up inflation and the neutral rate near term."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "We should just keep doing it.",
+   "note": "Supports continuing to publish the SEP projections despite their limits."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But it\u2019s critical that we have that so that we can do the things when we need to do them to preserve price stability.",
+   "note": "Strongly defends central bank independence as needed for price stability."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

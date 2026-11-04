@@ -1,0 +1,87 @@
+{
+ "member": "bowman",
+ "date": "2025-09-26",
+ "source": "corpus/speeches/bowman/20250926a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "Recent data show a materially more fragile labor market along with inflation that, excluding tariffs, has continued to hover not far above our target.",
+   "note": "Sees labor market as materially fragile, a major concern now"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "With tariff-related price increases likely being a one-time effect, my view is that inflation will return to 2 percent after these effects dissipate.",
+   "note": "Expects inflation to fall back to target; not overly worried"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "at last week's FOMC meeting I supported beginning the process of removing policy restraint and bringing the federal funds rate back to its neutral level.",
+   "note": "Backs rate cuts toward neutral, a clear easing preference"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "Should these conditions continue, I am concerned that we will need to adjust policy at a faster pace and to a larger degree going forward.",
+   "note": "Expects faster and larger cuts if labor weakness continues"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "therefore remove some policy restraint to avoid weakening in the labor market, provided that long-run inflation expectations remain well anchored.",
+   "note": "Views current policy as restrictive and in need of easing"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "Therefore, it makes sense for monetary policy to mostly look through the one-off effect on prices and put more weight on the likely more persistent effects on demand and employment.",
+   "note": "Favors looking through tariff-driven price effects"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I think we should consider shifting our focus from overweighting the latest data points to a proactive forward-looking approach and making a forecast that reflects how the economy is likely to evolve going forward.",
+   "note": "Prefers forecast-based, forward-looking policy over pure data dependence"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "Over the longer run, my preference is to maintain the smallest balance sheet possible with reserve balances at a level closer to scarce than ample.",
+   "note": "Wants a smaller balance sheet and reserves closer to scarce"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "I strongly support having a System Open Market Account portfolio that consists only of Treasury securities to minimize the effects of the Federal Reserve's holdings on the allocation of credit across the economy.",
+   "note": "Wants to shed MBS and hold only Treasuries"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "my view is that emergency lending facilities should be reserved for the single-purpose use in emergency circumstances and should not be institutionalized.",
+   "note": "Opposes making emergency facilities permanent standing tools"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "rather than rubber-stamping the renewal of collections that may no longer be effective or useful",
+   "note": "Wants regulatory reporting collections scrutinized rather than automatically renewed; deregulatory stance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we will continue to prioritize economic growth and safety and soundness in the bank regulatory framework.",
+   "note": "Frames bank regulation around economic growth alongside safety and soundness"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "reviewing the appropriateness of capital requirements for all banks, including revising the community bank leverage ratio and approaches for mutual banks",
+   "note": "Signals intent to review and likely ease bank capital requirements"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

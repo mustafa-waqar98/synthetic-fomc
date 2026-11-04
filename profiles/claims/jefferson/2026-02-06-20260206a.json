@@ -1,0 +1,63 @@
+{
+ "member": "jefferson",
+ "date": "2026-02-06",
+ "source": "corpus/speeches/jefferson/20260206a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Progress on disinflation has stalled over the past year, and inflation remains elevated relative to our 2 percent target.",
+   "note": "Sees inflation as elevated and stalled, a moderate concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I see the overall labor market as roughly in balance, with a low-hiring, low-firing environment prevailing.",
+   "note": "Labor market seen as stabilized and roughly balanced"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "In this less dynamic labor market, the downside risks to employment remain, but my baseline is for the unemployment rate to hold approximately steady throughout this year.",
+   "note": "Acknowledges downside employment risks despite stable baseline"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I supported the FOMC's decision last week to maintain the federal funds rate at the current level.",
+   "note": "Supports holding rates steady at the current meeting"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Collectively, these adjustments put our policy rate broadly in the range of estimates of the neutral rate while maintaining a balanced approach to promoting our dual-mandate objectives.",
+   "note": "Sees policy near neutral, neither tight nor loose"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "I continue to see it as a reasonable base case that the effect on inflation will not be long-lasting and will amount to a one-time shift in the price level",
+   "note": "Inclined to look through tariff-driven price increase"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "I believe that the extent and timing of additional adjustments to our policy rate should be based on the incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Strongly data dependent, avoids committing to a path"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Strong productivity growth has the potential to support a robust expansion in economic output and strong real wage gains without adding to inflationary pressures.",
+   "note": "Views productivity gains as disinflationary, not a worry"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Even if AI ultimately succeeds in greatly enhancing the productive capacity of the economy, a more immediate increase in demand associated with AI-related activity could raise inflation temporarily, absent offsetting monetary policy actions.",
+   "note": "Flags near-term AI-driven demand as upside inflation risk"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

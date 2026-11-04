@@ -1,0 +1,39 @@
+{
+ "member": "barr",
+ "date": "2025-03-24",
+ "source": "corpus/speeches/barr/20250324a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Potential policies would include enhancing transparency in loan terms, thus enabling business owners to make more informed financial decisions.",
+   "note": "Supports stronger disclosure of small business loan terms; no monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Despite the fact that many small businesses function more like households than Fortune 500 companies, they generally fall outside regulatory disclosure requirements intended to ensure transparency in pricing",
+   "note": "Argues small business borrowers lack consumer-style disclosure protections."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While complexity sometimes serves a business purpose, in many cases, it obfuscates the costs and can lead to poor financial decisions by small business owners.",
+   "note": "Views complex lending product structures as often harmful to borrowers."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "ensuring that loan products are sustainably repayable and don't lead businesses into costly reborrowing cycles",
+   "note": "Favors borrower safeguards against repeat, costly reborrowing."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "public policy can and should encourage increased rates of entrepreneurship and business formation",
+   "note": "Sees a government role in encouraging small business formation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,45 @@
+{
+ "member": "paulson",
+ "date": "2026-09-24",
+ "source": "corpus/bank/paulson/2026-09-24-260924-fintech-speech.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "That's why I supported raising the federal funds rate by 25 basis points at last week's meeting.",
+   "note": "Supported a recent 25bp hike and favors further tightening, a modest hawkish lean."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Looking ahead, if conditions evolve as I expect, some modest further tightening may be warranted.",
+   "note": "Offers a conditional forward signal on the rate path, but stays data-dependent."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "This recalibration brings policy closer to what I believe is needed to return inflation to 2 percent at a pace that appropriately balances inflation risks with risks to the labor market.",
+   "note": "Sees policy as moving toward, not yet at, the level needed; roughly neutral view on restrictiveness."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "And the labor market is holding steady.",
+   "note": "Sees labor market as stable and improving, not a source of worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "I want to focus specifically on underlying inflation: an estimate of what inflation would look like if we strip out the effects of shocks that are expected to fade, like swings in oil prices or the price increases tied to tariffs.",
+   "note": "Focuses on underlying inflation, discounting shocks expected to fade."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "The scale of AI investment is adding meaningfully to demand for everything from computer chips to construction materials and that demand is showing up in prices.",
+   "note": "Sees AI investment demand as a persistent inflation driver."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

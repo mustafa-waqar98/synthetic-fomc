@@ -1,0 +1,178 @@
+{
+ "member": "waller",
+ "asof": "2026-10-28",
+ "n_claims": 207,
+ "dimensions": {
+  "inflation_concern": {
+   "score": 0.66,
+   "n": 31,
+   "recent": 1.0,
+   "quotes": [
+    {
+     "quote": "This is obviously higher than we want, above our target, and not showing sufficient progress.",
+     "date": "2026-10-08",
+     "stance": 2
+    },
+    {
+     "quote": "I am concerned that the recent acceleration in inflation\u2014after what soon will be five and a half years of it above the FOMC's target\u2014will lead consumers, investors, and price-setting businesses to revise up their expectations for future inflation.",
+     "date": "2026-10-08",
+     "stance": 2
+    },
+    {
+     "quote": "But, at this point, I am concerned about the elevated pace of core inflation this year, which has steadily moved up\u2014as measured by the 12-month personal consumption expenditures (PCE) rate\u2014from 3 percent in December 2025 to 3.4 percent in May.",
+     "date": "2026-07-13",
+     "stance": 2
+    }
+   ]
+  },
+  "labor_concern": {
+   "score": 0.08,
+   "n": 24,
+   "recent": -1.5,
+   "quotes": [
+    {
+     "quote": "Overall, the new data reinforce my view that the labor market is stable and inflation is too high.",
+     "date": "2026-10-08",
+     "stance": -2
+    },
+    {
+     "quote": "As of today, the labor market is stable, with employment near its maximum sustainable level",
+     "date": "2026-09-03",
+     "stance": -1
+    },
+    {
+     "quote": "In sum, I believe employment is close to its maximum sustainable level, neither a source of concern for the strength of the six-year economic expansion nor a source of inflationary pressure.",
+     "date": "2026-07-13",
+     "stance": -1
+    }
+   ]
+  },
+  "supply_shock_response": {
+   "score": -0.35,
+   "n": 17,
+   "recent": 0.0,
+   "quotes": [
+    {
+     "quote": "But other forces were undermining my faith in this progress. First, hopes for a quick ending to the Middle East conflict faded, and experts warned that low inventories and damaged infrastructure could keep oil prices high through 2027.",
+     "date": "2026-10-08",
+     "stance": 1
+    },
+    {
+     "quote": "I don't see elevated energy prices and tariffs now as a significant source of ongoing inflation pressure.",
+     "date": "2026-09-03",
+     "stance": -1
+    },
+    {
+     "quote": "While intellectually it makes sense to look through each shock, with a sequence of shocks, policymakers need to be more vigilant.",
+     "date": "2026-04-17",
+     "stance": 2
+    }
+   ]
+  },
+  "policy_bias": {
+   "score": -0.05,
+   "n": 27,
+   "recent": 1.0,
+   "quotes": [
+    {
+     "quote": "If the economic data continue to come in as expected, I anticipate additional hikes to support a timelier return of inflation to our 2 percent goal.",
+     "date": "2026-10-08",
+     "stance": 2
+    },
+    {
+     "quote": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+     "date": "2026-09-03",
+     "stance": 1
+    },
+    {
+     "quote": "But I am concerned about the equally plausible case that data in the coming weeks will show that inflation will remain at its elevated level or even trend higher, requiring tighter monetary policy in the near term.",
+     "date": "2026-07-13",
+     "stance": 1
+    }
+   ]
+  },
+  "policy_restrictiveness": {
+   "score": 0.52,
+   "n": 17,
+   "recent": 0.0,
+   "quotes": [
+    {
+     "quote": "For me, this led to the judgment that the policy setting that the FOMC maintained from December 2025 through September of this year would not be sufficient to return inflation to 2 percent in a timely manner.",
+     "date": "2026-10-08",
+     "stance": 1
+    },
+    {
+     "quote": "I judge that policy is currently only slightly restricting aggregate demand",
+     "date": "2026-09-03",
+     "stance": -1
+    },
+    {
+     "quote": "with monetary policy still at a restrictive setting, raising the policy rate could cause damage.",
+     "date": "2026-05-22",
+     "stance": 2
+    }
+   ]
+  },
+  "guidance_preference": {
+   "score": 0.06,
+   "n": 16,
+   "recent": 0.33,
+   "quotes": [
+    {
+     "quote": "I see Federal Reserve policymakers' communications fitting in this last approach, both in their public remarks and their quarterly submissions of economic projections.",
+     "date": "2026-10-08",
+     "stance": 1
+    },
+    {
+     "quote": "policymakers could signal where they are likely headed while acknowledging that there is no fixed final destination\u2014except for the achievement of price stability and maximum employment.",
+     "date": "2026-10-08",
+     "stance": 1
+    },
+    {
+     "quote": "I agree with Chairman Warsh that forward guidance isn't appropriate now or in many other situations. But when it is truly needed, I believe it should be used.",
+     "date": "2026-09-03",
+     "stance": -1
+    }
+   ]
+  },
+  "balance_sheet": {
+   "score": -0.71,
+   "n": 7,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "To control the size of the accounts and associated impacts on the Fed's balance sheet, the Reserve Banks would not pay interest on balances in a payment account, and balance caps may be imposed.",
+     "date": "2025-10-21",
+     "stance": -1
+    },
+    {
+     "quote": "I agree that the balance sheet needs to shrink but, as I will show, not by as much as some believe it should.",
+     "date": "2025-07-10",
+     "stance": -1
+    },
+    {
+     "quote": "I believe we can likely continue to let a share of maturing and prepaying securities roll off our balance sheet for some time, reducing reserve balances.",
+     "date": "2025-07-10",
+     "stance": -1
+    }
+   ]
+  }
+ },
+ "votes": {
+  "meetings": 14,
+  "dissents": [
+   {
+    "meeting": "2025-03-19",
+    "preferred": ""
+   },
+   {
+    "meeting": "2025-07-30",
+    "preferred": ""
+   },
+   {
+    "meeting": "2026-01-28",
+    "preferred": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2025-09-23",
+ "source": "corpus/speeches/bowman/20250923a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "I am concerned about the weakening in labor market conditions and softer economic growth.",
+   "note": "Explicitly prioritizes labor market weakness as the main concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I see that upside risks to price stability have diminished.",
+   "note": "Sees inflation risks easing as tariff effects look temporary."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "we should turn our focus toward the side of the mandate that is showing signs of deterioration or fragility even though inflation is above but within range of our target.",
+   "note": "Accepts inflation above target but argues employment side should dominate."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "optimal policy calls for looking through temporarily elevated inflation readings.",
+   "note": "Favors looking through tariff-driven inflation rather than responding to it."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "Assuming the economy evolves as I expect, last week's action should be the first step to bring the federal funds rate back to its neutral level.",
+   "note": "Wants further rate cuts beyond the September move."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "Should these conditions continue, I am concerned that we will need to adjust policy at a faster pace and to a larger degree going forward.",
+   "note": "Signals willingness for faster and larger cuts if labor weakness persists."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "we should proactively remove some policy restraint on aggregate demand to avoid damage to the labor market and a further weakening in the economy",
+   "note": "Views current policy as restrictive and in need of easing."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "It is important we signal that last week's action includes a forward-looking view of additional adjustments.",
+   "note": "Strongly favors explicit forward guidance on further cuts."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "A strict interpretation of data dependence is inherently backward looking and would guarantee that we remain behind the curve, requiring us to overcorrect in the future.",
+   "note": "Rejects strict data dependence in favor of a forward-looking approach."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

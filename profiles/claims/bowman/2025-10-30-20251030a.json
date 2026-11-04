@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2025-10-30",
+ "source": "corpus/speeches/bowman/20251030a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The two prior reviews were underwhelming, resulting in no reduction in regulatory burden. This is an unacceptable outcome.",
+   "note": "Views prior regulatory reviews as failures; wants tangible burden reduction this time"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The growth of these requirements has imposed unnecessary and significant costs on banks and their customers.",
+   "note": "Sees accumulated bank regulation as imposing unnecessary costs"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we should update and simplify many of the Board's regulations, including thresholds for applicability and benchmarks. These thresholds should also be indexed to account for economic growth and inflation.",
+   "note": "Supports simplifying rules and indexing thresholds to inflation and growth"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Incorporating graduated requirements avoids disproportionately burdening smaller institutions.",
+   "note": "Favors tailoring regulation to bank size and complexity"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Board is also committed to refocusing our supervisory process on material financial risks rather than procedural or documentation issues",
+   "note": "Wants supervision focused on material risks over paperwork"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

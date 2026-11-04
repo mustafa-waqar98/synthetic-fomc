@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2025-08-19",
+ "source": "corpus/speeches/bowman/20250819a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "It is essential that banks and regulators are open to engaging in new technologies and departing from an overly cautious mindset.",
+   "note": "Strongly favors embracing new technology over cautious supervisory posture."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "From a regulator's perspective, the choice is clear.",
+   "note": "Firmly prefers embracing blockchain change over standing still."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We must adopt an approach that does not penalize or prohibit a bank from banking a customer engaged in legal activity.",
+   "note": "Opposes supervisory pressure against lawful customers (de-banking)."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is not the role of examiners or policymakers to direct which customers or industries to serve or which products to offer.",
+   "note": "Believes banking business decisions belong to bank management, not supervisors."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our approach should consider allowing Federal Reserve staff to hold de minimus amounts of crypto or other types of digital assets so they can achieve a working understanding of the underlying functionality.",
+   "note": "Supports letting examiners hold small digital asset stakes to build expertise."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

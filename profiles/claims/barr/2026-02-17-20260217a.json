@@ -1,0 +1,69 @@
+{
+ "member": "barr",
+ "date": "2026-02-17",
+ "source": "corpus/speeches/barr/20260217a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I see the risk of persistent inflation above our 2 percent target as significant, which means we need to remain vigilant.",
+   "note": "Sees persistent above-target inflation as a significant risk, wants vigilance."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I would like to see evidence that goods price inflation is sustainably retreating before considering reducing the policy rate further, provided labor market conditions remain stable.",
+   "note": "Requires evidence of disinflation before any further cut; leans against easing."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Based on current conditions and the data in hand, it will likely be appropriate to hold rates steady for some time as we assess incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Expects a hold for some time."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But it is a delicate balance, and that means that the labor market could be especially vulnerable to negative shocks.",
+   "note": "Labor market stabilizing but fragile and vulnerable to shocks."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Looking ahead, it is reasonable to forecast that tariff effects on inflation will begin to abate later this year, but there are many reasons to be concerned that inflation will remain elevated.",
+   "note": "Tariff-driven inflation expected to fade, but remains concerned about persistence."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "For all of these reasons, I expect that the AI boom is unlikely to be a reason for lowering policy rates.",
+   "note": "AI investment and productivity argue against rate cuts."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "The prudent course for monetary policy right now is to take the time necessary to assess conditions as they evolve.",
+   "note": "Prefers to assess data as it comes rather than commit to a path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Indeed, last year I raised my long-term estimate of r* modestly because of higher productivity.",
+   "note": "Has raised estimate of neutral rate due to productivity gains."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While AI may boost productivity growth relative to a counterfactual world without AI, this does not necessarily imply that AI will lead to productivity growth well above its long-run trend, as in the transformative scenario I described.",
+   "note": "Speaker doubts AI will lift productivity far above trend; no direct policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Rather, as the growth effects of previous waves of innovation fade, new innovations, such as AI, might be needed just to keep productivity growth near its historical trend rather than slowing down.",
+   "note": "Speaker sees AI as needed to sustain trend productivity growth, not to boost it."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

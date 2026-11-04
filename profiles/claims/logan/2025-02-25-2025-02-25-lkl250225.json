@@ -1,0 +1,39 @@
+{
+ "member": "logan",
+ "date": "2025-02-25",
+ "source": "corpus/bank/logan/2025-02-25-lkl250225.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "when we eventually reach an efficient level of reserves and need to begin expanding the portfolio in line with growth in demand for our liabilities",
+   "note": "Expects the balance sheet to grow again once reserves reach an efficient level."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "So although I view a neutral mix of purchases relative to issuance as appropriate in the long run, it would make sense in the medium term to overweight purchases of shorter-dated securities so as to more promptly return the Fed\u2019s holdings to a neutral allocation.",
+   "note": "Favors near-term overweighting of bills to reach a neutral portfolio mix."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, for the U.S. financial system, bringing market rates all the way up to interest on reserves could reduce effectiveness while delivering only a minimal improvement in efficiency.",
+   "note": "Prefers money market rates slightly below interest on reserves in the U.S."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe the FOMC should consider the merits of centrally clearing the SRF as well as other open market operations.",
+   "note": "Supports exploring central clearing of Fed repo operations."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe every bank in the United States should make sure it is operationally ready to access the window.",
+   "note": "Emphasizes discount window readiness as a continuing priority."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

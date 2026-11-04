@@ -1,0 +1,33 @@
+{
+ "member": "barr",
+ "date": "2025-10-08",
+ "source": "corpus/speeches/barr/20251008a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Yet recent proposed rollbacks in capital standards for the largest banks, in the supervisory framework for large financial institutions, and in the rigor of stress testing of large banks threaten to erode those protections.",
+   "note": "Opposes proposed rollbacks of large-bank capital, supervision and stress testing."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Because we cannot afford to repeat those mistakes, I have spoken out against weakening standards for large banks, and I will continue to do so.",
+   "note": "Firm, ongoing opposition to weakening large-bank standards."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I tend to be an optimist about the potential for AI to make workers more productive, raise living standards, and create more jobs in new industries, but I am realistic in my expectation that it could cause considerable dislocation of workers and businesses, at least in the short run.",
+   "note": "Optimistic on AI long run, but expects short-run worker dislocation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While there is high uncertainty about these outcomes, I believe that the speed at which AI is being implemented means that we should all be thinking about the full range of possibilities and be prepared for any one of them to come to pass, perhaps sooner than we think.",
+   "note": "Sees rapid AI change as a reason for preparedness under high uncertainty."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

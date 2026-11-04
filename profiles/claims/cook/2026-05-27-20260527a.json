@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2026-05-27",
+ "source": "corpus/speeches/cook/20260527a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is clearly moving in the wrong direction.",
+   "note": "Describes inflation at 3.8 percent, well above target, as clearly off course."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The risks remain tilted toward higher inflation.",
+   "note": "Explicitly tilts risk assessment toward inflation overshoot."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "After five years of above-target inflation, I am particularly attuned to the risk that elevated inflation will become embedded in price- and wage-setting behavior.",
+   "note": "Strong concern about inflation becoming entrenched."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I currently believe that the right course of action is to hold rates steady.",
+   "note": "Current preferred policy is to hold rates."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I am prepared to raise rates, if the expected disinflation does not appear in a timely manner.",
+   "note": "Conditional willingness to hike if disinflation stalls."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Firms may embed these shocks into their pricing decisions, and workers may incorporate them into wage negotiations.",
+   "note": "Worried temporary shocks could become persistent through expectations."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Tariffs should result in only a one-time shift upwards in the price level, and the effects of tariffs on inflation should begin to abate soon.",
+   "note": "Views tariff effects as one-time, largely looking through them."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I view the downside risks to the labor market as being elevated.",
+   "note": "Labor market stable now but downside risks elevated."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The rate is in line with estimates of the natural rate of unemployment, suggesting that the supply and demand of labor are roughly balanced.",
+   "note": "Sees current labor market as balanced and stable."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Specifically, AI-related job loss could precede job gains.",
+   "note": "Expects near-term AI job losses before later gains; labor-related churn concern."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

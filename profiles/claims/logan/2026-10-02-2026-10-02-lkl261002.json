@@ -1,0 +1,27 @@
+{
+ "member": "logan",
+ "date": "2026-10-02",
+ "source": "corpus/bank/logan/2026-10-02-lkl261002.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Sharing this work brings regional context and specialized expertise to the national discussion, better informing the decision-making that occurs at each monetary policy meeting.",
+   "note": "Regional Dallas Fed research is seen as improving FOMC policy decisions; no policy stance given."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Good monetary policy depends on well-executed research.",
+   "note": "Values rigorous research as foundation for monetary policy; no direction on rates."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Migration has been a key driver of the Eleventh District's economic growth.",
+   "note": "Views migration as a major growth driver in its district; no policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

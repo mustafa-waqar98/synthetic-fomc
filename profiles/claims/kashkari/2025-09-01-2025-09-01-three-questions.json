@@ -1,0 +1,75 @@
+{
+ "member": "kashkari",
+ "date": "2025-09-01",
+ "source": "corpus/bank/kashkari/2025-09-01-three-questions.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "For me the more likely risk is a rapid further weakening of the labor market.",
+   "note": "Sees labor market weakening as the more likely and urgent risk"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The labor market appears to be weakening. The last four payroll employment numbers have been especially weak",
+   "note": "Describes clear labor market deterioration in recent payrolls"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Putting these questions and their potential answers together led me to support cutting the federal funds rate at this week's FOMC meeting.",
+   "note": "Supports a rate cut at the current meeting"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I even remain open to raising the policy rate further if economic conditions warrant it.",
+   "note": "Open to hikes if conditions warrant, a hawkish signal"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I do not believe we should be on a preset course for a series of rate cuts.",
+   "note": "Opposes committing to a preset path of cuts; prefers data dependence"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "The implication of this reassessment is that monetary policy has likely not been as tight as I previously understood.",
+   "note": "Judges policy less restrictive than previously thought, given higher neutral rate"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I worry that the longer inflation remains elevated the greater the risk of unanchoring long-run inflation expectations.",
+   "note": "Concerned about persistent elevated inflation unanchoring expectations"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "This traditional overheating dynamic seems highly unlikely at the moment with a weakening labor market and declining wage growth.",
+   "note": "Sees wage-price spiral risk as highly unlikely now"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Unless there is some large increase in tariff rates from here or some other supply side shock, it is hard for me to see inflation climbing much higher than 3 percent",
+   "note": "Expects tariff inflation to stay moderate absent a new large shock"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "But these concerns suggest to me a risk of inflation persistence\u20143 percent or slightly higher inflation for a year or two",
+   "note": "Sees a real risk of persistent inflation near 3 percent"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe the FOMC is strongly committed to returning inflation to our 2 percent target.",
+   "note": "Expresses strong confidence in the committee's inflation commitment"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

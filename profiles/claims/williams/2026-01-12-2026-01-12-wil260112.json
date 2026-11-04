@@ -1,0 +1,63 @@
+{
+ "member": "williams",
+ "date": "2026-01-12",
+ "source": "corpus/bank/williams/2026-01-12-wil260112.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "By reducing the target range for the federal funds rate by a cumulative 75 basis points last year, the FOMC has moved the modestly restrictive stance of monetary policy closer to neutral.",
+   "note": "Sees policy as only modestly restrictive, now moving toward neutral."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "In considering the extent and timing of additional adjustments to the target range for the federal funds rate, the Committee will carefully assess incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Quoted FOMC language; signals openness to further adjustments, leaning toward easing given labor risks."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "In recent months, the downside risks to employment have increased as the labor market cooled, while the upside risks to inflation have lessened somewhat",
+   "note": "Sees rising downside employment risks as labor market cools."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "It is imperative that we restore inflation to the FOMC\u2019s 2 percent longer-run goal on a sustained basis.",
+   "note": "Inflation return to 2 percent is imperative, but expects it to fall back."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "I expect tariffs will have a largely one-off effect on prices that will be fully realized this year.",
+   "note": "Views tariff price effects as one-off, leaning toward looking through them."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Tariffs aside, underlying inflation trends have been pretty favorable, and we're seeing no signs of broader inflationary pressures.",
+   "note": "Underlying inflation benign apart from tariffs."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "the FOMC decided at its December meeting to initiate reserve management purchases to maintain an ample supply of reserves on an ongoing basis.",
+   "note": "Supports reserve management purchases to keep reserves ample; says not a policy stance shift."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Monetary policy is now well positioned to support the stabilization of the labor market and the return of inflation to the FOMC\u2019s longer-run goal of 2 percent.",
+   "note": "Views current policy stance as well positioned, supportive rather than tight."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "so I\u2019ll remain data dependent as the year takes shape.",
+   "note": "Prefers data dependence over explicit forward guidance on the rate path."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

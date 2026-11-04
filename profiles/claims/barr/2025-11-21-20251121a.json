@@ -1,0 +1,21 @@
+{
+ "member": "barr",
+ "date": "2025-11-21",
+ "source": "corpus/speeches/barr/20251121a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Crucial to the success of monetary policymaking is clearly explaining the Committee's actions and intentions to the public",
+   "note": "Stresses clear communication of intentions to the public, a mild lean toward explicit guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Arriving at the best decision requires that monetary policy can be conducted independently of short-term political pressures.",
+   "note": "Emphasizes central bank independence from short-term political pressure"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

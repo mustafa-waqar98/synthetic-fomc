@@ -1,0 +1,27 @@
+{
+ "member": "barr",
+ "date": "2026-05-20",
+ "source": "corpus/speeches/barr/20260520a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Consumer protection plays a vital role in promoting financial health by ensuring that individuals are treated fairly, transparently, and ethically in the marketplace.",
+   "note": "Emphasizes consumer protection as central to financial health; no policy direction stated."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Consumers need greater awareness and control of exactly what information of theirs is being shared, with whom, for how long, and for what purpose.",
+   "note": "Prioritizes consumer data control and privacy as a key challenge."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Metrics can also oversimplify financial health, encouraging short-term optimization (e.g., boosting a score) over behaviors that create long-term stability.",
+   "note": "Cautions that financial health metrics can mislead if used narrowly."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

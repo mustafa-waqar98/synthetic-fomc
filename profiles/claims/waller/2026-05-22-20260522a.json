@@ -1,0 +1,69 @@
+{
+ "member": "waller",
+ "date": "2026-05-22",
+ "source": "corpus/speeches/waller/20260522a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I have become more concerned that higher energy prices may have a lasting effect on inflation.",
+   "note": "Waller now worried energy shock could durably lift inflation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "So, on net, my current policy position is to hold rates steady for the near term.",
+   "note": "Explicit preference to hold policy rate steady for now."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "But I can no longer rule out rate hikes further down the road if inflation does not abate soon",
+   "note": "Open to hikes later if inflation persists, not now."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Recent jobs data show that the labor market appears to be stabilizing and the unemployment rate is fairly low and stable.",
+   "note": "Labor market seen as stabilized, lower concern than before."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Despite my lingering concerns going forward, I don't see the prospect of a weakening labor market as the dominant force that should be guiding monetary policy in the months ahead.",
+   "note": "Labor risk is secondary to inflation for policy decisions."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "with monetary policy still at a restrictive setting, raising the policy rate could cause damage.",
+   "note": "Views current policy as restrictive, so hikes would be damaging."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "it may be more risky to look through a series of positive price shocks.",
+   "note": "Wary of repeated shocks, less willing to look through them."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Based on this recent data, I would support removing the \"easing bias\" language in our policy statement to make it clear that a rate cut is no more likely in the future than a rate increase.",
+   "note": "Supports removing easing-bias language from the statement."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I am going to need to see improvement on inflation or a significant deterioration in the labor market before I would consider reducing the policy rate.",
+   "note": "Cuts require clear inflation improvement or labor deterioration."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If I believe inflation expectations start to become unanchored, I would not hesitate to support an increase in the target range for the federal funds rate.",
+   "note": "Would act quickly with a hike if expectations unanchor."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

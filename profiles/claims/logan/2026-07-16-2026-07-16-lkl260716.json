@@ -1,0 +1,81 @@
+{
+ "member": "logan",
+ "date": "2026-07-16",
+ "source": "corpus/bank/logan/2026-07-16-lkl260716.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "inflation has been too high, for too long, and does not appear to be on track all the way back to 2 percent.",
+   "note": "Says inflation is well above target and not returning on its own."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "So, I currently believe modestly higher interest rates would better balance the outlook and risks for the FOMC\u2019s maximum employment and price stability goals.",
+   "note": "Explicitly favors raising rates now."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "This effect likely makes the trimmed mean lower than the true inflation trend.",
+   "note": "Argues the trimmed mean understates true inflation, so underlying inflation is higher."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "It\u2019s 3.4 percent and has risen four-tenths of a percent since December.",
+   "note": "Core PCE rising and well above target supports concern about inflation."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "To see this, it\u2019s necessary to take a longer-term view and look through short-run movements in particular prices.",
+   "note": "Favors looking through short-run price moves, though not fully dismissing shocks."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Overall, the labor market is well balanced and perhaps even strengthening a bit.",
+   "note": "Sees the labor market as solid, not a source of worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "downside risks to employment have faded after drawing focus last year.",
+   "note": "Employment downside risks have diminished."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "The labor, consumption and financial data indicate that monetary policy is not restraining the economy.",
+   "note": "Views current policy as too loose to restrain demand and inflation."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "And the inflation risks are mainly to the upside.",
+   "note": "Sees inflation risks skewed upward, supporting tighter policy."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The risk is that the pressures broaden as AI demand touches construction, power generation and other sectors.",
+   "note": "Worried AI-driven demand could spread price pressures more broadly."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Better modest restriction now than severe restriction later.",
+   "note": "Prefers acting early with modest tightening over a larger later hike."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "For now, it is more a hope than a likelihood.",
+   "note": "Doubts the scenario where inflation returns fully to target soon."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

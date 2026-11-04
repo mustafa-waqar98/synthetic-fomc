@@ -1,0 +1,111 @@
+{
+ "member": "bowman",
+ "date": "2025-01-31",
+ "source": "corpus/speeches/bowman/20250131a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Even with this outlook, I continue to see upside risks to inflation.",
+   "note": "Expects core inflation to ease but sees upside risks"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I continue to see greater risks to price stability, especially while the labor market remains near full employment.",
+   "note": "Inflation risks remain the main concern while labor market is firm"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I would like to see progress in lowering inflation resume before we make further adjustments to the target range.",
+   "note": "Wants to hold until inflation progress resumes"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I continue to prefer a cautious and gradual approach to adjusting policy.",
+   "note": "Favors cautious, gradual adjustments rather than cuts or hikes"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "it seems unlikely that the overall level of interest rates and borrowing costs are exerting meaningful restraint.",
+   "note": "Sees policy as not restrictive enough, possibly too loose"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "I think that policy is now in a good place to position the Committee to pay closer attention to the inflation data as it evolves.",
+   "note": "Current policy stance judged appropriate for now"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market no longer appears to be especially tight, but wage growth remains somewhat above the pace consistent with our inflation goal.",
+   "note": "Labor market near balance; wages still a mild inflation concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "global supply chains continue to be susceptible to disruptions, which could result in inflationary effects on food, energy, and other commodity markets.",
+   "note": "Concerned about repeated supply-driven inflation pressures"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "monetary policy is not on a preset course.",
+   "note": "Prefers data-dependent decisions over explicit forward guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I remain cautious about taking signal from only a limited set of real-time data releases.",
+   "note": "Skeptical of relying on noisy real-time data"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, the banking agencies should be receptive to these kinds of instruments to ensure that mutual banks can both raise capital and maintain their depositor-owned structure.",
+   "note": "Supports regulatory flexibility for mutual capital instruments"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Viable formation and merger options for banks of all sizes are necessary to avoid creating a \"barbell\" of the very largest and very smallest banks in the banking system",
+   "note": "Favors enabling both de novo formation and M&A across bank sizes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Using these screens often results in a finding that M&A transactions in rural markets can have an adverse effect on competition and should therefore be disallowed.",
+   "note": "Criticizes competitive screens as blocking rural bank mergers."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the mechanical approach to analyzing competitive effects often requires additional review or analysis and can lead to extensive delays in the regulatory approval process.",
+   "note": "Views merger review delays as a problem to fix."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the absence of a viable M&A framework, there is potential for additional risks, including limited opportunities for succession planning, especially in smaller or rural communities.",
+   "note": "Sees a viable M&A path as needed for community bank succession."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Uncertainty related to the M&A process also may act as a deterrent to de novo bank formation, as potential bank founders may stay on the sidelines",
+   "note": "Links M&A uncertainty to reduced de novo bank formation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we need to ensure that the community banking model remains viable into the future.",
+   "note": "Prioritizes preserving the community banking model."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

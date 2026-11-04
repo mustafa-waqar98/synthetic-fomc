@@ -1,0 +1,87 @@
+{
+ "member": "powell",
+ "date": "2025-12-10",
+ "source": "corpus/pressconf/2025-12-10.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "We're in the high end of the range of neutral, I would say.",
+   "note": "Policy near upper end of neutral, slightly restrictive tilt"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Conditions in the labor market appear to be gradually cooling",
+   "note": "Sees labor market softening and downside employment risks rising"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Our obligation is to make sure that a one-time increase in the price level does not become an ongoing inflation problem.",
+   "note": "Concerned about tariff inflation persisting, but views it as temporary"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "A reasonable base case is that the effects of tariffs on inflation will be relatively short lived\u2014effectively a one-time shift in the price level.",
+   "note": "Largely looks through tariff price effects as a one-time level shift"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Some people feel like we should cut once or more this year and next year.",
+   "note": "Acknowledges dovish camp; he himself leans toward a hold"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Everyone agrees on that. Where the difference is is, how do you weight those risks",
+   "note": "Committee split over weighting of risks, not over the diagnosis"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "But, you know, it\u2019s a labor market that seems to have significant downside risks.",
+   "note": "Sees real downside risks to employment, a central worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I think the risk of inflation is pretty clear to see.",
+   "note": "Acknowledges inflation risk, though not dominant concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "And we do think of those as likely to, in the current situation, as likely to be a one-time, you know, one-time price increase.",
+   "note": "Views tariff inflation as likely one-time, leaning toward looking through"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "The risk is either that tariff inflation just turns out to be more and more persistent, maybe because companies who are now holding back from passing through the tariffs will just keep doing that.",
+   "note": "Worries tariff pass-through could become persistent inflation"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "it\u2019s certainly not strongly restrictive at this point.",
+   "note": "Views policy as near neutral, not restrictive"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I think a world where job creation is negative, I just think we need to watch that situation very carefully and be in a position where we\u2019re not, you know, pushing down on job creation with our policy.",
+   "note": "Wants to avoid policy restraint on job creation, leaning toward cuts"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There\u2019s no risk-free path.",
+   "note": "Frames policy as a tradeoff between two-sided risks"
+  }
+ ],
+ "dropped_unverified": 4,
+ "complete": true
+}

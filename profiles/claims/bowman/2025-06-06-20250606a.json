@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2025-06-06",
+ "source": "corpus/speeches/bowman/20250606a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Over-calibrated capital requirements effectively create market distortions, disfavoring some activities over others in a way that is divorced from prudential safety and soundness goals and economic conditions.",
+   "note": "Views capital requirements as potentially over-calibrated, favoring capital relief."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The original calibration of the eSLR was based on forecasts of the level of reserves and other so-called \"safe assets\" in the system that are now far out of line with current levels.",
+   "note": "Supports easing the eSLR so it works as a backstop requirement again."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Driving all risk out of the banking system is at odds with the fundamental nature of the business of banking.",
+   "note": "Rejects zero-risk regulatory aims; favors balancing safety against bank growth."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our goal should be to make banks safe to fail, meaning that they can be allowed to fail without threatening to destabilize the rest of the banking system.",
+   "note": "Prioritizes resolvability over preventing bank failures."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Where guidance does not further these objectives, it is worth revisiting.",
+   "note": "Skeptical of much existing supervisory guidance; wants it reviewed and cut back."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

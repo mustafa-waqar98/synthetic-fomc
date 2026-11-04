@@ -1,0 +1,39 @@
+{
+ "member": "barr",
+ "date": "2025-05-15",
+ "source": "corpus/speeches/barr/20250515a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In my view, the economy is on solid footing, with solid growth, low and stable unemployment, and inflation continuing to come down towards our 2 percent target.",
+   "note": "Sees labor market as solid with low, stable unemployment"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "inflation continuing to come down towards our 2 percent target.",
+   "note": "Views inflation as falling toward target, not a major worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "If these disruptions were to occur, we'd likely see lower growth and higher inflation ahead.",
+   "note": "Concerned that trade-related supply disruptions would raise inflation"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "As we saw during the pandemic, such disruptions can have large and lasting effects on prices, as well as output.",
+   "note": "Cites pandemic experience to stress lasting price effects of supply shocks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the outlook has been clouded by trade policies that have led to an increase in uncertainty, contributing to declines in measures of consumer and business sentiment.",
+   "note": "Trade policy uncertainty is clouding the economic outlook"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

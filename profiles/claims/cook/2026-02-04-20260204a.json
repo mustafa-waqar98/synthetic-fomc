@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2026-02-04",
+ "source": "corpus/speeches/cook/20260204a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "At this time, I see risks as tilted toward higher inflation.",
+   "note": "Risks tilted toward inflation; supported holding rates, leaning toward tightening bias"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I am watching the clock here\u2014the longer inflation remains above target, the greater the probability that higher inflation will become entrenched in expectations.",
+   "note": "Strong concern that persistent above-target inflation could entrench expectations"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "After nearly five years of above-target inflation, it is essential that we maintain our credibility by returning to a disinflationary path and achieving our target in the relatively near future.",
+   "note": "Emphasizes credibility and urgency of returning inflation to target"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Those readings indicate that progress on inflation essentially stalled in 2025.",
+   "note": "Frustrated that disinflation stalled, though not calling for forceful action"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "With anchored inflation expectations, it is anticipated that tariff increases should only lead to a one-time rise in the price level.",
+   "note": "Expects tariff effects to be a one-time price level rise; looks through them"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "the lack of dynamism in the labor market likely makes it susceptible to downside shocks.",
+   "note": "Sees labor market vulnerable to downside shocks"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Overall, these readings indicate to me that the labor market is roughly in balance, but I am highly attentive to developments, knowing it can shift quickly.",
+   "note": "Labor market judged roughly in balance, closely monitored"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "My future policy decisions will be guided by incoming data, my economic outlook, and the evolving balance of risks.",
+   "note": "Describes data-dependent approach, no explicit forward guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In fact, for the part of households' concerns related to the pain of inflation, the best thing we can do in our roles is to ensure that inflation returns to and stays at target.",
+   "note": "Says weak sentiment is not a slack signal; focus on bringing inflation down"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am concerned that there is a dynamic inconsistency problem such that there could be a mismatch between the arrival of costs related to AI investment and the arrival of benefits, including higher productivity that is noninflationary.",
+   "note": "Worried AI costs arrive before productivity benefits"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

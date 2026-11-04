@@ -1,0 +1,57 @@
+{
+ "member": "williams",
+ "date": "2025-01-15",
+ "source": "corpus/bank/williams/2025-01-15-wil250115.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "the FOMC has taken steps to move its monetary policy stance from one that tightly constrains demand to one that is less restrictive.",
+   "note": "Views policy as having moved toward accommodative, now less restrictive"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Inflation has likewise cooled but is still somewhat above our 2 percent longer-run target.",
+   "note": "Inflation still above target but progress acknowledged; moderate concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Looking ahead, I expect inflation to gradually decline toward our 2 percent goal in the coming years.",
+   "note": "Expects gradual disinflation, no urgency for forceful response"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Given this encouraging evidence, I do not expect the labor market to be a source of inflationary pressures going forward.",
+   "note": "Sees labor market as balanced and not inflationary"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "the answer is that while growth in demand has been strong, growth in supply has been even stronger.",
+   "note": "Attributes strong growth to supply expansion, implying little concern about shocks"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Because that balance has now been achieved, our job is to ensure the risks remain in balance.",
+   "note": "Signals policy near neutral with no hiking bias; supports holding or modest easing"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "the Committee\u2019s process to slow the pace of decline of our securities holdings is proceeding smoothly.",
+   "note": "Supports continuing the gradual runoff of securities holdings"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "As I say often, the path for monetary policy will depend on the data.",
+   "note": "Emphasizes data dependence over explicit forward guidance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

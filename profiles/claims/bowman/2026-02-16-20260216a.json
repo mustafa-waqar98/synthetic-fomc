@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2026-02-16",
+ "source": "corpus/speeches/bowman/20260216a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "In part, this results from over calibration of the capital treatment for these activities, resulting in requirements that are both disproportionate to risk and that make mortgage activities too costly for banks to engage.",
+   "note": "Views current capital rules on mortgages as overcalibrated and too costly relative to risk"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "First, the proposals would remove the requirement to deduct mortgage servicing assets from regulatory capital while maintaining the 250 percent risk weight assigned to these assets.",
+   "note": "Backs removing MSR deduction to encourage bank servicing; supports easing capital rules"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "One approach would be to use loan-to-value ratios to determine the applicable risk weight for residential real estate exposures, rather than applying a uniform risk weight regardless of LTV.",
+   "note": "Favors risk-sensitive LTV-based mortgage risk weights, reducing capital burden on low-LTV loans"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Strengthening bank participation in these activities does not threaten the safety and soundness of the banking system.",
+   "note": "Strongly favors deregulatory capital changes to restore bank mortgage activity"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In light of these considerations, I am open to revisiting whether the capital treatment of MSRs and mortgages is appropriately calibrated and is commensurate with the risks.",
+   "note": "Open to recalibrating MSR and mortgage capital treatment"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "holding MSRs is not the right choice for every bank.",
+   "note": "Acknowledges MSR risks and volatility; cautious on universal MSR holding"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

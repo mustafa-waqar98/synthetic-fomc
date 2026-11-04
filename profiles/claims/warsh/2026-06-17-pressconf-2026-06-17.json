@@ -1,0 +1,45 @@
+{
+ "member": "warsh",
+ "date": "2026-06-17",
+ "source": "corpus/pressconf/2026-06-17.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "but broadly I would say, there, Fed policy appears to be somewhat restrictive.",
+   "note": "Sees policy as somewhat restrictive, at least in housing."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "But we do have a really important job there, and it\u2019s to make sure that those changes in oil, or beef, or eggs, or milk don\u2019t broaden in the economy, don\u2019t have second- and third-order effects.",
+   "note": "Looks through first-order price moves but would respond to second-round effects."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "And I\u2019d say the jobs data\u2019s been moving in a good direction.",
+   "note": "Views labor market as stable and improving, not a concern."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "But I can\u2019t give any forward guidance about what we\u2019re going to do next.",
+   "note": "Declines explicit forward guidance on the policy path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I don\u2019t believe that we have a cruel choice.",
+   "note": "Rejects a trade-off between inflation and employment; sees them as compatible."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Financial market prices are probably the most important source of information to guide central bankers.",
+   "note": "Emphasizes market prices as key information, wants markets to react to data."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

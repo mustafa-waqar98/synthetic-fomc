@@ -1,0 +1,69 @@
+{
+ "member": "hammack",
+ "date": "2026-02-10",
+ "source": "corpus/bank/hammack/2026-02-10-sp-20260210-recipe-for-a-thriving-us-economy.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "inflation is still too high.",
+   "note": "Calls inflation clearly too high, well above the 2 percent goal."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The longer that inflation remains at these levels, the greater the risk that it becomes entrenched in the economy.",
+   "note": "Stresses risk of entrenched inflation, favoring a firm stance."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Overall, the labor market appears to be roughly balanced.",
+   "note": "Sees labor market as balanced, not a major worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I believe monetary policy is in a good place to stay on hold as we assess the incoming data",
+   "note": "Favors holding the policy rate steady for now."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Right now, I see the risks of a higher or lower path for the funds rate as about balanced.",
+   "note": "Sees two-sided risks, no directional bias."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "the funds rate is now in the vicinity of neutral, meaning it\u2019s not meaningfully restraining the economy.",
+   "note": "Views current policy as near neutral, not restrictive."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "it\u2019s too soon to say if these broad cost pressures have peaked.",
+   "note": "Concerned about tariff and other cost pressures persisting."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Rather than trying to fine tune the funds rate, I\u2019d prefer to err on the side of patience",
+   "note": "Prefers patience and data-driven adjustment over fine-tuning."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I\u2019ll be keeping an open mind about the best policy path to achieve and sustain those outcomes.",
+   "note": "Avoids committing to a specific rate path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Then, as now, the Fed\u2019s independence goes hand in hand with its accountability to Congress and the American people.",
+   "note": "Strongly values central bank independence paired with accountability."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

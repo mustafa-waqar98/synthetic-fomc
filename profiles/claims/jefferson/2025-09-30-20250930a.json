@@ -1,0 +1,63 @@
+{
+ "member": "jefferson",
+ "date": "2025-09-30",
+ "source": "corpus/speeches/jefferson/20250930a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation, however, remains somewhat above our 2 percent target, and the tariffs that have been announced and implemented so far are showing up in some goods prices.",
+   "note": "Inflation still above target; moderate concern, not alarm"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The uptick in the unemployment rate suggests that demand has fallen by a bit more than supply and that the downside risks to employment are rising.",
+   "note": "Sees employment downside risks rising, labor softening"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "With the unemployment rate at 4.3 percent, the labor market is softening, which suggests that, left unsupported, it could experience stress.",
+   "note": "Labor market softening; concern that it could deteriorate"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "To balance the risk of persistent above-target inflation and the risk of a deteriorating labor market, I supported a 25 basis point cut in our target range at the last FOMC meeting.",
+   "note": "Recently backed a cut; leans toward further easing"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "This change moved our policy rate closer to a more neutral stance while maintaining a balanced approach to promoting our dual-mandate objectives.",
+   "note": "Implies policy was restrictive and still above neutral"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "While tariff-related inflation is apparent in the prices of some goods, it is also notable that it so far has been lower than what many forecasters predicted this spring.",
+   "note": "Tariff inflation milder than feared; leans toward looking through"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "As such, I expect the disinflation process to resume after this year and inflation to return to the 2 percent target in the coming years.",
+   "note": "Expects inflation to fall back to target; confident in anchoring"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "While the framework provides a structure through which to think about policy decisions, I will continue to determine the appropriate stance of monetary policy based on the incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Explicitly data dependent; avoids committing to a path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I view the uncertainty around my baseline outlook as especially high, mainly due to the new policies being introduced by the current U.S. Administration and their effects on employment and inflation.",
+   "note": "Very high uncertainty argues for cautious, data-driven decisions"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2026-07-13",
+ "source": "corpus/speeches/waller/20260713a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But, at this point, I am concerned about the elevated pace of core inflation this year, which has steadily moved up\u2014as measured by the 12-month personal consumption expenditures (PCE) rate\u2014from 3 percent in December 2025 to 3.4 percent in May.",
+   "note": "Core inflation rising steadily; speaker clearly worried about persistence"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "But I am concerned about the equally plausible case that data in the coming weeks will show that inflation will remain at its elevated level or even trend higher, requiring tighter monetary policy in the near term.",
+   "note": "Open to tightening if inflation stays hot"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "If we get another hot reading on core inflation this week, then the FOMC will need to consider tightening monetary policy in the near term.",
+   "note": "Conditional hike; otherwise favors holding current rate"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I am concerned that, if this upward trend continues, it will be hard to push inflation back toward the Committee's 2 percent goal with monetary policy at its current setting.",
+   "note": "Views current policy as not restrictive enough if inflation persists"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In sum, I believe employment is close to its maximum sustainable level, neither a source of concern for the strength of the six-year economic expansion nor a source of inflationary pressure.",
+   "note": "Labor market seen as stable and balanced, not a worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Conventional wisdom among central bankers is to look through one-time price increases, such as those associated with higher tariffs and a jump in oil prices.",
+   "note": "Speaker has moved past looking through shocks given broad core pressures"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I would be very pleased to see a lower reading on core inflation, but after its escalation over the first half of this year, I will need to see several months of lower readings to feel that inflation is moving in the right direction.",
+   "note": "Requires several months of softer core data before comfort"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The first is that today's labor market isn't nearly as tight. When the FOMC started raising rates in 2022, there were two job vacancies for every unemployed person, and now the ratio is nearly one to one.",
+   "note": "Argues labor market differs from 2021-22, limiting analogy to past"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "From this, it seems to clear to me that inflation expectations are anchored near our 2 percent target.",
+   "note": "Sees market-based inflation expectations as well anchored"
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2026-02-23",
+ "source": "corpus/speeches/waller/20260223a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "As things stand today, I rate these two possible outcomes as close to a coin flip.",
+   "note": "Balanced between holding and cutting in March; slight lean toward easing."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I estimate that what I call underlying inflation\u2014inflation without the effects of tariffs\u2014is close to the FOMC's 2 percent goal.",
+   "note": "Sees underlying inflation near target, not a worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "I did this when they went up and will do so if they come down.",
+   "note": "Would look through tariff-driven inflation in both directions."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I continue to believe that close to zero net job creation over 2025 indicates a weak, and fragile job market",
+   "note": "Remains concerned about labor market weakness and fragility."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "bringing the policy rate closer to a neutral setting",
+   "note": "Implies policy is still somewhat above neutral, leaving room to ease."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "PCE inflation has crept up in the past few months, and is meaningfully above the FOMC's 2 percent goal",
+   "note": "Acknowledges headline PCE inflation is meaningfully above target."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "There are enough asterisks around the January data that I will need to see the February report due March 6 before forming any judgment",
+   "note": "Strongly data dependent; avoids committing to a forward path."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I worry that the still-solid spending increases lately may be driven by stock-rich households and thus be masking weakness",
+   "note": "Concerned that aggregate spending masks weakness among lower-income households."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

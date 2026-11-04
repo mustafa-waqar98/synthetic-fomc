@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2025-01-08",
+ "source": "corpus/speeches/waller/20250108a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "If the outlook evolves as I have described here, I will support continuing to cut our policy rate in 2025.",
+   "note": "Favors further rate cuts in 2025 if outlook holds."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "my bottom-line message is that I believe more cuts will be appropriate.",
+   "note": "Explicit preference for more easing; bottom-line message."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "I believe that inflation will continue to make progress toward our 2 percent goal over the medium term and that further reductions will be appropriate.",
+   "note": "Confident inflation falls; not alarmed, sees progress continuing."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "the labor market softened over 2024, and employment is now near what I judge to be the Federal Open Market Committee's (FOMC) maximum-employment objective.",
+   "note": "Notes labor softening, but employment near maximum; mild concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I believe policy is still restrictive in most cases, which should support the goals of policymakers to have inflation at their targets going forward.",
+   "note": "Views policy as still restrictive, including across OECD central banks."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "If, as I expect, tariffs do not have a significant or persistent effect on inflation, they are unlikely to affect my view of appropriate monetary policy.",
+   "note": "Would look through tariffs if effects prove not significant or persistent."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Effective monetary policy depends on clearly communicating our intentions so that the public will act on those intentions.",
+   "note": "Values clear communication of intentions, though not explicit path guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I don't support ignoring our best measures of prices for housing and non-market services, but I find it notable that imputed prices, rather than observed prices, were driving inflation in 2024",
+   "note": "Discounts imputed prices as less reliable guide to supply-demand balance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I don't think that artificial intelligence (AI) was one of them.",
+   "note": "Skeptical AI has yet boosted productivity, though expects it will."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

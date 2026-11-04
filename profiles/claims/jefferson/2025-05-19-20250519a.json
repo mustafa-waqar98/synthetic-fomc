@@ -1,0 +1,39 @@
+{
+ "member": "jefferson",
+ "date": "2025-05-19",
+ "source": "corpus/speeches/jefferson/20250519a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is vital for a central bank to make clear that it stands ready to provide liquidity should stress emerge. But a central bank must also take steps to minimize moral hazard.",
+   "note": "Stresses both readiness to provide liquidity and the need to limit moral hazard; no policy direction."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed has stated that it will continue to operate in an ample-reserves regime.",
+   "note": "Restates the Fed's stated operating regime; no personal stance on balance sheet size."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In this regime, the primary credit rate is positioned to be slightly above the rate expected to prevail in interbank markets so use of the discount window should typically remain modest.",
+   "note": "Describes expected modest discount window use under the ample-reserves framework."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "By charging a high penalty on overnight overdrafts, both the Fed and the BOJ discourage overdrafts.",
+   "note": "Views penalty pricing as an effective tool to discourage overdrafts."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Over the past few years, as central banks have shrunk their balance sheets, liquidity has been gradually reduced, which has made the existing liquidity provision tools more relevant.",
+   "note": "Observes that shrinking balance sheets have made liquidity facilities more relevant; no stated preference."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

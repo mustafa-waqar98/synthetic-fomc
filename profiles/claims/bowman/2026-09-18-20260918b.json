@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2026-09-18",
+ "source": "corpus/speeches/bowman/20260918b.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The American people deserve a banking system that is safe, sound, and resilient. They deserve supervisors who constantly assess the banking system to identify vulnerabilities and have the will to act promptly and decisively when material vulnerabilities are identified.",
+   "note": "Supervisors should identify vulnerabilities early and act promptly and decisively."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Staff believed it was personally safer to take no action unless they were certain the action was exactly right.",
+   "note": "Describes a risk-averse supervisory culture the speaker sees as a problem to fix."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This review is not about assigning blame. Instead, it is about learning lessons from the past to avoid repeating them in the future.",
+   "note": "Frames the review as learning rather than blame, signaling a reform focus."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it empowers our examiners to escalate concerns without fear, and it gives leadership real-time visibility into where our teams need clearer guidance.",
+   "note": "Supports monthly escalation reports to fix the risk-aversion culture."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

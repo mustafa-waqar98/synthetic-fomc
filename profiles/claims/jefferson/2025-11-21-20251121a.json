@@ -1,0 +1,57 @@
+{
+ "member": "jefferson",
+ "date": "2025-11-21",
+ "source": "corpus/speeches/jefferson/20251121a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "At least for certain firms and workers in certain occupations, this is likely to be true.",
+   "note": "Sees AI job loss as a real but concentrated worry, not economy-wide"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "For the overall economy, one way to think about AI-related job losses\u2014at least until it creates new jobs\u2014is that AI can create economic slack.",
+   "note": "Views AI displacement as potentially creating labor market slack"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "The net effect on employment is highly uncertain and may show variation across industries and occupations over time.",
+   "note": "Declines to take a firm view on the net employment effect"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "On the other side of our dual mandate\u2014price stability\u2014AI could help the economy achieve higher growth through increased productivity while reducing inflationary pressures.",
+   "note": "Sees AI as likely disinflationary through productivity gains"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Conversely, AI could put upward pressure on certain price categories as many firms push to scale up the technology.",
+   "note": "Acknowledges possible upward price pressure from AI buildout"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Policymakers must sort out changes in the economy that are due to cyclical factors from those resulting from structural change, which AI may well represent.",
+   "note": "Stresses separating cyclical from structural change before policy action"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I counsel exercising humility about the challenges in predicting AI's effects on employment and inflation.",
+   "note": "Signals caution and uncertainty about AI's macro effects"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The financial system remains sound and resilient, with high levels of risk appetite and leverage at hedge funds balanced by strong household and business balance sheets and high levels of capital in the banking system.",
+   "note": "Judges financial system sound and resilient overall"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

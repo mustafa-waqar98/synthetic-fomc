@@ -1,0 +1,63 @@
+{
+ "member": "bowman",
+ "date": "2025-01-09",
+ "source": "corpus/speeches/bowman/20250109a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "However, core inflation remains elevated, and I continue to see upside risks to inflation.",
+   "note": "Sees elevated core inflation and upside risks; concerned but not alarmed."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Although I was unable to support such a large cut at that time, I did agree with the Committee's assessment that it was appropriate to begin the process of recalibrating policy",
+   "note": "Dissented against the September 50bp cut, preferring a smaller one; hawkish lean."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "But given the lack of continued progress on lowering inflation and the ongoing strength in economic activity and in the labor market, I could have supported taking no action at the December meeting.",
+   "note": "Would have preferred a hold in December; leans toward pausing cuts."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "In light of these considerations, I continue to prefer a cautious and gradual approach to adjusting policy.",
+   "note": "Favors slow, cautious adjustment rather than further rapid cuts."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I also continue to be concerned that the current stance of policy may not be as restrictive as others may see it.",
+   "note": "Believes policy is less restrictive than commonly perceived, i.e., too loose."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Given the ongoing strength in the economy, it seems unlikely that the overall level of interest rates and borrowing costs are providing meaningful restraint.",
+   "note": "Strongly argues current rates are not providing meaningful restraint."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Wage growth remains indicative of a tight labor market and above the pace consistent with our inflation goal.",
+   "note": "Sees labor market as tight; wages a source of inflation concern rather than weakness."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Global supply chains continue to be susceptible to shocks, including labor strikes and increased geopolitical tensions, namely in the Middle East, Eastern Europe, and Asia, which could result in inflationary effects on food, energy, and other commodity markets.",
+   "note": "Worried shocks could feed inflation via food, energy, and commodities."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "we must be clear in our communication about how further changes are intended to affect economic conditions.",
+   "note": "Emphasizes clear communication on policy changes, favoring explicit explanation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

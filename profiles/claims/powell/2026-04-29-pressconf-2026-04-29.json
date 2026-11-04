@@ -1,0 +1,99 @@
+{
+ "member": "powell",
+ "date": "2026-04-29",
+ "source": "corpus/pressconf/2026-04-29.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "We're right kind of at the high end of neutral or perhaps mildly restrictive.",
+   "note": "Sees policy at high end of neutral, mildly restrictive; not too loose"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Maybe mildly restrictive or neutral, I would say.",
+   "note": "Views policy as roughly neutral to mildly restrictive, not meaningfully restrictive"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has moved up and is elevated, in part reflecting the recent increase in global energy prices.",
+   "note": "Acknowledges elevated inflation as a real concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I think we're going to be very cautious about that. It's\u2014but the, you know, the question about looking through energy really is not in front of us right now. It hasn't even peaked yet.",
+   "note": "Cautious about looking through energy shock given inflation above target for years"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market shows more and more signs of stability, whereas inflation is kind of misbehaving.",
+   "note": "Sees labor market stabilizing; inflation is the bigger concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "And that, that conceivably could come as soon as the next meeting.",
+   "note": "Open to shifting guidance toward neutral/hike symmetry soon, though majority not there"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I worry that these attacks are battering the institution and putting at risk the thing that really matters to the public\u2014which is the ability to conduct monetary policy without taking into consideration political factors.",
+   "note": "Strong concern about legal attacks threatening Fed independence"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "You know, inflation is the thing we need to work on.",
+   "note": "Calls inflation the main problem to address; commitment to 2 percent is firm."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "we\u2019re committed to bring inflation back down to 2 percent and sustainably. That\u2019s our goal. And we will\u2014we\u2019ll stick at it until that happens.",
+   "note": "Firm commitment to returning inflation to target, while noting persistent cost pressures."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "trying to get there really quickly could be very costly in terms of job loss and things like that.",
+   "note": "Favors gradual disinflation to limit job losses over fast returns to target."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "in a sense, the labor market is in balance, but it\u2019s an unusual and uncomfortable kind of a balance",
+   "note": "Sees labor market as balanced and low-unemployment, with hiring weakness noted."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "In the meantime, you know, we think our policy stance is in a good place for us to hold and wait developments.",
+   "note": "Supports holding rates steady while awaiting developments."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "we will move to a hiking bias if we want to hike, and we\u2019ll move to a neutral bias before that.",
+   "note": "Open to a hiking bias only if needed; no current tilt toward hikes."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "there\u2019s a lot of signaling going on when you change guidance like that.",
+   "note": "Skeptical of changing forward guidance now; prefers to wait."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "that would be the beginning of the end of, of the Fed\u2019s ability to, to make monetary policy independently.",
+   "note": "Strongly opposes removing Reserve Bank presidents over policy views."
+  }
+ ],
+ "dropped_unverified": 3,
+ "complete": true
+}

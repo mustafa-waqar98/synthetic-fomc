@@ -1,0 +1,63 @@
+{
+ "member": "barr",
+ "date": "2025-10-09",
+ "source": "corpus/speeches/barr/20251009a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I am also concerned about further upside risks to inflation and inflation expectations.",
+   "note": "Explicitly worried about upside inflation risks and expectations."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "after the high inflation Americans have endured, two more years would be a long time to wait for a return to our target, and that possibility weighs on my judgment for appropriate monetary policy.",
+   "note": "Sees two-year wait to target as too long; weighs heavily on policy."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 2,
+   "quote": "I am skeptical of assurances that we should fully \"look through\" higher inflation from import tariffs.",
+   "note": "Rejects looking through tariff-driven inflation; wants a response."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "the labor market could decline precipitously if the economy is hit with another shock.",
+   "note": "Worried about labor vulnerability to shocks, though sees roughly balanced market."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Monetary policy was and remains modestly restrictive, so it seemed to me appropriate to move the rate a bit closer toward neutral",
+   "note": "Views policy as modestly restrictive, moving toward neutral."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "If we see inflation moving further away from our target, then it may be necessary to keep policy at least modestly restrictive for longer.",
+   "note": "Conditional hold bias; two-sided risks argue for caution."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I believe that principle applies now, and that the FOMC should be cautious about adjusting policy so that we can gather further data, update our forecasts, and better assess the balance of risks.",
+   "note": "Favors gradual, cautious adjustment via the Brainard principle."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If we see heightened risks in the labor market, then we may need to move more quickly to ease policy.",
+   "note": "Would ease faster if labor risks materialize; conditional easing willingness."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": null,
+   "quote": "The FOMC can, and I believe would, act forcefully to stabilize the economy if necessary.",
+   "note": "Signals willingness to act forcefully if needed."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

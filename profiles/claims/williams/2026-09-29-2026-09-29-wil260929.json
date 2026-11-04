@@ -1,0 +1,75 @@
+{
+ "member": "williams",
+ "date": "2026-09-29",
+ "source": "corpus/bank/williams/2026-09-29-wil260929.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "the FOMC recently raised the target range for the federal funds rate by 1/4 of a percentage point to 3-3/4 to 4 percent.",
+   "note": "Recent hike shows willingness to tighten; direction favors hikes."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "At 3.7 percent, inflation is unquestionably too high.",
+   "note": "Inflation far above target; strong concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "It is imperative that we return inflation to our 2 percent target on a sustained basis.",
+   "note": "Treats inflation return as overriding priority."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "one further upward adjustment of the federal funds target range may be appropriate late this year to support a timelier return of inflation to target.",
+   "note": "Conditional openness to another hike this year."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "With the economy proving resilient in the face of shocks and with underlying demand strengthening, the risk to maximum employment has receded.",
+   "note": "Labor risk has fallen; sees employment side as solid."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "While monetary policy cannot move ships or reopen pipelines and refineries, it can diminish the risk that these supply shocks spill over into broader and more persistent inflation.",
+   "note": "Willing to respond to supply shocks to prevent spillovers."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "To do so, we must make certain that adverse inflationary disturbances do not become entrenched, and that any second-round effects on inflation remain muted.",
+   "note": "Focus on preventing second-round effects justifies responding."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Given that context\u2014and to support a timelier return to 2 percent inflation\u2014the FOMC recently raised the target range",
+   "note": "Policy framed as supporting return to target; no explicit restrictiveness view."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "But that is just my forecast, and time\u2014and the totality of the data\u2014will tell.",
+   "note": "Emphasizes data dependence over committing to a firm path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "With the policy action we took at our September meeting, there is no need for urgency, and we have time to gather more information.",
+   "note": "Signals patience before any further move."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I now expect somewhat larger and longer-lasting effects from energy prices on inflation.",
+   "note": "Upward revision to energy-driven inflation outlook."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

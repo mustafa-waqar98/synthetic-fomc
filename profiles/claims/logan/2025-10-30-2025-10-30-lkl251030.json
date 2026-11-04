@@ -1,0 +1,33 @@
+{
+ "member": "logan",
+ "date": "2025-10-30",
+ "source": "corpus/bank/logan/2025-10-30-lkl251030.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Unfortunately, there is not currently a level playing field for deposit insurance.",
+   "note": "Sees deposit insurance as unequal between community banks and too-big-to-fail firms."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The unlevel playing field between community banks and too-big-to-fail giants undermines the vibrant, competitive banking ecosystem that our economy needs.",
+   "note": "Argues deposit insurance inequity harms competition; supports reform discussion."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve banks have been streamlining and modernizing discount window operations so we can most efficiently and effectively serve banks when they come to borrow.",
+   "note": "Supports discount window operational modernization and better serving borrowing banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Banks have the preeminent responsibility for managing their own funding and funding risks.",
+   "note": "Views banks as primarily responsible for their own funding risk management."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

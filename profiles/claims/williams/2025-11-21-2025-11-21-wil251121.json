@@ -1,0 +1,69 @@
+{
+ "member": "williams",
+ "date": "2025-11-21",
+ "source": "corpus/bank/williams/2025-11-21-wil251121.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "As a result, progress toward our 2 percent goal has temporarily stalled, with the latest available data indicating that inflation remains around 2-3/4 percent.",
+   "note": "Inflation progress stalled; wants it restored to target"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Looking ahead, it is imperative to restore inflation to our 2 percent longer-run goal on a sustained basis.",
+   "note": "Treats returning inflation to 2 percent as imperative"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "the job of bringing inflation sustainably back to target is not yet complete.",
+   "note": "Sees inflation fight as unfinished"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Underlying inflation continues to trend downward, absent any evidence of second-round effects emanating from tariffs.",
+   "note": "Underlying inflation falling; no second-round effects yet"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "My assessment is that the downside risks to employment have increased as the labor market has cooled",
+   "note": "Employment downside risks rising as labor market cools"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "without signs of a significant rise in layoffs or other indications of a sharp deterioration in the labor market.",
+   "note": "Cooling is gradual, no sharp labor deterioration"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "I do not see any signs of tariffs contributing to second-round or other spillover effects on inflation.",
+   "note": "Tariff effects seen as one-off, not spreading"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I still see room for a further adjustment in the near term to the target range for the federal funds rate to move the stance of policy closer to the range of neutral",
+   "note": "Favors further near-term rate cut"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I view monetary policy as being modestly restrictive, although somewhat less so than before our recent actions.",
+   "note": "Policy modestly restrictive, less so after recent cuts"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "My policy views will, as always, be based on the evolution of the totality of the data, the economic outlook, and the balance of risks",
+   "note": "Decisions data-dependent, no explicit path guidance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

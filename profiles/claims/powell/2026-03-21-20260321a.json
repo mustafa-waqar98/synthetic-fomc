@@ -1,0 +1,21 @@
+{
+ "member": "powell",
+ "date": "2026-03-21",
+ "source": "corpus/speeches/powell/20260321a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Non-political, non-partisan service is the bedrock of the Federal Reserve, and no one embodies that virtue more than Paul Volcker.",
+   "note": "Speaker stresses the Fed's non-partisan character; no policy stance expressed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "His actions remind us that independence and integrity are inseparable\u2014we need independence to do what is right, and we need integrity to use that independence wisely.",
+   "note": "Speaker defends central bank independence as essential; no current policy signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

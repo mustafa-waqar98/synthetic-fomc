@@ -1,0 +1,69 @@
+{
+ "member": "warsh",
+ "date": "2026-08-28",
+ "source": "corpus/speeches/warsh/20260828a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But on the price-stability side of our mandate, the numbers are more concerning. The Fed's preferred measure of inflation, the 12-month change in the PCE price index, stands at 3.7 percent, while the six-month change is 4.1 percent.",
+   "note": "Inflation well above target; calls it the Fed's top priority."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "So the Fed's predominant focus right now should be on prices.",
+   "note": "Explicitly prioritizes price stability over employment now."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Labor markets are quite stable.",
+   "note": "Sees labor market as strong and stable, not a worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "I would be hard pressed to describe broad financial conditions as restrictive.",
+   "note": "Views policy and financial conditions as not tight enough."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Credit and loan markets are showing few signs of policy restraint.",
+   "note": "Credit conditions too easy; policy not biting."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+   "note": "Leans toward tightening unless inflation progress is clearly sufficient."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "But, as with other legacies of crises past, I believe that the practice has overstayed its welcome.",
+   "note": "Opposes regular forward guidance; prefers data-driven discretion."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "Unconventional policies to spur economic activity may suit genuine crises but should otherwise be used sparingly, if at all.",
+   "note": "Skeptical of unconventional tools like asset purchases outside crises."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The recent rise in overall commodity prices also bears watching. What we need to judge is whether trends indicate upside inflation risks.",
+   "note": "Watches commodity shock for signs of persistent inflation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Price stability is not self-executing, nor is inflation necessarily mean-reverting.",
+   "note": "Inflation may persist; rejects assumption it will fade on its own."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

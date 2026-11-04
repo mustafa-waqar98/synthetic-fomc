@@ -1,0 +1,39 @@
+{
+ "member": "jefferson",
+ "date": "2025-02-05",
+ "source": "corpus/speeches/jefferson/20250205a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Currently, the labor market remains solid, on balance, and inflation continues a bumpy descent toward the FOMC's 2 percent objective.",
+   "note": "Describes inflation as steadily descending, so only mildly concerned."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The unemployment rate appears to have leveled off close to what the median FOMC participant currently sees as its long-run sustainable level of 4.2 percent.",
+   "note": "Sees unemployment near its sustainable level, so labor market not a worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "since the benefits of strong labor markets are eroded when accompanied by an unwelcome rise in inflation.",
+   "note": "Treats rising inflation as a clear cost that undermines labor market gains."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Unlike the noninflationary pre-pandemic expansion, however, these nominal wage gains coincided with rising prices, reducing many workers' actual purchasing power.",
+   "note": "Views the post-pandemic inflation episode as a real cost to workers."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the intent of monetary policy actions over the past few years has been to return us to a prolonged period where prices are stable and the labor market remains solid.",
+   "note": "Frames recent policy as aimed at restoring price stability and labor market strength."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

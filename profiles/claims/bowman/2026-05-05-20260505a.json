@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2026-05-05",
+ "source": "corpus/speeches/bowman/20260505a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Yet instances of fraud continue to increase as fraudsters exploit new vulnerabilities and new technologies, while the industry works to create more effective mechanisms to identify, prevent, and remediate fraud.",
+   "note": "Speaker sees fraud rising and treats it as a serious, escalating threat."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "We must examine whether our regulations address modern fraud and are positioned for the threats consumers will face in the future.",
+   "note": "Favors reviewing regulation to address modern fraud threats; a supervisory priority, not a monetary one."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Effective solutions demand coordinated action.",
+   "note": "Emphasizes multi-agency and public-private coordination over unilateral action."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A shared vocabulary around fraud types, scams, and prevention tools facilitates a better understanding of their prevalence and impact.",
+   "note": "Supports standardized fraud classification and data sharing across payment platforms."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

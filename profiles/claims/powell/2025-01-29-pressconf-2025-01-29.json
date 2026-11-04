@@ -1,0 +1,117 @@
+{
+ "member": "powell",
+ "date": "2025-01-29",
+ "source": "corpus/pressconf/2025-01-29.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has moved much closer to our 2 percent longer-run goal, though it remains somewhat elevated.",
+   "note": "Inflation progress noted, but still somewhat elevated and above target"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "we do mean to get back sustainably to 2 percent.",
+   "note": "Wants sustained return to 2 percent; wants further progress before easing"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market is not a source of significant inflationary pressures.",
+   "note": "Sees labor market as balanced and not inflationary; not a worry"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Policy is well positioned to deal with the risks and uncertainties that we face in pursuing both sides of our dual mandate.",
+   "note": "Views current policy as appropriate; holds rate steady"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "we do not need to be in a hurry to adjust our policy stance.",
+   "note": "No urgency to move rates in either direction"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I would say we're meaningfully above it.",
+   "note": "Policy rate judged meaningfully above neutral, i.e. restrictive"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "policy is meaningfully less restrictive than it was before we began to cut.",
+   "note": "Acknowledges 100bp of cuts, but policy still restrictive"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "We're not on any preset course.",
+   "note": "Rejects preset path; decisions data-dependent"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "We'll patiently watch and understand and, and, you know, kind of not be in a hurry to, to get to a place of understanding what our policy response should be until we see how it plays out.",
+   "note": "Waits to see policy effects before responding to tariffs and other shocks"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "We do intend to reduce the size of our balance sheet to a level that's consistent with implementing monetary policy efficiently and effectively in our ample-reserves regime.",
+   "note": "Continues runoff toward smaller balance sheet"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Inflation is now closer\u2014much closer to target, but people are really feeling that.",
+   "note": "Sees inflation near target, though households still feel the price level."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "But, you know, overall, this is a good labor market.",
+   "note": "Describes the labor market as strong, not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "downside risks to the labor market appear to have abated, and we think disinflation continues on a slow and sometimes bumpy path.",
+   "note": "Labor downside risks have eased; disinflation expected to be gradual."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "the broad sense of the Committee, actually, is that we don't need to be in a hurry to adjust our policy stance.",
+   "note": "Favors holding rates steady with no rush to adjust."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "it's one of those things we'll know it when we see it.",
+   "note": "Avoids explicit guidance; relies on data-based judgment of progress."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We're not\u2014we're not going to change the inflation goal any time soon.",
+   "note": "Firmly opposes changing the 2 percent inflation target."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The rest of the framework worked just fine as, as we used it, as it supported what we did to bring inflation down.",
+   "note": "Defends the framework overall; only the makeup-type element was irrelevant."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "overall, financial conditions are probably still somewhat accommodative, but it's a mixed bag.",
+   "note": "Sees financial conditions as only partly tightened despite higher rates."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

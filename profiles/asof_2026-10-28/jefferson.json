@@ -1,0 +1,160 @@
+{
+ "member": "jefferson",
+ "asof": "2026-10-28",
+ "n_claims": 163,
+ "dimensions": {
+  "inflation_concern": {
+   "score": 1.2,
+   "n": 30,
+   "recent": 2.0,
+   "quotes": [
+    {
+     "quote": "However, inflation is too high and has exceeded the Federal Reserve's 2 percent target for more than five years.",
+     "date": "2026-10-01",
+     "stance": 2
+    },
+    {
+     "quote": "I remain concerned about the risk of higher energy prices leading to a persistent rise in inflation more broadly.",
+     "date": "2026-10-01",
+     "stance": 2
+    },
+    {
+     "quote": "inflation has already been above the FOMC's target for some time",
+     "date": "2026-07-16",
+     "stance": 1
+    }
+   ]
+  },
+  "labor_concern": {
+   "score": 0.06,
+   "n": 30,
+   "recent": -1.0,
+   "quotes": [
+    {
+     "quote": "I view that level as near maximum employment.",
+     "date": "2026-10-01",
+     "stance": -1
+    },
+    {
+     "quote": "In the labor market, a broad range of data indicates that conditions have stabilized.",
+     "date": "2026-10-01",
+     "stance": -1
+    },
+    {
+     "quote": "we must be mindful of employment potentially moving below its maximum sustainable level.",
+     "date": "2026-07-16",
+     "stance": 1
+    }
+   ]
+  },
+  "supply_shock_response": {
+   "score": 0.07,
+   "n": 18,
+   "recent": 1.0,
+   "quotes": [
+    {
+     "quote": "I am committed to avoiding this outcome.",
+     "date": "2026-10-01",
+     "stance": 1
+    },
+    {
+     "quote": "But if actual inflation remains above our target, then households and businesses may eventually stop believing that we will return inflation to 2 percent.",
+     "date": "2026-10-01",
+     "stance": 1
+    },
+    {
+     "quote": "I expect the effects on demand to be muted, however, because the U.S. is now a net exporter of oil and U.S. production is less oil intensive than in the past",
+     "date": "2026-07-16",
+     "stance": -1
+    }
+   ]
+  },
+  "policy_bias": {
+   "score": 0.26,
+   "n": 19,
+   "recent": 1.0,
+   "quotes": [
+    {
+     "quote": "I supported that decision because I saw it as the appropriate policy to pursue the Fed's dual mandate.",
+     "date": "2026-10-01",
+     "stance": 1
+    },
+    {
+     "quote": "I see upside risks to inflation.",
+     "date": "2026-10-01",
+     "stance": 1
+    },
+    {
+     "quote": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+     "date": "2026-07-16",
+     "stance": 1
+    }
+   ]
+  },
+  "policy_restrictiveness": {
+   "score": 0.17,
+   "n": 16,
+   "recent": 0.0,
+   "quotes": [
+    {
+     "quote": "I will continue to assess whether underlying trends suggest that inflation will return to target with sufficient speed.",
+     "date": "2026-10-01",
+     "stance": 0
+    },
+    {
+     "quote": "our current policy stance leaves us well positioned to respond to economic developments based on the incoming data, the evolving outlook, and the balance of risks.",
+     "date": "2026-07-16",
+     "stance": 0
+    },
+    {
+     "quote": "I believe this policy stance leaves us well positioned to respond to economic developments based on the incoming data",
+     "date": "2026-05-27",
+     "stance": 0
+    }
+   ]
+  },
+  "guidance_preference": {
+   "score": -1.19,
+   "n": 14,
+   "recent": -1.0,
+   "quotes": [
+    {
+     "quote": "my view is that any future adjustments in policy should be determined by carefully examining trends in the data, the evolving outlook, and the balance of risks.",
+     "date": "2026-10-01",
+     "stance": -1
+    },
+    {
+     "quote": "I believe that the extent and timing of additional adjustments to our policy rate should be based on the incoming data, the evolving outlook, and the balance of risks.",
+     "date": "2026-02-06",
+     "stance": -2
+    },
+    {
+     "quote": "I believe that the current stance allows us to determine the extent and timing of additional adjustments to our policy rate based on the incoming data, the evolving outlook, and the balance of risks.",
+     "date": "2026-04-07",
+     "stance": -1
+    }
+   ]
+  },
+  "balance_sheet": {
+   "score": 0.57,
+   "n": 2,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "the FOMC must expand its balance sheet commensurately with the public's demand for its liabilities.",
+     "date": "2026-01-16",
+     "stance": 1
+    },
+    {
+     "quote": "Starting in December, we intend to hold the size of our balance sheet steady for a time as reserve balances continue to decline passively even as other non-reserve liabilities, such as currency, rise.",
+     "date": "2025-11-17",
+     "stance": 0
+    }
+   ]
+  }
+ },
+ "votes": {
+  "meetings": 14,
+  "dissents": []
+ }
+}

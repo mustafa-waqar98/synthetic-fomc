@@ -1,0 +1,21 @@
+{
+ "member": "powell",
+ "date": "2025-06-02",
+ "source": "corpus/speeches/powell/20250602a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As we continue to navigate the current period of heightened uncertainty, this work is critical to understanding the quantitative implications of uncertainty shocks.",
+   "note": "Notes heightened uncertainty; no explicit policy direction given, ceremonial speech."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Understanding this complex and interconnected web is essential for us to anticipate the path of employment and inflation.",
+   "note": "Stresses international linkages for forecasting employment and inflation; no stance on policy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

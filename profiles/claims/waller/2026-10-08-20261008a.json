@@ -1,0 +1,63 @@
+{
+ "member": "waller",
+ "date": "2026-10-08",
+ "source": "corpus/speeches/waller/20261008a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "This is obviously higher than we want, above our target, and not showing sufficient progress.",
+   "note": "Core inflation at 3 percent is well above target and too slow to fall."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I am concerned that the recent acceleration in inflation\u2014after what soon will be five and a half years of it above the FOMC's target\u2014will lead consumers, investors, and price-setting businesses to revise up their expectations for future inflation.",
+   "note": "Worried inflation expectations could de-anchor after years above target."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "Overall, the new data reinforce my view that the labor market is stable and inflation is too high.",
+   "note": "Sees labor market as stable, not a current worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "If the economic data continue to come in as expected, I anticipate additional hikes to support a timelier return of inflation to our 2 percent goal.",
+   "note": "Expects further rate hikes; clearly favors tightening now."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "For me, this led to the judgment that the policy setting that the FOMC maintained from December 2025 through September of this year would not be sufficient to return inflation to 2 percent in a timely manner.",
+   "note": "Judged prior policy too loose to bring inflation back to target."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "But other forces were undermining my faith in this progress. First, hopes for a quick ending to the Middle East conflict faded, and experts warned that low inventories and damaged infrastructure could keep oil prices high through 2027.",
+   "note": "Oil shock and persistence drove concern about second-round inflation effects."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I see Federal Reserve policymakers' communications fitting in this last approach, both in their public remarks and their quarterly submissions of economic projections.",
+   "note": "Favors signaling a likely path while keeping it data dependent."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "policymakers could signal where they are likely headed while acknowledging that there is no fixed final destination\u2014except for the achievement of price stability and maximum employment.",
+   "note": "Endorses a middle-ground signaling approach over strong forward guidance."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "With evidence that economic activity is strengthening in the second half of this year, I am not greatly concerned that tighter monetary policy threatens a damaging slowdown in the economy.",
+   "note": "Sees little risk that tightening causes damaging slowdown."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

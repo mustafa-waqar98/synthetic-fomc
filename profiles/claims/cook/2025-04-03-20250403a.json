@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2025-04-03",
+ "source": "corpus/speeches/cook/20250403a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "More worrisome is the uptick in longer-term inflation expectations, the dark orange line, which may be influenced by tariff concerns or the slow pace of disinflation.",
+   "note": "Worried about rising longer-term inflation expectations, not just current inflation"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "However, I currently place more weight on scenarios where risks are skewed to the upside for inflation and to the downside for growth.",
+   "note": "Sees inflation risks skewed upward, a moderate concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I believe it will be appropriate to maintain the policy rate at its current level while continuing to vigilantly monitor developments that could change the outlook.",
+   "note": "Supports holding rates steady for now"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Over time, if uncertainty clears and we see further progress on inflation toward our 2 percent target, it will likely be appropriate to lower the policy rate to reduce the degree of monetary policy restriction.",
+   "note": "Expects eventual rate cuts if inflation progress resumes"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Monetary policy is still moderately restrictive, though less so than before our rate cuts last year, which totaled 1 percentage point.",
+   "note": "Views current policy as moderately restrictive"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Looking beyond the headline labor market data, recent signals of softness have emerged and should be monitored.",
+   "note": "Flags emerging labor market softness as a concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Recent data show the labor market to be balanced.",
+   "note": "Sees labor market as balanced, not a major worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "Tariff increases typically result in an increase in the level of prices for the affected goods, which temporarily pushes up the overall inflation rate. But what matters for monetary policy would be a persistent boost to inflation.",
+   "note": "Looks through temporary tariff effects, focuses on persistence"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I could imagine scenarios where rates could be held at current levels longer or eased faster based on the evolution of inflation and unemployment.",
+   "note": "Prefers data-dependent conditional path over explicit guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the longer run, I am optimistic about the potential for gains in total factor productivity growth from the growing integration of AI into business processes throughout the economy.",
+   "note": "Optimistic about long-run productivity gains from AI"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

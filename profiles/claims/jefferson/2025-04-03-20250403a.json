@@ -1,0 +1,69 @@
+{
+ "member": "jefferson",
+ "date": "2025-04-03",
+ "source": "corpus/speeches/jefferson/20250403a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I supported the FOMC's decision to hold rates steady at our last policy meeting in March.",
+   "note": "Supports holding rates steady at current meeting."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "These conditions led me to favor holding the policy rate constant at what I view as a moderately restrictive level.",
+   "note": "Views current policy as moderately restrictive, not very tight."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "In my view, there is no need to be in a hurry to make further policy rate adjustments.",
+   "note": "Patient, no urgency to move in either direction."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has come down a great deal over the past two and a half years but remains somewhat elevated relative to our 2 percent objective.",
+   "note": "Concerned but sees clear progress; inflation not a crisis."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Labor market conditions are solid, and inflation has come down, though it remains somewhat elevated relative to our 2 percent goal.",
+   "note": "Labor market seen as solid; mild expected softening only."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "That said, I anticipate that there could be some modest softening in the labor market this year.",
+   "note": "Expects modest labor softening; watching closely."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The prospect of tariffs has consumers and businesses reporting that they expect higher inflation in the near term.",
+   "note": "Tariff-driven inflation expectations are a concern to monitor."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "If the economy remains strong and inflation does not continue to move sustainably toward 2 percent, the current policy restraint could be retained for longer.",
+   "note": "Would hold longer if inflation stalls; open to easing if labor weakens."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "As we emphasize, monetary policy is not on a preset course.",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Significant changes in trade, immigration, fiscal, and regulatory policies currently are in process. It will be crucial to evaluate the cumulative effect of these policy changes as we assess the economy and consider the path of monetary policy.",
+   "note": "Policy uncertainty from multiple sources drives cautious approach."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

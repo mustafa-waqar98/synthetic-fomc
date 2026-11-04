@@ -1,0 +1,57 @@
+{
+ "member": "barr",
+ "date": "2025-05-09",
+ "source": "corpus/speeches/barr/20250509a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I expect tariffs to lead to higher inflation in the United States and lower growth both in the United States and abroad starting later this year.",
+   "note": "Expects tariffs to raise US inflation, a moderate upside inflation concern."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "higher tariffs could lead to disruption to global supply chains and create persistent upward pressure on inflation.",
+   "note": "Worries tariff supply shocks could cause persistent inflation, rather than looking through them."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I am equally concerned that tariffs will lead to higher unemployment as the economy slows.",
+   "note": "Equally worried about tariff-driven unemployment, signalling dual-mandate risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Thus, the FOMC may be in a difficult position if we were to see both rising inflation and rising unemployment.",
+   "note": "Acknowledges a stagflation-type dilemma for the Committee."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The unemployment rate has been low and stable, and the disinflationary process has continued on a gradual, albeit uneven, path towards our 2 percent objective.",
+   "note": "Describes the labor market as low-unemployment and stable at the start of the quarter."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "monetary policy is in a good position to adjust as conditions unfold.",
+   "note": "Signals waiting and watching rather than a clear directional bias."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it could rise if shifts in labor demand across industries and occupations lead to skill mismatch and lengthy unemployment spells as workers retrain and switch careers.",
+   "note": "Thinks AI-driven reallocation could raise the natural rate of unemployment u*."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Economic theory suggests that a permanently higher growth rate of productivity, of the kind that might arise under either AI scenario, tends to raise r*.",
+   "note": "Expects AI productivity gains to push up the neutral real rate r*."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

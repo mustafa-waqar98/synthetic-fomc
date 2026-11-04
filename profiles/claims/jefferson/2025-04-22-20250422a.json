@@ -1,0 +1,27 @@
+{
+ "member": "jefferson",
+ "date": "2025-04-22",
+ "source": "corpus/speeches/jefferson/20250422a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think that achieving the dual mandate sets the conditions for all individuals to succeed, including those moving up the economic ladder.",
+   "note": "Sees meeting the dual mandate as broadly supportive of upward mobility; no policy direction stated."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "our monetary policy tools are blunt instruments for affecting economic mobility",
+   "note": "Views policy tools as poorly suited to targeting mobility goals."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "lower-wage and less-educated workers benefit disproportionately from sustained periods of strong economic growth",
+   "note": "Believes sustained strong growth especially helps lower-wage workers; no explicit rate view."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

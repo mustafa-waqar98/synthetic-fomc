@@ -1,0 +1,33 @@
+{
+ "member": "barr",
+ "date": "2025-02-27",
+ "source": "corpus/speeches/barr/20250227a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Innovation, when done responsibly, brings tremendous benefits to consumers, financial institutions, and the economy at large.",
+   "note": "Strongly supportive of innovation, conditional on responsible management"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we understood the importance of allowing innovation in the sector and avoiding excessively rigid stances on risk that don't take into account the potential to make advancements in the sector and economy",
+   "note": "Opposes rigid risk stances that would stifle innovation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the Federal Reserve neither prohibits nor discourages banking organizations from providing banking services to customers of any specific class or type, as permitted by law or regulation.",
+   "note": "Opposes supervisors dictating which customers banks serve"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Novel Activities Program employs a risk-based approach to supervision\u2014meaning that the intensity of supervision is commensurate with the risk and scale of the activity.",
+   "note": "Favors proportionate, risk-based supervision over uniform rules"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

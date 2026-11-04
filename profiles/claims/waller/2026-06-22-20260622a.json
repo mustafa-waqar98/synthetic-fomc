@@ -1,0 +1,15 @@
+{
+ "member": "waller",
+ "date": "2026-06-22",
+ "source": "corpus/speeches/waller/20260622a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As an economist, I believe that is a good thing\u2014more competition generally leads to better outcomes for both consumers and society as a whole.",
+   "note": "Welcomes private-sector competition in dollar payments and digital assets; no policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

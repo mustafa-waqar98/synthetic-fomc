@@ -1,0 +1,45 @@
+{
+ "member": "logan",
+ "date": "2026-05-27",
+ "source": "corpus/bank/logan/2026-05-27-lkl260527.txt",
+ "claims": [
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "One way or another, I expect energy markets to come into rough balance before too long.",
+   "note": "Expects the oil shock to self-correct; mild look-through lean, no explicit policy response."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Near-zero job growth and lower aggregate GDP growth will not be the bad signs they once were.",
+   "note": "Downplays weak job growth as a signal of trouble given demographic shifts."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Shifts in growth rates and fiscal positions could also affect the neutral interest rate.",
+   "note": "Flags that the neutral rate may be moving, relevant to how restrictive policy looks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Monetary policymakers will need a new understanding of what the data look like when the economy is in balance.",
+   "note": "Says demographic change will require rethinking how to read economic data."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe the Federal Open Market Committee (FOMC) could further promote market resilience and effective monetary policy implementation by centrally clearing our open market operations",
+   "note": "Supports central clearing of FOMC operations for market resilience."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The FOMC should also deepen its strategies and tools for distinguishing support for smooth Treasury market functioning from monetary accommodation.",
+   "note": "Wants tools separating market-functioning support from easing; no direction on rates."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

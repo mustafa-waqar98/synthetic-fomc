@@ -1,0 +1,27 @@
+{
+ "member": "jefferson",
+ "date": "2026-09-22",
+ "source": "corpus/speeches/jefferson/20260922a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These improvements, I believe, help reduce the frictions that may make banks hesitant to use the window when they are healthy and reinforce overall confidence in the banking system.",
+   "note": "Views modernization as reducing stigma and strengthening confidence; no monetary policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "By providing banks with a reliable source of liquidity, the discount window serves as a shock absorber during periods of market stress by reducing the risk of forced sales of Treasury securities.",
+   "note": "Sees discount window as supporting Treasury market resilience; not a policy-direction signal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While notable strides have been made, there is still important work to do.",
+   "note": "Judges discount window modernization as incomplete; no monetary policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

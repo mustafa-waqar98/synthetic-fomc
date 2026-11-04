@@ -1,0 +1,51 @@
+{
+ "member": "logan",
+ "date": "2025-05-29",
+ "source": "corpus/bank/logan/2025-05-29-lkl250529.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "For now, with the labor market holding strong, inflation trending gradually back to target, and risks to the FOMC\u2019s objectives roughly balanced, I believe monetary policy is in a good place.",
+   "note": "Views current policy as appropriate, implying a hold."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Inflation has fallen significantly from the postpandemic peak but remains somewhat above our 2 percent goal.",
+   "note": "Sees inflation as improved but still modestly above target."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "At present, the labor market is strong, with unemployment hovering just above 4 percent for most of the past year.",
+   "note": "Describes the labor market as strong, not a worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Tariffs could push up inflation, at least temporarily. And if expectations of higher inflation became entrenched, inflationary pressures could persist and become very costly to reverse.",
+   "note": "Concerned tariffs could raise inflation and that expectations could become entrenched."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "But over time, excessive rate cuts would trigger a spiral of inflation.",
+   "note": "Warns that too many rate cuts would risk an inflation spiral."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It could take quite some time to know whether the balance of risks is shifting in one direction or another. But if the balance shifts, we\u2019ll be well prepared to respond.",
+   "note": "Waits for data to show a shift rather than pre-committing to a path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "When I look ahead, I see a balance of risks.",
+   "note": "Sees risks to the outlook as roughly two-sided."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

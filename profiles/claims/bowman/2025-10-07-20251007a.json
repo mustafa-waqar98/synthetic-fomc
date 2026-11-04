@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2025-10-07",
+ "source": "corpus/speeches/bowman/20251007a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "It is critical that our regulatory and supervisory framework continues to support a network of these banks across and throughout the country so that they are positioned to support the economy and to meet the credit needs of their communities.",
+   "note": "Prioritizes supporting a diversified network of community banks through regulation."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "has consistently demonstrated the need for regulatory tailoring.",
+   "note": "Believes research shows regulation should be tailored to bank size and risk."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "we will continue to prioritize changes to the community bank regulatory and supervisory framework that will allow community banks to continue to thrive.",
+   "note": "Commits to deregulatory changes aimed at community bank viability."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "identifying the hidden costs of supervision and supervisory guidance;",
+   "note": "Sees supervision and guidance as imposing hidden costs to be reduced."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We are refocusing supervisory efforts on core material financial risks, reviewing the CAMELS ratings framework, revising the community bank leverage ratio",
+   "note": "Lists current supervisory overhaul initiatives; no direct policy-rate signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

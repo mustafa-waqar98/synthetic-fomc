@@ -1,0 +1,39 @@
+{
+ "member": "waller",
+ "date": "2026-04-21",
+ "source": "corpus/speeches/waller/20260421a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe the Federal Reserve needs to be continuously oriented toward modernizing how it operates\u2014reducing costs, more effectively managing risk, and delivering the best possible value to the American taxpayer.",
+   "note": "Operational modernization priority; no monetary policy view expressed"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The decisionmaking model, based on debate and consensus, that serves us well in the Board Room when developing monetary policy is not ideal when it comes to running our operations.",
+   "note": "Favors less consensus-based governance for operations, not for policy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Each Bank president still has an independent voice at the FOMC on the appropriate course of monetary policy and that should continue.",
+   "note": "Supports preserving regional Bank presidents' independent policy voice"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "An obvious implication of this second model is that some Reserve Banks may face lower levels of employment in the future.",
+   "note": "Expects significant Reserve Bank footprint and staffing reductions"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Autonomy is a virtue\u2014but not when it produces costly duplication that serves no one.",
+   "note": "Argues regional autonomy should yield to cost efficiency in operations"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

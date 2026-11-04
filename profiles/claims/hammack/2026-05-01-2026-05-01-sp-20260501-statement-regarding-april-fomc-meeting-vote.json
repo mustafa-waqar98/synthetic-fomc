@@ -1,0 +1,51 @@
+{
+ "member": "hammack",
+ "date": "2026-05-01",
+ "source": "corpus/bank/hammack/2026-05-01-sp-20260501-statement-regarding-april-fomc-meeting-vote.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I dissented from the post-meeting statement because I did not believe it was appropriate to include an easing bias around the future path for monetary policy.",
+   "note": "Opposes easing bias; leans toward removing easing language, not cutting."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I see this clear easing bias as no longer appropriate given the outlook.",
+   "note": "Wants forward guidance language changed to drop easing signal."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation pressures continue to be broad based, and rising oil prices present an additional source of inflationary pressure.",
+   "note": "Sees broad-based inflation pressure; strongly concerned about inflation."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "rising oil prices present an additional source of inflationary pressure.",
+   "note": "Treats oil price rise as inflationary, not to be looked through."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the unemployment rate has been little changed near my estimate of full employment since last summer.",
+   "note": "Sees labor market near full employment, not a major worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Activity in the US economy has been resilient thus far in 2026",
+   "note": "Economy resilient; implicitly policy not clearly too tight or loose."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Uncertainty around the economic outlook is elevated, with upside risks to inflation and downside risks to growth and employment.",
+   "note": "Risks skewed: upside inflation, downside growth; two-sided uncertainty."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

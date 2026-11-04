@@ -1,0 +1,63 @@
+{
+ "member": "cook",
+ "date": "2026-08-05",
+ "source": "corpus/speeches/cook/20260805a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is too high.",
+   "note": "States inflation is too high and has been her long-held view."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Thus, while we might be able to afford to wait for longer in a different environment, we do not have that luxury in this one.",
+   "note": "Argues inflation persistence makes waiting costly, favoring forceful action."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "As such, I am prepared to act by raising rates, if necessary.",
+   "note": "Prepared to hike if needed, though not yet necessary."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "For these three reasons, I felt it was appropriate not to change rates while we see how these factors evolve.",
+   "note": "Currently supports holding rates steady."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "If I do not see signs of continued disinflation soon, I am prepared to act.",
+   "note": "Sets a conditional trigger for action, a mild guidance-style signal."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "First, the effects of tariffs announced last year on the price level are mostly behind us.",
+   "note": "Tariff price effects fading; sees less need to respond to that shock."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Taken together, these developments have shifted the balance of risks toward inflation and away from the labor market.",
+   "note": "Energy and AI-driven price shocks shift risks toward inflation, a concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I consider the risks to the inflation side of the dual mandate higher than the risks to the employment side at this point.",
+   "note": "Sees inflation risks as currently larger than labor risks."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I still see this development as a significant risk but one that has not grown over the past year.",
+   "note": "Views AI-related job risk as significant, though not growing."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

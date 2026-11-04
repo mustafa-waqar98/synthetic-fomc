@@ -1,0 +1,75 @@
+{
+ "member": "waller",
+ "date": "2026-09-03",
+ "source": "corpus/speeches/waller/20260903a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "If this continues in the data due over the next two weeks, I would be inclined to support holding the target for the federal funds rate at its current setting.",
+   "note": "Leans toward holding rates if August disinflation continues."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If the incoming data for August show this improvement has been fleeting, then it may be appropriate to raise the policy rate when the FOMC meets on September 15 and 16.",
+   "note": "Conditional openness to a September hike if progress reverses."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "while inflation remains meaningfully above the Federal Open Market Committee's (FOMC) 2 percent goal, recent data suggest we are finally seeing some signs of disinflation.",
+   "note": "Inflation clearly above target, but disinflation signs are emerging."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "my take is that underlying inflation is doing better than the core numbers suggest.",
+   "note": "Argues core readings overstate underlying inflation due to nonmarket services."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "one that the FOMC should be prepared to act on if longer-term expectations rise and progress on inflation reverses.",
+   "note": "Flags rising inflation expectations as a risk requiring readiness to act."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "I don't see elevated energy prices and tariffs now as a significant source of ongoing inflation pressure.",
+   "note": "Largely looks through energy and tariff price shocks."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "As of today, the labor market is stable, with employment near its maximum sustainable level",
+   "note": "Sees labor market as stable, not a worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I judge that policy is currently only slightly restricting aggregate demand",
+   "note": "Views current policy as only mildly restrictive."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I do see some upside risks to inflation.",
+   "note": "Identifies tech, tariff, and energy-driven upside inflation risks."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I agree with Chairman Warsh that forward guidance isn't appropriate now or in many other situations. But when it is truly needed, I believe it should be used.",
+   "note": "Opposes forward guidance now, accepts it only at the lower bound."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I view myself as a home plate umpire in baseball.",
+   "note": "Favors clear conditional reaction function over commitments."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

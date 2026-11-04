@@ -1,0 +1,27 @@
+{
+ "member": "logan",
+ "date": "2026-07-09",
+ "source": "corpus/bank/logan/2026-07-09-lkl260709.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I believe the FOMC could make its open market operations more efficient and effective, and support the strength of U.S. markets more generally, by centrally clearing its operations on a voluntary basis.",
+   "note": "Supports voluntary central clearing of FOMC open market operations; operational, not a rate view."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "I expect broader central clearing to strengthen the market by establishing stronger and more uniform risk management, mitigating settlement risk, freeing up space on intermediaries\u2019 balance sheets and increasing transparency.",
+   "note": "Favors broader Treasury central clearing for risk and transparency benefits."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But leverage also amplifies losses and gains. In a downturn, levered investors may be forced to sell assets at a rapid clip.",
+   "note": "Sees leverage as amplifying downturn risk; market-structure concern, not a policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

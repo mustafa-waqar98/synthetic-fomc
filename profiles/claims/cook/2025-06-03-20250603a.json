@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2025-06-03",
+ "source": "corpus/speeches/cook/20250603a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "while inflation remains somewhat above the Federal Open Market Committee's (FOMC) 2 percent goal.",
+   "note": "Inflation still above target; moderate concern, not alarm"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Price increases tied to changes in trade policy may make it difficult to achieve further progress in the near term.",
+   "note": "Sees trade-driven price pressure delaying disinflation"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "One-year inflation expectations have risen sharply this year.",
+   "note": "Watches rising short-run expectations closely"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "And that is precisely why I am committed to supporting a monetary policy that keeps longer-term inflation expectations anchored.",
+   "note": "Strong commitment to anchoring long-run expectations"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market has remained resilient, at least through early spring.",
+   "note": "Labor market seen as resilient so far"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "But I do study the economic implications, which appear to be increasing the likelihood of both higher inflation and labor\u2013market cooling.",
+   "note": "Trade policy shocks seen as raising risks on both sides"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "At our most recent policy meeting last month, I supported the FOMC's decision to leave our policy interest rate unchanged.",
+   "note": "Supports holding rates steady at the latest meeting"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "The current stance of monetary policy is well positioned to respond to a range of potential developments.",
+   "note": "Views current policy stance as appropriately positioned"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "heightened uncertainty poses risks to both price stability and unemployment.",
+   "note": "Two-sided risks; no clear directional lean"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "productivity gains associated with the introduction of artificial intelligence technology into the workplace could potentially, at least in part, counter that effect.",
+   "note": "Sees AI productivity as possible offset to trade drag"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

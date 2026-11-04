@@ -1,0 +1,45 @@
+{
+ "member": "barr",
+ "date": "2026-09-01",
+ "source": "corpus/speeches/barr/20260901a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But inflation remains too high\u2014and has been for over five years.",
+   "note": "Explicitly calls inflation too high and persistent."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "With inflation above target for a protracted period, there is a risk of broader price pressures taking hold, a risk I am watching closely.",
+   "note": "Worried about broadening price pressures from prolonged overshoot."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "However, if inflation appears not to be moderating sufficiently, then I think we should act decisively to raise rates.",
+   "note": "Conditional but explicit preference to hike if inflation stalls."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If trends in the data give me some confidence that inflation is moderating on a path to 2 percent, then I think we can take a bit more time to assess our policy stance.",
+   "note": "Otherwise willing to hold and wait; leans cautious rather than cutting."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "A series of shocks\u2014from tariffs and then the conflict in the Middle East, as well as from the rapid AI buildout\u2014pushed us off course.",
+   "note": "Views repeated shocks as having derailed disinflation progress."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market is stable, with relatively low unemployment.",
+   "note": "Sees labor market as stable, not a current worry."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

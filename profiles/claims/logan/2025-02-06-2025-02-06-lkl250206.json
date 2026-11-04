@@ -1,0 +1,69 @@
+{
+ "member": "logan",
+ "date": "2025-02-06",
+ "source": "corpus/bank/logan/2025-02-06-lkl250206.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "central banks will need to ensure inflation expectations remain well anchored following the recent global inflation surge.",
+   "note": "Stresses keeping inflation expectations anchored after the pandemic surge."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "if inflation rises, it will be a signal that monetary policy has more work to do both to restore price stability and to keep demand in balance with supply",
+   "note": "Would see rising inflation as requiring more tightening."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "the past few years show we must be equally well prepared to achieve our goals when rates are well above zero and inflation risks are to the upside.",
+   "note": "Sees upside inflation risks as a live concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Inflation made progress toward the FOMC\u2019s 2 percent target in 2024, while the labor market remained strong and stable.",
+   "note": "Views the labor market as strong and stable, not a worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "In other scenarios, we\u2019ll need to hold rates at least at the current level for quite some time.",
+   "note": "Hold-leaning scenario; no cuts soon if inflation stays sticky."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "On the other hand, if the labor market or demand cools further, that could be evidence it\u2019s time to ease.",
+   "note": "Would ease if labor market or demand weakens."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I\u2019d find it hard to say monetary policy was meaningfully restrictive in that scenario.",
+   "note": "Sees current policy as not meaningfully restrictive."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "would strongly suggest that we\u2019re already pretty close to the neutral rate, without much near-term room for further cuts.",
+   "note": "Policy already near neutral, limited room to cut."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "One aspect of the global higher-rate environment is that the neutral interest rate appears to have moved up\u2014though it\u2019s uncertain exactly how much.",
+   "note": "Believes neutral rate has risen, with high uncertainty."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I don\u2019t usually try to judge whether the policy rate itself is restrictive or accommodative, but instead I think through how moving the policy rate will affect broader financial conditions.",
+   "note": "Focuses on broad financial conditions rather than the policy rate alone."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

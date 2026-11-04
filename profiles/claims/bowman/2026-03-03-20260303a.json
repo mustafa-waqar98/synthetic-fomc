@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2026-03-03",
+ "source": "corpus/speeches/bowman/20260303a.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "In addition, by increasing the demand for reserves, it also requires the Fed to maintain a larger balance sheet to meet that demand.",
+   "note": "Treats liquidity hoarding's reserve demand as a cost requiring a larger Fed balance sheet"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Maintaining liquidity resources in excessive amounts may impose unnecessary costs on the banking system and the broader U.S. economy.",
+   "note": "Views excess bank liquidity holdings as costly, favoring less hoarding"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve's discount window is a critical but underutilized tool, one that requires fundamental reform to fulfill its intended purpose.",
+   "note": "Calls for fundamental discount window reform due to underuse"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It should function as a liquidity backstop with consistent rules, processes, and procedures.",
+   "note": "Wants uniform discount window rules across Reserve Banks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "During stress, the framework becomes pro-cyclical.",
+   "note": "Sees current liquidity rules as amplifying stress"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,27 @@
+{
+ "member": "williams",
+ "date": "2025-05-22",
+ "source": "corpus/bank/williams/2025-05-22-wil250522.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "Absent a lending facility, the optimal supply of reserves under uncertainty is unequivocally higher than it is without uncertainty.",
+   "note": "Argues uncertainty raises the optimal reserve supply, favoring a larger balance sheet."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": null,
+   "quote": "if the costs associated with usage of the facility are relatively small, then the optimal supply of reserves is lower than it would be absent the lending facility.",
+   "note": "Reserve supply depends on lending facility costs; conditional, not a clear preference."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "there is no single best way to supply reserves; rather, the best mix of tools depends on circumstances and policy preferences unique to each jurisdiction.",
+   "note": "Rejects a one-size-fits-all reserves framework; favors context-specific tool mixes."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,69 @@
+{
+ "member": "waller",
+ "date": "2025-10-16",
+ "source": "corpus/speeches/waller/20251016a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I believe that the FOMC should reduce the policy rate another 25 basis points at our meeting that concludes October 29.",
+   "note": "Explicitly favors another 25bp cut at the October meeting."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "my focus is on the labor market, where payroll gains have weakened this year and employment may well be shrinking already.",
+   "note": "Labor market weakness is his main policy concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "I judge that inflation is on a path to a sustained level of 2 percent and should not itself be a barrier to moving monetary policy toward a more neutral setting.",
+   "note": "Sees inflation as benign and no barrier to easing."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "What I would want to avoid is rekindling inflationary pressure by moving too quickly and squandering the significant progress we have made taming inflation.",
+   "note": "Some residual concern about moving too fast on inflation."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "Though a partial pass-through of tariffs will permanently raise the price level, tariffs will only temporarily affect the rate of inflation.",
+   "note": "Looks through tariff effects as temporary."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Based on what I know today, I support continued easing of monetary policy from its current setting, which I judge is moderately restricting aggregate demand and economic activity.",
+   "note": "Sees current policy as moderately restrictive, needing further easing."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I find this \"no hire, no fire\" stance by employers a bit ominous.",
+   "note": "Sees low hiring and low firing as a worrying signal."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "But beyond that point, I will be looking for how the solid GDP data reconcile with the softening labor market.",
+   "note": "Data-dependent; avoids committing to a path beyond October."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "which I judge is about 100 to 125 basis points lower than it is today.",
+   "note": "Estimates neutral rate 100 to 125bp below current level."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Overall, I see AI as a short-term risk for the labor market, but, in the long run, AI should bring productivity gains that will be welfare improving.",
+   "note": "Views AI as near-term labor risk, long-run productivity gain."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

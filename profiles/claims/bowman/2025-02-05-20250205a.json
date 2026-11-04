@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2025-02-05",
+ "source": "corpus/speeches/bowman/20250205a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, it would be better to fix the roof now, while the sun is shining, by addressing over-calibrated leverage ratio requirements, and considering the unintended consequences of any future capital reforms.",
+   "note": "Favors easing leverage ratio requirements to support Treasury market liquidity; regulatory, not monetary, view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In its current structure, it is an opaque test hidden from public scrutiny that is used to establish variable binding capital requirements on large banks.",
+   "note": "Critical of current stress test opacity and its capital effects"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There must be reasonable constraints on banking agency growth.",
+   "note": "Wants limits on regulator budget and staff expansion"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I question the wisdom of applying the same evaluation standards to banks within such a broad range.",
+   "note": "Favors tailoring of regulation by bank size"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The natural posture of a regulator may be to emphasize safety and soundness above all other objectives, but doing so will ultimately stifle innovation and threaten the long-term health and utility of the banking system.",
+   "note": "Argues regulators should weigh innovation against safety-first posture"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Credit decisions should not be dictated by banking regulations or supervisory messages.",
+   "note": "Opposes regulatory influence over bank credit allocation"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

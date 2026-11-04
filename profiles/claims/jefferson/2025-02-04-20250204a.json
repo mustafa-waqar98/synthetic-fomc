@@ -1,0 +1,51 @@
+{
+ "member": "jefferson",
+ "date": "2025-02-04",
+ "source": "corpus/speeches/jefferson/20250204a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "the fact is that it remains above our 2 percent objective",
+   "note": "Inflation still above target, but progress is encouraging; moderate concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I see a labor market that is in solid condition and not a source of significant inflationary pressure.",
+   "note": "Labor market seen as solid; downside risks have abated"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I do not think we need to be in a hurry to change our stance.",
+   "note": "Holds now but leans toward gradual future cuts"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I continue to see a gradual reduction in the level of monetary policy restraint placed on the economy as we move toward a more neutral stance as the most likely outcome.",
+   "note": "Policy still restrictive, moving gradually toward neutral"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "As is always the case, monetary policy is not on a preset course.",
+   "note": "Emphasizes data dependence over explicit forward guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I see the risks to achieving our employment and inflation goals as being roughly in balance",
+   "note": "Sees two-sided risks roughly balanced, no strong bias"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "if the labor market were to weaken unexpectedly or inflation were to fall more quickly than anticipated, it may be appropriate to reduce the policy rate more quickly.",
+   "note": "Conditional dovish response to labor weakness or faster disinflation"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,27 @@
+{
+ "member": "cook",
+ "date": "2025-05-23",
+ "source": "corpus/speeches/cook/20250523a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Shocks are adverse events that by their nature are difficult to predict and, unfortunately, are all too frequent.",
+   "note": "Frames shocks as frequent and unpredictable; no explicit monetary policy stance given."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Policies to build resilience in the financial system are appropriately targeted at reducing vulnerabilities, because they do not require foreknowledge of any particular shocks.",
+   "note": "Favors resilience-focused financial policy over shock-specific responses; no rate view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Coming into the April volatility, valuation pressures were elevated, consistent with the strong economy.",
+   "note": "Describes the economy as strong; no explicit labor or inflation stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

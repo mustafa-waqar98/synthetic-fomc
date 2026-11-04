@@ -1,0 +1,57 @@
+{
+ "member": "barr",
+ "date": "2025-10-16",
+ "source": "corpus/speeches/barr/20251016a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Stablecoins will only be stable if they can be reliably and promptly redeemed at par in a range of conditions",
+   "note": "Views stablecoin stability as depending on reliable par redemption under stress"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Three key features\u2014redemption on demand, at par, and backed by noncash assets\u2014render stablecoins susceptible to runs similar to fragile banks or money market funds.",
+   "note": "Sees stablecoins as structurally run-prone, like banks or money market funds"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This is a significant improvement in an area where reserve assets for stablecoins have been highly varied.",
+   "note": "Welcomes GENIUS Act's limits on permissible reserve assets"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Stablecoin issuers are only subject to the capital requirements implemented under the act, which could end up being too narrow to cover the risks of expanded activities.",
+   "note": "Concerned the act's capital requirements may be too narrow"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To the extent possible, regulations should be put in place to eliminate or minimize such risks.",
+   "note": "Calls for regulations to remove risks from Bitcoin-linked reserves"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the act does not provide consumers with the fraud protections applicable to traditional payment instruments\u2014including protection for unauthorized transfers.",
+   "note": "Identifies missing consumer fraud protections in the act"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Thus, it may make sense for both market participants and regulators to consider how tokenized deposits will fit into this ecosystem.",
+   "note": "Favors considering tokenized deposits as a more robust alternative"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Financial companies, particularly banks, that take shortcuts on anti-money-laundering compliance sooner or later come to regret these shortcuts.",
+   "note": "Strongly emphasizes the need for full AML compliance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

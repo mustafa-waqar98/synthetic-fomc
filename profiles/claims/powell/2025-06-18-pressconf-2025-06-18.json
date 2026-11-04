@@ -1,0 +1,105 @@
+{
+ "member": "powell",
+ "date": "2025-06-18",
+ "source": "corpus/pressconf/2025-06-18.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I would say policy is modestly or moderately\u2014probably modestly now\u2014restrictive.",
+   "note": "Sees policy as modestly restrictive, not very tight"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Our obligation is to keep longer-term inflation expectations well anchored and to prevent a one-time increase in the price level from becoming an ongoing inflation problem.",
+   "note": "Worried tariff shock could become persistent inflation"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market is not a source of significant inflationary pressures.",
+   "note": "Labor market solid; sees little inflationary pressure from it"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "For the time being, we are well positioned to wait to learn more about the likely course of the economy before considering any adjustments to our policy stance.",
+   "note": "Favors holding rates for now, waiting for data"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I think a backward-looking look would, would lead you to a neutral stance.",
+   "note": "Backward-looking data would suggest neutral; forward view argues for waiting"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "I, I would say you can see perhaps a very, very slow continued cooling, but nothing that's troubling at this time.",
+   "note": "Acknowledges slow cooling but not troubling"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "So, again, we think that our current stance of monetary policy is in a good place.",
+   "note": "Views current policy as well calibrated, neither too tight nor too loose."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "So it\u2019s a pretty good labor market.",
+   "note": "Sees labor market as strong, not a source of concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "But 4.2 percent is probably at the low end of estimates of the longer-run, you know, sustainable level of natural rate of unemployment.",
+   "note": "Unemployment at or below its natural rate, so little slack."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "So the labor market\u2019s not crying out for a rate cut.",
+   "note": "Labor market does not justify easing."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Those things don\u2019t generally tend to have lasting effects on inflation",
+   "note": "Would generally look through energy price spikes from Middle East turmoil."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "The U.S. economy is far less dependent on foreign oil than it was back in the 1970s.",
+   "note": "Argues modern oil dependence makes shocks less inflationary."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "That\u2019s possible; it\u2019s not guaranteed.",
+   "note": "Treats the risk of a more inflationary era from AI as uncertain, not a clear worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "certainly, a hike is not the base case at all.",
+   "note": "Sees a rate hike as unlikely, consistent with holding rates."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "We don\u2019t rule things in or out",
+   "note": "Avoids firm commitments on the rate path, favors flexibility."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We don\u2019t\u2014we don\u2019t have a \u201chouse view\u201d on that.",
+   "note": "Openly uncertain about AI's effect on jobs and productivity."
+  }
+ ],
+ "dropped_unverified": 2,
+ "complete": true
+}

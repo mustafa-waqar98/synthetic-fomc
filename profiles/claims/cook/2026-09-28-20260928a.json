@@ -1,0 +1,63 @@
+{
+ "member": "cook",
+ "date": "2026-09-28",
+ "source": "corpus/speeches/cook/20260928a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Total inflation rose an estimated 3.8 percent in the 12 months leading into August, almost double our target.",
+   "note": "Inflation far above target is the main concern driving the hike"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "This increase was to address inflation, which has been too high for too long.",
+   "note": "Explicitly justifies the recent hike by persistent inflation"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Looking ahead, I will consider what policy rate may be needed to continue to guide inflation down to our target.",
+   "note": "Leans toward further tightening, with size and timing open"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market appears to be well positioned to handle an increase in rates.",
+   "note": "Sees labor market as resilient enough to absorb tightening"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Nonetheless, I am highly attentive to a scenario where AI leads to at least a temporary increase in the unemployment rate.",
+   "note": "Flags AI-driven unemployment as a real risk to watch"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Our tools are too blunt to target narrow sectors, and addressing relative price shifts is not our role.",
+   "note": "Opposes responding to sector-specific AI price pressure with policy"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Furthermore, in coming months I expect to see continued pressure on inflation from the AI buildout, as discussed today, and from the pass-through of higher oil prices and supply chain disruptions associated with the conflict in the Middle East.",
+   "note": "Expects oil and supply-chain shocks to keep feeding inflation"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I am very uncertain as to the breadth and timing of these channels and will adjust my view depending on what I see in the data.",
+   "note": "Data-dependent stance, avoids committing to a path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Beyond that, any specific role for the government in the path of AI's trajectory is for elected officials to decide.",
+   "note": "Defers AI policy beyond Fed remit to elected officials"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

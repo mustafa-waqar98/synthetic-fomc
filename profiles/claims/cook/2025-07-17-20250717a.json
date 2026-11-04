@@ -1,0 +1,39 @@
+{
+ "member": "cook",
+ "date": "2025-07-17",
+ "source": "corpus/speeches/cook/20250717a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "In terms of price stability, AI is likely to boost productivity and could help the economy achieve higher growth while reducing inflationary pressures, because those productivity improvements can counter labor cost increases.",
+   "note": "Expects AI productivity gains to ease inflation pressures over time"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "It is also possible that AI could boost prices in the interim, as adoption of the technology might require a surge in aggregate investment.",
+   "note": "Sees near-term upside inflation risk from AI investment surge"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "We must recognize the challenges and potential pain this may bring, and we are watching this closely.",
+   "note": "Concerned about job displacement from AI and is monitoring it"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A successful response to these disruptions will be of paramount importance but lies outside the mandate of monetary policy.",
+   "note": "Says labor disruption response belongs outside monetary policy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I tend to be cautiously optimistic when I anticipate what AI could bring to the economy, but much uncertainty remains.",
+   "note": "Cautiously optimistic on AI, emphasizes high uncertainty in outlook"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

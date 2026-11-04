@@ -1,0 +1,57 @@
+{
+ "member": "logan",
+ "date": "2025-07-15",
+ "source": "corpus/bank/logan/2025-07-15-lkl250715.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "All this adds up, for me, to a base case in which monetary policy needs to hold tight for a while longer to bring inflation sustainably back to target",
+   "note": "Base case is holding rates steady for a while longer"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "My base case is that we\u2019ll need to keep interest rates modestly restrictive for some time to complete the work of returning inflation sustainably to the 2 percent target.",
+   "note": "Sees current policy as modestly restrictive, appropriate for now"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "So I'd like to see low inflation continue longer to be convinced.",
+   "note": "Wants sustained evidence of disinflation before easing"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "That tells me we have more ground to cover to achieve our long-run inflation goal.",
+   "note": "Core inflation measure shows more work needed"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "While tariff increases have left only a modest imprint on inflation so far, they appear likely to create additional pressure for some time.",
+   "note": "Expects tariffs to add persistent inflation pressure"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Meanwhile, the labor market remains solid.",
+   "note": "Currently sees labor market as solid, not a concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Yet if we don\u2019t cut rates soon enough, the labor market could weaken more.",
+   "note": "Acknowledges meaningful risk of labor market weakening"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "If we cut rates too soon, inflation could get stuck above our target, and households and businesses might come to expect further price increases.",
+   "note": "Stresses risk of premature cuts and unanchoring expectations"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

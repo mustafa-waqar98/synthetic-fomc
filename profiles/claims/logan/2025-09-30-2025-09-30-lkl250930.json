@@ -1,0 +1,69 @@
+{
+ "member": "logan",
+ "date": "2025-09-30",
+ "source": "corpus/bank/logan/2025-09-30-lkl250930.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "inflation is not convincingly on track to return all the way to 2 percent.",
+   "note": "Sees inflation persisting above target; strong concern about return to target"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Most worrisome for the medium-term inflation outlook, non-housing services inflation should be relatively unaffected by tariffs, yet it has hovered near 3.4 percent over the past year.",
+   "note": "Core services inflation a key worry for medium term"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "However, I will be cautious about further rate cuts.",
+   "note": "Leans against additional cuts; favors holding rather than easing further"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "The combination of persistent inflation, resilient demand and modest labor market slack indicates to me that policy is likely only modestly restrictive.",
+   "note": "Views policy as only modestly restrictive, limiting room for cuts"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "not all of the weakness represents economic slack that less-restrictive monetary policy can ameliorate.",
+   "note": "Sees labor softening as largely not slack; little worry about weakness"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "But I\u2019m also mindful of the difference between a slowing labor market and a slack labor market.",
+   "note": "Acknowledges slowing but is cautious about treating it as slack"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Tariffs also pose upside risk to inflation because of the way they tend to feed into prices over time.",
+   "note": "Worried tariff pass-through lags could entrench inflation"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Lowering the policy target too much would risk moving to a neutral or even accommodative stance that would prevent further progress on price stability.",
+   "note": "Warns against drifting toward accommodative policy"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "It will take time to observe how the economy is evolving and learn how much room there is for further cuts.",
+   "note": "Data-dependent, learning-focused approach without explicit path guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I supported the FOMC\u2019s decision to lower the federal funds rate by 25 basis points at our September meeting.",
+   "note": "Supported the September cut as insurance against labor downside"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,57 @@
+{
+ "member": "cook",
+ "date": "2026-03-26",
+ "source": "corpus/speeches/cook/20260326a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "This category of loans has been growing quite rapidly, much faster than overall lending to nonfinancial businesses",
+   "note": "Flags rapid growth of bank lending to nonbank financial institutions as a watch item"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "First, I cannot underscore enough how important it is to remain vigilant about obtaining high-quality data to guide financial stability analysis.",
+   "note": "Stresses data quality as a core priority for financial stability work"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A good scenario is not path dependent and aids us in thinking about tail, not just modal, risks.",
+   "note": "Values scenario analysis for capturing tail risks over modal outcomes"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While I take comfort in the very high levels of resilience of the U.S. G-SIBs, vigilance in ensuring their continued resilience is critical.",
+   "note": "Comfortable with G-SIB resilience but wants continued vigilance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Inaction itself can have dire consequences, but interventions will also have their effects\u2014anticipated or otherwise.",
+   "note": "Views policy intervention and inaction as both carrying real costs"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the tradeoffs between acting to prevent the worst near-term effects at the cost of a larger Fed footprint and moral hazard are real.",
+   "note": "Recognizes crisis intervention tradeoffs including Fed footprint and moral hazard"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "As we have seen time and again, credible announcements by central banks can have dramatic calming effects.",
+   "note": "Values clear, credible central bank announcements during stress, though not forward guidance on rates"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Third, we should embrace responsible changes that strengthen our financial system, not hinder them.",
+   "note": "Supports responsible financial and technological innovation with guardrails"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

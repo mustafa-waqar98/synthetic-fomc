@@ -1,0 +1,39 @@
+{
+ "member": "waller",
+ "date": "2026-07-06",
+ "source": "corpus/speeches/waller/20260706a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I continue to believe that forward guidance can be a valuable tool that has, at times, significantly strengthened policymaking and will continue to be useful.",
+   "note": "Sees forward guidance as a valuable, continuing policy tool"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "But forward guidance can impair policy transmission if the guidance is too strong or rigid.",
+   "note": "Warns against guidance that is too strong or rigid"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 0,
+   "quote": "And, in some cases, it's best not to use it at all.",
+   "note": "Conditional view: guidance should be used selectively, not always"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "In the end, this restrictive guidance tied the hands of the FOMC in 2021 and unnecessarily delayed rate increases.",
+   "note": "Criticizes past rigid guidance that delayed needed tightening"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But large shocks lead to behavioral changes that alter the transmission of monetary policy in nonlinear ways.",
+   "note": "Large policy shocks change transmission nonlinearly; linear models mislead"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

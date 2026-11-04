@@ -1,0 +1,69 @@
+{
+ "member": "jefferson",
+ "date": "2026-04-07",
+ "source": "corpus/speeches/jefferson/20260407a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I am highly attentive to the fact that inflation has remained above the Fed's 2 percent target for five years.",
+   "note": "Concerned about persistently above-target inflation, though not calling for forceful action."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "That is why I am committed to returning inflation to our target.",
+   "note": "Commits to bringing inflation back to 2 percent."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Still, overall, I see the labor market as roughly in balance, and my baseline forecast is for the unemployment rate to remain roughly steady this year.",
+   "note": "Sees labor market as balanced with stable unemployment baseline."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "In the current environment, I confront an outlook in which there is downside risk to the labor market and upside risk to inflation.",
+   "note": "Flags downside labor risk alongside upside inflation risk."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The recent increase in energy prices, however, will apply some upward pressure on headline inflation, at least in the near term.",
+   "note": "Acknowledges energy shock raising inflation, though sees it as near-term."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "It has been my expectation that the disinflationary process would resume once higher tariffs are no longer pushing up consumer prices.",
+   "note": "Expects tariff-driven inflation to fade, implying a look-through stance."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I believe that the current stance allows us to determine the extent and timing of additional adjustments to our policy rate based on the incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Supports holding rates now, leaving future moves open."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "This adjustment put the rate broadly in the range of neutral, or a rate that neither stimulates nor constrains the economy.",
+   "note": "Sees current policy rate as roughly neutral, neither tight nor loose."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I believe that the current stance allows us to determine the extent and timing of additional adjustments to our policy rate based on the incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the strong productivity growth and deregulation efforts, which I previously mentioned, may further help in bringing inflation down to our 2 percent target.",
+   "note": "Optimistic that productivity and deregulation will ease inflation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

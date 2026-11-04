@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2025-02-17",
+ "source": "corpus/speeches/waller/20250217a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "inflation is still meaningfully above our target, and progress has been excruciatingly slow over the last year",
+   "note": "Inflation well above target and progress disappointing; concern, but not alarm"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market is balanced and remarkably resilient.",
+   "note": "Sees labor market as strong, not a source of worry"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "But until that is clear, I favor holding the policy rate steady.",
+   "note": "Currently prefers holding rates, with cuts conditional on data"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "If this winter-time lull in progress is temporary, as it was last year, then further policy easing will be appropriate.",
+   "note": "Conditional easing bias if inflation progress resumes"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I continue to believe that the current setting of monetary policy is restricting economic activity somewhat and putting downward pressure on inflation.",
+   "note": "Views current policy as moderately restrictive"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "So I favor looking through these effects when setting monetary policy to the best of our ability.",
+   "note": "Would look through tariff-driven price effects"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "At the end of the day, the data should be guiding our policy action\u2014not speculation about what could happen.",
+   "note": "Strongly data-dependent, skeptical of acting on speculation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Waiting for economic uncertainty to dissipate is a recipe for policy paralysis.",
+   "note": "Opposes delaying policy for policy-uncertainty reasons"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

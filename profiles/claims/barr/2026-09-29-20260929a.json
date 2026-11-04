@@ -1,0 +1,57 @@
+{
+ "member": "barr",
+ "date": "2026-09-29",
+ "source": "corpus/speeches/barr/20260929a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "What is clear right now is that inflation is too high.",
+   "note": "Explicitly states inflation is too high and is the central concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I count only two months of data consistent with 2 percent core PCE inflation over the past 20 months. And I don't yet see a clear trend toward a timely return to 2 percent.",
+   "note": "Sees no clear trend back to target, a strong inflation worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "In my base case, further policy adjustments are likely to be needed to ensure inflation comes down to target in a timely fashion.",
+   "note": "Favors further rate hikes after the recent increase."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Risks to achieving our inflation target have increased, while risks to the labor market have receded, so we need to recalibrate policy",
+   "note": "Shifts risk focus toward inflation; supports tightening."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Since then, the unemployment rate has improved, and it now appears that supply and demand in the labor market are in rough balance.",
+   "note": "Sees labor market as balanced and solid, not a worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The combined effect has meant we have been knocked off course on our progress toward our 2 percent goal.",
+   "note": "Shocks and AI-driven demand have pushed inflation off track, implying a response is needed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am optimistic about the potential of AI to enhance human potential, including significantly improving productivity and raising living standards.",
+   "note": "Optimistic on AI productivity, a medium-term consideration rather than a current vote signal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, it is too early to know if these dynamics are in play right now.",
+   "note": "Cautious about whether AI has already raised the neutral rate."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

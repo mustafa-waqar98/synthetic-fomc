@@ -1,0 +1,51 @@
+{
+ "member": "waller",
+ "date": "2025-11-17",
+ "source": "corpus/speeches/waller/20251117a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I support cutting the Committee's policy rate by another 25 basis points at our December meeting.",
+   "note": "Explicitly backs another rate cut at the December meeting."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "First, that the labor market is still weak and near stall speed.",
+   "note": "Sees labor market as weak and near stall speed; central concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -2,
+   "quote": "For reasons I have explained, I am not worried about inflation accelerating or inflation expectations rising significantly.",
+   "note": "Explicitly not worried about inflation accelerating."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Accounting for estimated tariff effects, underlying inflation is relatively close to the Federal Open Market Committee's (FOMC) 2 percent target.",
+   "note": "Sees underlying inflation near target, supporting easing."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "support the hypothesis that tariffs are having a one-off effect raising price levels in the U.S. and are not a persistent source of inflation.",
+   "note": "Looks through tariff effects as one-off price-level shock."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I worry that restrictive monetary policy is weighing on the economy, especially about how it is affecting lower-and middle-income consumers.",
+   "note": "Views current policy as restrictive and harming consumers."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There is definitely a reduction in supply, but, to me, that is masking the extent of the reduction in demand that I am concerned about.",
+   "note": "Judges weaker labor demand, not supply, drives job slowdown."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

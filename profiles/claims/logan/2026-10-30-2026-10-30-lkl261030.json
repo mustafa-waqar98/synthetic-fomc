@@ -1,0 +1,51 @@
+{
+ "member": "logan",
+ "date": "2026-10-30",
+ "source": "corpus/bank/logan/2026-10-30-lkl261030.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "This is unacceptable.",
+   "note": "Calls missing the 2 percent inflation target unacceptable; strongly worried about inflation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "It remains clear to me, given the current outlook, that the FOMC needs to implement at least two more 25-basis-point rate increases.",
+   "note": "Explicitly favors at least two more rate hikes."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "I currently estimate that the fed funds target range is at least 50 basis points\u2014half a percentage point\u2014below the level that would create some modest restriction and begin to bring the inflation trend back to target.",
+   "note": "Sees current policy as too accommodative, well short of restrictive."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Financial conditions are currently providing a tailwind to the economy.",
+   "note": "Judges financial conditions as loose and supportive of activity."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "My assessment is that the economy is achieving maximum employment and, supported by strong aggregate demand, remains on track to continue to do so.",
+   "note": "Sees the labor market as balanced, not a source of worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "The data show broad price pressures across many goods and services, not just those affected by temporary factors such as tariffs and the energy shock.",
+   "note": "Argues inflation is broader than supply shocks, so does not lean on them to explain it."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "By making the destination clear, the FOMC can better help the economy adapt and obtain the promised benefits of a skip.",
+   "note": "Favors clear communication of the policy destination."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

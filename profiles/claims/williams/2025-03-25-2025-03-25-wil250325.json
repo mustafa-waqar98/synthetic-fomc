@@ -1,0 +1,15 @@
+{
+ "member": "williams",
+ "date": "2025-03-25",
+ "source": "corpus/bank/williams/2025-03-25-wil250325.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the views I express today are mine alone and do not necessarily reflect those of the Federal Open Market Committee or others in the Federal Reserve System.",
+   "note": "Disclaimer only; no substantive monetary policy view expressed."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

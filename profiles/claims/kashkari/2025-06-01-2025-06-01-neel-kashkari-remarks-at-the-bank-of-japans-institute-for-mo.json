@@ -1,0 +1,45 @@
+{
+ "member": "kashkari",
+ "date": "2025-06-01",
+ "source": "corpus/bank/kashkari/2025-06-01-neel-kashkari-remarks-at-the-bank-of-japans-institute-for-mo.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "These arguments support a stance of maintaining the policy rate, which is likely only modestly restrictive now, until there is more clarity on the path for tariffs and their impact on prices and economic activity.",
+   "note": "Favors holding rates steady amid tariff uncertainty, not cutting or hiking."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Personally, I find these arguments more compelling given the paramount importance I place on defending long-run inflation expectations.",
+   "note": "Places paramount importance on defending long-run inflation expectations."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "In the U.S., inflation has also been running well in excess of our 2 percent target for four years.",
+   "note": "Sees prolonged above-target inflation as a real concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "These arguments support a stance of maintaining the policy rate, which is likely only modestly restrictive now, until there is more clarity on the path for tariffs and their impact on prices and economic activity.",
+   "note": "Views current policy as only modestly restrictive."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 2,
+   "quote": "We didn't have the luxury of allowing underlying transitory supply dynamics to play out on their own without a policy response.",
+   "note": "Believes supply-driven inflation required a strong policy response, not passive look-through."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Simple policy rules are appealing for their apparent elegance and because they take imperfect human judgments out of the policy process, but they can lead to absurd recommendations when massive disruptions hit the economy.",
+   "note": "Skeptical of rigid policy rules; favors judgment during large shocks."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

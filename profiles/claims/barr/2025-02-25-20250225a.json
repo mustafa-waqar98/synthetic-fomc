@@ -1,0 +1,33 @@
+{
+ "member": "barr",
+ "date": "2025-02-25",
+ "source": "corpus/speeches/barr/20250225a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "First, crisis response needs to be forceful.",
+   "note": "Principle: crisis response must be forceful enough to convince markets of capability and will."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A second principle is that the response should be proportionate.",
+   "note": "Principle: responses must avoid signaling conditions are worse than they appear."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Self-evaluation is the first step in any sound risk-management framework.",
+   "note": "Supports rigorous post-failure review and institutional self-assessment."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I have also learned that the best crisis management occurs beforehand, by strengthening rules and norms and other structures meant to reduce the risk of a crisis in the first place",
+   "note": "Favors prevention through strengthened rules and supervision before crises hit."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

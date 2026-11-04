@@ -1,0 +1,69 @@
+{
+ "member": "warsh",
+ "date": "2026-10-28",
+ "source": "corpus/pressconf/2026-10-28.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But inflation is too high.",
+   "note": "Inflation well above target is the central concern driving policy."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "We will deliver price stability. No ifs, ands, or buts.",
+   "note": "Firm commitment to restoring price stability regardless of other considerations."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "So on the employment side of the Fed's dual mandate, conditions are quite positive.",
+   "note": "Sees labor market as strong, not a source of concern."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "And our job is to ensure that relative price changes in some sectors do not broaden out across the economy, and that inflation expectations remain as they are anchored.",
+   "note": "Worried energy price moves could spread into broader inflation."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The dominant means in which this policy is going to be put into practice is we are tightening financial conditions.",
+   "note": "Views policy as actively tightening, with financial conditions tighter and not uncomfortable."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "That tells me that policy is working, and I think we can do that and make the economy more durable, have it last longer, and still achieve stable prices.",
+   "note": "Leans toward continued restraint; September cut was a removal of accommodation."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "I don't believe in forward guidance absent exigent circumstances, absent a crisis.",
+   "note": "Opposes forward guidance outside crises; prefers data-dependent decisions."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": null,
+   "quote": "At this point, the balance sheet is solely within the four walls of the Balance Sheet Task Force.",
+   "note": "Balance sheet changes deferred pending task force recommendations; no stated direction."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My judgement is we have seen an improvement in productivity; we can't measure it precisely.",
+   "note": "Higher productivity lets stronger growth coexist with price stability."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But that doesn't tell me that economic growth is somehow causing inflation and making our job harder.",
+   "note": "Rejects the view that strong growth is itself driving inflation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

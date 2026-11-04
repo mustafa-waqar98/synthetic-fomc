@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2025-11-03",
+ "source": "corpus/speeches/cook/20251103a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Moreover, I will be prepared to act forcefully, if the tariff effects appear to be larger or last longer than expected, or if other evidence emerges that higher levels of inflation are becoming entrenched in expectations.",
+   "note": "Conditionally ready to act forcefully if inflation proves persistent"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "As such, I expect inflation to remain elevated for the next year.",
+   "note": "Expects elevated inflation for a year, tariff-driven"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The big caveat is that tariff effects must prove not to be persistent and that monetary policy remains appropriately focused on achieving that goal.",
+   "note": "Treats tariffs as temporary but watches for persistence"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I viewed that decision as appropriate, because I believe that the downside risks to employment are greater than the upside risks to inflation.",
+   "note": "Supported a rate cut; employment risks currently dominate"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I see the current policy rate as remaining modestly restrictive, which is appropriate given that inflation remains somewhat above our 2 percent target.",
+   "note": "Sees policy as modestly restrictive, not excessively tight"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I see the labor market as still solid, but I am highly attentive to downside risks.",
+   "note": "Labor market solid but downside risks watched closely"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Keeping rates too high increases the likelihood that the labor market will deteriorate sharply.",
+   "note": "Views excessively high rates as a key labor risk"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Looking ahead, policy is not on a predetermined path. We are at a moment when risks to both sides of the dual mandate are elevated.",
+   "note": "Balanced two-sided risks, leaning toward further gradual easing"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 0,
+   "quote": "I also supported the decision to conclude the reduction of the aggregate securities holdings on the balance sheet on December 1.",
+   "note": "Supports ending runoff; no active expansion preference"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Looking ahead, policy is not on a predetermined path.",
+   "note": "Rejects predetermined path; data-dependent, meeting by meeting"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

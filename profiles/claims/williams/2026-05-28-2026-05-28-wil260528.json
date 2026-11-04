@@ -1,0 +1,45 @@
+{
+ "member": "williams",
+ "date": "2026-05-28",
+ "source": "corpus/bank/williams/2026-05-28-wil260528.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "an increase in productivity growth also reduces costs that businesses face, contributing to downward pressure on inflation until prices and wages fully adjust.",
+   "note": "Productivity gains mechanically ease inflation pressure during the adjustment period."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "with immediate recognition (not shown), the depressing effect on the inflation rate is trivial, less than one tenth of a percentage point.",
+   "note": "Inflation effect of productivity shifts is small if recognized immediately."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "in the initial stages following a shift, the economy is likely to behave more like a temporary increase in productivity growth than a permanent one.",
+   "note": "Speaker expects early productivity surges to look temporary, favoring caution in reacting."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "shifts in productivity growth are relatively infrequent and inherently highly uncertain.",
+   "note": "Stresses high uncertainty about productivity shifts, supporting robust policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "robust policy approaches have an especially favorable cost-benefit calculus.",
+   "note": "Speaker favors robust policy approaches under structural uncertainty."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "was a significant influence on driving down the natural rate of interest.",
+   "note": "Past productivity slowdown lowered the natural rate of interest, a key star-variable view."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

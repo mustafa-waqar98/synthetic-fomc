@@ -1,0 +1,57 @@
+{
+ "member": "barr",
+ "date": "2026-06-06",
+ "source": "corpus/speeches/barr/20260606a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I believe that recent steps by the Federal Reserve and other agencies will undermine the safety and soundness of banks and increase financial stability risks.",
+   "note": "Opposes recent bank deregulation, citing rising financial stability risk."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I view the cumulative relaxation of capital requirements, other regulations, and supervision as unwise.",
+   "note": "Strongly opposes the cumulative loosening of bank rules and supervision."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I have voted against these changes, and I feel it is also my duty to continue to speak about them",
+   "note": "Has dissented on the deregulatory votes and will keep speaking out."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I am concerned that a relaxation of liquidity regulations is coming next.",
+   "note": "Opposes expected loosening of liquidity requirements."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Our capital standards are already near the low end of the range of optimal levels estimated by academic research",
+   "note": "Judges current capital requirements too low, so further cuts are unwarranted."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "the costs they impose, in the form of risk, greatly outweigh the promised benefits of a lighter regulatory burden.",
+   "note": "Views deregulation's costs as far larger than its benefits."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The changes are essentially \"grade inflation\" that would allow poorly managed banks to be judged as well managed",
+   "note": "Criticizes weakened bank supervisory rating framework as lax."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "The answer is thus not to regulate banks less, but to regulate unsafe practices at nonbanks more.",
+   "note": "Favors tighter regulation of nonbanks rather than loosening bank rules."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

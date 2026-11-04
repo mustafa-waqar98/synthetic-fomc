@@ -1,0 +1,63 @@
+{
+ "member": "powell",
+ "date": "2025-03-07",
+ "source": "corpus/speeches/powell/20250307a.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Our current policy stance is well positioned to deal with the risks and uncertainties that we face in pursuing both sides of our dual mandate.",
+   "note": "Views current policy as appropriately positioned, not clearly too tight or loose"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "With wage growth moderating and labor supply and demand having moved into better balance, the labor market is not a significant source of inflationary pressure.",
+   "note": "Labor market seen as solid and balanced, not a worry"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "While progress in reducing inflation has been broad based, recent readings remain somewhat above our 2 percent objective.",
+   "note": "Inflation still somewhat above target, modest concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "survey respondents, both consumers and businesses, are mentioning tariffs as a driving factor.",
+   "note": "Notes tariff-driven near-term expectations rising, a watched risk"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Beyond the next year or so, however, most measures of longer-term expectations remain stable and consistent with our 2 percent inflation goal.",
+   "note": "Long-run expectations anchored, reducing concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "We do not need to be in a hurry, and are well positioned to wait for greater clarity.",
+   "note": "Signals patience and no urgency to move rates in either direction"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "If the economy remains strong but inflation does not continue to move sustainably toward 2 percent, we can maintain policy restraint for longer. If the labor market were to weaken unexpectedly or inflation were to fall more quickly than anticipated, we can ease policy accordingly.",
+   "note": "Symmetric, data-dependent stance with no preset direction"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Policy is not on a preset course.",
+   "note": "Rejects preset path, favoring data-dependent approach over explicit guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We do not overreact to one or two readings that are higher or lower than anticipated.",
+   "note": "Prefers to look through single-month inflation volatility"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

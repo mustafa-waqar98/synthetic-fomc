@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2025-02-12",
+ "source": "corpus/speeches/waller/20250212a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it is important to note that the risks faced by stablecoin issuers are not the same risks faced by banks.",
+   "note": "Argues stablecoin issuers warrant a different regulatory approach than banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The stablecoin market would benefit from a U.S. regulatory and supervisory framework that addresses stablecoin risks directly, fully, and narrowly.",
+   "note": "Favors a targeted federal stablecoin framework over broad rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe in the power of the private sector to develop solutions that benefit businesses and consumers, with the job of the public sector to create a fair set of rules for market participants to operate within",
+   "note": "Favors light-touch, private-sector-led innovation with public guardrails."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I want to reiterate that I think it is important that U.S. legislation makes provision for the supervision and regulation of stablecoin issuers that is proportionate to the risks they pose, without stifling their innovative potential",
+   "note": "Supports proportionate regulation that does not stifle innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Stablecoins are forms of private money and, like any form of private money, are subject to run risk",
+   "note": "Acknowledges run risk inherent in stablecoins as private money."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that stablecoins have the potential to maintain and extend the role of the dollar internationally.",
+   "note": "Sees stablecoins as a way to extend dollar international role."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Creating consistency at the federal level could allow federal authorities to negotiate with foreign counterparts to ensure global regulations serve the interests of U.S. consumers and businesses",
+   "note": "Favors federal consistency and US leadership in global stablecoin rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "a complementary framework with state and federal regulators working together can allow innovation to flourish",
+   "note": "Supports coordinated state and federal oversight to enable innovation."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

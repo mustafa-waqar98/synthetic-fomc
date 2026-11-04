@@ -1,0 +1,51 @@
+{
+ "member": "cook",
+ "date": "2026-02-24",
+ "source": "corpus/speeches/cook/20260224a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "This outcome could cause hardship for many workers and their families.",
+   "note": "Worried that AI-driven job displacement could harm workers and families."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Nevertheless, the overall unemployment rate is still at a low 4.3 percent, and recent measures of layoffs remain subdued.",
+   "note": "Overall labor market still solid; transition effects not yet visible in aggregates."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "our normal demand-side monetary policy may not be able to ameliorate an AI-caused unemployment spell without also increasing inflationary pressure.",
+   "note": "Sees monetary easing against AI-driven unemployment as risking higher inflation."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "With investment contributing to strong aggregate demand, it is possible that the current neutral rate is higher than before the pandemic.",
+   "note": "Possibly higher neutral rate implies current policy is less restrictive than it appears."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While there is a role for monetary policy, education, workforce, and other policy that is nonmonetary may be better suited to address these challenges in a more targeted way.",
+   "note": "Believes nonmonetary policy is better suited to AI labor disruption than monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In a productivity boom such as this, a rise in unemployment may not indicate increased slack.",
+   "note": "Unemployment rises during AI transition may not signal economic slack."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "in the long run, I am optimistic about AI's ability to contribute to new products and processes\u2014innovation\u2014that will make our lives better.",
+   "note": "Long-run optimism about AI-driven innovation, with appropriate caution."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

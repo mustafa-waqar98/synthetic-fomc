@@ -1,0 +1,45 @@
+{
+ "member": "barr",
+ "date": "2025-09-25",
+ "source": "corpus/speeches/barr/20250925a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But as I explained in voting against those measures, I believe these steps will substantially impair stress testing, concealing rather than revealing crucial weaknesses in the risk management of individual banks and in the stability of the financial system.",
+   "note": "Opposes the Fed's proposed stress test changes; dissented on them."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that the best way to further these goals is to separate stress testing from capital requirements in order to maximize the informative value of the tests and their results",
+   "note": "Favors decoupling stress tests from binding capital requirements."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Subjecting the stress testing models to the notice and comment process could lead them to ossify, and their dynamism and effectiveness may fade.",
+   "note": "Opposes publishing stress models for notice and comment."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That would fundamentally undermine the rigor of the test, which is intended to assess resilience under conditions not fully known in advance, just as in a financial crisis.",
+   "note": "Rejects full disclosure of stress test models and scenarios in advance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Knowing the details of the stress test in advance will also increase the likelihood that banks are able to game the results to lower their capital requirements.",
+   "note": "Argues advance disclosure enables gaming of capital outcomes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The stress test has been a critical element that led to strengthening both the quantity of capital in the banking system and the risk-management capabilities of large banks.",
+   "note": "Credits stress testing with stronger bank capital and risk management."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

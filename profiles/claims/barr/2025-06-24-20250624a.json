@@ -1,0 +1,51 @@
+{
+ "member": "barr",
+ "date": "2025-06-24",
+ "source": "corpus/speeches/barr/20250624a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Looking forward, however, I expect inflation to rise due to tariffs.",
+   "note": "Expects tariffs to push inflation up, a moderate concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Higher short-term inflation expectations, supply chain adjustments, and second-round effects may cause some inflation persistence.",
+   "note": "Worries tariff effects could become persistent inflation"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "At the same time, tariffs may cause the economy to slow and unemployment to rise.",
+   "note": "Sees downside labor risk from tariffs"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The economy is currently on a sound footing, with low and steady unemployment, and disinflation having continued at a gradual, albeit uneven, pace toward our 2 percent target.",
+   "note": "Current labor market and disinflation described as sound"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Higher short-term inflation expectations, supply chain adjustments, and second-round effects may cause some inflation persistence.",
+   "note": "Tariff supply shock seen as a persistence risk"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Monetary policy is well positioned to allow us to wait and see how economic conditions unfold.",
+   "note": "Favors holding and waiting for more data"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There is still considerable uncertainty about tariff policies and their effects.",
+   "note": "Emphasizes high uncertainty, supporting a cautious wait-and-see stance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

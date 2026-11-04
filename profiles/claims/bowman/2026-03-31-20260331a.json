@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2026-03-31",
+ "source": "corpus/speeches/bowman/20260331a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Even with this support by the banking industry, credit conditions for these businesses remain tight.",
+   "note": "Sees tight small-business credit as a concern for growth and jobs."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our Basel III and standardized approach capital proposals are designed to encourage banks of all sizes to support these lending relationships.",
+   "note": "Supports lowering capital requirements on small business loans to expand credit."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This more accurately reflects the lower risk of the diversified portfolios of smaller loans.",
+   "note": "Argues capital risk weights should match lower risk of small loans."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our regulatory framework must provide access to capital for these businesses to ensure our rules support the economy.",
+   "note": "Frames bank regulation primarily around preserving small business access to credit."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

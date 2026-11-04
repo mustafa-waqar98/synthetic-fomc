@@ -1,0 +1,63 @@
+{
+ "member": "williams",
+ "date": "2026-07-15",
+ "source": "corpus/bank/williams/2026-07-15-wil260715.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is unquestionably too high at about 4 percent",
+   "note": "Describes inflation as clearly too high, well above the 2 percent goal"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "The current stance of monetary policy is well positioned to do that.",
+   "note": "Endorses holding the current rate range, no move in either direction"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I expect overall inflation to decline to around 3-1/4 percent by year-end, then continue on a glide path toward our 2 percent goal in 2027 and land on target in 2028.",
+   "note": "Expects gradual disinflation, still worried about elevated inflation near term"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the labor market is likewise solid and stable",
+   "note": "Sees labor market as solid, with little worry about weakness"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "we do not see evidence of the labor market adding to inflationary pressures.",
+   "note": "Labor market not a source of inflation pressure"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "My expectation is that any new tariffs will primarily replace those that were curtailed or will soon expire, so we shouldn\u2019t see a significant additional impulse on prices from this source going forward.",
+   "note": "Expects tariff effects to fade, leans toward looking through them"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "my views, as always, will be based on the evolution of the totality of the data, the economic outlook, and the balance of risks",
+   "note": "Explicitly data dependent, no committed path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we\u2019re in a race between available supply and surging demand.",
+   "note": "AI-related demand outpacing supply is a key inflation driver"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the magnitude and duration of these supply-demand imbalances are highly uncertain.",
+   "note": "Acknowledges high uncertainty about how long AI-driven price pressures last"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

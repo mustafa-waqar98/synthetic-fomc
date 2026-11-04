@@ -1,0 +1,21 @@
+{
+ "member": "powell",
+ "date": "2025-07-22",
+ "source": "corpus/speeches/powell/20250722a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We need our large banks to be well capitalized and to manage their key risks well.",
+   "note": "Supports strong bank capital and risk management; not a monetary policy view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "And we need large banks to be free to compete with one another, with nonbank financial firms, and with banks in other jurisdictions to provide capital and support economic growth.",
+   "note": "Favors competitiveness and growth alongside capital requirements; regulatory, not monetary"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

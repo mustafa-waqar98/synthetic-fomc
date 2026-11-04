@@ -1,0 +1,57 @@
+{
+ "member": "barr",
+ "date": "2025-02-18",
+ "source": "corpus/speeches/barr/20250218a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "When the technology becomes ubiquitous, use of GenAI could lead to herding behavior and the concentration of risk, potentially amplifying market volatility.",
+   "note": "Worries widespread GenAI use could amplify market risk through herding and concentration"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "As GenAI agents will be directed to maximize profit, they may converge on strategies to maximize returns through coordinated market manipulation, potentially fueling asset bubbles and crashes.",
+   "note": "Sees coordinated AI trading as a risk of manipulation, bubbles and crashes"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Speed, automaticity, and ubiquity could generate new risks at wide scale.",
+   "note": "Views speed and automation of GenAI as creating new large-scale financial risks"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "We also should monitor how introduction of this technology changes the banking landscape. Nonbanks may be more nimble and risk-forward in incorporating GenAI into their operations, which may push intermediation to less-regulated, less transparent corners of the financial sector.",
+   "note": "Concerned GenAI may shift intermediation toward less-regulated, less transparent nonbanks"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "There's a risk that it concentrates economic and political power in the hands of the very few and could lead to the gains being realized only by a small group, while the rest are left behind.",
+   "note": "Concerned GenAI gains could concentrate power and leave most people behind"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "But this is a world where some workers may see their current jobs disappearing.",
+   "note": "Acknowledges meaningful job displacement risk in the transformative scenario"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "We should make sure that we think about GenAI as enhancing, not replacing, humans, and set up best practices and cultural norms to that end.",
+   "note": "Favors governance that keeps humans in the loop rather than replacing them"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "We should also focus on data quality, and make sure that uses of GenAI do not perpetuate or amplify biases inherent in the data used to train the system",
+   "note": "Emphasizes data quality and bias safeguards in GenAI governance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

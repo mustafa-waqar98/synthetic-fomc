@@ -1,0 +1,39 @@
+{
+ "member": "barr",
+ "date": "2025-04-17",
+ "source": "corpus/speeches/barr/20250417a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "When it comes to protecting our money, we ought to expect and appreciate a little friction.",
+   "note": "Supports security friction over frictionless customer experience; no monetary policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As with all rules, we should be mindful of the impacts on smaller institutions and help ensure that rules are right-sized for the risk.",
+   "note": "Favors proportionate regulation, with attention to smaller banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Another way to disrupt the economics of cybercrime is by increasing penalties for attempting to use Gen AI to commit fraud and increasing investment in cybercrime enforcement.",
+   "note": "Supports tougher penalties and more enforcement against AI-enabled fraud."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulators should consider how we could leverage AI technologies ourselves, including to enhance our ability to monitor and detect patterns of fraudulent activity at regulated institutions in real time.",
+   "note": "Supports regulators using AI for real-time supervision of fraud."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As we consider this issue from a policy perspective, we need to take steps to make attacks less likely by raising the cost of the attack to the cybercriminals and lowering the costs of defense to financial institutions and law enforcement.",
+   "note": "Frames policy goal as raising attacker costs and lowering defense costs."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

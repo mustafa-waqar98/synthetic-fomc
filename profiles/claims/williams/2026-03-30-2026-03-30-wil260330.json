@@ -1,0 +1,69 @@
+{
+ "member": "williams",
+ "date": "2026-03-30",
+ "source": "corpus/bank/williams/2026-03-30-wil260330.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "But the current stance of monetary policy is well positioned to balance the risks to our maximum employment and price stability goals.",
+   "note": "Describes current policy as well positioned, implying a hold"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "But the current stance of monetary policy is well positioned to balance the risks to our maximum employment and price stability goals.",
+   "note": "Sees policy as appropriately calibrated, neither too tight nor too loose"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation remains somewhat elevated due to the effects of tariffs, but those effects should begin to dissipate later this year.",
+   "note": "Acknowledges elevated inflation but expects it to fade"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I expect overall inflation to come in at around 2-3/4 percent this year, before reaching our longer-run 2 percent target in 2027.",
+   "note": "Expects inflation well above target for a while, but not alarmed"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "most survey- and market-based measures of longer-term inflation expectations\u2014including the New York Fed\u2019s Survey of Consumer Expectations\u2014are at levels consistent with the FOMC\u2019s 2 percent goal.",
+   "note": "Long-run inflation expectations judged well anchored"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The conflict in the Middle East could result in a large supply shock with pronounced effects that simultaneously raises inflation\u2014through a surge in intermediate costs and commodity prices\u2014and dampens economic activity.",
+   "note": "Treats Middle East conflict as a serious, possibly large supply shock"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "these effects should partially reverse later this year, assuming oil prices come down after hostilities cease.",
+   "note": "Expects energy-driven inflation to partly reverse, leaning toward looking through"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "recent indicators of labor market conditions do not point to a sharp change in the balance between labor demand and supply.",
+   "note": "Labor market seen as stable, not a current worry"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "my views, as always, will be based on the evolution of the totality of the data, the economic outlook, and the balance of risks",
+   "note": "Emphasizes data dependence over explicit forward guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There are no signs of significant second-round effects from tariffs spilling over to the rest of the economy, and the labor market is not adding to inflation pressures.",
+   "note": "Sees no broad second-round inflation pass-through so far"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,63 @@
+{
+ "member": "logan",
+ "date": "2026-10-01",
+ "source": "corpus/bank/logan/2026-10-01-lkl261001.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "A half-decade of above-target inflation has badly strained Americans\u2019 budgets. We must restore price stability.",
+   "note": "Strongly worried about persistent above-target inflation and wants restoration of price stability."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "Doing so will require tighter monetary policy. The FOMC took an important first step at our September meeting by raising the target range for the federal funds rate 25 basis points.",
+   "note": "Clear preference for further rate hikes after September increase."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "Still, I currently estimate the target range needs to rise an additional 50 basis points or more to appropriately balance the outlook and risks for our dual mandate goals.",
+   "note": "Specific view that at least 50bp more in hikes is needed."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "And the labor market remains well balanced. At 4.1 percent, the unemployment rate is close to most estimates of the lowest sustainable level.",
+   "note": "Sees labor market as balanced and near full employment, not a worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "Strong growth and resilient consumer spending are signs monetary policy is not restrictive.",
+   "note": "Views current policy as not restrictive, i.e., too loose."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "Without any policy restriction, inflation will likely continue its above-target trend. Policy therefore needs to become restrictive.",
+   "note": "Wants policy to move into restrictive territory."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": null,
+   "quote": "Inflation is falling as transitory factors fade. But it is trending toward the mid-2\u2019s, not all the way to the FOMC\u2019s 2 percent goal.",
+   "note": "Sees disinflation from transitory factors but inflation stuck above target."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": null,
+   "quote": "I will continue to watch labor markets, prices, growth, consumption and financial conditions to evaluate whether policy is becoming restrictive.",
+   "note": "Data-dependent assessment; no explicit forward path given."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But higher term premiums can slow the economy, reducing the need to tighten monetary policy.",
+   "note": "Notes higher term premiums could substitute for some policy tightening."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

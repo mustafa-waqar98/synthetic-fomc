@@ -1,0 +1,39 @@
+{
+ "member": "barr",
+ "date": "2025-04-04",
+ "source": "corpus/speeches/barr/20250404a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Fintech developers should, for example, prioritize identifying biases in training data sets and monitoring outputs in order to prevent those biases from amplifying inequalities or mispricing risks.",
+   "note": "Emphasizes bias monitoring in AI training data as a fintech responsibility."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "To the extent that a Gen AI-powered agent is accessing sensitive customer data and authorizing transactions, it becomes an attractive target for malicious actors.",
+   "note": "Flags information security as a key AI risk for banking."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "They should review and update existing standards on model risk management, as appropriate, and engage in public\u2013private forums where there are opportunities to work together.",
+   "note": "Supports updating model risk standards for AI, with public-private engagement."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This is tough to square with the requirements of banking, where decisions must be well-controlled, numerically and legally precise, explainable, and replicable.",
+   "note": "Sees stochastic AI outputs as hard to reconcile with banking requirements."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Gen AI may have benefits for consumers and businesses through better, cheaper, and faster financial services; however, to harness the upsides of Gen AI, banks, fintechs, and regulators all have a role to play in helping to ensure that the risks are managed.",
+   "note": "Views AI benefits as real but conditional on shared risk management."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

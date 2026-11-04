@@ -1,0 +1,39 @@
+{
+ "member": "williams",
+ "date": "2026-09-22",
+ "source": "corpus/bank/williams/2026-09-22-wil260922.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "If underlying demand for reserves shifts due to changes in regulation, market structure, or any other reason, the Federal Reserve will match that with a shift in the supply of reserves over time.",
+   "note": "Supports reserve supply that adjusts to demand, within an ample-reserves framework"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "the combination of an ample supply of reserves and these tools enables the FOMC to maintain strong interest rate control and flexibility regarding changes in the size of the balance sheet.",
+   "note": "Backs maintaining an ample-reserves balance sheet as the operating framework"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "A second principle is that there should be little or no opportunity cost to holding reserves at the central bank.",
+   "note": "Favors low opportunity cost of reserves, a core implementation principle"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I should emphasize that this principle was recognized before the global financial crisis, when paying interest on reserves was first permitted in the United States, and is not a result of QE.",
+   "note": "Defends interest on reserves as a principle independent of QE"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is imperative that as the markets evolve, we have the policy tools that are right for that purpose and are well designed to function effectively under all circumstances.",
+   "note": "Emphasizes adapting policy tools to market structure changes"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,75 @@
+{
+ "member": "williams",
+ "date": "2025-12-15",
+ "source": "corpus/bank/williams/2025-12-15-wil251215.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "my estimate is that they have contributed around one half of a percentage point to the current inflation rate.",
+   "note": "Tariff effects noted but judged modest; inflation not framed as alarming."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "I do not see any signs of tariffs contributing to second-round or other spillover effects on inflation.",
+   "note": "Sees no second-round effects; inflation risk contained."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "my assessment is that in recent months, the downside risks to employment have increased as the labor market has cooled, while the upside risks to inflation have lessened somewhat.",
+   "note": "Employment downside risks now seen as the bigger concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Job growth has been anemic, and the unemployment rate has moved up steadily in recent months.",
+   "note": "Describes labor market weakness, though gradual rather than sharp."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "the FOMC decided to lower the target range for the federal funds rate by 1/4 percentage point to 3-1/2 to 3-3/4 percent.",
+   "note": "Supports the recent cut, leaning toward further easing as risks rebalance."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "the FOMC has moved the modestly restrictive stance of monetary policy toward neutral.",
+   "note": "Policy now near neutral, only modestly restrictive."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "With these actions, monetary policy is well positioned as we head into 2026.",
+   "note": "Views current policy stance as appropriate."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "the Committee will carefully assess incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Quoting FOMC statement; emphasizes data dependence over explicit path."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "I expect tariffs will have a largely one-off price level effect that will be fully realized in 2026.",
+   "note": "Treats tariff shock as one-off, to be looked through."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "the FOMC decided to initiate reserve management purchases to maintain an ample level of reserves.",
+   "note": "Supports reserve management purchases to keep reserves ample."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I expect the unemployment rate to rise to around 4-1/2 percent at the end of this year",
+   "note": "Forecasts unemployment rising, reflecting labor softness."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

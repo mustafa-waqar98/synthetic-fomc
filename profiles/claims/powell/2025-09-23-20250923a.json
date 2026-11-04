@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2025-09-23",
+ "source": "corpus/speeches/powell/20250923a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "At the same time, inflation has risen recently and remains somewhat elevated.",
+   "note": "Inflation is elevated and rising, a moderate concern"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "We will make sure that this one-time increase in prices does not become an ongoing inflation problem.",
+   "note": "Committed to preventing tariff effects from becoming persistent inflation"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "In this less dynamic and somewhat softer labor market, the downside risks to employment have risen.",
+   "note": "Growing concern about employment downside risks"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "A reasonable base case is that the tariff-related effects on inflation will be relatively short lived\u2014a one-time shift in the price level.",
+   "note": "Treats tariff price effects as a largely one-time level shift"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "lowering the target range for the federal funds rate by 25 basis points to 4 to 4-1/4 percent.",
+   "note": "Supported a cut to move policy toward neutral"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "This policy stance, which I see as still modestly restrictive, leaves us well positioned to respond to potential economic developments.",
+   "note": "Views policy as modestly restrictive, not yet neutral"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "Our policy is not on a preset course.",
+   "note": "Rejects a preset path, favoring data-dependent decisions"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Near-term risks to inflation are tilted to the upside and risks to employment to the downside\u2014a challenging situation.",
+   "note": "Describes a two-sided risk balance with no easy path"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

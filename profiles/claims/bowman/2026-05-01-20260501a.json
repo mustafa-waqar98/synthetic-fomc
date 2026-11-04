@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2026-05-01",
+ "source": "corpus/speeches/bowman/20260501a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Innovation is a necessary component of financial services, and supervisory guidance should not be a barrier for banks to engage with new and evolving tools and technologies.",
+   "note": "Favors a pro-innovation supervisory stance; guidance should not impede AI adoption."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Over time, supervisors expanded the scope of the previous guidance beyond its original purpose to apply it in unintended ways.",
+   "note": "Criticizes past supervisory overreach; supports narrowing model risk guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Over the past year, the Federal Reserve has been working to shift our supervisory focus to identifying and remediating material financial risk.",
+   "note": "Supervision should prioritize material risks that could lead to bank failure."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But on the other hand, if used maliciously it could be deployed to identify and exploit weaknesses.",
+   "note": "Sees real cyber risk from AI models like Mythos if misused."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Supervisors must take a balanced approach to new and emerging risks and the expected benefits while preserving the safety of the financial system.",
+   "note": "Calls for weighing AI benefits against risks rather than restricting it."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

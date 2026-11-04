@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2026-07-07",
+ "source": "corpus/speeches/bowman/20260707a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the report, we emphasized that lower-risk uses of AI should receive a lighter supervisory and regulatory touch.",
+   "note": "Supervisory view: proportional, lighter oversight for lower-risk AI uses; not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "What works or is a consideration for larger institutions using AI in complex applications is not appropriate for smaller institutions with less complex AI uses.",
+   "note": "Favors proportionality in AI supervision by institution size and complexity."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "our focus is on promoting innovation at financial institutions of all sizes, not just the largest ones.",
+   "note": "Priority on supporting innovation in AI adoption across institution sizes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I encourage you to identify areas where the sound practices may be too prescriptive or where they fail to adequately account for differences in institutional size, complexity, and risk profile.",
+   "note": "Wants less prescriptive AI practices; signals deregulatory leaning in supervision."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

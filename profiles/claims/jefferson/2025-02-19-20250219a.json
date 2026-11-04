@@ -1,0 +1,51 @@
+{
+ "member": "jefferson",
+ "date": "2025-02-19",
+ "source": "corpus/speeches/jefferson/20250219a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has come down a great deal over the past two and a half years but remains somewhat elevated relative to our 2 percent target.",
+   "note": "Inflation still somewhat elevated; moderate concern, not alarm"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I see the labor market as being in a solid position, with job creation steady and the unemployment rate at 4 percent in January.",
+   "note": "Sees labor market as solid, not a worry"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "While a cumulative cut in the policy rate by 100 basis points last year has brought the stance of monetary policy closer to a neutral setting, monetary policy continues to be restrictive.",
+   "note": "Views policy as still restrictive, though nearing neutral"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I believe that, with a strong economy and a solid labor market, we can take our time to assess the incoming data to make any further adjustments to our policy rate.",
+   "note": "Patient, data-dependent stance; no clear directional bias"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "we can take our time to assess the incoming data to make any further adjustments to our policy rate.",
+   "note": "Emphasizes assessing incoming data over explicit guidance"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I expect the path of inflation to continue to be bumpy.",
+   "note": "Expects bumpy disinflation path; mild concern"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That said, some households may have a difficult time weathering unexpected costs or economic shocks.",
+   "note": "Concern about stretched low- and middle-income household balance sheets"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

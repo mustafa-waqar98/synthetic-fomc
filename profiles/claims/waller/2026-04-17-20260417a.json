@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2026-04-17",
+ "source": "corpus/speeches/waller/20260417a.txt",
+ "claims": [
+  {
+   "dimension": "supply_shock_response",
+   "stance": 2,
+   "quote": "While intellectually it makes sense to look through each shock, with a sequence of shocks, policymakers need to be more vigilant.",
+   "note": "Wary of repeated shocks; would abandon look-through once shocks stack up"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Learning from that experience, I will be cautious when faced with a sequence of transitory shocks.",
+   "note": "Explicitly cautious on inflation risk from stacked price shocks"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Nevertheless, I want to explain why I continue to see weakness in the labor market that leaves it vulnerable, starting with data showing low numbers of both hires and people losing their jobs.",
+   "note": "Sees labor market as weak and vulnerable despite steady unemployment"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "to me, the oil futures prices I cited and securities markets in general seem to be undervaluing the risk that the conflict continues, the Strait remains closed, and disruptions to production and shipping keep energy prices high, which I consider a very possible scenario.",
+   "note": "Believes prolonged energy shock is more likely than markets price"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I will be particularly attentive to indications that this latest price shock, on top of the effects from tariffs, has moved up inflation expectations.",
+   "note": "Watching expectations closely as key trigger for tighter policy"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "leaving me cautious about rate cuts now and more inclined toward cuts to support the labor market later this year when the outlook is more steady.",
+   "note": "Holds for now in a benign scenario, leaning toward cuts later"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "that may mean maintaining the policy rate at the current target range if the risks to inflation outweigh those to the labor market.",
+   "note": "In adverse scenario, would hold rates steady given inflation risks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the number of new jobs needed to reflect a healthy labor market and keep the unemployment rate steady. In previous years, this number ranged between 50,000 and 150,000 per month, but with no growth in the labor force, it is now likely close to zero.",
+   "note": "Argues weak payroll gains are less alarming given low labor force growth"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,57 @@
+{
+ "member": "paulson",
+ "date": "2026-03-27",
+ "source": "corpus/bank/paulson/2026-03-27-260327-macroeconomics-and-monetary-policy-conference.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has been above our 2-percent target for six years.",
+   "note": "Persistent overshoot is a clear concern, though she stops short of a forceful call"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "While we've made significant progress, inflation is still 2.8 percent, not 2 percent.",
+   "note": "Acknowledges progress but inflation remains well above target"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "But if inflation is above 2 percent and has been for some time, I would be more cautious.",
+   "note": "With inflation above target, leans against easing and toward caution on overheating"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "For example, I see no signs that the labor market is contributing to inflation today.",
+   "note": "Labor market seen as not overheating, so no strong labor-driven worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "And, of course, the conflict in the Middle East has created new risks to both inflation and growth.",
+   "note": "Treats the geopolitical shock as a real risk to inflation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Long-term inflation expectations are consistent with 2 percent, but they may also be a little more fragile.",
+   "note": "Expectations anchored but vulnerable, arguing against complacency"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My current estimate of longer-run R* is close to the SEP median of 3.1 percent.",
+   "note": "Personal neutral-rate estimate near the median, not an extreme view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "monetary policy credibility is valuable not just for fighting inflation but also for allowing economic growth to flourish.",
+   "note": "Stresses that inflation-fighting credibility is central to policy flexibility"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

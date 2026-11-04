@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2026-05-29",
+ "source": "corpus/speeches/bowman/20260529a.txt",
+ "claims": [
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "It is appropriate to look through temporarily elevated inflation readings largely due to higher energy prices, provided that we remain credible in our commitment to achieve our inflation goal and one-off tariff effects wane, as I expect.",
+   "note": "Would look through energy-driven inflation if credibility holds and tariff effects fade."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "Reacting to temporarily elevated energy price inflation would add unwarranted policy restraint, weighing unnecessarily on economic activity and labor market conditions.",
+   "note": "Opposes responding to temporary energy price spikes with tighter policy."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "For now, our moderately restrictive policy stance is intended to help maintain stable labor market conditions while allowing inflation to resume its downward trend toward 2 percent once the effects of tariffs and oil prices dissipate.",
+   "note": "Sees current policy as moderately restrictive, not too tight."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "While the labor market appears to have become more stable in recent months, there are still signs of fragility.",
+   "note": "Labor market stabilizing but still fragile; some concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Progress on lowering inflation appears to have stalled, with measures of PCE inflation moving up recently.",
+   "note": "Concerned headline and core inflation have stopped falling."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "In particular, the more persistent higher oil prices are\u2014or if we start to see broader effects of higher energy prices on PCE inflation\u2014the more likely I will consider shifting my approach to thinking about the balance of risks.",
+   "note": "Holding now; would consider a hawkish shift if oil effects persist."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I appreciated and supported keeping the language from the March post-meeting statement about additional policy rate adjustments.",
+   "note": "Supports retaining explicit forward guidance on future rate adjustments."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "With economic growth slowing, the unemployment rate continuing to rise, signs of a less dynamic labor market becoming clear, and inflation, excluding tariff effects, descending toward 2 percent, I preferred to begin the process of moving the policy stance from restrictive toward neutral.",
+   "note": "Past dissent favoring a cut when labor market weakened."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

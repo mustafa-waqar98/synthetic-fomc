@@ -1,0 +1,160 @@
+{
+ "member": "warsh",
+ "asof": "2026-10-28",
+ "n_claims": 40,
+ "dimensions": {
+  "inflation_concern": {
+   "score": 2.0,
+   "n": 6,
+   "recent": 2.0,
+   "quotes": [
+    {
+     "quote": "The plain fact is that inflation is too high and has been for too long.",
+     "date": "2026-09-16",
+     "stance": 2
+    },
+    {
+     "quote": "Inflation is the problem.",
+     "date": "2026-09-16",
+     "stance": 2
+    },
+    {
+     "quote": "But on the price-stability side of our mandate, the numbers are more concerning. The Fed's preferred measure of inflation, the 12-month change in the PCE price index, stands at 3.7 percent, while the six-month change is 4.1 percent.",
+     "date": "2026-08-28",
+     "stance": 2
+    }
+   ]
+  },
+  "labor_concern": {
+   "score": -1.57,
+   "n": 4,
+   "recent": -2.0,
+   "quotes": [
+    {
+     "quote": "So the labor side of the Fed\u2019s congressional remit is in good shape.",
+     "date": "2026-09-16",
+     "stance": -2
+    },
+    {
+     "quote": "Labor markets are quite stable.",
+     "date": "2026-08-28",
+     "stance": -2
+    },
+    {
+     "quote": "I\u2019ve been talking mostly about price stability because we\u2019re doing pretty well, collectively, as a country\u2014as policymakers\u2014on the full-employment side.",
+     "date": "2026-07-29",
+     "stance": -1
+    }
+   ]
+  },
+  "supply_shock_response": {
+   "score": 0.61,
+   "n": 4,
+   "recent": 1.0,
+   "quotes": [
+    {
+     "quote": "what we can do, and will do, is ensure that any change in relative prices don\u2019t broaden out, don\u2019t have second- and third-order effects in the economy.",
+     "date": "2026-09-16",
+     "stance": 1
+    },
+    {
+     "quote": "The recent rise in overall commodity prices also bears watching. What we need to judge is whether trends indicate upside inflation risks.",
+     "date": "2026-08-28",
+     "stance": 1
+    },
+    {
+     "quote": "We take these shocks seriously.",
+     "date": "2026-07-29",
+     "stance": 1
+    }
+   ]
+  },
+  "policy_bias": {
+   "score": 1.06,
+   "n": 4,
+   "recent": 1.5,
+   "quotes": [
+    {
+     "quote": "Today\u2019s policy action will support a timelier return to the Committee\u2019s 2 percent goal.",
+     "date": "2026-09-16",
+     "stance": 2
+    },
+    {
+     "quote": "Here is my standard: We must be confident that underlying inflation is moving to our objective, clearly and at sufficient speed. Otherwise, we have work to do.",
+     "date": "2026-08-28",
+     "stance": 1
+    },
+    {
+     "quote": "If inflation continues to be elevated through the forecast period, interest rates could well be part of that solution.",
+     "date": "2026-07-29",
+     "stance": 1
+    }
+   ]
+  },
+  "policy_restrictiveness": {
+   "score": -1.12,
+   "n": 5,
+   "recent": -1.5,
+   "quotes": [
+    {
+     "quote": "I would be hard pressed to describe broad financial conditions as restrictive.",
+     "date": "2026-08-28",
+     "stance": -2
+    },
+    {
+     "quote": "Credit and loan markets are showing few signs of policy restraint.",
+     "date": "2026-08-28",
+     "stance": -2
+    },
+    {
+     "quote": "And, as I said at the policy symposium in Jackson Hole, I would be hard pressed to describe broad financial conditions as restrictive.",
+     "date": "2026-09-16",
+     "stance": -1
+    }
+   ]
+  },
+  "guidance_preference": {
+   "score": -1.72,
+   "n": 6,
+   "recent": -2.0,
+   "quotes": [
+    {
+     "quote": "I\u2019m not in the forward guidance business.",
+     "date": "2026-09-16",
+     "stance": -2
+    },
+    {
+     "quote": "Data point dependence is a dangerous preoccupation.",
+     "date": "2026-09-16",
+     "stance": -2
+    },
+    {
+     "quote": "But, as with other legacies of crises past, I believe that the practice has overstayed its welcome.",
+     "date": "2026-08-28",
+     "stance": -2
+    }
+   ]
+  },
+  "balance_sheet": {
+   "score": -1.0,
+   "n": 2,
+   "recent": -1.0,
+   "quotes": [
+    {
+     "quote": "Unconventional policies to spur economic activity may suit genuine crises but should otherwise be used sparingly, if at all.",
+     "date": "2026-08-28",
+     "stance": -1
+    },
+    {
+     "quote": "how much accommodation are we getting from the balance sheet?",
+     "date": "2026-07-29",
+     "stance": -1
+    }
+   ]
+  }
+ },
+ "votes": {
+  "meetings": 3,
+  "dissents": []
+ }
+}

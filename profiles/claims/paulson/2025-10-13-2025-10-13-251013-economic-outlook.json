@@ -1,0 +1,63 @@
+{
+ "member": "paulson",
+ "date": "2025-10-13",
+ "source": "corpus/bank/paulson/2025-10-13-251013-economic-outlook.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "But it\u2019s critical to finish the job and return inflation all the way to 2 percent.",
+   "note": "Inflation still above target; wants it fully brought down, but not alarmed."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "And, given this base case, monetary policy should look through tariff effects on prices.",
+   "note": "Favors looking through tariff price effects, while watching spillovers."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "So long as inflation expectations are anchored, increases in prices due to supply effects do not turn into an inflation problem.",
+   "note": "Believes anchored expectations keep supply-driven price rises from becoming inflation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Second, labor market risks do appear to be increasing \u2014 not outrageously, but noticeably. And momentum seems to be going in the wrong direction.",
+   "note": "Sees labor risks rising, though not dramatically."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Over the rest of this year, I view easing along the lines of the median Summary of Economic Projections (SEP) policy path as appropriate.",
+   "note": "Supports further rate cuts this year along the SEP median path."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "With the federal funds rate currently at 4 to 4-and-a-quarter percent, I see policy as modestly restrictive now.",
+   "note": "Views policy as modestly restrictive, not strongly so."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Given my views on tariffs and inflation, monetary policy should be focused on balancing risks to maximum employment and price stability which means moving policy towards a more neutral stance.",
+   "note": "Wants policy moved toward neutral, reducing restrictiveness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My short answer to these questions is: I don\u2019t know, and because I don\u2019t know, we should proceed cautiously.",
+   "note": "Uncertain about neutral rate; favors gradual, cautious adjustment in 2026."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "So, what is driving spending growth among higher income consumers? The top 20 percent of households by income own over 85 percent of corporate equity",
+   "note": "Flags narrow growth base tied to stock market and high-income spending."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

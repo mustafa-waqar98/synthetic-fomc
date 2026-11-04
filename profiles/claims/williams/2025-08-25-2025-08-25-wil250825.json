@@ -1,0 +1,45 @@
+{
+ "member": "williams",
+ "date": "2025-08-25",
+ "source": "corpus/bank/williams/2025-08-25-wil250825.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": null,
+   "quote": "A low r-star implies the economy can encounter more frequent and longer periods when monetary policy is constrained by the effective lower bound on nominal interest rates",
+   "note": "Explains low r-star raises lower-bound risk; no direct stance on current policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the era of low r-star appears far from over.",
+   "note": "Believes r-star remains low, implying structurally lower neutral rate."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Based on this evidence, the era of low r-star appears far from over.",
+   "note": "Views the neutral rate as persistently low, favoring lower policy rate settings over time."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": null,
+   "quote": "policymakers are well advised to avoid placing too great confidence in precise estimates of the stars in making real-world assessments and decisions.",
+   "note": "Advises humility about r-star; no stance on current stance of policy."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "there is value for central banks in communicating policymakers' beliefs about the neutral interest rate",
+   "note": "Favors transparency about policymakers' neutral-rate views."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "approaches that don't rely as much on estimates of starred variables and instead \"follow the data\" perform well when uncertainty is very high.",
+   "note": "Prefers data-driven difference or hybrid rules under high uncertainty."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

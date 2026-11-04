@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2026-01-16",
+ "source": "corpus/speeches/bowman/20260116a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "All of these indicators point to growing labor market fragility, and this configuration of the labor market raises the risk that conditions could deteriorate further if demand does not strengthen.",
+   "note": "Sees labor market fragility as the main current risk."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Absent a clear and sustained improvement in labor market conditions, we should remain ready to adjust policy to bring it closer to neutral.",
+   "note": "Leans toward further rate cuts absent labor improvement."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I see policy as moderately restrictive.",
+   "note": "Views current policy as still somewhat tight."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I am also increasingly confident that inflation will come down toward 2 percent as tariff effects on goods inflation continue to wane in coming months.",
+   "note": "Confident inflation is falling; not seeking forceful tightening."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "While the risks merit close monitoring, I currently view them as less likely to materialize in a sustained way.",
+   "note": "Tends to look through trade and oil-related inflation risks."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "my view is that we should continue to focus on risks to our employment mandate and preemptively stabilize and support labor market conditions.",
+   "note": "Prioritizes preemptive support for employment over inflation."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "monetary policy is not on a preset course.",
+   "note": "Prefers data-dependent decisions over a fixed policy path."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "Continued softness in hiring, combined with already low hiring rates, means that even a small decline in demand could translate into a larger increase in unemployment.",
+   "note": "Sees asymmetric downside risk to employment."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,45 @@
+{
+ "member": "logan",
+ "date": "2025-08-25",
+ "source": "corpus/bank/logan/2025-08-25-lkl250825.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "In my view, it is preferable to aim in the long run to meet the long-run demand.",
+   "note": "Favors returning reserves toward long-run demand, i.e., continued normalization."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "That tells me we have more room to reduce reserves.",
+   "note": "Repo rates below IORB signal room to keep shrinking reserves."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "So, I believe bringing reserves down gradually, while also making our ceiling tools available and encouraging market participants to use them when they are economically attractive, will be an effective strategy in the United States.",
+   "note": "Explicitly backs a gradual glide path to lower reserves in the U.S."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "instead of the balance sheet expansion being a temporary response to economic or financial stress, it will become permanent.",
+   "note": "Warns against permanent balance sheet expansion; supports normalization."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it would be worthwhile to consider further steps, such as increasing or removing limits on the SRF\u2019s size or centrally clearing those transactions.",
+   "note": "Favors strengthening standing repo facility to support rate control."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "a simple and easily communicated one would be for the Fed, in the long run, to simply make its asset purchases proportional to Treasury issuance.",
+   "note": "Prefers long-run asset purchases proportional to Treasury issuance; Treasury owns maturity choice."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

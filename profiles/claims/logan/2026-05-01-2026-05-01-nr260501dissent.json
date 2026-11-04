@@ -1,0 +1,45 @@
+{
+ "member": "logan",
+ "date": "2026-05-01",
+ "source": "corpus/bank/logan/2026-05-01-nr260501dissent.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Even before recent increases in the prices of energy and other commodities, those measures had been running meaningfully above 2 percent, leaving doubts about how long it will take inflation to return to target.",
+   "note": "Core-type inflation was well above target even before the energy price rise"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I am increasingly concerned about how long it will take inflation to return all the way to the FOMC\u2019s 2 percent target.",
+   "note": "Growing worry about the time needed to return to 2 percent"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "At the same time, the labor market has been stable, with low unemployment and payroll job gains keeping pace with labor force growth.",
+   "note": "Sees labor market as stable, not a current worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "The conflict in the Middle East raises the prospect of prolonged or repeated supply disruptions that could create further inflationary pressures.",
+   "note": "Concerned that repeated supply shocks could add to inflation"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I believed the FOMC should not give forward guidance implying a bias toward rate cuts at this time.",
+   "note": "Opposes a cut bias, leaning toward a hawkish stance"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "When the FOMC gives forward guidance, it is important for that guidance to reflect the policy outlook.",
+   "note": "Values forward guidance when it matches the policy outlook"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

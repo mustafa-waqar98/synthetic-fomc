@@ -1,0 +1,33 @@
+{
+ "member": "jefferson",
+ "date": "2025-02-21",
+ "source": "corpus/speeches/jefferson/20250221a.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Relatedly, by conveying aspects of the Fed's reaction function, communications can help inform investors' views about the likely future path of monetary policy in a way that helps achieve the Fed's monetary policy objectives.",
+   "note": "Sees value in conveying reaction function and likely policy path to markets."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "A corollary to that insight is that policymakers should communicate as clearly as possible to avoid increasing uncertainty.",
+   "note": "Favors clear communication to reduce uncertainty, a mild pro-guidance stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Automatic textual analysis should not be regarded as superseding other analysis of the historical record on monetary policy.",
+   "note": "Cautions against overreliance on automated text tools versus traditional analysis."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "For now, I do not think artificial intelligence is changing the way policymakers communicate, but research shows that it has affected how quickly information about policy is incorporated into asset prices.",
+   "note": "Believes AI has changed market speed of reaction, not policymakers' own communication."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,93 @@
+{
+ "member": "warsh",
+ "date": "2026-07-29",
+ "source": "corpus/pressconf/2026-07-29.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation remains elevated relative to the Committee\u2019s 2 percent goal.",
+   "note": "Inflation is clearly above target and a central concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "You\u2019ve heard this before, but we will deliver price stability.",
+   "note": "Strong commitment to returning inflation to 2 percent."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If inflation continues to be elevated through the forecast period, interest rates could well be part of that solution.",
+   "note": "Conditional openness to rate hikes if inflation persists."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "We take these shocks seriously.",
+   "note": "Rejects looking through shocks; wants to assess their broadening effects."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I\u2019ve been talking mostly about price stability because we\u2019re doing pretty well, collectively, as a country\u2014as policymakers\u2014on the full-employment side.",
+   "note": "Sees labor market as doing well, not the main worry."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "It\u2019s steering clear of forecasting, a choice we consider especially prudent at these uncertain times.",
+   "note": "Favors minimal forward guidance and avoids previewing decisions."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "how much accommodation are we getting from the balance sheet?",
+   "note": "Skeptical that balance sheet provides meaningful accommodation."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Today, as you know, our Committee decided to vote by a 9-to-3 vote to maintain the target range for the federal funds rate at 3\u00bd to 3\u00be percent.",
+   "note": "Held rates steady at this meeting."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": null,
+   "quote": "Nominal and real yields are materially higher across the Treasury curve.",
+   "note": "Notes market tightening, but no clear view on policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I do not believe that price stability and full employment is an either-or proposition.",
+   "note": "Sees the two mandate goals as complementary, not in tradeoff."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "by giving it our own forecast\u2014by providing rolling commentary\u2014I can assure you that we're going to have less information",
+   "note": "Warns that rolling Fed commentary and own forecasts would degrade information; prefers less guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "markets can be a very good source of information\u2014not a determinative source\u2014not a perfect source.",
+   "note": "Treats market prices as useful but non-binding input to policy"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We're not going to be constrained or take verbatim from what the market's doing.",
+   "note": "Rejects mechanically following market pricing"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The judgments we're making will be informed by\u2014but not at all determined by\u2014these outside groups.",
+   "note": "Outside task forces advise but do not decide; FOMC retains decisions"
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

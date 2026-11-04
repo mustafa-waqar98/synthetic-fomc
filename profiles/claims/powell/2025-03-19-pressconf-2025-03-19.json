@@ -1,0 +1,129 @@
+{
+ "member": "powell",
+ "date": "2025-03-19",
+ "source": "corpus/pressconf/2025-03-19.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "today the Federal Open Market Committee decided to leave our policy interest rate unchanged.",
+   "note": "Holds rates steady; no bias toward cutting or hiking at this meeting."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has eased significantly over the past two years but remains somewhat elevated relative to our 2 percent longer-run goal.",
+   "note": "Sees inflation as still above target, moderately concerned."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Inflation has started to move up now, we think partly in response to tariffs, and there may be a delay in further progress over the course of this year.",
+   "note": "Tariff-driven inflation is a real concern, but he is not yet reacting."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "it can be the case that it\u2019s appropriate sometimes to look through inflation if it\u2019s going to go away quickly without action by, by us, if it\u2019s transitory.",
+   "note": "Open to looking through tariff inflation if it proves transitory and expectations stay anchored."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Our current policy stance is well positioned to deal with the risks and uncertainties that we face in pursuing both sides of our dual mandate.",
+   "note": "Views current policy as appropriately positioned, leaning restrictive but not too tight."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "We do not need to be in a hurry to adjust our policy stance, and we are well positioned to wait for greater clarity.",
+   "note": "Patient, wait-and-see stance; no near-term move in either direction."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Policy is not on a preset course.",
+   "note": "Declines to commit to a rate path; leans toward data dependence."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "Consistent with the Committee\u2019s intention to hold primarily Treasury securities in the longer run, we are leaving the cap on agency securities unchanged.",
+   "note": "Continues runoff; slowing it only as a technical step for money market tightness."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We\u2019re either tightening or loosening. So it\u2019s a very challenging situation.",
+   "note": "Acknowledges tension between mandate goals but says no such conflict exists now."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I do think with the arrival of, of the tariff inflation, further progress may be delayed, if the SEP doesn\u2019t really show further downward progress on inflation this year.",
+   "note": "Expects tariff-related delay in disinflation; concern is moderate."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "So I don't see any reason to think that we're looking at, at a replay of the \u201970s or anything like that.",
+   "note": "Does not see a 1970s-style inflation risk; underlying inflation seen in the 2s"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "But when we say expectations are well anchored, we're really looking at, you know, longer term, five year and out, and there's really no story to tell five years and out, either in market based or, or in surveys.",
+   "note": "Long-run expectations seen as well anchored, so limited worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "They tend to bring inflation up at the\u2014in the first instance.",
+   "note": "Tariffs raise inflation initially; treats them as a noted but not dominant shock"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "we are at, you know, we're at a place where we can cut or we\u2014or we can hold what is a clearly a restrictive stance of policy.",
+   "note": "Explicitly describes current policy as clearly restrictive"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I, like, I, I think we're not going to be in any hurry to move.",
+   "note": "Favors holding rates steady while waiting for more clarity"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "So I, I think it's a good labor market, but it's\u2014look, it's something that we monitor carefully.",
+   "note": "Sees labor market as good, not a current worry"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "There's really not meant to be any signal here.",
+   "note": "Downplays signaling from changed risk-balance language"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "we want the\u2014we want the MBS to roll off our balance sheet.",
+   "note": "Strongly wants MBS runoff and a smaller balance sheet"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "We're going to cut it roughly in half.",
+   "note": "Supports slowing QT pace while balance sheet keeps shrinking"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "the real economy, the, the hard data are still in, in reasonably good shape.",
+   "note": "Hard data solid; soft survey weakness not yet affecting activity"
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

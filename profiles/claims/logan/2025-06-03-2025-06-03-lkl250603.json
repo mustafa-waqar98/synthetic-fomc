@@ -1,0 +1,39 @@
+{
+ "member": "logan",
+ "date": "2025-06-03",
+ "source": "corpus/bank/logan/2025-06-03-lkl250603.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "the postpandemic experience provides ample evidence of the potential for inflation to surge far above target",
+   "note": "Stresses demonstrated risk of inflation surging well above target after the pandemic"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "over time, excessive rate cuts would trigger a spiral of inflation.",
+   "note": "Warns that excessive rate cuts would eventually generate an inflation spiral"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In the labor market, I am inclined to pay more attention to increases of employment above the maximum sustainable level, not just shortfalls from that level.",
+   "note": "Focus on employment overshoots suggests labor market not seen as weak"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "it seems more appropriate to me to focus on achieving our inflation target going forward, rather than trying to make up for past shortfalls of inflation.",
+   "note": "Favors returning to the 2% target rather than making up past undershoots"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "the FOMC should consider how our communications can better convey key risks and uncertainties and how monetary policy would respond to them.",
+   "note": "Supports clearer communication of risks and conditional policy responses"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

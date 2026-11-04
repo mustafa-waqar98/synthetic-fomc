@@ -1,0 +1,57 @@
+{
+ "member": "hammack",
+ "date": "2026-03-06",
+ "source": "corpus/bank/hammack/2026-03-06-sp-20260306-on-the-safe-haven-status-of-the-dollar.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Currently, US inflation is too high and has been above our objective for the past five years.",
+   "note": "Explicitly says inflation is too high and persistently above target"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I see inflationary pressures as broad based.",
+   "note": "Views inflation pressures as broad, not confined to tariffs"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "we need to balance elevated inflation against the labor market softening we\u2019ve seen over the last year.",
+   "note": "Sees labor softening as a real concern alongside inflation"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Under my base case, I think policy should be on hold for quite some time as we see evidence that inflation is coming down and the labor market stabilizes further.",
+   "note": "Base case is holding rates for an extended period"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "The fed funds rate is around neutral, which allows us to see how things are going to play out.",
+   "note": "Sees policy rate as roughly neutral, neither tight nor loose"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "But it\u2019s easy to envision other scenarios, as well, so I see two-sided risks to rates.",
+   "note": "Sees risks to rate path in both directions"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Tariffs are only one area of concern for businesses, which also report that rising prices for health insurance and electricity are pushing up costs.",
+   "note": "Tariffs are one of several cost pressures, not dismissed as transitory"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Fed\u2019s independence, along with its accountability to Congress, is critical to maintain the world\u2019s confidence in our commitment to 2 percent inflation.",
+   "note": "Strongly values Fed independence and credibility on inflation"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

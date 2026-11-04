@@ -1,0 +1,27 @@
+{
+ "member": "bowman",
+ "date": "2025-07-15",
+ "source": "corpus/speeches/bowman/20250715a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "the U.S. banking system is well-positioned to bring consumers and small businesses into the financial mainstream by providing access to safe, fair, and responsive financial products and services.",
+   "note": "Supervisory view: banks can expand inclusion while staying safe; no monetary policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "including understanding how our supervisory and regulatory framework either supports or impairs a bank's ability to provide affordable financial services that are consistent with safety and soundness.",
+   "note": "Frames regulation as a possible barrier to affordable services; regulatory, not monetary, priority."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am committed to working together with a wide range of state and federal partners, including law enforcement, to address this issue.",
+   "note": "Priority on payments and check fraud; regulatory focus, not a rate view."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

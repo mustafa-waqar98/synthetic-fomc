@@ -1,0 +1,33 @@
+{
+ "member": "waller",
+ "date": "2025-03-21",
+ "source": "corpus/speeches/waller/20250321a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I supported no change in the federal funds target range but preferred to continue the current pace of decline in securities holdings.",
+   "note": "Supports holding the policy rate unchanged at this meeting."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "But in my view we are not there yet because reserve balances stand at over $3 trillion and this level is abundant.",
+   "note": "Reserves are still abundant, so runoff should continue before slowing."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "I believe that pace continues to be the right one.",
+   "note": "Favors keeping the current pace of balance sheet runoff."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Rather than changing our current pace of balance sheet reduction, the Federal Reserve should rely on those tools and develop a plan for how to respond to short-run strains if they emerge.",
+   "note": "Prefers contingency tools over changing runoff pace for reserve strains."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

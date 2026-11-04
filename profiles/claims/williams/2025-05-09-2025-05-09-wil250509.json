@@ -1,0 +1,51 @@
+{
+ "member": "williams",
+ "date": "2025-05-09",
+ "source": "corpus/bank/williams/2025-05-09-wil250509.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Therefore, robust policies are biased to avoid such regions by responding more strongly to inflation relative to output or unemployment gaps.",
+   "note": "Speaker favors responding more strongly to inflation than to output gaps under uncertainty."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "A critical lesson from this research is the importance of maintaining well-anchored inflation expectations, especially when uncertainty is very high.",
+   "note": "Speaker stresses anchoring inflation expectations as a critical priority under high uncertainty."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "central banks recognize that maintaining price stability is their job: they are the protectors of price stability.",
+   "note": "Speaker emphasizes central banks' primary responsibility for price stability."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "This feedback loop between effective policy actions and communications, well-anchored expectations, and price stability short-circuits so-called second-round effects in wage and price setting that exacerbate and prolong the effects of shocks, as was the case in the 1970s.",
+   "note": "Speaker worries shocks can become persistent via second-round effects absent anchored expectations."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "The second principle is transparency, which provides predictability and clarity, and thereby enhances effectiveness.",
+   "note": "Speaker values clear communication and transparency about strategy and path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In practice, there is a great deal of uncertainty regarding how the public forms expectations.",
+   "note": "Speaker sees expectation formation as a major, underappreciated source of uncertainty."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Fortunately, research has shown that approaches that \u201cfollow the data\u201d and don\u2019t rely as much on estimates of starred variables perform very well when the uncertainty is very high.",
+   "note": "Speaker favors data-following difference rules when star variables are highly uncertain."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

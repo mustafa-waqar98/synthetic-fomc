@@ -1,0 +1,69 @@
+{
+ "member": "williams",
+ "date": "2025-06-24",
+ "source": "corpus/bank/williams/2025-06-24-wil250624.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Maintaining this modestly  restrictive stance of monetary policy is entirely appropriate to achieve our  maximum employment and price stability goals.",
+   "note": "Sees current policy as modestly restrictive and appropriate."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "the FOMC decided at its meeting last week to leave the target range for the federal  funds rate unchanged at 4-1/4 to 4-1/2 percent.",
+   "note": "Supports holding rates steady; no cut or hike signaled."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "measures of underlying  inflation\u2014such as core inflation, which strips away volatile categories like  food and energy\u2014are still somewhat above our 2 percent target.",
+   "note": "Core inflation still somewhat above target, a moderate concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "labor market conditions have remained solid, with the unemployment  rate at a little over 4 percent for the past year.",
+   "note": "Describes labor market as solid, not a major worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "And there are signs that tariffs are affecting specific  categories of goods.",
+   "note": "Notes tariff pass-through to prices; concern about tariff effects."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I anticipate the tariffs enacted this year will boost inflation  to around 3 percent in 2025, and then for inflation to gradually decline to 2  percent over the next two years as the tariff effects fade.",
+   "note": "Expects tariff-driven inflation bump, then gradual return to 2 percent."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I expect the unemployment rate to rise to around 4-1/2 percent by  the end of this year.",
+   "note": "Expects some labor market softening later this year."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Longer-run inflation expectations have remained stable.",
+   "note": "Long-run expectations anchored, reducing need for forceful response."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 0,
+   "quote": "the FOMC continues to reduce its holdings of Treasury securities and agency debt and  agency mortgage-backed securities.",
+   "note": "Describes ongoing balance sheet runoff; no stated preference for size."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "As a policymaker, I have  often said that my decisions are data dependent\u2014but not data-point dependent.",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

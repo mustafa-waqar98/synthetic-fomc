@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2026-01-30",
+ "source": "corpus/speeches/bowman/20260130a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "I do not consider downside risks to the employment side of our mandate to have diminished, and I see several indications that the labor market remains vulnerable.",
+   "note": "Strongly worried about labor market vulnerability, sees downside risks persisting"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "absent a clear and sustained improvement in labor market conditions, we should be ready to adjust policy to bring it closer to neutral.",
+   "note": "Leans toward further rate cuts absent labor improvement"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I continue to see policy as moderately restrictive, and, looking ahead to 2026, my Summary of Economic Projections includes three cuts for this year.",
+   "note": "Views current policy as restrictive and expects multiple cuts"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "I am also confident that inflation will come down toward 2 percent as tariff effects on goods inflation continue to wane in coming months.",
+   "note": "Confident inflation will fall; not alarmed by current levels"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "considering that still-elevated inflation mostly reflects tariff effects on goods prices that I expect will fade this year.",
+   "note": "Looks through tariff-driven inflation as temporary"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "We should also not imply that we expect to maintain the current stance of policy for an extended period of time because it would signal that we are not attentive to the risk that labor market conditions could deteriorate.",
+   "note": "Opposes signaling a long hold; prefers flexible, non-committal guidance"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "we should not rely on these data as a reason to delay policy action if we see a sudden and significant deterioration in labor market conditions.",
+   "note": "Would act quickly on labor deterioration, favoring easing"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I could have voted in favor of continuing to remove policy restraint in order to hedge more against the risk of further labor market deterioration.",
+   "note": "Dovish dissent-leaning; chose to wait only narrowly this meeting"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

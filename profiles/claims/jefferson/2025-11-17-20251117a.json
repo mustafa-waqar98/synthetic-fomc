@@ -1,0 +1,51 @@
+{
+ "member": "jefferson",
+ "date": "2025-11-17",
+ "source": "corpus/speeches/jefferson/20251117a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "The evolving balance of risks underscores the need to proceed slowly as we approach the neutral rate.",
+   "note": "Supports the recent cut but signals gradual further easing near neutral."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The current policy stance is still somewhat restrictive, but we have moved it closer to its neutral level that neither restricts nor stimulates the economy.",
+   "note": "Views policy as still somewhat restrictive, nearing neutral."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I continue to view the risk to my employment forecast as skewed to the downside.",
+   "note": "Sees downside risks to employment as the main concern."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I remain firmly committed to returning inflation to the Fed's 2 percent target.",
+   "note": "Inflation remains above target and is a clear priority, though not alarming."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "A reasonable base case is that tariffs result in a one-time shift in the price level, not an ongoing inflation problem.",
+   "note": "Largely looks through tariff-driven price effects as a one-time level shift."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 0,
+   "quote": "Starting in December, we intend to hold the size of our balance sheet steady for a time as reserve balances continue to decline passively even as other non-reserve liabilities, such as currency, rise.",
+   "note": "Supports ending runoff and holding size steady, no expansion."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "I always take a meeting-by-meeting approach. This is an especially prudent approach at this time.",
+   "note": "Strongly prefers meeting-by-meeting, data-dependent policy with no guidance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

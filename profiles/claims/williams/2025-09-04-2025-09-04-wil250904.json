@@ -1,0 +1,57 @@
+{
+ "member": "williams",
+ "date": "2025-09-04",
+ "source": "corpus/bank/williams/2025-09-04-wil250904.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The Federal Reserve\u2019s monetary policy stance has been modestly restrictive, as seen through the slowing of inflation and wage growth and the gradual cooling of the labor market.",
+   "note": "Sees policy as modestly restrictive, not too tight"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I anticipate it will become appropriate to move interest rates toward a more neutral stance over time.",
+   "note": "Expects gradual easing toward neutral if outlook holds"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "First, the labor market is currently in balance and not adding to inflationary pressures.",
+   "note": "Labor market seen as balanced, not a source of inflation"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "This policy stance is appropriate given that inflation has remained above our 2 percent target while the labor market has been generally consistent with maximum employment.",
+   "note": "Inflation above target is a real but moderate concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Fortunately, I am not seeing signs of amplification or second-round effects of tariffs on broader inflation trends.",
+   "note": "Tariff price effects seen as contained, not spreading"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "On the one hand, we need to keep the labor market in balance to ensure that the effects of tariffs do not spill over into a longer-lasting broad increase in inflation.",
+   "note": "Guards against tariffs becoming persistent inflation"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "The FOMC continues to reduce its holdings of Treasury securities and agency debt and agency mortgage-backed securities, and that process is going very smoothly.",
+   "note": "Supports continued balance sheet runoff"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "my penchant for \u201cdata dependency\u201d has not altered.",
+   "note": "Emphasizes data dependence over explicit forward guidance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

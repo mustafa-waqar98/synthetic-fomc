@@ -1,0 +1,63 @@
+{
+ "member": "hammack",
+ "date": "2026-10-12",
+ "source": "corpus/bank/hammack/2026-10-12-sp-20261012-trimming-the-sails-communicating-my-reaction-fun.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Based on current conditions, forecasts, and risks to the inflation side of our mandate, I believe a restrictive policy stance will be needed for us to reach our destination in a timely fashion.",
+   "note": "Explicitly views inflation as requiring a restrictive stance; strong concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "Considering all the inputs that factor into my reaction function, a restrictive monetary policy stance is appropriate to ensure a timely return to 2 percent inflation.",
+   "note": "Judges current policy stance appropriately restrictive, not too loose."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "Inflation that remains elevated relative to my forecast or the settling in of an inflationary mindset could require pointing the bow of monetary policy rates toward an even higher latitude.",
+   "note": "Conditional leaning toward further hikes if inflation persists."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I can look through one supply shock without changing course. I have a much harder time looking through shocks that arrive one after another.",
+   "note": "Will look through single shocks but responds to repeated shocks."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The risks to our maximum employment mandate may now be leaning toward increased tightness.",
+   "note": "Sees labor market as tight, not a source of concern."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "With the meaningful recent rise in yields, I see financial conditions as neutral rather than holding demand back.",
+   "note": "Financial conditions neutral, so they are not providing extra restraint."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "A reaction function is not forward guidance. Treating the two as interchangeable can turn a well-meaning explanation of logic into the expectations of a promise.",
+   "note": "Rejects forward-guidance-style commitments; favors conditional reaction function."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "I want to draw a sharp line here.",
+   "note": "Favors explaining conditional reaction function over firm commitments."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "When feasible, I generally think it\u2019s preferable to make smaller adjustments, and to do so relatively quickly, rather than to wait and risk needing a larger course correction.",
+   "note": "Prefers prompt, incremental tightening over delay."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

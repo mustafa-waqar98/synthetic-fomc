@@ -1,0 +1,51 @@
+{
+ "member": "cook",
+ "date": "2025-11-20",
+ "source": "corpus/speeches/cook/20251120a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Currently, my impression is that there is an increased likelihood of outsized asset price declines.",
+   "note": "Sees elevated risk of sharp asset price drops, though not a systemic threat"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "However, given the system's overall resilience, I do not see the kinds of weaknesses that played out so painfully in the Great Recession, and, thus, I do not see potential asset price declines as posing risks to the financial system.",
+   "note": "Judges asset price declines unlikely to threaten the financial system"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "I do not assess the current risks from private credit to be a threat to financial stability.",
+   "note": "Downplays current private credit risks, while monitoring closely"
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "I do not currently see the potential for private credit to contribute to an unexpected credit crunch in the same way that the asset-backed commercial paper market did in 2008.",
+   "note": "Sees no near-term private credit credit-crunch channel"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Yet, during episodes of stress, the unwinding of crowded positions in such trades could magnify instability in these markets.",
+   "note": "Flags hedge fund Treasury trades as a stress amplification risk"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Used without careful testing and human oversight, generative AI may create risks that are difficult to monitor or mitigate.",
+   "note": "Cautious view on unsupervised generative AI trading risks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Federal Reserve promotes financial stability in order to support the achievement of its dual mandate of promoting maximum employment and price stability.",
+   "note": "Frames financial stability as in service of the dual mandate"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

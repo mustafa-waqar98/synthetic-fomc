@@ -1,0 +1,33 @@
+{
+ "member": "barr",
+ "date": "2026-03-31",
+ "source": "corpus/speeches/barr/20260331a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A second key area of concern is financial stability.",
+   "note": "Stablecoin financial stability is a stated core concern, not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Stablecoins will be stable only if they can be reliably and promptly redeemed at par in a wide range of conditions, including during stress in the market",
+   "note": "Views stablecoin stability as depending on redemption at par under stress."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "stablecoin issuers have an incentive to maximize the return on their reserve assets by extending the risk spectrum as far out as possible.",
+   "note": "Sees issuer incentives as a run risk; supports tight reserve asset rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Tight control over reserve assets, coupled with supervision, capital and liquidity requirements, and other measures, could enhance the stability of stablecoins and make them more viable payment instruments.",
+   "note": "Favors strict reserve, capital and liquidity rules for stablecoins."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2026-07-14",
+ "source": "corpus/speeches/bowman/20260714a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Our job is to set clear expectations, be transparent, and not micromanage individual business decisions.",
+   "note": "Favors light-touch supervision that avoids micromanaging bank decisions."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "When we create unnecessary complexity or prescriptive requirements, we risk limiting the very innovation that can expand access.",
+   "note": "Opposes prescriptive regulation, sees it as limiting innovation and access."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "It is also important that lower-risk uses of AI receive an appropriately calibrated supervisory and regulatory touch.",
+   "note": "Wants proportionate, lighter oversight for lower-risk AI uses."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "Financial institutions should leverage their existing risk-management frameworks, adding appropriate enhancements and controls tailored to the specific risks that each AI application presents.",
+   "note": "Prefers building on existing risk frameworks rather than new rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Of course, we also know that using AI in this context\u2014in a way that has more direct impact on credit decisions affecting individual customers\u2014presents more substantial legal compliance challenges than other AI use cases.",
+   "note": "Acknowledges greater compliance risk in credit-decision AI uses."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

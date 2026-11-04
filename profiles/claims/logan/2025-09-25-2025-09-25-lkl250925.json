@@ -1,0 +1,39 @@
+{
+ "member": "logan",
+ "date": "2025-09-25",
+ "source": "corpus/bank/logan/2025-09-25-lkl250925.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": -2,
+   "quote": "As I\u2019ve said before, the Fed is supplying too many reserves and must bring them down to an efficient level.",
+   "note": "Wants reserves, and so the balance sheet, reduced to an efficient level."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The tri-party general collateral rate (TGCR) is cleaner, and I think it would currently offer the best target.",
+   "note": "Prefers switching the operating target from fed funds to TGCR."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The shift in private activity toward secured markets makes it very likely, in my view, that the target rate will eventually need to change.",
+   "note": "Expects the operating target to change eventually; fed funds is outdated."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The FOMC should take that risk off the table.",
+   "note": "Urges proactive action to remove fed funds transmission-breakdown risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It would be perfectly fine, in my view, for TGCR to move up and down from day to day, much as it has for many years.",
+   "note": "Tolerates modest daily volatility in the target rate rather than pinpoint control."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,87 @@
+{
+ "member": "powell",
+ "date": "2026-01-28",
+ "source": "corpus/pressconf/2026-01-28.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has eased significantly from its highs in mid-2022 but remains somewhat elevated relative to our 2 percent longer-run goal.",
+   "note": "Inflation still somewhat elevated, but clearly easing; moderate concern"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "it's hard to look at the incoming data and say that policy's significantly restrictive at this time.",
+   "note": "Sees policy as near neutral, not significantly restrictive"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "but we do think we're well positioned after those three cuts to let the data speak to us.",
+   "note": "Supports holding rates steady for now"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "it isn't anybody\u2019s base case right now\u2014anybody\u2019s base case\u2014that the next move will be a rate hike.",
+   "note": "Sees a hike as unlikely; further cuts more plausible than hikes"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "We do think tariffs are likely to move through and be a one-time price increase.",
+   "note": "Looks through tariff-driven goods inflation as temporary"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "labor demand has clearly softened as well.",
+   "note": "Concerned about labor demand weakness alongside falling supply"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The U.S. federal budget deficit is uncontroversially on an unsustainable path.",
+   "note": "Views fiscal path as unsustainable; not a policy vote factor"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Most measures of longer-term expectations remain consistent with our 2 percent inflation goal.",
+   "note": "Long-run inflation expectations seen as well anchored"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "which is one of the reasons why we need to keep our eye on inflation and not declare victory prematurely",
+   "note": "Wants vigilance on inflation; resists declaring victory too soon"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "who, by the way, are pretty strongly committed to passing the rest of it through",
+   "note": "Tariff pass-through to prices is ongoing and being tracked closely"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "If you look\u2014if you look at where inflation expectations are, our credibility is right where it needs to be.",
+   "note": "Sees anchored expectations and credibility as intact"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we\u2019re very clear-eyed about the possibility that this higher productivity may persist, and also that it may not.",
+   "note": "Uncertain whether the productivity boost is persistent"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we don\u2019t get spun up over particular asset price changes, although we do monitor them, of course.",
+   "note": "Does not react strongly to asset price moves"
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

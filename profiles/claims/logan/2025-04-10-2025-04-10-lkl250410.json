@@ -1,0 +1,57 @@
+{
+ "member": "logan",
+ "date": "2025-04-10",
+ "source": "corpus/bank/logan/2025-04-10-lkl250410.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "For now, I believe the stance of monetary policy is well positioned.",
+   "note": "Sees current policy as appropriate; signals a hold for now."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "For now, I believe the stance of monetary policy is well positioned.",
+   "note": "Judges policy neither too tight nor too loose at present."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "it will be important to keep any tariff-related price increases from fostering more persistent inflation.",
+   "note": "Concerned tariff price effects could become persistent inflation."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "A sustained burst of inflation could lead households and businesses to expect further price increases, especially following the persistently elevated inflation in recent years.",
+   "note": "Worried about inflation expectations after recent elevated inflation."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "higher-than-expected tariffs would very likely raise both unemployment and inflation.",
+   "note": "Expects tariffs to hit both sides of the mandate, not to be looked through."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "higher-than-expected tariffs would very likely raise both unemployment and inflation.",
+   "note": "Sees tariff risk raising unemployment, a moderate labor worry."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "History teaches that when higher inflation expectations become entrenched, the road back to price stability is longer, the labor market is weaker and the economic scars are deeper.",
+   "note": "Emphasizes costs of entrenched inflation expectations."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Both of those objectives benefit American families, businesses and communities, and missing on either dimension is costly.",
+   "note": "Treats both dual-mandate goals as equally important."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

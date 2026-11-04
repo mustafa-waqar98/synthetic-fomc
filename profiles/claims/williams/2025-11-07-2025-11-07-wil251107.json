@@ -1,0 +1,33 @@
+{
+ "member": "williams",
+ "date": "2025-11-07",
+ "source": "corpus/bank/williams/2025-11-07-wil251107.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "It will then be time to begin the process of gradual purchases of assets that will maintain an ample level of reserves as the Fed\u2019s other liabilities grow and underlying demand for reserves increases over time.",
+   "note": "Backs gradual reserve management purchases to grow the balance sheet once reserves reach ample."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "Such reserve management purchases will represent the natural next stage of the implementation of the FOMC\u2019s ample reserves strategy and in no way represent a change in the underlying stance of monetary policy.",
+   "note": "Frames purchases as implementation, not a change in policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I expect that it will not be long before we reach ample reserves.",
+   "note": "Expects near-term transition to ample reserves, signaling purchases soon."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I fully expect that the SRF will continue to be actively used in this way and contain upward pressures on money market rates.",
+   "note": "Confident the Standing Repo Facility will keep capping money market rate pressure."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

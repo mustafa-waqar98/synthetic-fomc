@@ -1,0 +1,69 @@
+{
+ "member": "warsh",
+ "date": "2026-09-16",
+ "source": "corpus/pressconf/2026-09-16.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The plain fact is that inflation is too high and has been for too long.",
+   "note": "Strongly worried that inflation is too high and persistent"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is the problem.",
+   "note": "Calls inflation the central problem for policy"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "Today\u2019s policy action will support a timelier return to the Committee\u2019s 2 percent goal.",
+   "note": "Backs the rate hike and wants faster disinflation"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "And, as I said at the policy symposium in Jackson Hole, I would be hard pressed to describe broad financial conditions as restrictive.",
+   "note": "Doubts policy or financial conditions are restrictive enough"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "So we removed a dose of accommodation.",
+   "note": "Sees the hike as only reducing remaining accommodation"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -2,
+   "quote": "So the labor side of the Fed\u2019s congressional remit is in good shape.",
+   "note": "Sees the labor market as strong, not a worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "what we can do, and will do, is ensure that any change in relative prices don\u2019t broaden out, don\u2019t have second- and third-order effects in the economy.",
+   "note": "Will respond to relative price shocks to prevent spillovers"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "I\u2019m not in the forward guidance business.",
+   "note": "Explicitly rejects forward guidance"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "Data point dependence is a dangerous preoccupation.",
+   "note": "Rejects reacting mechanically to individual data releases"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we\u2019re committed to a discipline, not to a decision.",
+   "note": "Commits to a decision framework rather than a preset path"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

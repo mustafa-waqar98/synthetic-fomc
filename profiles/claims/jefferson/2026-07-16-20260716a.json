@@ -1,0 +1,69 @@
+{
+ "member": "jefferson",
+ "date": "2026-07-16",
+ "source": "corpus/speeches/jefferson/20260716a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "inflation has already been above the FOMC's target for some time",
+   "note": "Inflation has run above target for a while, a concern he emphasizes."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I am firmly committed to returning inflation to our 2 percent target, consistent with our dual-mandate objectives of price stability and maximum employment given to us by Congress.",
+   "note": "Firm commitment to bringing inflation back to 2 percent."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "The quick succession of shocks raises the risk that inflation becomes entrenched and inflation expectations become unanchored.",
+   "note": "Worried about shocks unanchoring inflation expectations."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "in a scenario where actual inflation does not start to cool down soon, I believe that it could be appropriate to reconsider our current policy stance to ensure we fulfill our commitment to deliver price stability.",
+   "note": "Conditionally open to tightening if inflation does not cool."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "we must be mindful of employment potentially moving below its maximum sustainable level.",
+   "note": "Sees real risk of labor market weakening, offsetting inflation worries."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the unemployment rate, illustrated in the right panel of figure 3, is near a level that most observers view as consistent with maximum employment.",
+   "note": "Labor market currently near maximum employment."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "I expect the effects on demand to be muted, however, because the U.S. is now a net exporter of oil and U.S. production is less oil intensive than in the past",
+   "note": "Expects limited demand effects from the energy shock, leaning toward looking through it."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "our current policy stance leaves us well positioned to respond to economic developments based on the incoming data, the evolving outlook, and the balance of risks.",
+   "note": "Views current stance as appropriate, neither too tight nor too loose."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If AI indeed raises the neutral rate, then for any given level of the federal funds rate, policy effectively becomes more accommodative.",
+   "note": "Conditional view that higher r* from AI would ease effective policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If, on the one hand, the demand effects from stronger investment and consumption are realized sooner than the supply effects from productivity growth, AI could exert upward pressure on inflation.",
+   "note": "AI effects on inflation depend on timing of demand versus supply effects."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

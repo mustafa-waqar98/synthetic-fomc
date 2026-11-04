@@ -1,0 +1,15 @@
+{
+ "member": "waller",
+ "date": "2025-04-23",
+ "source": "corpus/speeches/waller/20250423a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The \"hard\" data is indispensable for setting monetary policy, but we can't get a full and detailed picture of the economy without the soft data you can provide.",
+   "note": "Speech is procedural; values public input and soft data but gives no policy stance."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

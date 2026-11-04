@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2025-10-21",
+ "source": "corpus/speeches/waller/20251021a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The posture of public institutions, including the Federal Reserve, should be to acknowledge and embrace private-sector innovation that can improve the payment system while preserving its safety and stability",
+   "note": "Favors private-sector-led payments innovation, with the Fed in a supporting role."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This should be done rarely and in limited circumstances where it addresses a specific market need.",
+   "note": "Public-sector platforms should be built only rarely and for specific needs."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Payments innovation moves fast, and the Federal Reserve needs to keep up.",
+   "note": "Supports faster, streamlined account review for lower-risk payments firms."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "To control the size of the accounts and associated impacts on the Fed's balance sheet, the Reserve Banks would not pay interest on balances in a payment account, and balance caps may be imposed.",
+   "note": "Wants payment accounts kept small to limit balance sheet impact."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These accounts would not have daylight overdraft privileges\u2014if the balance hits zero, payments will be rejected.",
+   "note": "Proposed risk controls on the payment account concept."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I want to be clear that this is just a prototype idea to provide some clarity on how things could change.",
+   "note": "Payment account is an early, tentative prototype under study."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

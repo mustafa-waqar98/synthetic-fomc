@@ -1,0 +1,111 @@
+{
+ "member": "powell",
+ "date": "2025-05-07",
+ "source": "corpus/pressconf/2025-05-07.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "So it's an economy that's been resilient and is in good shape, and our policy is sort of modestly or moderately restrictive.",
+   "note": "Sees policy as modestly restrictive, not highly restrictive"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "we think our policy rate is in\u2014is in a good place to stay as we await further clarity on tariffs",
+   "note": "Favors holding rates steady while awaiting tariff clarity"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "We don\u2019t feel like we need to be in a hurry.",
+   "note": "Patient, no urgency to move in either direction"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "It has been above target for four years.",
+   "note": "Concerned that inflation has persistently exceeded target"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Our obligation is to keep longer-term inflation expectations well anchored and to prevent a one-time increase in the price level from becoming an ongoing inflation problem.",
+   "note": "Wary that a tariff price-level shift could turn persistent"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "So people are feeling stress and concern, but unemployment hasn\u2019t gone up.",
+   "note": "Labor market solid despite sentiment weakness"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The costs of waiting to see further are fairly low, we think.",
+   "note": "Believes waiting for data carries low cost"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We may find ourselves in the challenging scenario in which our dual-mandate goals are in tension.",
+   "note": "Acknowledges possible tension between employment and inflation goals"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "There are cases in which it would be appropriate for us to cut rates this year. There are cases in which it wouldn\u2019t, and we just don\u2019t know.",
+   "note": "Open to cuts or holding; no clear directional lean"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "we can afford to be patient as things unfold.  There\u2019s no real cost to our waiting at this point.",
+   "note": "Favors holding rates steady while waiting for clarity"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market is solid.  Inflation is low.",
+   "note": "Sees labor market as solid, not a worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "there should be some increase in inflation.  There should be some increase in unemployment.  Those call for different responses.",
+   "note": "Tariff shock creates conflicting risks requiring care"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "we don\u2019t have, you know, the kind of tools that are good at dealing with supply chain problems.  We don\u2019t have that at all.",
+   "note": "Monetary policy cannot fix supply shocks; implicitly looks through them"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "we don\u2019t see the inflation yet.  We\u2019re, of course, reading the same stories and watching the same data as everybody else.  And, you know, right now, we see inflation, you know, kind of moving sideways at a fairly low level.",
+   "note": "Inflation currently low and stable, not yet a concern"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "as I mentioned, we have our policy in a good place, the economy\u2019s in a good place",
+   "note": "Views current policy stance as appropriate"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "we\u2019re mindful of not trying to make conclusive judgments about what will happen at a time when the\u2014you know, when the facts are changing.",
+   "note": "Reluctant to make firm conclusions; data-dependent caution"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Everyone on the Committee supported waiting.  And so that\u2019s why we\u2019re waiting.",
+   "note": "Committee unanimous in favoring a wait-and-see approach"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

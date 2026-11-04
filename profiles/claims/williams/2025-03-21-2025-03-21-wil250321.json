@@ -1,0 +1,51 @@
+{
+ "member": "williams",
+ "date": "2025-03-21",
+ "source": "corpus/bank/williams/2025-03-21-wil250321.txt",
+ "claims": [
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "The current modestly restrictive stance of monetary policy is entirely appropriate given the solid labor market and inflation still running somewhat above our 2 percent goal.",
+   "note": "Views current policy as modestly restrictive and appropriate."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "has fallen to about 2-1/2 percent, still somewhat above our 2 percent target.",
+   "note": "Inflation still above target, so some concern remains."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "with supply and demand broadly in balance and the labor market no longer a source of inflationary pressure.",
+   "note": "Labor market seen as balanced, not a concern."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "This week\u2019s decision to slow it further is a natural next step to smooth the transition from abundant reserves to a level that is somewhat above ample.",
+   "note": "Supports slowing runoff to keep reserves somewhat above ample."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Importantly, there are no signs of inflation expectations becoming unmoored relative to the pre-pandemic period.",
+   "note": "Reassured that inflation expectations remain anchored."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "It also positions us well to adjust to changing circumstances that affect the achievement of our dual mandate goals.",
+   "note": "Emphasizes flexibility to adjust, no clear directional bias."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Any of these outcomes\u2014or even some others outside these ranges\u2014seem completely plausible to me.",
+   "note": "Sees wide range of economic outcomes as plausible; high uncertainty."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

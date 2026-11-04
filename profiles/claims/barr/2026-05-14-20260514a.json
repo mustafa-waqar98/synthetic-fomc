@@ -1,0 +1,51 @@
+{
+ "member": "barr",
+ "date": "2026-05-14",
+ "source": "corpus/speeches/barr/20260514a.txt",
+ "claims": [
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "I think shrinking the balance sheet is the wrong objective",
+   "note": "Opposes shrinking the balance sheet as a goal; favors keeping it sized to demand."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "Over the many decades since our creation, we typically have grown our balance sheet through gradual purchases of Treasury securities",
+   "note": "Supports gradual balance sheet growth in line with reserve demand."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "making a free good scarce makes little economic sense.",
+   "note": "Rejects returning to a scarce reserves regime."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "if anything, the bank stresses of 2023 suggest that liquidity requirements should go up and not down",
+   "note": "Wants liquidity requirements raised, not lowered, after 2023 stresses."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Some of the most prominent ideas, such as reducing liquidity requirements, would undermine financial stability.",
+   "note": "Strongly opposes reducing bank liquidity requirements."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Functional ceiling tools put the Federal Reserve in a better place to manage through bouts of market stress.",
+   "note": "Values functional standing facilities for managing stress."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "implementing such a program would require frequent and at times very large transactions",
+   "note": "Opposes active TGA sterilization due to heavy market operations."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

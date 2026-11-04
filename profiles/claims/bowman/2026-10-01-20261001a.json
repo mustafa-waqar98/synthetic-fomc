@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2026-10-01",
+ "source": "corpus/speeches/bowman/20261001a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This recalibration was widely acknowledged to be necessary because the eSLR\u2014adopted in 2014\u2014did not function as originally designed.",
+   "note": "Speaker backs the eSLR recalibration as a fix to a flawed rule, not a monetary policy view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This misalignment of incentives drove inefficient capital allocation throughout the financial system, ultimately undermining the very market stability these requirements were designed to protect.",
+   "note": "Speaker judges the pre-reform eSLR as counterproductive to its own goals."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The impact of this recalibration has been encouraging.",
+   "note": "Speaker reports positive early results from the capital rule relief."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We must continuously revisit and modernize our regulations when observations and data reveal frictions or indicate that a rule is no longer functioning as intended.",
+   "note": "Speaker favors ongoing regulatory review and revision based on evidence."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "When evidence shows that a regulation is creating adverse unintended consequences, we have a responsibility to act.",
+   "note": "Speaker commits to acting on regulations that produce unintended harms."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,75 @@
+{
+ "member": "logan",
+ "date": "2026-06-03",
+ "source": "corpus/bank/logan/2026-06-03-lkl260603.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is taking too long to return to the FOMC\u2019s 2 percent target.",
+   "note": "Views inflation as persistently above target, too slow to fall"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "above-target inflation can become entrenched if it persists too long.",
+   "note": "Worried about entrenchment and expectations de-anchoring"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I am increasingly concerned that higher interest rates could be necessary later this year to fully restore price stability",
+   "note": "Favors rate hikes later this year, leaning toward tightening"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "These conditions indicate that monetary policy is not restraining the economy.",
+   "note": "Sees current policy as not restrictive enough"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market appears stable and broadly balanced.",
+   "note": "Labor market seen as stable, not a current worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "A good deal of the excess inflation over the past year has come from temporary factors, such as tariffs and energy price increases. But not all.",
+   "note": "Sees shock effects as largely temporary, though partly persistent"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "But they should not contribute further to inflation, which is the rate of increase in prices.",
+   "note": "Tariff effects on price level stay but should not add to inflation"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The trimmed mean usually sends a reliable signal about where overall inflation will trend. At the moment, however, my staff\u2019s research cautions against putting too much stock in low readings of the trimmed mean.",
+   "note": "Discounts low trimmed-mean readings as technically distorted"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Putting together all these different analyses and ways of looking at the data, inflation appears to be trending toward the mid 2\u2019s\u2014 not all the way back to 2 percent.",
+   "note": "Underlying inflation in mid-2s, above target"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Productivity improvements from AI could eventually reduce inflation. However, the potential size and timing of those gains are uncertain.",
+   "note": "AI productivity gains a possible future disinflationary force, uncertain"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Financial conditions are accommodative. And AI investment continues to boom.",
+   "note": "Sees financial conditions as loose, supporting demand"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

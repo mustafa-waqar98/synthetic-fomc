@@ -1,0 +1,158 @@
+{
+ "member": "hammack",
+ "asof": "2026-10-28",
+ "n_claims": 44,
+ "dimensions": {
+  "inflation_concern": {
+   "score": 2.0,
+   "n": 8,
+   "recent": 2.0,
+   "quotes": [
+    {
+     "quote": "Based on current conditions, forecasts, and risks to the inflation side of our mandate, I believe a restrictive policy stance will be needed for us to reach our destination in a timely fashion.",
+     "date": "2026-10-12",
+     "stance": 2
+    },
+    {
+     "quote": "Inflation is too high and is moving higher. Headline PCE inflation was 3.8 percent in April, well above our 2 percent objective.",
+     "date": "2026-06-02",
+     "stance": 2
+    },
+    {
+     "quote": "Increases in inflation expectations that threaten our goal warrant taking decisive action.",
+     "date": "2026-06-02",
+     "stance": 2
+    }
+   ]
+  },
+  "labor_concern": {
+   "score": -0.61,
+   "n": 5,
+   "recent": -1.0,
+   "quotes": [
+    {
+     "quote": "The risks to our maximum employment mandate may now be leaning toward increased tightness.",
+     "date": "2026-10-12",
+     "stance": -1
+    },
+    {
+     "quote": "In the labor market, the incoming data point to resilience and stability. The unemployment rate was 4.3 percent in April, similar to where it was last summer.",
+     "date": "2026-06-02",
+     "stance": -1
+    },
+    {
+     "quote": "the unemployment rate has been little changed near my estimate of full employment since last summer.",
+     "date": "2026-05-01",
+     "stance": -1
+    }
+   ]
+  },
+  "supply_shock_response": {
+   "score": 1.0,
+   "n": 5,
+   "recent": 1.0,
+   "quotes": [
+    {
+     "quote": "I can look through one supply shock without changing course. I have a much harder time looking through shocks that arrive one after another.",
+     "date": "2026-10-12",
+     "stance": 1
+    },
+    {
+     "quote": "There is a growing risk that inflation could remain elevated if energy costs do not come down quickly and if businesses feel they have no choice other than to raise prices.",
+     "date": "2026-06-02",
+     "stance": 1
+    },
+    {
+     "quote": "rising oil prices present an additional source of inflationary pressure.",
+     "date": "2026-05-01",
+     "stance": 1
+    }
+   ]
+  },
+  "policy_bias": {
+   "score": 1.02,
+   "n": 10,
+   "recent": 2.0,
+   "quotes": [
+    {
+     "quote": "Inflation that remains elevated relative to my forecast or the settling in of an inflationary mindset could require pointing the bow of monetary policy rates toward an even higher latitude.",
+     "date": "2026-10-12",
+     "stance": 2
+    },
+    {
+     "quote": "When feasible, I generally think it\u2019s preferable to make smaller adjustments, and to do so relatively quickly, rather than to wait and risk needing a larger course correction.",
+     "date": "2026-10-12",
+     "stance": 2
+    },
+    {
+     "quote": "But if recent trends continue, it may soon be appropriate to act. Based on the data, I\u2019m more concerned about the growing risks of persistently elevated inflation than the risks to full employment",
+     "date": "2026-06-02",
+     "stance": 1
+    }
+   ]
+  },
+  "policy_restrictiveness": {
+   "score": 0.45,
+   "n": 7,
+   "recent": 1.5,
+   "quotes": [
+    {
+     "quote": "Considering all the inputs that factor into my reaction function, a restrictive monetary policy stance is appropriate to ensure a timely return to 2 percent inflation.",
+     "date": "2026-10-12",
+     "stance": 2
+    },
+    {
+     "quote": "With the meaningful recent rise in yields, I see financial conditions as neutral rather than holding demand back.",
+     "date": "2026-10-12",
+     "stance": 1
+    },
+    {
+     "quote": "And rising inflation means the real federal funds rate has actually declined over the last few months.",
+     "date": "2026-06-02",
+     "stance": -1
+    }
+   ]
+  },
+  "guidance_preference": {
+   "score": 0.1,
+   "n": 6,
+   "recent": 0.0,
+   "quotes": [
+    {
+     "quote": "A reaction function is not forward guidance. Treating the two as interchangeable can turn a well-meaning explanation of logic into the expectations of a promise.",
+     "date": "2026-10-12",
+     "stance": -1
+    },
+    {
+     "quote": "I want to draw a sharp line here.",
+     "date": "2026-10-12",
+     "stance": 1
+    },
+    {
+     "quote": "Because monetary policy affects the economy with a delay, it\u2019s important to be forward-looking when setting interest rates.",
+     "date": "2026-06-02",
+     "stance": 1
+    }
+   ]
+  },
+  "balance_sheet": {
+   "score": null,
+   "n": 0,
+   "recent": null,
+   "quotes": []
+  }
+ },
+ "votes": {
+  "meetings": 6,
+  "dissents": [
+   {
+    "meeting": "2026-04-29",
+    "preferred": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time"
+   },
+   {
+    "meeting": "2026-07-29",
+    "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting"
+   }
+  ]
+ }
+}

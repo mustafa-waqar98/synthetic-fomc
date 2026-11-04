@@ -1,0 +1,174 @@
+{
+ "member": "logan",
+ "asof": "2026-10-28",
+ "n_claims": 161,
+ "dimensions": {
+  "inflation_concern": {
+   "score": 1.55,
+   "n": 30,
+   "recent": 2.0,
+   "quotes": [
+    {
+     "quote": "A half-decade of above-target inflation has badly strained Americans\u2019 budgets. We must restore price stability.",
+     "date": "2026-10-01",
+     "stance": 2
+    },
+    {
+     "quote": "inflation has been too high, for too long, and does not appear to be on track all the way back to 2 percent.",
+     "date": "2026-07-16",
+     "stance": 2
+    },
+    {
+     "quote": "This effect likely makes the trimmed mean lower than the true inflation trend.",
+     "date": "2026-07-16",
+     "stance": 2
+    }
+   ]
+  },
+  "labor_concern": {
+   "score": -0.86,
+   "n": 19,
+   "recent": -1.0,
+   "quotes": [
+    {
+     "quote": "Overall, the labor market is well balanced and perhaps even strengthening a bit.",
+     "date": "2026-07-16",
+     "stance": -2
+    },
+    {
+     "quote": "And the labor market remains well balanced. At 4.1 percent, the unemployment rate is close to most estimates of the lowest sustainable level.",
+     "date": "2026-10-01",
+     "stance": -1
+    },
+    {
+     "quote": "downside risks to employment have faded after drawing focus last year.",
+     "date": "2026-07-16",
+     "stance": -1
+    }
+   ]
+  },
+  "supply_shock_response": {
+   "score": 0.11,
+   "n": 11,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "To see this, it\u2019s necessary to take a longer-term view and look through short-run movements in particular prices.",
+     "date": "2026-07-16",
+     "stance": -1
+    },
+    {
+     "quote": "A good deal of the excess inflation over the past year has come from temporary factors, such as tariffs and energy price increases. But not all.",
+     "date": "2026-06-03",
+     "stance": -1
+    },
+    {
+     "quote": "But they should not contribute further to inflation, which is the rate of increase in prices.",
+     "date": "2026-06-03",
+     "stance": 1
+    }
+   ]
+  },
+  "policy_bias": {
+   "score": 1.32,
+   "n": 16,
+   "recent": 2.0,
+   "quotes": [
+    {
+     "quote": "Doing so will require tighter monetary policy. The FOMC took an important first step at our September meeting by raising the target range for the federal funds rate 25 basis points.",
+     "date": "2026-10-01",
+     "stance": 2
+    },
+    {
+     "quote": "Still, I currently estimate the target range needs to rise an additional 50 basis points or more to appropriately balance the outlook and risks for our dual mandate goals.",
+     "date": "2026-10-01",
+     "stance": 2
+    },
+    {
+     "quote": "So, I currently believe modestly higher interest rates would better balance the outlook and risks for the FOMC\u2019s maximum employment and price stability goals.",
+     "date": "2026-07-16",
+     "stance": 2
+    }
+   ]
+  },
+  "policy_restrictiveness": {
+   "score": -0.65,
+   "n": 13,
+   "recent": 0.0,
+   "quotes": [
+    {
+     "quote": "Strong growth and resilient consumer spending are signs monetary policy is not restrictive.",
+     "date": "2026-10-01",
+     "stance": -2
+    },
+    {
+     "quote": "Without any policy restriction, inflation will likely continue its above-target trend. Policy therefore needs to become restrictive.",
+     "date": "2026-10-01",
+     "stance": 2
+    },
+    {
+     "quote": "The labor, consumption and financial data indicate that monetary policy is not restraining the economy.",
+     "date": "2026-07-16",
+     "stance": -2
+    }
+   ]
+  },
+  "guidance_preference": {
+   "score": 0.04,
+   "n": 6,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "When the FOMC gives forward guidance, it is important for that guidance to reflect the policy outlook.",
+     "date": "2026-05-01",
+     "stance": 1
+    },
+    {
+     "quote": "The remaining risks to employment are ones the FOMC can monitor closely and respond to if they are becoming more likely to materialize, not ones that currently warrant further preemptive action.",
+     "date": "2025-11-21",
+     "stance": -1
+    },
+    {
+     "quote": "The remaining risks to employment are ones we can monitor closely and respond to if they are becoming more likely to materialize, not ones that currently warrant further preemptive action.",
+     "date": "2025-10-31",
+     "stance": -1
+    }
+   ]
+  },
+  "balance_sheet": {
+   "score": -0.48,
+   "n": 12,
+   "recent": null,
+   "quotes": [
+    {
+     "quote": "So, I favor an approach that reduces banks\u2019 need for reserves and shifts the demand curve inward.",
+     "date": "2026-04-02",
+     "stance": -1
+    },
+    {
+     "quote": "I believe shifting the demand curve inward through steps like these holds substantial promise for reducing reserves while maintaining the benefits of the ample reserves framework.",
+     "date": "2026-04-02",
+     "stance": -1
+    },
+    {
+     "quote": "That\u2019s an inefficient use of the Fed\u2019s balance sheet, and one we could do without.",
+     "date": "2026-04-02",
+     "stance": -1
+    }
+   ]
+  }
+ },
+ "votes": {
+  "meetings": 6,
+  "dissents": [
+   {
+    "meeting": "2026-04-29",
+    "preferred": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time"
+   },
+   {
+    "meeting": "2026-07-29",
+    "preferred": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting"
+   }
+  ]
+ }
+}

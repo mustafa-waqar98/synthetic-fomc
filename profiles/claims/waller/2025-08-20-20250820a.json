@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2025-08-20",
+ "source": "corpus/speeches/waller/20250820a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As I have noted, this should be the default model.",
+   "note": "Private sector should lead payments innovation by default, Fed a secondary role."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This should be done only rarely, and in instances where there is a specific market need.",
+   "note": "Sees Fed building payment platforms as a rare exception, not routine."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am a strong believer in the benefits of the free market.",
+   "note": "Stated free-market philosophy underlying views on the Fed's role."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that stablecoins have the potential to maintain and extend the role of the dollar internationally.",
+   "note": "Positive view of stablecoins as supporting dollar's international role."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This was an important step for the payment stablecoin market and could help stablecoins reach their full potential.",
+   "note": "Welcomes the GENIUS Act as enabling stablecoin growth."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "There is nothing to be afraid of when thinking about using smart contracts, tokenization, or distributed ledgers in everyday transactions.",
+   "note": "Strongly supportive of new crypto and distributed-ledger payment technologies."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

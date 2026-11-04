@@ -1,0 +1,63 @@
+{
+ "member": "barr",
+ "date": "2025-11-18",
+ "source": "corpus/speeches/barr/20251118a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Recently announced plans to reduce staffing in the Board's Supervision and Regulation division by 30 percent by the end of 2026 will impair supervisors' ability to act with the speed, force, and agility appropriate to the risks facing individual banks and the financial system.",
+   "note": "Opposes planned 30% cut in Fed supervision staff; sees it as impairing supervision"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Weakening any one of these elements diminishes supervisory effectiveness; taken together, the cumulative impact could be profoundly damaging to banks and destabilizing for the financial system.",
+   "note": "Strongly opposes cumulative weakening of bank supervision"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As I noted in my dissent, I believe these changes reduce incentives for large banks to fix serious management problems.",
+   "note": "Dissented against weakening of large bank rating framework"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that such a move would be misguided and shortsighted.",
+   "note": "Opposes deemphasizing the management component of CAMELS"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This effectively ties examiners hands.",
+   "note": "Opposes proposed limits on enforcement actions and MRAs"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The proposed changes would weaken capital requirements and erode incentives for strong independent risk management.",
+   "note": "Opposes proposed stress test changes as weakening capital requirements"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Severely limiting their use would constrain supervisory insight and weaken the ability of supervisors to address emerging problems.",
+   "note": "Defends horizontal reviews as essential supervisory tool"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Furthermore, I am concerned about an initiative that will allow the banks themselves to decide whether a supervisory finding or requirement imposed by an enforcement action should be lifted.",
+   "note": "Opposes letting banks' internal audit close supervisory findings"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Periods of weakened supervision have often preceded episodes of financial excess and instability.",
+   "note": "Argues weakened supervision historically precedes financial instability"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

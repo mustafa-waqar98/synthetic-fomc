@@ -1,0 +1,39 @@
+{
+ "member": "barr",
+ "date": "2025-07-16",
+ "source": "corpus/speeches/barr/20250716a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Weakening regulation often drives risk-taking and increases bank fragility during the boom, making the ensuing bust more painful.",
+   "note": "Believes regulatory weakening during booms makes busts worse."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "The second lesson is that policymakers should resist the pressure to loosen regulations or to refrain from imposing regulation on new activities during the boom times.",
+   "note": "Opposes deregulation and new-activity exemptions during booms."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "Studying the role that regulatory weakening played in the crisis provides a powerful reminder of the importance of preserving these regulatory gains.",
+   "note": "Strongly favors preserving post-GFC regulatory reforms."
+  },
+  {
+   "dimension": "other",
+   "stance": 0,
+   "quote": "I don't mean to suggest that more regulation is always better or that repealing and reforming regulations isn't sometimes appropriate to remove obsolete rules and relieve unnecessary burden.",
+   "note": "Nuanced: accepts some deregulation to remove obsolete rules."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Third, regulation cannot be static.",
+   "note": "Regulation must keep pace with financial sector evolution; not directly scorable."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

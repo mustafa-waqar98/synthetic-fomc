@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2025-08-09",
+ "source": "corpus/speeches/bowman/20250809a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I see it as appropriate to begin gradually moving our moderately restrictive policy stance toward a neutral setting.",
+   "note": "Dissented in favor of cutting rates now; wants gradual easing toward neutral."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "I think that we should focus on risks to our employment mandate.",
+   "note": "Prioritizes labor market weakness over inflation risks."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "as I gain even greater confidence that tariffs will not present a persistent shock to inflation, I see that upside risks to price stability have diminished.",
+   "note": "Sees inflation risks as diminished, tariff effects one-time."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "it is appropriate to look through temporarily elevated inflation readings and therefore remove some policy restraint to avoid weakening in the labor market.",
+   "note": "Advocates looking through tariff-driven inflation readings."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "I see it as appropriate to begin gradually moving our moderately restrictive policy stance toward a neutral setting.",
+   "note": "Views current policy as moderately restrictive, needing easing."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "the labor market appears to remain near estimates of full employment.",
+   "note": "Describes labor market as near full employment, though fragile."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "I want to reiterate, though, that monetary policy is not on a preset course.",
+   "note": "Rejects preset path; decisions meeting by meeting based on data."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I remain cautious about taking too much signal from data releases",
+   "note": "Expresses skepticism about reliability of monthly labor data."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

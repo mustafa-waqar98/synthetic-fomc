@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2026-09-18",
+ "source": "corpus/speeches/bowman/20260918a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The Board has been keenly aware of these deficiencies for many years but considered them to be a feature, not a bug.",
+   "note": "Criticizes past Board stress test opacity and volatility as previously tolerated"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In finalizing these reforms, we will finally close the book on an opaque and unnecessarily unpredictable framework.",
+   "note": "Strong support for transparency and predictability in the stress test overhaul"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Together, these rules reduce SCB volatility by half without materially changing aggregate levels of required capital.",
+   "note": "Views the averaging and timing rules as cutting volatility without raising capital"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Importantly, the results of these forward-looking tests would not affect capital requirements.",
+   "note": "Separates new forward-looking supervisory tests from capital setting"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, the early identification of that firm's vulnerability to interest rate risk and concentration of uninsured deposits would have made it nearly impossible to defer prompt and decisive action",
+   "note": "Argues proactive supervisory stress testing would have prompted earlier action on SVB"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This work will not replace the judgment of our examiners or the responsibility of banks to manage their own risks",
+   "note": "Emphasizes examiner judgment and bank responsibility alongside new stress tools"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

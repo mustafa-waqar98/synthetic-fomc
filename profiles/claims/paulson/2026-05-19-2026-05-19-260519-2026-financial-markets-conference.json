@@ -1,0 +1,63 @@
+{
+ "member": "paulson",
+ "date": "2026-05-19",
+ "source": "corpus/bank/paulson/2026-05-19-260519-2026-financial-markets-conference.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Let me start with the obvious. Inflation is too high.",
+   "note": "Explicitly states inflation is too high, a clear concern"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "Policy is mildly restrictive and that restrictiveness is helping to keep inflation pressures in check while the labor market remains stable.",
+   "note": "Sees policy as mildly restrictive, appropriately positioned"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I believe monetary policy is currently well-positioned to balance the risks that I've described and to react if the risks become manifest.",
+   "note": "Views current policy as appropriate, implying hold"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Keeping rates steady allows us to assess how the economy is evolving and the risks to both price stability and the labor market.",
+   "note": "Explicitly favors keeping rates steady for now"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "But does the conventional wisdom apply today? To answer this question, I'm assessing whether there are forces in the economy now that could amplify these supply shocks and lead to broader and more lasting inflationary pressures.",
+   "note": "Questions looking through shocks; cautious rather than dismissive"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Taking this altogether, the hard data suggest a labor market that is stable and consistent with full employment.",
+   "note": "Labor market seen as stable, though softer in surveys"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "After five years of elevated inflation and a series of supply shocks, this is a real concern.",
+   "note": "Treats risk of de-anchoring expectations as a real concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Assuming the labor market remains in balance, rate cuts would only become appropriate once we have seen sustained progress on inflation.",
+   "note": "Cuts conditional on sustained inflation progress; leans hawkish"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "The path forward will depend on how economic conditions evolve.",
+   "note": "Emphasizes data dependence over explicit forward guidance"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,105 @@
+{
+ "member": "powell",
+ "date": "2025-09-17",
+ "source": "corpus/pressconf/2025-09-17.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "today the Federal Open Market Committee decided to lower our policy interest rate by \u00bc percentage point.",
+   "note": "Cut rates 25bp, a modest easing step toward neutral"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "over the course of this year, we\u2019ve kept our policy at a restrictive level\u2014and people have different views, but a clearly restrictive level, I would say.",
+   "note": "Views policy as clearly restrictive, now moving toward neutral"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "In this less dynamic and somewhat softer labor market, the downside risks to employment appear to have risen.",
+   "note": "Strong concern about downside employment risks"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Our obligation is to ensure that a one-time increase in the price level does not become an ongoing inflation problem.",
+   "note": "Concerned enough to guard against persistent tariff-driven inflation"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "A reasonable base case is that the effects on inflation will be relatively short lived\u2014a one-time shift in the price level.",
+   "note": "Treats tariff inflation as mostly temporary but acknowledges persistence risk"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "we think it\u2019s appropriate that we begin to shift our policy focus toward a more balanced one.",
+   "note": "Shifting focus toward employment, favoring further easing bias"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "we\u2019re in a meeting-by-meeting situation, and we\u2019re going to be looking at the data.",
+   "note": "Emphasizes meeting-by-meeting, data-dependent decisions over firm guidance"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "We also decided to continue to reduce our securities holdings.",
+   "note": "Continues balance sheet runoff, favoring a smaller balance sheet"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The median participant projects that the appropriate level of the federal funds rate will be 3.6 percent at the end of this year, 3.4 percent at the end of 2026, and 3.1 percent at the end of 2027.",
+   "note": "Median dot path implies further cuts ahead"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "I think that the new data that we\u2019ve had\u2014and it\u2019s not just payrolls, it\u2019s other things as well\u2014suggests that there really is meaningful downside risk.",
+   "note": "Judges labor downside risk a reality, not just a possibility"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "this speedy decline in both supply and demand has certainly gotten everyone\u2019s attention.",
+   "note": "Labor softening is notable, though unemployment still low"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "It\u2019s really the risks that we\u2019re seeing to the labor market that were the focus of today\u2019s decision.",
+   "note": "Justifies the rate cut by labor-market risks, favoring easing"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "So we have to keep our eye on inflation.",
+   "note": "Inflation is a watched risk, but labor is weighted equally"
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": -1,
+   "quote": "we\u2019re cutting the size of our balance sheet quite marginally now.",
+   "note": "Supports continued runoff, though sees effects as minor"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "longer-term inflation expectations, both breakeven in the markets and almost all of the longer-term surveys\u2014Michigan being a bit of an outlier lately\u2014have been just rock solid",
+   "note": "Long-run inflation expectations seen as well anchored"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "So I think right now is a particularly challenging time, even more uncertain than usual.",
+   "note": "Emphasizes high forecast uncertainty and no risk-free policy path"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

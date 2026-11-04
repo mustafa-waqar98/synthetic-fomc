@@ -1,0 +1,27 @@
+{
+ "member": "williams",
+ "date": "2025-03-07",
+ "source": "corpus/bank/williams/2025-03-07-wil250307.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I should emphasize that based on these two metrics, there is no sign of inflation expectations becoming unmoored at any forecast horizon relative to the pre-pandemic period.",
+   "note": "Speaker sees no unmooring of inflation expectations; mild relief, not alarm."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "This is consistent with other evidence indicating long-run inflation expectations have remained well anchored throughout this period.",
+   "note": "Long-run expectations judged well anchored, supporting low concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "First, in all cases, there is a lag of about eight months before the shock affects inflation expectations.",
+   "note": "Expectations respond sluggishly to policy shocks, contrary to forward-looking theory."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

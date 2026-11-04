@@ -1,0 +1,21 @@
+{
+ "member": "powell",
+ "date": "2026-05-31",
+ "source": "corpus/speeches/powell/20260531a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If any administration finds a way to remove Fed officials over policy differences, then future administrations will do so as well.",
+   "note": "Strongly defends Fed independence from removal over policy disagreements; not a policy-rate view."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We do not take into account the fortunes of any political party or politician in making those decisions.",
+   "note": "Says Fed decisions rest only on economic analysis, not political considerations."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

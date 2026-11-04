@@ -1,0 +1,69 @@
+{
+ "member": "kashkari",
+ "date": "2026-05-01",
+ "source": "corpus/bank/kashkari/2026-05-01-why-i-dissented.txt",
+ "claims": [
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "I consider this language a form of forward guidance about the likely direction for monetary policy. Given recent economic and geopolitical developments and the high level of uncertainty about the outlook, I do not believe such forward guidance is appropriate at this time.",
+   "note": "Opposes current cut-leaning forward guidance amid high uncertainty."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Forward guidance is itself an instrument of monetary policy: It can influence financial conditions today, potentially slowing or hastening the achievement of our dual mandate goals.",
+   "note": "Views forward guidance as a policy tool that shifts financial conditions."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Federal funds rate increases, potentially a series of them, could be warranted, even at the risk of further weakness to the labor market.",
+   "note": "Conditional openness to hikes in the adverse scenario."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "With inflation having been elevated for almost six years and counting, I believe the FOMC would have to take very seriously the risk of an unanchoring of long-run inflation expectations.",
+   "note": "Strongly worried about inflation persistence and expectations in adverse case."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Hence, we likely would have to follow through with a strong policy response to vindicate those expectations.",
+   "note": "Would respond forcefully to a large, prolonged oil shock."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 0,
+   "quote": "In such a scenario, I could imagine the optimal monetary policy response to be holding rates where they are for an extended period and then easing only gradually, once the inflation shock has begun fading, having proven to be transitory.",
+   "note": "In benign scenario, would hold then ease gradually after shock fades."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Such a meaningful inflation shock could put downward pressure on spending in the U.S. as consumers are forced to cut back on less-essential purchasing, potentially pressuring the U.S. labor market.",
+   "note": "Acknowledges labor market risks from the inflation shock."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Given that I viewed policy as mildly restrictive, some further cuts to the federal funds rate would likely be appropriate over time.",
+   "note": "Pre-conflict view: policy mildly restrictive, supporting eventual cuts."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Even in this more benign scenario, Blue Chip forecasters expect core inflation (PCE) to be 3 percent this year",
+   "note": "Concern that even benign case leaves inflation well above target."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I firmly believe that anchored long-run inflation expectations are necessary for achieving maximum employment and a vibrant economy.",
+   "note": "Frames long-run expectations anchoring as prerequisite for employment goal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

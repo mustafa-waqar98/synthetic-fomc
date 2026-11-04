@@ -1,0 +1,57 @@
+{
+ "member": "paulson",
+ "date": "2026-01-03",
+ "source": "corpus/bank/paulson/2026-01-03-260103-ASSA-Thoughts-on-the-US-Economy.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "If all of that happens, then some modest further adjustments to the funds rate would likely be appropriate later in the year.",
+   "note": "Expects modest further rate cuts later in 2026 if baseline plays out"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I view the current level of the funds rate as still a little restrictive.",
+   "note": "Sees current policy as mildly restrictive, not too loose"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "Based on my reading of the evidence, I expect that we\u2019ve already seen a lot of the price adjustments.",
+   "note": "Expects tariff price effects to be largely one-time, looking through them"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "These trends, especially given labor market developments, argue against tighter monetary policy.",
+   "note": "Opposes tightening given inflation trends and labor market"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Still, labor market risks have risen and that has been an important factor in my support for the 75 basis points of cuts that the FOMC did last year.",
+   "note": "Labor risks elevated; drove support for last year's cuts"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Although I see labor market risks as somewhat elevated, my baseline outlook is pretty benign and does not take strong signal from Q3 growth or the recent uptick in the unemployment rate.",
+   "note": "Labor risks somewhat elevated but baseline outlook benign"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Monetary policy can offset a cyclical slowdown in demand, but it can\u2019t do anything about a structural change in the demand for labor.",
+   "note": "Distinguishes cyclical from structural labor weakness; policy limited to cyclical"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, a key factor behind this successful outcome was the FOMC\u2019s inflation fighting credibility.",
+   "note": "Credibility lets the Fed be patient without fueling inflation"
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

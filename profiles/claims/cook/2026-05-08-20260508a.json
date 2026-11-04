@@ -1,0 +1,39 @@
+{
+ "member": "cook",
+ "date": "2026-05-08",
+ "source": "corpus/speeches/cook/20260508a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "First, I support and encourage financial innovation.",
+   "note": "Speaker explicitly supports financial innovation as a principle; not a monetary policy stance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Second, I carefully monitor the financial-stability implications that accompany all innovation.",
+   "note": "Speaker prioritizes financial-stability monitoring alongside innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I do not see tokenization as replacing traditional market infrastructure.",
+   "note": "Speaker views tokenization as complementary to, not replacing, existing infrastructure."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Some tokenized assets can be redeemed on demand and at par with the issuer, who typically invests in a pool of less liquid assets, thereby introducing run risk.",
+   "note": "Speaker sees run risk as a key financial-stability concern from tokenized products."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As processes become more automated, such as with smart contracts, humans are less able to correct for bugs or respond to outside threats.",
+   "note": "Speaker flags operational and security fragility from automation as a concern."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,45 @@
+{
+ "member": "waller",
+ "date": "2025-09-29",
+ "source": "corpus/speeches/waller/20250929a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I approach these issues fundamentally as an economist and as a firm believer in the free market.",
+   "note": "Stated philosophy: free-market orientation toward payments innovation; not a policy-rate signal."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "If stablecoins present a lower cost alternative to consumers and businesses, I am all for it.",
+   "note": "Supportive of stablecoins if they lower costs; no monetary policy implication."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Stablecoins are simply a new form of private money and will exist alongside these other payment instruments, provided consumers accept them as safe, low-risk assets with regulatory protections.",
+   "note": "Views stablecoins as legitimate private money conditional on safety and regulation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I have long advocated that a right-sized regulatory framework can address concerns related to safety and financial stability, while allowing stablecoins to scale on their own merits.",
+   "note": "Favors proportionate stablecoin regulation rather than restrictive limits."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "You don't want the government to decide what technologies are in or out, or decide what consumers want.",
+   "note": "Opposes government picking winning payment technologies; favors private-sector choice."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I should note that not all frictions are barriers to overcome.",
+   "note": "Notes some payment frictions serve compliance and risk-management purposes and should stay."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

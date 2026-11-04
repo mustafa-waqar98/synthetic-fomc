@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2025-03-07",
+ "source": "corpus/speeches/bowman/20250307a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "I expect that the labor market and economic activity will become a larger factor in the FOMC's policy discussions.",
+   "note": "Expects labor and activity to take a bigger role as inflation progress continues."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 0,
+   "quote": "Although the FOMC has been focused on lowering inflation in the past few years, as we continue to make progress on approaching our 2 percent target,",
+   "note": "Sees inflation progress toward target as ongoing, not a current alarm."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "An economy with stronger investment demand and very little household savings likely requires a higher equilibrium interest rate relative to pre-pandemic norms.",
+   "note": "Higher r-star implies current policy is less restrictive than it appears."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I think that the estimated effects can cumulate to be quite sizable even for the transient unexpected shock considered.",
+   "note": "Believes tightening can have sizable real effects, so policy bites."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "especially as the FOMC was initially slow to react to signs that the rise in inflation during 2021 was not merely transitory and required more aggressive action.",
+   "note": "Accepts that inflation was persistent and needed a forceful response."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "monetary policy tools other than the policy rate, including forward guidance and the amount of securities holdings in the central bank's balance sheet, are also important for the transmission of monetary policy",
+   "note": "Values forward guidance and balance sheet tools as meaningful levers."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "These favorable supply developments allowed for stronger economic activity along with easing of inflationary pressures.",
+   "note": "Welcomes favorable supply developments that eased inflation without tighter policy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

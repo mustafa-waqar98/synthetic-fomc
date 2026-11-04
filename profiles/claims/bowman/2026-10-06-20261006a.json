@@ -1,0 +1,69 @@
+{
+ "member": "bowman",
+ "date": "2026-10-06",
+ "source": "corpus/speeches/bowman/20261006a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "over time, without adjustment, policy judgment is replaced by a miscalibration.",
+   "note": "Static regulatory thresholds should be indexed or updated to avoid miscalibration over time."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In recent years, our examinations had drifted to focus on process over substance, prioritizing checklists of requirements instead of applying judgment and expertise to evaluate safety and soundness.",
+   "note": "Criticizes past supervision for checklist focus; favors judgment-based supervision."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In practice, these committees became a source for plausible deniability and a disincentive for examiners to take prompt and decisive action to address identified risks.",
+   "note": "Views the Fed's supervisory committee structure as hindering accountability and prompt action."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This analysis is antiquated and harmful to community banks that may face greater difficulties in merging, even when doing so may actually create a stronger and more competitive banking environment.",
+   "note": "Wants the Fed's merger competitive analysis overhauled to favor community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The \"M\" rating will no longer singularly drive a composite rating.",
+   "note": "Supports CAMELS revision reducing the weight of the Management rating."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "we updated the community bank leverage ratio\u2014a material simplification of the capital framework for community banks\u2014to the statutory level of 8 percent.",
+   "note": "Touts capital simplification for community banks as a past accomplishment."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulation O has not been comprehensively updated since 1979.",
+   "note": "Supports updating Regulation O insider lending limits, which burden community banks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A bank should not learn about and then be held accountable for changed expectations during an examination.",
+   "note": "Favors transparent, consistent supervisory expectations communicated in advance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This will initially take the shape of a realignment into five regions.",
+   "note": "Announces restructuring of Fed supervision into five state-aligned regions for accountability."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Both directions of change could be appropriate if based on an assessment of a bank's activities and risk profile.",
+   "note": "Supports risk-based rather than size-based supervisory tiering, in either direction."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

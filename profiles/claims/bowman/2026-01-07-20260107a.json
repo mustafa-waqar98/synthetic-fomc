@@ -1,0 +1,57 @@
+{
+ "member": "bowman",
+ "date": "2026-01-07",
+ "source": "corpus/speeches/bowman/20260107a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "This framework is long overdue for a comprehensive review.",
+   "note": "Favors broad review of bank regulation, which she sees as overly granular"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "bank regulation has been implemented under an overly granular \"more-is-better\" approach that has driven significant banking activity out of the regulated system and into less-supervised corners of the financial landscape.",
+   "note": "Critiques the accumulated 'more-is-better' regulatory approach as counterproductive"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The vague and over-broad definition and interpretation of CSI effectively prohibit constructive speech and information sharing.",
+   "note": "Wants confidential supervisory information rules narrowed and transparency increased"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In short, these climate principles did little to further our statutory objectives to protect safety and soundness and financial stability.",
+   "note": "Rescinded climate guidance as diverting supervisory resources from material risks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We have also eliminated the use of \"reputational risk\" in the supervisory process.",
+   "note": "Removed reputational risk from supervision, citing political misuse"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "A simple solution would be to adjust thresholds by nominal GDP, which includes both economic growth and inflation.",
+   "note": "Proposes indexing regulatory asset thresholds to nominal GDP"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Community banks should be subject to strict supervisory oversight, but it must be commensurate with their smaller size, simpler business activities, and the modest risks they pose to U.S. financial stability.",
+   "note": "Supports tailored, lighter supervision for community banks"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The failure of Silicon Valley Bank (SVB) exposed critical flaws in our prior supervisory approach",
+   "note": "Attributes SVB failure to supervisory shortcomings that motivate reforms"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

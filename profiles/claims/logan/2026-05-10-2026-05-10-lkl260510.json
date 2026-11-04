@@ -1,0 +1,27 @@
+{
+ "member": "logan",
+ "date": "2026-05-10",
+ "source": "corpus/bank/logan/2026-05-10-lkl260510.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation is still too high.",
+   "note": "Calls inflation still too high, a moderate concern without explicit urgency."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "Although the labor market is in balance, many employers are slow to hire.",
+   "note": "Sees labor market as balanced, with some hiring softness; not a major worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "War in the Middle East has caused a global energy shock.",
+   "note": "Flags energy shock as a key economic backdrop; no explicit policy response stated."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

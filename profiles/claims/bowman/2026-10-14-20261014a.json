@@ -1,0 +1,51 @@
+{
+ "member": "bowman",
+ "date": "2026-10-14",
+ "source": "corpus/speeches/bowman/20261014a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Modernization is not about doing less. It is about more effectively prioritizing the things that matter the most.",
+   "note": "Supervisory modernization means better prioritization, not deregulation or fewer tasks."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The objective should not be to maximize the number of findings that are issued. It should be to identify the risks that matter most and address them while there is still time to alter the trajectory.",
+   "note": "Favors focusing on material risks and timely action over finding volume."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Tailoring or proportionality does not mean weaker supervision.",
+   "note": "Supports tailoring supervisory intensity to institution size and complexity."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "But where supervisors perpetually delay communication or action\u2014to continually wait for additional evidence, more concurrence, or another committee meeting\u2014supervision bogs down and loses effectiveness.",
+   "note": "Criticizes delay and excessive consensus-seeking in supervisory decisions."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In our structure, different groups identified risks, many others were expected to concur, and yet no individual clearly owned the obligation to reach a decision and propel action.",
+   "note": "Calls for clear decision rights and individual accountability in supervision."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "That work was inherently flawed because it was based on incomplete and faulty initial report findings, not a broader analysis like that provided by the independent review.",
+   "note": "Critiques international standard-setting work built on incomplete data."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Simply accepting data and analysis without rigorous validation risks building international standards on flawed foundations, potentially undermining both the effectiveness of regulations and the credibility of these critical institutions.",
+   "note": "Urges BCBS and FSB to rigorously validate data before setting standards."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

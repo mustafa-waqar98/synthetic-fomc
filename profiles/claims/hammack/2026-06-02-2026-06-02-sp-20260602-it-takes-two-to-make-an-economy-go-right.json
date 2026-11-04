@@ -1,0 +1,69 @@
+{
+ "member": "hammack",
+ "date": "2026-06-02",
+ "source": "corpus/bank/hammack/2026-06-02-sp-20260602-it-takes-two-to-make-an-economy-go-right.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation is too high and is moving higher. Headline PCE inflation was 3.8 percent in April, well above our 2 percent objective.",
+   "note": "Speaker says inflation is too high and rising, a strong concern."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "But if recent trends continue, it may soon be appropriate to act. Based on the data, I\u2019m more concerned about the growing risks of persistently elevated inflation than the risks to full employment",
+   "note": "Holds rates now but leans toward tightening if trends persist."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "For today, it\u2019s reasonable to keep rates steady given the uncertainties around the economic outlook.",
+   "note": "Explicitly supports holding rates steady at this meeting."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In the labor market, the incoming data point to resilience and stability. The unemployment rate was 4.3 percent in April, similar to where it was last summer.",
+   "note": "Sees labor market as resilient, not a current worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "And rising inflation means the real federal funds rate has actually declined over the last few months.",
+   "note": "Suggests policy is not restrictive enough given falling real rate."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "Based on the data, I\u2019m more concerned about the growing risks of persistently elevated inflation than the risks to full employment and also that monetary policy may not be sufficiently restrictive to bring inflation down to 2 percent.",
+   "note": "Believes current policy may not be restrictive enough to restore 2 percent."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "There is a growing risk that inflation could remain elevated if energy costs do not come down quickly and if businesses feel they have no choice other than to raise prices.",
+   "note": "Worried oil shock could become persistent inflation; not simply looking through it."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Increases in inflation expectations that threaten our goal warrant taking decisive action.",
+   "note": "Strong stance that rising expectations require decisive policy response."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If we wait for definitive evidence that high inflation has become embedded in the economy, it may require larger policy adjustments, at greater cost.",
+   "note": "Argues for acting early rather than waiting, leaning hawkish."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "Because monetary policy affects the economy with a delay, it\u2019s important to be forward-looking when setting interest rates.",
+   "note": "Emphasizes forward-looking policy, moderate preference for guidance on path."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

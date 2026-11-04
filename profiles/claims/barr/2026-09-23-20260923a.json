@@ -1,0 +1,51 @@
+{
+ "member": "barr",
+ "date": "2026-09-23",
+ "source": "corpus/speeches/barr/20260923a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "but inflation is above our 2 percent target and not clearly trending toward target in a timely way.",
+   "note": "Inflation above target and not converging in time; a clear worry."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "The FOMC took important action to that end last week by increasing the policy rate, which I supported.",
+   "note": "Backed a recent rate hike as the right direction."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "In my base case, further policy adjustments are likely to be needed to ensure inflation comes down to target in a timely fashion.",
+   "note": "Expects further tightening in the base case."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Economic growth is strong and the labor market is solid",
+   "note": "Sees labor market as solid, with receding labor risks."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Moreover, risks to achieving our inflation target have increased, while risks to the labor market have receded.",
+   "note": "Shifted focus from labor risks to inflation risks."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "These shocks have contributed to upward price pressures.",
+   "note": "Tariffs, geopolitics, and AI demand surge treated as inflationary; leans toward responding."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "In my view, given changes to the economy, we were out of position, and we made an adjustment in the right direction.",
+   "note": "Implies policy had been too loose relative to the economy."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

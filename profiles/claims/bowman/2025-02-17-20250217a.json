@@ -1,0 +1,111 @@
+{
+ "member": "bowman",
+ "date": "2025-02-17",
+ "source": "corpus/speeches/bowman/20250217a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I continue to see greater risks to price stability, especially while the labor market remains strong.",
+   "note": "Sees inflation risks as the greater concern, though not alarmed"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Even with this outlook, there are upside risks to my baseline expectation for the inflation path.",
+   "note": "Flags upside inflation risks to her own baseline forecast"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "For now, the U.S. economy remains strong, with solid growth in economic activity and a labor market near full employment.",
+   "note": "Views labor market as strong, not a concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I preferred a smaller initial cut to begin the policy recalibration phase.",
+   "note": "Dissented for smaller cut; favors gradual easing rather than faster"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I think that policy is now in a good place, allowing the Committee to be patient and pay closer attention to the inflation data as it evolves.",
+   "note": "Supports holding rates steady at the latest meeting"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "I would like to gain greater confidence that progress in lowering inflation will continue as we consider making further adjustments to the target range.",
+   "note": "Conditional openness to further cuts once inflation progress confirmed"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I will be monitoring global supply chains which could continue to be susceptible to disruptions, and lead to inflationary effects on food, energy, and other commodity markets.",
+   "note": "Worried about supply disruptions feeding inflation"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "At each FOMC meeting, my colleagues and I will make our decisions based on the incoming data and the implications for and risks to the outlook",
+   "note": "Emphasizes meeting-by-meeting, data-based decisions over explicit path"
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "The Federal Reserve should review the supervisory messages given to banks and their holding companies about how supervisors will evaluate and consider the bank's risks associated with customers that are caught in the Bank Secrecy Act or Anti-Money Laundering reporting web.",
+   "note": "Wants supervisors to rethink how AML-related customer risk is weighed in bank ratings."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "I am concerned that this framework is being used to downgrade a bank's condition based on a disproportionate weighting of its compliance with these requirements in comparison to its overall condition.",
+   "note": "Objects to AML compliance disproportionately driving downgrades of bank condition."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "the threshold for currency transaction reports (CTR) was established more than 50 years ago and has not been updated or indexed to inflation during that time.",
+   "note": "Argues CTR threshold is outdated and should be updated for inflation."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "it is imperative that we update and simplify many of the Board's regulations, including thresholds for applicability and benchmarks.",
+   "note": "Strong call to comprehensively update and simplify Board regulations."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Driving all risk out of the banking system is at odds with the fundamental nature of the business of banking.",
+   "note": "Opposes regulation that eliminates risk; favors balancing growth and safety."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "the significant increase in fraud over the past few years has not generated the strong regulatory and governmental response necessary, even though fraud can become a source of material financial risk",
+   "note": "Sees fraud as under-addressed and a material risk needing stronger response."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Some of the regulations put in place immediately after that financial crisis resulted in pushing foundational banking activities out of the banking system into less regulated corners of the financial system.",
+   "note": "Critiques post-crisis rules for pushing activity outside regulated banking."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "prior iterations of the EGRPRA process have been underwhelming in their ability to result in meaningful change",
+   "note": "Skeptical of past regulatory review efforts; wants this one to deliver change."
+  },
+  {
+   "dimension": "other",
+   "stance": 2,
+   "quote": "The calibration of reporting requirements, their effect on bank customers, and the growing problem of customer \"de-banking,\" warrant greater public attention.",
+   "note": "Concerned about de-banking and burdensome AML reporting effects on customers."
+  }
+ ],
+ "dropped_unverified": 1,
+ "complete": true
+}

@@ -1,0 +1,57 @@
+{
+ "member": "logan",
+ "date": "2025-10-31",
+ "source": "corpus/bank/logan/2025-10-31-lkl251031.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I would have preferred to hold interest rates steady at this week\u2019s FOMC meeting.",
+   "note": "Preferred holding rates, opposing the cut; leans toward tighter stance than the committee."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation remains too high, taxing the budgets of businesses and families, and appears likely to exceed the FOMC\u2019s 2 percent target for too much longer.",
+   "note": "Strongly concerned that inflation is too high and persistent."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The labor market remains balanced and cooling slowly.",
+   "note": "Sees labor market as roughly balanced, not a major worry."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "I\u2019d find it difficult to cut rates again in December unless there is clear evidence that inflation will fall faster than expected or that the labor market will cool more rapidly.",
+   "note": "Signals a high bar for further cuts, implying policy is not too tight yet."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "inflation is still too high and too slow to return to target.",
+   "note": "Worried about inflation persistence, though focused on underlying trend rather than shocks."
+  },
+  {
+   "dimension": "balance_sheet",
+   "stance": 1,
+   "quote": "But if the recent rise in repo rates turns out not to be temporary, the Fed in my view would need to begin buying assets to keep reserves from falling further and maintain an ample supply of reserves.",
+   "note": "Conditionally open to reserve management purchases if repo pressure persists."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, the fed funds operating target is outdated.",
+   "note": "Favors replacing fed funds with TGCR as the operating target."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "The remaining risks to employment are ones we can monitor closely and respond to if they are becoming more likely to materialize, not ones that currently warrant further preemptive action.",
+   "note": "Prefers reacting to data over preemptive moves; skeptical of pre-committing."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

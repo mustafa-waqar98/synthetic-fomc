@@ -1,0 +1,63 @@
+{
+ "member": "cook",
+ "date": "2026-07-15",
+ "source": "corpus/speeches/cook/20260715a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Persistently elevated inflation imposes an unacceptable burden on American families, and it is the Federal Reserve's responsibility to restore price stability.",
+   "note": "Calls inflation an unacceptable burden and a core Fed responsibility"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Going forward, though, I believe the risks continue to be strongly weighted toward higher inflation for at least two reasons.",
+   "note": "Sees inflation risks strongly skewed upward going forward"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Therefore, risks on the employment side have diminished.",
+   "note": "Judges employment risks have eased relative to a year ago"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Second, the recent big supply shocks\u2014tariffs and the Middle East conflict\u2014risk leading to persistently higher inflation.",
+   "note": "Worries supply shocks could become persistent inflation"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Firms' pricing and wage decisions may depend more on what inflation has been rather than its source\u2014implying a risk that the high inflation we have seen boosts inflation going forward.",
+   "note": "Argues past high inflation may feed future inflation regardless of source"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "I am comforted that medium- and long-run inflation expectations appear mostly anchored.",
+   "note": "Takes some comfort from anchored long-run inflation expectations"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "If we do not see signs of disinflation soon, I am prepared to act.",
+   "note": "Holds rates now but is prepared to tighten if disinflation stalls"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "While I will decline to predict the path of policy today, I will underscore that I am committed to returning inflation to our 2 percent goal.",
+   "note": "Declines to give explicit guidance on the policy path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "As a whole, I see a notable shift in the balance of risks relative to a year or so ago, with inflation risks now outweighing employment risks.",
+   "note": "Says the risk balance has shifted from employment toward inflation"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

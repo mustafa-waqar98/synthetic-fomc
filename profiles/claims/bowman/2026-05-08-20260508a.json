@@ -1,0 +1,39 @@
+{
+ "member": "bowman",
+ "date": "2026-05-08",
+ "source": "corpus/speeches/bowman/20260508a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "When banks receive a more favorable treatment for lending to private credit funds than for lending directly to creditworthy corporations, it can result in an undersupply of credit to traditional bank business borrowers.",
+   "note": "Argues current capital rules distort bank lending toward nonbank intermediaries."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Attempts to address legitimate gaps resulted in some requirements becoming excessive relative to underlying risk, forcing banks to pare back on some corporate lending activities or to raise the cost of credit to borrowers.",
+   "note": "Views post-2008 bank capital and liquidity rules as partly excessive relative to risk."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Instead, we should ensure that the regulatory framework does not tilt the playing field to push activity outside of the regulatory perimeter for reasons unrelated to risk or efficiency.",
+   "note": "Supports recalibrating rules so activity does not migrate outside the banking perimeter."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "Recent bankruptcies that imposed losses on banks and NDFIs have raised concerns about the quality of loans made by private credit providers.",
+   "note": "Acknowledges meaningful emerging risks in private credit lending."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "These loans generally appear to be well collateralized, which should help protect against bank losses in the event of borrower distress or default.",
+   "note": "Judges bank lending to private credit vehicles as relatively well protected."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

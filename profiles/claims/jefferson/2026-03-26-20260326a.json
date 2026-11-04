@@ -1,0 +1,63 @@
+{
+ "member": "jefferson",
+ "date": "2026-03-26",
+ "source": "corpus/speeches/jefferson/20260326a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Inflation, meanwhile, remains above the Federal Reserve's 2 percent target.",
+   "note": "Inflation above target is a central concern for the speaker."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Following pandemic disruptions, inflation has remained above the Fed's 2 percent target for five years.",
+   "note": "Stresses persistent overshoot and frustration with inflation."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "The risks to my labor market forecast, however, are skewed to the downside.",
+   "note": "Sees labor downside risks, though labor market described as roughly in balance."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "At least in the short term I expect overall inflation to move higher, reflecting a rise in energy prices stemming from the conflict in the Middle East.",
+   "note": "Expects energy shock to lift inflation short term; monitors for embedding."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "As a policymaker, I will monitor to see if these higher costs become embedded in prices throughout the economy.",
+   "note": "Watches for second-round effects of energy shock rather than looking through it."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "These changes put the rate broadly in the range of neutral while maintaining a balanced approach to promoting our dual-mandate objectives.",
+   "note": "Views policy as roughly neutral, not clearly restrictive or accommodative."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I believe that the current policy stance leaves us well positioned to determine the extent and timing of additional adjustments to our policy rate based on the incoming data",
+   "note": "Supports holding now, open to further moves either direction based on data."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "based on the incoming data, the evolving outlook, and the balance of risks in a timely manner.",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "The current policy stance should continue to support the labor market while allowing inflation to resume its decline toward our 2 percent target as the effects of tariff pass-through are completed.",
+   "note": "Expects disinflation to resume once tariff effects fade; current stance appropriate."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

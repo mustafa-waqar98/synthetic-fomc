@@ -1,0 +1,75 @@
+{
+ "member": "barr",
+ "date": "2026-03-26",
+ "source": "corpus/speeches/barr/20260326a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "We have had five years now of inflation at elevated levels, and near-term inflation expectations have risen again, so I am particularly concerned that yet another price shock could increase longer-term inflation expectations.",
+   "note": "Strong worry about elevated inflation and expectations drifting up"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "The longer inflation remains above 2 percent, the greater the risk that it becomes entrenched in expectations, making it harder to achieve the FOMC's goal.",
+   "note": "Core inflation persistence seen as the key concern"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "But if it continues for some time, the spike in energy prices and other commodities could have broader implications for both prices and economic activity.",
+   "note": "Prolonged Middle East energy shock would warrant a response, not look-through"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "A reasonable base case is that tariff effects on inflation will wane later this year, but there is some risk that tariff effects will take longer to dissipate.",
+   "note": "Leans toward tariff effects fading, a partial look-through view"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "Yet low levels of hiring likely leave the labor market vulnerable to shocks, so continued vigilance on labor market conditions remains warranted.",
+   "note": "Labor market seen as vulnerable despite steady unemployment"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "the unemployment rate remaining fairly low and steady since last fall.",
+   "note": "Describes unemployment as low and stable, not a current worry"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "Our current policy stance puts us in a good place to hold steady while we evaluate incoming data, the evolving forecast, and the balance of risks.",
+   "note": "Supports holding rates steady for now"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Our current policy stance puts us in a good place to hold steady while we evaluate incoming data, the evolving forecast, and the balance of risks.",
+   "note": "Implies current stance is roughly appropriate, neither too tight nor loose"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Given the considerable uncertainty about the potential effects of developments in the Middle East on our economy, as well as the other factors I mentioned, it makes sense to take some time to assess conditions.",
+   "note": "Data-dependent, wants to wait and assess rather than signal a path"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In my view, investments in AI are likely in the future to contribute to strong productivity growth as these technologies are integrated into business processes and become more widespread.",
+   "note": "Optimistic on AI-driven productivity, possibly lowering inflation pressure over time"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I have dissented from a number of actions the Federal Reserve Board has taken over the past year that, in my judgment, weaken individual firm's safety and soundness and increase risks to financial stability.",
+   "note": "Opposes recent bank deregulation; regulatory rather than monetary vote"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

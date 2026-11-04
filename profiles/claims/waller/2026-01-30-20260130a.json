@@ -1,0 +1,57 @@
+{
+ "member": "waller",
+ "date": "2026-01-30",
+ "source": "corpus/speeches/waller/20260130a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": -2,
+   "quote": "I dissented at the most recent meeting of the Federal Open Market Committee (FOMC) after concluding that cutting the policy rate by 25 basis points was the appropriate stance of policy.",
+   "note": "Strongly favors further rate cuts at latest meeting"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "First, in contrast to the continued solid growth in economic activity, the labor market remains weak.",
+   "note": "Views labor market as weak, a primary concern"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "This does not remotely look like a healthy labor market. While lower labor supply was surely a factor, it also indicates considerable weakness in labor demand.",
+   "note": "Sees substantial labor demand weakness, not just supply"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "appropriate monetary policy is to \"look through\" these effects as long as inflation expectations are anchored, which they are.",
+   "note": "Not worried about tariff-driven inflation given anchored expectations"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -2,
+   "quote": "appropriate monetary policy is to \"look through\" these effects as long as inflation expectations are anchored, which they are.",
+   "note": "Explicitly advocates looking through tariff effects"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "monetary policy is still restricting economic activity, and economic data make it clear to me further easing is needed.",
+   "note": "Sees policy as still restrictive, needing easing"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 2,
+   "quote": "the policy rate should be closer to neutral, which the median FOMC participant estimates is 3 percent, and not where we are\u201450 to 75 basis points above 3 percent.",
+   "note": "Policy rate well above neutral; argues it is too tight"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 2,
+   "quote": "This indicates to me that there is considerable doubt about future employment growth and suggests that a substantial deterioration in the labor market is a significant risk.",
+   "note": "Emphasizes risk of substantial labor market deterioration"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

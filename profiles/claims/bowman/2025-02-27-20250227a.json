@@ -1,0 +1,33 @@
+{
+ "member": "bowman",
+ "date": "2025-02-27",
+ "source": "corpus/speeches/bowman/20250227a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Overregulation and unnecessary rules and guidance imposed on smaller and community banks create disproportionate burdens on these banks, eventually eroding the viability of the community banking model.",
+   "note": "Regulatory burden on community banks is a major concern; not a monetary policy view"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulatory ambivalence to tailoring comes at a significant cost.",
+   "note": "Strongly favors tailoring regulation to bank size and risk"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I believe that we should not be complacent when facing excessive and longstanding delays.",
+   "note": "Wants faster action on bank applications; supervisory, not monetary"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Frankly, when you consider the fundamental differences between the largest banks and the smallest, tailoring seems like common sense rather than a distinct regulatory philosophy.",
+   "note": "Views tailoring as essential; one-size-fits-all approaches are wrong"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

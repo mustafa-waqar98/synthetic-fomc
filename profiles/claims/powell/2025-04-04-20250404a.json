@@ -1,0 +1,51 @@
+{
+ "member": "powell",
+ "date": "2025-04-04",
+ "source": "corpus/speeches/powell/20250404a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "We are well positioned to wait for greater clarity before considering any adjustments to our policy stance. It is too soon to say what will be the appropriate path for monetary policy.",
+   "note": "Signals holding policy steady while awaiting more clarity."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Looking ahead, higher tariffs will be working their way through our economy and are likely to raise inflation in coming quarters.",
+   "note": "Expects tariffs to lift inflation; concern elevated but not alarmed."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Looking across many indicators, the labor market appears to be broadly in balance and is not a significant source of inflationary pressure.",
+   "note": "Sees labor market as balanced, not a major worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Our obligation is to keep longer-term inflation expectations well anchored and to make certain that a one-time increase in the price level does not become an ongoing inflation problem.",
+   "note": "Worried tariff price shock could become persistent inflation."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "Our monetary policy stance is well positioned to deal with the risks and uncertainties we face as we gain a better understanding of the policy changes and their likely effects on the economy.",
+   "note": "Views current policy stance as appropriately positioned."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is too soon to say what will be the appropriate path for monetary policy.",
+   "note": "Declines to give forward guidance on the policy path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "While uncertainty is high and downside risks have risen, the economy is still in a good place.",
+   "note": "Sees economy as in good shape despite elevated uncertainty."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

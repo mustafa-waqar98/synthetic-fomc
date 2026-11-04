@@ -1,0 +1,57 @@
+{
+ "member": "powell",
+ "date": "2025-08-22",
+ "source": "corpus/speeches/powell/20250822a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Inflation has been above our target for more than four years and remains a prominent concern for households and businesses.",
+   "note": "Inflation remains a prominent concern after four years above target."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "In the near term, risks to inflation are tilted to the upside, and risks to employment to the downside\u2014a challenging situation.",
+   "note": "Sees upside inflation risks as a real near-term concern."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "This unusual situation suggests that downside risks to employment are rising.",
+   "note": "Labor market balance is fragile, with employment downside risks rising."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "A reasonable base case is that the effects will be relatively short lived\u2014a one-time shift in the price level.",
+   "note": "Base case treats tariff price effects as temporary, a look-through stance."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Come what may, we will not allow a one-time increase in the price level to become an ongoing inflation problem.",
+   "note": "Firm commitment to prevent tariff price shock becoming persistent inflation."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "With inflation above target, our policy rate is restrictive\u2014modestly so, in my view.",
+   "note": "Views policy as modestly restrictive, not strongly so."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": -1,
+   "quote": "Nonetheless, with policy in restrictive territory, the baseline outlook and the shifting balance of risks may warrant adjusting our policy stance.",
+   "note": "Signals possible easing as restrictive policy and risks shift."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -2,
+   "quote": "Monetary policy is not on a preset course.",
+   "note": "Rejects preset path; decisions depend on incoming data."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

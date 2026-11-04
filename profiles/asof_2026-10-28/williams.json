@@ -1,0 +1,165 @@
+{
+ "member": "williams",
+ "asof": "2026-10-28",
+ "n_claims": 189,
+ "dimensions": {
+  "inflation_concern": {
+   "score": 0.91,
+   "n": 39,
+   "recent": 1.67,
+   "quotes": [
+    {
+     "quote": "At 3.7 percent, inflation is unquestionably too high.",
+     "date": "2026-09-29",
+     "stance": 2
+    },
+    {
+     "quote": "It is imperative that we return inflation to our 2 percent target on a sustained basis.",
+     "date": "2026-09-29",
+     "stance": 2
+    },
+    {
+     "quote": "Inflation is unquestionably too high at about 4 percent",
+     "date": "2026-07-15",
+     "stance": 2
+    }
+   ]
+  },
+  "labor_concern": {
+   "score": -0.11,
+   "n": 23,
+   "recent": -1.0,
+   "quotes": [
+    {
+     "quote": "With the economy proving resilient in the face of shocks and with underlying demand strengthening, the risk to maximum employment has receded.",
+     "date": "2026-09-29",
+     "stance": -1
+    },
+    {
+     "quote": "the labor market is likewise solid and stable",
+     "date": "2026-07-15",
+     "stance": -1
+    },
+    {
+     "quote": "we do not see evidence of the labor market adding to inflationary pressures.",
+     "date": "2026-07-15",
+     "stance": -1
+    }
+   ]
+  },
+  "supply_shock_response": {
+   "score": 0.12,
+   "n": 21,
+   "recent": 1.0,
+   "quotes": [
+    {
+     "quote": "While monetary policy cannot move ships or reopen pipelines and refineries, it can diminish the risk that these supply shocks spill over into broader and more persistent inflation.",
+     "date": "2026-09-29",
+     "stance": 1
+    },
+    {
+     "quote": "To do so, we must make certain that adverse inflationary disturbances do not become entrenched, and that any second-round effects on inflation remain muted.",
+     "date": "2026-09-29",
+     "stance": 1
+    },
+    {
+     "quote": "My expectation is that any new tariffs will primarily replace those that were curtailed or will soon expire, so we shouldn\u2019t see a significant additional impulse on prices from this source going forward.",
+     "date": "2026-07-15",
+     "stance": -1
+    }
+   ]
+  },
+  "policy_bias": {
+   "score": 0.25,
+   "n": 18,
+   "recent": 1.5,
+   "quotes": [
+    {
+     "quote": "the FOMC recently raised the target range for the federal funds rate by 1/4 of a percentage point to 3-3/4 to 4 percent.",
+     "date": "2026-09-29",
+     "stance": 2
+    },
+    {
+     "quote": "one further upward adjustment of the federal funds target range may be appropriate late this year to support a timelier return of inflation to target.",
+     "date": "2026-09-29",
+     "stance": 1
+    },
+    {
+     "quote": "Looking further ahead, if inflation follows the path I expect, further reductions in the federal funds rate will eventually be warranted to prevent monetary policy from inadvertently becoming more restrictive.",
+     "date": "2026-03-03",
+     "stance": -1
+    }
+   ]
+  },
+  "policy_restrictiveness": {
+   "score": 0.1,
+   "n": 17,
+   "recent": 0.0,
+   "quotes": [
+    {
+     "quote": "Given that context\u2014and to support a timelier return to 2 percent inflation\u2014the FOMC recently raised the target range",
+     "date": "2026-09-29",
+     "stance": 0
+    },
+    {
+     "quote": "By reducing the target range for the federal funds rate by a cumulative 75 basis points last year, the FOMC has moved the modestly restrictive stance of monetary policy closer to neutral.",
+     "date": "2026-01-12",
+     "stance": -1
+    },
+    {
+     "quote": "Monetary policy is now well positioned to support the stabilization of the labor market and the return of inflation to the FOMC\u2019s longer-run goal of 2 percent.",
+     "date": "2026-01-12",
+     "stance": -1
+    }
+   ]
+  },
+  "guidance_preference": {
+   "score": -0.84,
+   "n": 16,
+   "recent": -1.0,
+   "quotes": [
+    {
+     "quote": "But that is just my forecast, and time\u2014and the totality of the data\u2014will tell.",
+     "date": "2026-09-29",
+     "stance": -1
+    },
+    {
+     "quote": "my views, as always, will be based on the evolution of the totality of the data, the economic outlook, and the balance of risks",
+     "date": "2026-07-15",
+     "stance": -1
+    },
+    {
+     "quote": "my view, as always, will be based on the totality of the data, the economic outlook, and the balance of risks to achieving both sides of our dual mandate goals.",
+     "date": "2026-03-03",
+     "stance": -1
+    }
+   ]
+  },
+  "balance_sheet": {
+   "score": 0.67,
+   "n": 18,
+   "recent": 1.0,
+   "quotes": [
+    {
+     "quote": "If underlying demand for reserves shifts due to changes in regulation, market structure, or any other reason, the Federal Reserve will match that with a shift in the supply of reserves over time.",
+     "date": "2026-09-22",
+     "stance": 1
+    },
+    {
+     "quote": "the combination of an ample supply of reserves and these tools enables the FOMC to maintain strong interest rate control and flexibility regarding changes in the size of the balance sheet.",
+     "date": "2026-09-22",
+     "stance": 1
+    },
+    {
+     "quote": "the FOMC decided at its December meeting to initiate reserve management purchases to maintain an ample supply of reserves on an ongoing basis.",
+     "date": "2026-01-12",
+     "stance": 1
+    }
+   ]
+  }
+ },
+ "votes": {
+  "meetings": 14,
+  "dissents": []
+ }
+}

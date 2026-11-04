@@ -1,0 +1,33 @@
+{
+ "member": "waller",
+ "date": "2025-10-15",
+ "source": "corpus/speeches/waller/20251015a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": -1,
+   "quote": "Any sustained productivity growth above 2 percent will tend to support rising real incomes and living standards without inflation pressure.",
+   "note": "Sees AI-driven productivity gains as allowing growth without inflation pressure."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "history has repeatedly shown that adopting new technologies leads to economic growth and greater employment, not less.",
+   "note": "Views AI job disruption as transitional, not a major labor-market worry."
+  },
+  {
+   "dimension": "other",
+   "stance": -1,
+   "quote": "For policymakers, we must let the disruption occur and trust that the long-run benefits will exceed any short-run costs.",
+   "note": "Opposes intervening to slow AI disruption; favors letting adoption proceed."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I have no doubt that AI will boost GDP and national income, but many of its benefits may be in improving our nonmarket activities.",
+   "note": "Expects AI to raise measured output, with some benefits unmeasured in GDP."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

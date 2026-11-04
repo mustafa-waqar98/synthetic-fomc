@@ -1,0 +1,27 @@
+{
+ "member": "waller",
+ "date": "2025-05-09",
+ "source": "corpus/speeches/waller/20250509a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Relying on the credibility of individual policymakers seemed like a weak foundation for sustaining the credibility of policy promises.",
+   "note": "Speaker prefers institutional over personal credibility for central bank promises."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I would argue that it has stood the test of time, and I hope that it continues to be in place for years to come.",
+   "note": "Speaker endorses current Fed board structure and wants it preserved."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Accountability to the electorate could be achieved through the nomination and confirmation process, and economic stability was enhanced by having a group of individuals set policy who could not be removed from office.",
+   "note": "Speaker's view: independence plus appointment-based accountability is welfare-improving."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

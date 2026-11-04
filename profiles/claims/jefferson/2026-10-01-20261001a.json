@@ -1,0 +1,75 @@
+{
+ "member": "jefferson",
+ "date": "2026-10-01",
+ "source": "corpus/speeches/jefferson/20261001a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "However, inflation is too high and has exceeded the Federal Reserve's 2 percent target for more than five years.",
+   "note": "Explicitly says inflation is too high and persistently above target"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I remain concerned about the risk of higher energy prices leading to a persistent rise in inflation more broadly.",
+   "note": "Worried energy shock could become persistent inflation"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I am committed to avoiding this outcome.",
+   "note": "Commitment to avoid unanchoring expectations after shocks; moderate response to shocks"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I view that level as near maximum employment.",
+   "note": "Sees unemployment near maximum employment; labor market not a major worry"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "In the labor market, a broad range of data indicates that conditions have stabilized.",
+   "note": "Labor market stabilized; risks to employment roughly balanced"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I supported that decision because I saw it as the appropriate policy to pursue the Fed's dual mandate.",
+   "note": "Supported last month's rate hike; leaning toward further tightening"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "I see upside risks to inflation.",
+   "note": "Tilted toward hawkish risks; favors tighter stance if inflation persists"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 0,
+   "quote": "I will continue to assess whether underlying trends suggest that inflation will return to target with sufficient speed.",
+   "note": "Undecided on whether current stance is sufficiently restrictive"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "my view is that any future adjustments in policy should be determined by carefully examining trends in the data, the evolving outlook, and the balance of risks.",
+   "note": "Data-dependent approach; no explicit forward guidance"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "But if actual inflation remains above our target, then households and businesses may eventually stop believing that we will return inflation to 2 percent.",
+   "note": "Concern that prolonged shocks could unanchor expectations"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "My colleagues and I will need to come to our own judgment, which may take more time.",
+   "note": "Signals no rush to decide on next move; deliberative pace"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
