@@ -66,21 +66,25 @@ def discover(years):
         except Exception as e:
             print("  could not parse json:", e, r.text[:200])
 
-    # strategy 2: yearly list pages (a few URL styles have been used over time)
-    if not found:
-        for y in years:
-            for u in (f"{BASE}/newsevents/speech/{y}-speeches.htm",
-                      f"{BASE}/newsevents/speeches/{y}-speeches.htm",
-                      f"{BASE}/newsevents/{y}-speeches.htm"):
-                r = get(u)
-                print("list page:", u, r.status_code, len(r.text), "bytes")
-                if r.status_code == 200:
-                    for a in BeautifulSoup(r.text, "html.parser").find_all("a", href=True):
-                        m = LINK_RE.search(a["href"])
-                        if m:
-                            found.add(m.group(0))
-                    if found:
-                        break
+    # strategy 2: yearly list pages (a few URL styles have been used over time). The JSON feed
+    # only covers recent years, so the list pages are always used for anything before 2020.
+    n_json = len(found)
+    for y in years:
+        if n_json and y >= 2020:
+            continue
+        for u in (f"{BASE}/newsevents/speech/{y}-speeches.htm",
+                  f"{BASE}/newsevents/speech/{y}speech.htm",
+                  f"{BASE}/newsevents/testimony/{y}testimony.htm",
+                  f"{BASE}/newsevents/testimony/{y}-testimony.htm",
+                  f"{BASE}/newsevents/speeches/{y}-speeches.htm",
+                  f"{BASE}/newsevents/{y}-speeches.htm"):
+            r = get(u)
+            print("list page:", u, r.status_code, len(r.text), "bytes")
+            if r.status_code == 200:
+                for a in BeautifulSoup(r.text, "html.parser").find_all("a", href=True):
+                    m = LINK_RE.search(a["href"])
+                    if m:
+                        found.add(m.group(0))
     return sorted(found)
 
 
