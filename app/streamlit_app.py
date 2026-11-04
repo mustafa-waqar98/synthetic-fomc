@@ -481,7 +481,7 @@ with tabs[3]:
             rows.append([label, (f"{np.mean(ll):.2f}", float(np.mean(ll))), (f"{np.mean(br):.3f}", float(np.mean(br)))])
     ml = [h["market_logloss"] for h in hold if "market_logloss" in h]
     if ml:
-        rows.append(["Market (news-reported FedWatch)", (f"{np.mean(ml):.2f}", float(np.mean(ml))), ("n/a", None)])
+        rows.append(["Market (Bloomberg WIRP, day before)", (f"{np.mean(ml):.2f}", float(np.mean(ml))), ("n/a", None)])
     rows.append(["Baseline: nobody dissents", ("n/a", None), (f"{np.mean([h['brier_none'] for h in hold]):.3f}", float(np.mean([h['brier_none'] for h in hold])))])
     rows.append(["Baseline: each member's own dissent history", ("n/a", None), (f"{np.mean([h['brier_history'] for h in hold]):.3f}", float(np.mean([h['brier_history'] for h in hold])))])
     section("Scorecard", "Lower is better. The best score in each column is highlighted. A decision log loss of 0.69 is a coin flip.")

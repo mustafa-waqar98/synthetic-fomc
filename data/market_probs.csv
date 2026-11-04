@@ -1,4 +1,4 @@
 meeting,hike_prob,source
-2026-07-29,0.35,"fed funds futures implied 35% on Jul 27 (Bloomberg Government via news); replace with Bloomberg WIRP"
-2026-09-16,0.91,"CME FedWatch 90.7% on Sep 14 (24/7 Wall St, Reuters poll 85% of economists); replace with WIRP"
-2026-10-28,0.10,"CME FedWatch about 90% hold on Oct 27 (StoneX preview); replace with WIRP"
+2026-07-29,0.315,"Bloomberg WIRP, US fed funds futures, pricing date 2026-07-28 (+0.315 hikes at the Jul 29 meeting)"
+2026-09-16,0.915,"Bloomberg WIRP, US fed funds futures, pricing date 2026-09-15 (+0.915 hikes at the Sep 16 meeting)"
+2026-10-28,0.072,"Bloomberg WIRP, US fed funds futures, pricing date 2026-10-27 (+0.072 hikes at the Oct 28 meeting)"
