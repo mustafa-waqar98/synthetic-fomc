@@ -60,7 +60,7 @@ def build_context(asof, cutoff, pack_path):
     pc = sim.last_before("pressconf", after)
     chair = " ".join(ec.chair_only(pc.read_text(encoding="utf-8")).split()[:700]) if pc else ""
     pack = Path(pack_path).read_text(encoding="utf-8") if Path(pack_path).exists() else ""
-    auto = ROOT / "data" / "packs" / "auto" / f"{asof}.md"
+    auto = ROOT / "data" / "packs" / "auto" / f"{Path(pack_path).stem}.md"   # same as {asof}.md for the default pack
     if auto.exists():
         pack = "\n".join(l for l in pack.splitlines() if "__" not in l) + "\n\n" + auto.read_text(encoding="utf-8")
     pack = "\n".join(l for l in pack.splitlines() if "Market-implied probabilities for the meeting" not in l)
@@ -123,6 +123,7 @@ def main():
     ap.add_argument("--with-market", action="store_true", help="ablation only: allow market odds in the pack")
     ap.add_argument("--no-hedge", action="store_true",
                     help="keep the factual coverage line on each card but drop the 'be less certain' instruction")
+    ap.add_argument("--label", default="", help="adds _<label> to the output file name, so a side run never mixes with the registered inputs")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--mock", action="store_true")
     args = ap.parse_args()
@@ -144,7 +145,7 @@ def main():
     market = guards.find_market(ctx)
     print(f"meeting {args.asof}, information cutoff {cutoff}, chair {chair}, {len(members)} voters")
     print(f"pack: {'found' if Path(pack).exists() else 'MISSING'}; auto numbers: "
-          f"{'found' if (ROOT / 'data' / 'packs' / 'auto' / f'{args.asof}.md').exists() else 'missing (run build_pack_numbers.py)'}")
+          f"{'found' if (ROOT / 'data' / 'packs' / 'auto' / (Path(pack).stem + '.md')).exists() else 'missing (run build_pack_numbers.py)'}")
     if leaks:
         print("\nSTOP: text dated after the cutoff would reach the model:")
         print("\n".join("  " + l for l in leaks))
@@ -156,13 +157,13 @@ def main():
     print("leak scan: clean; market blinding: " + ("OFF (ablation)" if args.with_market else "clean"))
 
     fp = guards.fingerprint(args.model, sim.PERSONA, ELICIT, prior, ctx, *[cards[m][0] for m in members])
-    tag = ("_nopriors" if args.no_dissent_prior else "") + ("_nohedge" if args.no_hedge else "") + ("_withmarket" if args.with_market else "") + ("_mock" if args.mock else "")
+    tag = ("_nopriors" if args.no_dissent_prior else "") + ("_nohedge" if args.no_hedge else "") + ("_withmarket" if args.with_market else "") + ("_mock" if args.mock else "") + (f"_{args.label}" if args.label else "")
     out = ROOT / "outputs" / "elicit" / f"{args.asof}{tag}__{fp}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     store = json.loads(out.read_text()) if out.exists() else {
         "meta": {"asof": args.asof, "cutoff": cutoff, "chair": chair, "members": members, "model": args.model,
                  "fingerprint": fp, "dissent_prior": not args.no_dissent_prior, "with_market": args.with_market,
-                 "pack": str(Path(pack).relative_to(ROOT)) if Path(pack).exists() else None,
+                 "pack": str(Path(pack).resolve().relative_to(ROOT)) if Path(pack).exists() else None,
                  "created": time.strftime("%Y-%m-%d %H:%M:%S")},
         "members": {m: [] for m in members}, "rejected": {m: [] for m in members}}
     todo = [(m, i) for m in members for i in range(len(store["members"][m]), args.samples)]
