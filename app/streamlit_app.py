@@ -234,9 +234,14 @@ with desk:
                      ["The Chair's own P(hike)", f0(ra["chair_p_hike"]), f0(rb["chair_p_hike"])],
                      ["The other eleven voters, average", f0(ra["others_p_hike"]), f0(rb["others_p_hike"])],
                      ["Expected dissents", f"{ra['e_dissents']:.1f}", f"{rb['e_dissents']:.1f}"]]
+            try:
+                mk6 = load("market_nov6")
+                rows_.insert(1, ["Market P(hike), CME FedWatch (not an input)", f0(mk6["fedwatch_nov4"]) + " (Nov 4)", f0(mk6["fedwatch_nov6"]) + " (Nov 6)"])
+            except Exception:
+                mk6 = None
             st.markdown(table(["", "Registered (data to Nov 3)", "After jobs report (data to Nov 6)"], rows_), unsafe_allow_html=True)
             st.markdown("<div class='note'><b>What this says.</b> The jobs report (+165k against about 60k expected, unemployment 4.1%, revisions up 84k) moves the model in the right direction, "
-                        f"mostly through the Chair's reading ({f0(ra['chair_p_hike'])} to {f0(rb['chair_p_hike'])}). The committee is still well below the market. "
+                        f"mostly through the Chair's reading ({f0(ra['chair_p_hike'])} to {f0(rb['chair_p_hike'])}). The market itself barely moved on FedWatch, so the model moved toward a price that was already there. The committee is still well below it. "
                         "This is one run with v4 only; run to run noise is about 3 points and prompt wording about 13, so read the move as a direction, not a precise number. "
                         "It is not a new forecast and it is not registered.</div>", unsafe_allow_html=True)
         section("Model vs market", "Probability of each December outcome")
