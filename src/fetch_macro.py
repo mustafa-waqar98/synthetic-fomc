@@ -34,8 +34,8 @@ SERIES = {
 
 def main():
     from dotenv import load_dotenv
-    load_dotenv(ROOT / ".env")
-    key = os.getenv("FRED_API_KEY")
+    load_dotenv(ROOT / ".env", override=True)   # .env wins over any old key exported in the shell
+    key = (os.getenv("FRED_API_KEY") or "").strip().strip("\"'")[:32]
     if not key:
         sys.exit("No FRED_API_KEY in .env")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -43,14 +43,14 @@ def main():
         r = requests.get("https://api.stlouisfed.org/fred/series/observations",
                          params={"series_id": sid, "api_key": key, "file_type": "json", "observation_start": "2004-01-01"}, timeout=60)
         if r.status_code != 200:
-            print(f"{sid:<11} FAILED {r.status_code}")
+            print(f"{sid:<11} FAILED {r.status_code} {r.text[:140]}")
             continue
         s = pd.DataFrame(r.json()["observations"])[["date", "value"]]
         s["value"] = pd.to_numeric(s["value"], errors="coerce")
         s = s.dropna()
         s.to_csv(OUT / f"{sid}.csv", index=False)
         print(f"{sid:<11} {len(s):>6} rows, last {s['date'].iloc[-1]} = {s['value'].iloc[-1]}   ({desc})")
-    print("\nDone. Now: git add data/macro && git commit -m 'macro series' && git pull --rebase && git push")
+    print("\nDone. Now: git add data/macro && git commit -m 'macro series' && git pull --rebase --autostash && git push")
 
 
 if __name__ == "__main__":
