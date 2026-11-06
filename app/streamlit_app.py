@@ -641,3 +641,24 @@ with tabs[5]:
             st.markdown(f"<div class='note'><b>What this says.</b> Wording moves the committee number between {pct(lo)} and {pct(hi)}. "
                         f"That is a real band of about {100 * (hi - lo):.0f} points, so the point forecast should be read with it, but no wording gets near the market's 79.5%. "
                         "The gap to the market is not a prompt artifact. The largest shift came from the shorter, neutral system prompt, which drops the research-forecast framing.</div>", unsafe_allow_html=True)
+        try:
+            mm = load("macro_model")
+        except Exception:
+            mm = None
+        if mm:
+            wf, dc = mm["walk_forward"], mm["december"]
+            st.markdown("**Macro reaction function (a second, independent engine).** Fitted on every FOMC meeting since 2006 from inflation, unemployment, payrolls, financial conditions, the balance sheet, oil and a Taylor-rule gap. "
+                        "Walk forward, so each meeting is predicted from earlier meetings only. It never sees market prices or the AI readings.")
+            mk_ = {}
+            try:
+                import pandas as _pd
+                mk_ = _pd.read_csv("data/market_probs.csv").set_index("meeting")["hike_prob"].to_dict()
+            except Exception:
+                pass
+            rows_m = [[r["meeting"], "hike" if r["y"] == 1 else "hold", f"{r['p_hike']:.0%}", (f"{mk_[r['meeting']]:.0%}" if r["meeting"] in mk_ else "")] for r in mm["meetings_2026"][-3:]]
+            rows_m.append(["2026-12-09", "not yet known", f"{dc['p_hike']:.0%}", "about 77 to 80%"])
+            st.markdown(table(["Meeting", "Outcome", "Macro model P(hike)", "Market P(hike)"], rows_m), unsafe_allow_html=True)
+            st.markdown(f"<div class='note'><b>What this says.</b> Over {wf['n']} meetings since 2013 it beats a base-rate guess (log loss {wf['log_loss_model']:.2f} against {wf['log_loss_base_rate']:.2f}), "
+                        f"but it gave only {wf['avg_p_hike_on_hikes']:.0%} on average to the {wf['n_hikes']} hikes, and it missed September 2026 ({[r['p_hike'] for r in mm['meetings_2026'] if r['meeting'] == '2026-09-16'][0]:.0%}). "
+                        f"For December it says {dc['p_hike']:.0%}, below the AI committee. Macro data alone do not explain why the market prices a hike. The likely missing piece is what the Committee has signaled, "
+                        "which a macro rule cannot read. Latest data vintage, about 25 hikes in 20 years, so wide error bars. It is not fused into any forecast.</div>", unsafe_allow_html=True)
