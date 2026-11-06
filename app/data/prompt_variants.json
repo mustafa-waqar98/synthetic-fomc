@@ -1,0 +1,95 @@
+{
+ "asof": "2026-12-09",
+ "model": "claude-haiku-5-5",
+ "samples": 12,
+ "rows": [
+  {
+   "variant": "control",
+   "what": "Same wording as the registered forecast",
+   "n": 12,
+   "failed": 0,
+   "warsh_hike": 0.3391666666666667,
+   "warsh_hike_sd": 0.03882832585740581,
+   "warsh_hold": 0.6241666666666665,
+   "committee_p_hike": 0.355925
+  },
+  {
+   "variant": "vote_frame",
+   "what": "Ask for the vote, not the preferred action",
+   "n": 12,
+   "failed": 0,
+   "warsh_hike": 0.4033333333333333,
+   "warsh_hike_sd": 0.04818944098266987,
+   "warsh_hold": 0.5841666666666666,
+   "committee_p_hike": 0.41635
+  },
+  {
+   "variant": "no_spread_nudge",
+   "what": "Drop the line telling the model to spread probability",
+   "n": 12,
+   "failed": 0,
+   "warsh_hike": 0.31833333333333336,
+   "warsh_hike_sd": 0.047228757717682514,
+   "warsh_hold": 0.6433333333333332,
+   "committee_p_hike": 0.33675
+  },
+  {
+   "variant": "evidence_first",
+   "what": "Ask for the quote and rationale before the numbers",
+   "n": 12,
+   "failed": 0,
+   "warsh_hike": 0.3633333333333334,
+   "warsh_hike_sd": 0.06276056794587576,
+   "warsh_hold": 0.6016666666666666,
+   "committee_p_hike": 0.37705
+  },
+  {
+   "variant": "recency",
+   "what": "Tell the model to weigh recent statements more",
+   "n": 12,
+   "failed": 0,
+   "warsh_hike": 0.3225,
+   "warsh_hike_sd": 0.05746375669353104,
+   "warsh_hold": 0.6333333333333333,
+   "committee_p_hike": 0.33985
+  },
+  {
+   "variant": "steelman",
+   "what": "Ask for the case against the likeliest option first",
+   "n": 12,
+   "failed": 0,
+   "warsh_hike": 0.3216666666666667,
+   "warsh_hike_sd": 0.05580223014261068,
+   "warsh_hold": 0.6375,
+   "committee_p_hike": 0.339125
+  },
+  {
+   "variant": "plain_system",
+   "what": "Shorter, neutral system prompt",
+   "n": 12,
+   "failed": 0,
+   "warsh_hike": 0.46333333333333326,
+   "warsh_hike_sd": 0.052174919474995085,
+   "warsh_hold": 0.5041666666666667,
+   "committee_p_hike": 0.46985
+  }
+ ],
+ "range_warsh": [
+  0.31833333333333336,
+  0.46333333333333326
+ ],
+ "range_committee": [
+  0.33675,
+  0.46985
+ ],
+ "control": {
+  "variant": "control",
+  "what": "Same wording as the registered forecast",
+  "n": 12,
+  "failed": 0,
+  "warsh_hike": 0.3391666666666667,
+  "warsh_hike_sd": 0.03882832585740581,
+  "warsh_hold": 0.6241666666666665,
+  "committee_p_hike": 0.355925
+ }
+}

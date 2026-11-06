@@ -604,3 +604,15 @@ with tabs[5]:
                     f"while the other eleven voters' readings average about {pct(sx['chair']['others_mean_p_hike'])}. "
                     "So the gap to the market is largely the gap in how the AI reads one person, and the v5 headline depends heavily on how much weight the "
                     "20-year model gets. Those are the two places to look first when December comes in.</div>", unsafe_allow_html=True)
+        try:
+            pvx = load("prompt_variants")
+        except Exception:
+            pvx = None
+        if pvx:
+            st.markdown("**Prompt wording test (new AI calls, Chair only).** Same evidence, seven ways of asking, 12 samples each. The other eleven voters are held fixed.")
+            prow = [[r["what"], pct(r["warsh_hike"]), pct(r["committee_p_hike"])] for r in pvx["rows"] if "warsh_hike" in r]
+            st.markdown(table(["Wording", f"{sx['chair']['chair'].title()} P(hike)", "Committee P(hike)"], prow), unsafe_allow_html=True)
+            lo, hi = pvx["range_committee"]
+            st.markdown(f"<div class='note'><b>What this says.</b> Wording moves the committee number between {pct(lo)} and {pct(hi)}. "
+                        f"That is a real band of about {100 * (hi - lo):.0f} points, so the point forecast should be read with it, but no wording gets near the market's 79.5%. "
+                        "The gap to the market is not a prompt artifact. The largest shift came from the shorter, neutral system prompt, which drops the research-forecast framing.</div>", unsafe_allow_html=True)
