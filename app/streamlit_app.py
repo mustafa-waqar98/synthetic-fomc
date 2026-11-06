@@ -183,91 +183,40 @@ with desk:
         OUTS = [("cut_50", "Cut 50"), ("cut_25", "Cut 25"), ("hold", "Hold"), ("hike_25", "Hike 25"), ("hike_50", "Hike 50")]
         m4, m5, mk = dn["model"]["v4"], dn["model"]["v5"], dn.get("market")
         ph4, ph5 = m4["hike_25"] + m4["hike_50"], m5["hike_25"] + m5["hike_50"]
-        st.markdown("<div class='note'><b>What this is.</b> One page for the December meeting: what the model says, what the market says, "
-                    "where they differ, and what it would cost to act on the difference. It rebuilds from the registered forecasts and the numbers typed in from Bloomberg.</div>",
+        st.markdown("<div class='note'><b>What this is.</b> One page for the December 9 meeting, in the order a desk needs it: what the market prices, "
+                    "whether the event is priced right in options, who on the Committee is likely to break ranks, and where a careful read of the voters "
+                    "disagrees with the price. It rebuilds from the registered forecasts and the market numbers entered by hand.</div>",
                     unsafe_allow_html=True)
-        a, b, c, d = st.columns(4)
-        kpi(a, "P(hike), v4", f"{ph4:.0%}", "per-voter probabilities + committee simulation", BLUE)
-        kpi(b, "P(hike), v5 fused", f"{ph5:.0%}", "adds the 20-year model", AQUA)
-        if mk:
-            pm = mk["hike_25"] + mk["hike_50"]
-            kpi(c, "P(hike), market", f"{pm:.0%}", "from WIRP", ORANGE)
-            hs = dn["hike_spread"]
-            kpi(d, "Hike spread edge", f"{hs['v4_edge_bp']:+.1f} / {hs['v5_edge_bp']:+.1f} bp", f"v4 / v5, {hs['width_bp']}bp wide spread", YELLOW)
-        else:
-            kpi(c, "P(hike), market", "waiting", "needs WIRP from Bloomberg", MUTED)
-            kpi(d, "Hike spread edge", "waiting", "needs the market probability", MUTED)
-        eh_ = dn.get("expected_hikes")
-        if eh_ and eh_.get("market") is not None:
-            section("Expected size of the move", "Expected number of 25bp hikes. WIRP reports this directly, so it is the cleanest comparison")
-            a, b, c, d = st.columns(4)
-            kpi(a, "Market (WIRP)", f"{eh_['market']:+.2f}", "25bp hikes priced for Dec 9", ORANGE)
-            kpi(b, "v4", f"{eh_['v4']:+.2f}", "LLM per-voter + committee simulation", BLUE)
-            kpi(c, "v5 fused", f"{eh_['v5_fused']:+.2f}", "LLM readings + 20-year model", AQUA)
-            kpi(d, "20-year model alone", f"{eh_['v5_history_only']:+.2f}", "predicted a hike at every 2026 meeting, so it carries little signal", MUTED)
-        hu = dn.get("human")
-        if hu:
-            if hu.get("probs"):
-                st.markdown(f"<div class='note'><b>{hu['name']}'s own view</b> is {hu['expected_hikes']:+.2f} 25bp hikes "
-                            f"(P(hike) {hu['probs']['hike_25'] + hu['probs']['hike_50']:.0%}), registered {hu['registered']}. "
-                            "The direction call was made " + str(hu.get("call_registered", hu["registered"])) + "; the number was set on the date shown, after the Nov 4 market price was visible. "
-                            + (str(hu["note"]) + " " if hu.get("note") else "")
-                            + "It is written separately and never fed into the engines, so the views can be graded side by side on December 9.</div>",
-                            unsafe_allow_html=True)
-            else:
-                lab = {"hike_25": "a 25bp hike", "hold": "a hold", "cut_25": "a 25bp cut"}.get(hu.get("call"), hu.get("call"))
-                st.markdown(f"<div class='note'><b>{hu['name']}'s own call</b> is {lab}, registered {hu['registered']} ("
-                            + (f"<a href='{hu['url']}' target='_blank' style='color:#3987e5'>{hu.get('source', 'published')}</a>" if hu.get("url") else hu.get("source", "published"))
-                            + "). "
-                            "It is a direction call with no probability attached, so it is graded as a hit or a miss, not scored like the engines. "
-                            "It is written separately and never fed into the engines.</div>", unsafe_allow_html=True)
+        f0 = lambda v: f"{v:.0%}"  # noqa: E731
+        try:
+            mk6 = load("market_nov6")
+        except Exception:
+            mk6 = None
         try:
             pn = load("post_nfp")
         except Exception:
             pn = None
-        if pn:
-            ra, rb = pn["registered"], pn["post_nfp"]
-            section("After the Nov 6 jobs report", "Same prompts rerun with the new data, beside the registered forecast. The registered forecast is unchanged")
-            f0 = lambda v: f"{v:.0%}"  # noqa: E731
-            rows_ = [["Committee P(hike) (v4)", f0(ra["p_hike"]), f0(rb["p_hike"])],
-                     ["Expected 25bp hikes", f"{ra['e_hikes']:+.2f}", f"{rb['e_hikes']:+.2f}"],
-                     ["The Chair's own P(hike)", f0(ra["chair_p_hike"]), f0(rb["chair_p_hike"])],
-                     ["The other eleven voters, average", f0(ra["others_p_hike"]), f0(rb["others_p_hike"])],
-                     ["Expected dissents", f"{ra['e_dissents']:.1f}", f"{rb['e_dissents']:.1f}"]]
-            try:
-                mk6 = load("market_nov6")
-                rows_.insert(1, ["Market P(hike), CME FedWatch (not an input)", f0(mk6["fedwatch_nov4"]) + " (Nov 4)", f0(mk6["fedwatch_nov6"]) + " (Nov 6)"])
-            except Exception:
-                mk6 = None
-            st.markdown(table(["", "Registered (data to Nov 3)", "After jobs report (data to Nov 6)"], rows_), unsafe_allow_html=True)
-            st.markdown("<div class='note'><b>What this says.</b> The jobs report (+165k against about 60k expected, unemployment 4.1%, revisions up 84k) moves the model in the right direction, "
-                        f"mostly through the Chair's reading ({f0(ra['chair_p_hike'])} to {f0(rb['chair_p_hike'])}). The market itself barely moved on FedWatch, so the model moved toward a price that was already there. The committee is still well below it. "
-                        "This is one run with v4 only; run to run noise is about 3 points and prompt wording about 13, so read the move as a direction, not a precise number. "
-                        "It is not a new forecast and it is not registered.</div>", unsafe_allow_html=True)
-        section("Model vs market", "Probability of each December outcome")
-        fig = go.Figure()
-        labels = [l for _, l in OUTS]
-        fig.add_bar(name="v4", x=labels, y=[m4[o] for o, _ in OUTS], marker_color=BLUE, marker_line_width=0)
-        fig.add_bar(name="v5 fused", x=labels, y=[m5[o] for o, _ in OUTS], marker_color=AQUA, marker_line_width=0)
         hu = dn.get("human")
-        if hu and hu.get("probs"):
-            fig.add_bar(name=hu["name"] + " (own view)", x=labels, y=[hu["probs"][o] for o, _ in OUTS], marker_color=YELLOW, marker_line_width=0)
+        eh_ = dn.get("expected_hikes") or {}
+
+        # 1 what the market prices
+        section("1. What the market prices for December 9", "Fed funds futures. The models never see these numbers")
+        a, b, c, d = st.columns(4)
         if mk:
-            fig.add_bar(name="Market (WIRP)", x=labels, y=[mk[o] for o, _ in OUTS], marker_color=ORANGE, marker_line_width=0)
-        fig.update_layout(barmode="group", bargap=0.35)
-        fig.update_yaxes(title="Probability", tickformat=".0%")
-        show(fig, 320, legend=True)
-        if dn.get("vix") is not None:
-            section("Volatility backdrop", "Levels read intraday on the day the inputs were entered")
-            a, b, c, d = st.columns(4)
-            vp = dn.get("vix_percentile")
-            kpi(a, "VIX", f"{dn['vix']:.2f}", (f"about the {vp['5y']}th percentile of the last 5 years" if vp else "30-day S&P implied vol"), BLUE)
-            if dn.get("vix9d") is not None:
-                kpi(b, "VIX9D", f"{dn['vix9d']:.2f}", "9-day; December 9 enters its window about a week and a half before", AQUA)
-                kpi(c, "VIX9D minus VIX", f"{dn['vix9d'] - dn['vix']:+.2f}", "negative is normal; it flips when a near event is priced", YELLOW)
-            if dn.get("move_index") is not None:
-                kpi(d, "MOVE", f"{dn['move_index']:.1f}", "Treasury implied vol", ORANGE)
-        section("Event volatility", "Is the meeting priced right? The extra variance in the SPX expiry after Dec 9, against what the model expects")
+            pm = mk["hike_25"] + mk["hike_50"]
+            kpi(a, "P(hike), Bloomberg WIRP", f"{pm:.0%}", "read Nov 4, 12:30 ET", ORANGE)
+        else:
+            kpi(a, "P(hike), Bloomberg WIRP", "waiting", "needs WIRP", MUTED)
+        if mk6:
+            kpi(b, "P(hike), CME FedWatch", f"{mk6['fedwatch_nov6']:.0%}", f"Nov 6 after the jobs report (Nov 4: {mk6['fedwatch_nov4']:.0%})", ORANGE)
+        if eh_.get("market") is not None:
+            kpi(c, "25bp hikes priced", f"{eh_['market']:+.2f}", "WIRP, for the Dec 9 meeting", ORANGE)
+        if hu and hu.get("probs"):
+            kpi(d, f"{hu['name']}'s own view", f"{hu['probs']['hike_25'] + hu['probs']['hike_50']:.0%}", f"registered {hu['registered']}, never fed to the models", YELLOW)
+        st.markdown("<div class='note'>The market moved very little on the strong Nov 6 jobs report, because a hike was already priced: it has been between 69% and 84% since mid-September.</div>", unsafe_allow_html=True)
+
+        # 2 is the event priced right
+        section("2. Is the meeting priced right in options?", "The extra variance in the S&P expiry after Dec 9, against what the outcome probabilities imply")
         ev_ = dn.get("event_vol")
         if ev_:
             a, b, c, d = st.columns(4)
@@ -276,9 +225,73 @@ with desk:
             kpi(b, "Model event move, v4", f"{ev_['v4']['model_move_pct']:.2f}%", "inside the market range" if lo_ <= ev_['v4']['model_move_pct'] <= hi_ else ("below the market range" if ev_['v4']['model_move_pct'] < lo_ else "above the market range"), BLUE)
             kpi(c, "Model event move, v5", f"{ev_['v5']['model_move_pct']:.2f}%", "inside the market range" if lo_ <= ev_['v5']['model_move_pct'] <= hi_ else ("below the market range" if ev_['v5']['model_move_pct'] < lo_ else "above the market range"), AQUA)
             kpi(d, "Read", ev_["read"].capitalize(), "called only if both are 25% outside the range", YELLOW)
+            st.markdown("<div class='note'>Today's expiries straddle the jobs report and CPI as well as the meeting, so the range is wide. "
+                        "On December 7 or 8 there are expiries on either side of the meeting alone, and this is re-read then.</div>", unsafe_allow_html=True)
         else:
-            st.markdown("<div class='note'>Waiting for the SPX implied vols for the expiries on either side of December 9. "
-                        "The comparison uses the model's outcome probabilities and the average S&P move seen at past meetings for each outcome.</div>", unsafe_allow_html=True)
+            st.markdown("<div class='note'>Waiting for the S&P implied vols for the expiries on either side of December 9.</div>", unsafe_allow_html=True)
+        if dn.get("vix") is not None:
+            a, b, c, d = st.columns(4)
+            vp = dn.get("vix_percentile")
+            kpi(a, "VIX", f"{dn['vix']:.2f}", (f"about the {vp['5y']}th percentile of the last 5 years" if vp else "30-day S&P implied vol"), BLUE)
+            if dn.get("vix9d") is not None:
+                kpi(b, "VIX9D", f"{dn['vix9d']:.2f}", "9-day; December 9 enters its window about a week and a half before", AQUA)
+                kpi(c, "VIX9D minus VIX", f"{dn['vix9d'] - dn['vix']:+.2f}", "negative is normal; it flips when a near event is priced", YELLOW)
+            if dn.get("move_index") is not None:
+                kpi(d, "MOVE", f"{dn['move_index']:.1f}", "Treasury implied vol", ORANGE)
+
+        # 3 who breaks ranks
+        section("3. Who is likely to break ranks", "Probability each voter formally dissents, from the registered forecast. The market has no price for this")
+        top_d = sorted(members, key=lambda m: -v4["dissent_rate"].get(m, 0))[:4]
+        cols_ = st.columns(4)
+        for col_, m_ in zip(cols_, top_d):
+            kpi(col_, mem["members"][m_]["name"], f"{v4['dissent_rate'].get(m_, 0):.0%}", f"v5 says {v5['dissent_rate'].get(m_, 0):.0%}", AQUA)
+        st.markdown(f"<div class='note'>Expected dissents: {v4['expected_dissents']:.1f} (v4) and {v5['expected_dissents']:.1f} (v5). "
+                    "Cook and Hammack dissented for a hike in October. On the three past meetings the dissent forecast beat \"nobody dissents\" and roughly tied each member's own history. "
+                    "Full detail is on the December call and Committee tabs.</div>", unsafe_allow_html=True)
+
+        # 4 where the committee model disagrees
+        section("4. Where the committee model disagrees with the price, and why", "Twelve AI voters plus a committee simulation, registered before the meeting")
+        a, b, c, d = st.columns(4)
+        kpi(a, "P(hike), v4 registered", f"{ph4:.0%}", "data to Nov 3", BLUE)
+        kpi(b, "P(hike), v5 registered", f"{ph5:.0%}", "adds the 20-year model", AQUA)
+        if pn:
+            kpi(c, "P(hike), after jobs report", f"{pn['post_nfp']['p_hike']:.0%}", "v4 rerun with Nov 6 data, not registered", BLUE)
+            kpi(d, "The Chair's own reading", f"{pn['post_nfp']['chair_p_hike']:.0%}", f"the other eleven average {pn['post_nfp']['others_p_hike']:.0%}", YELLOW)
+        st.markdown("<div class='note'><b>Why it sits below the market.</b> In the simulation the Chair decides, and the AI reads Warsh as reluctant to commit. "
+                    "It is not stale news, not the prompt (seven wordings gave 34% to 47%), and not missing macro data (a separate macro model fitted on every meeting since 2006 is even lower). "
+                    "The market is pricing what the Committee has signaled between meetings, which a model built from speeches and data cannot fully read. "
+                    "The market has beaten the model on the three meetings I can check, so the working assumption is that the model is the one that is off. "
+                    "Every test is on the Method and limits tab.</div>", unsafe_allow_html=True)
+        if pn:
+            ra, rb = pn["registered"], pn["post_nfp"]
+            rows_ = [["Committee P(hike) (v4)", f0(ra["p_hike"]), f0(rb["p_hike"])],
+                     ["The Chair's own P(hike)", f0(ra["chair_p_hike"]), f0(rb["chair_p_hike"])],
+                     ["The other eleven voters, average", f0(ra["others_p_hike"]), f0(rb["others_p_hike"])],
+                     ["Expected dissents", f"{ra['e_dissents']:.1f}", f"{rb['e_dissents']:.1f}"]]
+            if mk6:
+                rows_.insert(1, ["Market P(hike), CME FedWatch (not an input)", f0(mk6["fedwatch_nov4"]) + " (Nov 4)", f0(mk6["fedwatch_nov6"]) + " (Nov 6)"])
+            st.markdown(table(["After the Nov 6 jobs report", "Registered (data to Nov 3)", "Rerun (data to Nov 6)"], rows_), unsafe_allow_html=True)
+        fig = go.Figure()
+        labels = [l for _, l in OUTS]
+        fig.add_bar(name="v4", x=labels, y=[m4[o] for o, _ in OUTS], marker_color=BLUE, marker_line_width=0)
+        fig.add_bar(name="v5 fused", x=labels, y=[m5[o] for o, _ in OUTS], marker_color=AQUA, marker_line_width=0)
+        if hu and hu.get("probs"):
+            fig.add_bar(name=hu["name"] + " (own view)", x=labels, y=[hu["probs"][o] for o, _ in OUTS], marker_color=YELLOW, marker_line_width=0)
+        if mk:
+            fig.add_bar(name="Market (WIRP)", x=labels, y=[mk[o] for o, _ in OUTS], marker_color=ORANGE, marker_line_width=0)
+        fig.update_layout(barmode="group", bargap=0.35)
+        fig.update_yaxes(title="Probability", tickformat=".0%")
+        show(fig, 300, legend=True)
+
+        # 5 own view
+        if hu and hu.get("probs"):
+            st.markdown(f"<div class='note'><b>{hu['name']}'s own view: {hu['probs']['hike_25'] + hu['probs']['hike_50']:.0%} for a hike.</b> "
+                        "The direction call was published " + str(hu.get("call_registered", hu["registered"])) + " ("
+                        + (f"<a href='{hu['url']}' target='_blank' style='color:#3987e5'>MM #8 on Substack</a>" if hu.get("url") else "published")
+                        + f"); the number was set {hu['registered']}, after the market price and the jobs report were visible, so it is a view, not a blind forecast. "
+                        + (str(hu["note"]) + " " if hu.get("note") else "")
+                        + "It is never fed into the models, so December 9 grades the market, the model and the analyst separately.</div>",
+                        unsafe_allow_html=True)
         for f_ in dn.get("flags", []):
             st.markdown(f"<div class='note'><b>Flag.</b> {f_}</div>", unsafe_allow_html=True)
         section("Limits you should know before using this")
