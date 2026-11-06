@@ -221,6 +221,24 @@ with desk:
                             + "). "
                             "It is a direction call with no probability attached, so it is graded as a hit or a miss, not scored like the engines. "
                             "It is written separately and never fed into the engines.</div>", unsafe_allow_html=True)
+        try:
+            pn = load("post_nfp")
+        except Exception:
+            pn = None
+        if pn:
+            ra, rb = pn["registered"], pn["post_nfp"]
+            section("After the Nov 6 jobs report", "Same prompts rerun with the new data, beside the registered forecast. The registered forecast is unchanged")
+            f0 = lambda v: f"{v:.0%}"  # noqa: E731
+            rows_ = [["Committee P(hike) (v4)", f0(ra["p_hike"]), f0(rb["p_hike"])],
+                     ["Expected 25bp hikes", f"{ra['e_hikes']:+.2f}", f"{rb['e_hikes']:+.2f}"],
+                     ["The Chair's own P(hike)", f0(ra["chair_p_hike"]), f0(rb["chair_p_hike"])],
+                     ["The other eleven voters, average", f0(ra["others_p_hike"]), f0(rb["others_p_hike"])],
+                     ["Expected dissents", f"{ra['e_dissents']:.1f}", f"{rb['e_dissents']:.1f}"]]
+            st.markdown(table(["", "Registered (data to Nov 3)", "After jobs report (data to Nov 6)"], rows_), unsafe_allow_html=True)
+            st.markdown("<div class='note'><b>What this says.</b> The jobs report (+165k against about 60k expected, unemployment 4.1%, revisions up 84k) moves the model in the right direction, "
+                        f"mostly through the Chair's reading ({f0(ra['chair_p_hike'])} to {f0(rb['chair_p_hike'])}). The committee is still well below the market. "
+                        "This is one run with v4 only; run to run noise is about 3 points and prompt wording about 13, so read the move as a direction, not a precise number. "
+                        "It is not a new forecast and it is not registered.</div>", unsafe_allow_html=True)
         section("Model vs market", "Probability of each December outcome")
         fig = go.Figure()
         labels = [l for _, l in OUTS]
