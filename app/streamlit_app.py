@@ -210,7 +210,9 @@ with desk:
             if hu.get("probs"):
                 st.markdown(f"<div class='note'><b>{hu['name']}'s own view</b> is {hu['expected_hikes']:+.2f} 25bp hikes "
                             f"(P(hike) {hu['probs']['hike_25'] + hu['probs']['hike_50']:.0%}), registered {hu['registered']}. "
-                            "It is written separately and never fed into the engines, so the views can be graded side by side on December 9.</div>",
+                            "The direction call was made " + str(hu.get("call_registered", hu["registered"])) + "; the number was set on the date shown, after the Nov 4 market price was visible. "
+                            + (str(hu["note"]) + " " if hu.get("note") else "")
+                            + "It is written separately and never fed into the engines, so the views can be graded side by side on December 9.</div>",
                             unsafe_allow_html=True)
             else:
                 lab = {"hike_25": "a 25bp hike", "hold": "a hold", "cut_25": "a 25bp cut"}.get(hu.get("call"), hu.get("call"))

@@ -1,5 +1,5 @@
 {
- "built": "2026-11-04 13:59",
+ "built": "2026-11-06 15:16",
  "cutoff": "2026-11-03",
  "model": {
   "v4": {
@@ -99,14 +99,25 @@
   "v5_fused": 0.4851666666666667,
   "v5_llm_only": 0.33366666666666667,
   "v5_history_only": 1.3127,
-  "market": 0.795
+  "market": 0.795,
+  "human": 0.85
  },
  "human": {
   "name": "MW",
-  "registered": "2026-11-04",
-  "source": "MM #8, Cheaper Oil, Same Hike (F(R)ED Substack), published Nov 4 2026",
+  "registered": "2026-11-06",
+  "source": "MM #8, Cheaper Oil, Same Hike (F(R)ED Substack), published Nov 4 2026. Direction call made Nov 4; the 85% number was set Nov 6, after the Nov 4 market price and the Nov 6 jobs report were visible.",
   "call": "hike_25",
-  "url": "https://macromicrostrucutre.substack.com/p/cheaper-oil-same-hike"
+  "url": "https://macromicrostrucutre.substack.com/p/cheaper-oil-same-hike",
+  "note": "Above the market's 79.5%. Oil supply shocks have not fully fed through to inflation, the Nov 6 jobs report was far stronger than expected (NFP 165k vs 65k consensus, unemployment below consensus), and there is no definitive word on the ongoing conflict. Payrolls get revised, which is a risk to this view.",
+  "call_registered": "2026-11-04",
+  "probs": {
+   "cut_50": 0.0,
+   "cut_25": 0.0,
+   "hold": 0.15,
+   "hike_25": 0.85,
+   "hike_50": 0.0
+  },
+  "expected_hikes": 0.85
  },
  "vix": 17.22,
  "vix_percentile": {
