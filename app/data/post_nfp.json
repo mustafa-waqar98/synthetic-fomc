@@ -1,0 +1,49 @@
+{
+ "registered": {
+  "file": "2026-12-09_nohedge__02b74e3713.json",
+  "cutoff": "2026-11-03",
+  "p_hike": 0.373225,
+  "e_hikes": 0.413225,
+  "e_dissents": 1.893025,
+  "chair_p_hike": 0.34625,
+  "others_p_hike": 0.5926136363636364,
+  "by_member": {
+   "warsh": 0.34625,
+   "williams": 0.56375,
+   "barr": 0.5725,
+   "bowman": 0.13125,
+   "jefferson": 0.5137499999999999,
+   "kashkari": 0.7337500000000001,
+   "logan": 0.79125,
+   "paulson": 0.60875,
+   "powell": 0.4475,
+   "waller": 0.7325,
+   "cook": 0.655,
+   "hammack": 0.76875
+  }
+ },
+ "post_nfp": {
+  "file": "2026-12-09_nohedge_postnfp__0533bccca8.json",
+  "cutoff": "2026-11-06",
+  "p_hike": 0.488025,
+  "e_hikes": 0.540375,
+  "e_dissents": 1.578825,
+  "chair_p_hike": 0.4775,
+  "others_p_hike": 0.6173863636363636,
+  "by_member": {
+   "warsh": 0.4775,
+   "williams": 0.56375,
+   "barr": 0.65,
+   "bowman": 0.18000000000000002,
+   "jefferson": 0.48,
+   "kashkari": 0.7000000000000001,
+   "logan": 0.8074999999999999,
+   "paulson": 0.7075,
+   "powell": 0.4525,
+   "waller": 0.75625,
+   "cook": 0.7275,
+   "hammack": 0.76625
+  }
+ },
+ "note": "v4 only. Same prompts; the post run adds the Nov 6 jobs report and the Nov 5 to 6 market news to the data pack."
+}
