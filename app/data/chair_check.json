@@ -1,0 +1,37 @@
+{
+ "rows": [
+  {
+   "meeting": "2026-07-29",
+   "actual": "hold",
+   "control": 0.14875,
+   "guided": 0.15416666666666665,
+   "n_control": 8,
+   "n_guided": 12
+  },
+  {
+   "meeting": "2026-09-16",
+   "actual": "hike",
+   "control": 0.5625,
+   "guided": 0.625,
+   "n_control": 8,
+   "n_guided": 12
+  },
+  {
+   "meeting": "2026-10-28",
+   "actual": "hold",
+   "control": 0.42,
+   "guided": 0.45333333333333337,
+   "n_control": 8,
+   "n_guided": 12
+  },
+  {
+   "meeting": "2026-12-09",
+   "actual": "unknown",
+   "control": 0.4775,
+   "guided": 0.4925,
+   "n_control": 8,
+   "n_guided": 12
+  }
+ ],
+ "december_committee_p_hike_guided": 0.499875
+}
