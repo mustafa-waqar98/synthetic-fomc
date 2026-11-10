@@ -1,0 +1,75 @@
+{
+ "member": "waller",
+ "date": "2026-11-10",
+ "source": "corpus/speeches/waller/20261110a.txt",
+ "claims": [
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I will explain why I believe further tightening of monetary policy will be needed, sooner rather than later, to return inflation to a path that will reach 2 percent in the medium term.",
+   "note": "Explicitly favors further rate hikes soon."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But inflation remains too high, so I will explain why I believe further tightening of monetary policy will be needed, sooner rather than later",
+   "note": "Calls inflation too high and urgent."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Let's just say it. September's inflation data were bad. There was no silver lining.",
+   "note": "Strongly negative assessment of recent inflation data."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "even if this occurs, I would still support a 25 basis point increase in the FOMC's policy rate at our December meeting.",
+   "note": "Base case is a 25bp hike in December."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "In that case, I believe a 50 basis point hike in the policy rate should be considered at the December meeting.",
+   "note": "Would support 50bp hike if core CPI stays hot."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -1,
+   "quote": "I think there is little disagreement about the basics of that outlook. The U.S. economy is growing strongly, with a labor market that has brought employment close to its long-term rate.",
+   "note": "Describes economy as strong; implies policy not yet restrictive enough."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "What is important in the near term is that I see the labor market as stable and employment at a level close to the FOMC's maximum-employment goal.",
+   "note": "Sees labor market as stable, not a near-term worry."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "Central bankers have tended to look through energy price shocks and expect that their effects on inflation will soon fade, but this new work cautions against taking too much comfort in this view.",
+   "note": "Rejects looking through energy shocks; worried about persistence."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "Hiking only 25 basis points would put our credibility at risk, a risk I am not eager to take.",
+   "note": "Strong concern about credibility if hikes are too small."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 2,
+   "quote": "When this communication is clear and credible, what really matters is that those hikes are eventually carried out\u2014it is not necessary, for example, to raise rates at consecutive meetings.",
+   "note": "Values clear, credible communication of a hiking path."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am concerned that the low hire, low fire equilibrium in the labor market means it has lost some of its dynamism, which is important for productivity growth and real wages.",
+   "note": "Concern about lower labor market dynamism as a longer-run issue."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
