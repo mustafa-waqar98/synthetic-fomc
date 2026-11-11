@@ -1,0 +1,75 @@
+{
+ "member": "bowman",
+ "date": "2026-11-10",
+ "source": "corpus/speeches/bowman/20261110a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Therefore, bringing inflation down remains a priority.",
+   "note": "Inflation progress disappointing; bringing it down is a priority, though not alarmed."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "I am more attentive to the inflation side of our mandate.",
+   "note": "Shifted attention toward inflation as labor market improved."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "While the labor market has improved more than I expected this year",
+   "note": "Labor market firmer than expected; little concern about weakness."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Although stable, the labor market does not appear to be tight, as wage growth has slowed to a modest pace.",
+   "note": "Sees labor market as stable and not overheated."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "my approach is to look through temporary energy-driven inflation, when possible",
+   "note": "Prefers to look through temporary energy shocks, staying alert to spillovers."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I would be especially concerned about effects on both sides of our mandate if there were further significant disruptions to energy markets.",
+   "note": "Would respond more strongly if energy disruptions intensify."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "further changes in the policy rate should wait until we had a better understanding of how conditions would evolve",
+   "note": "Favors holding rates while data and conditions are assessed."
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": 1,
+   "quote": "in certain segments of AI-intensive sectors, particularly among newer and medium-sized firms, higher interest rates appear to be holding back investment and purchasing decisions.",
+   "note": "Sees current rates as restrictive in some sectors."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "the benefit of additional policy tightening has to be carefully weighed against its costs for interest-rate-sensitive sectors.",
+   "note": "Skeptical of further hikes given costs to rate-sensitive sectors."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "It is important to remember that monetary policy is not on a preset course.",
+   "note": "Emphasizes data dependence over explicit forward guidance."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Greater clarity on AI-related financing conditions and the sustainability of AI investments should increase my confidence in future policy decisions.",
+   "note": "Policy decisions hinge on resolving AI financing uncertainty."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
