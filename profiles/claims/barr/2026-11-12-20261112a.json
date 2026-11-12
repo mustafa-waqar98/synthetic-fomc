@@ -1,0 +1,39 @@
+{
+ "member": "barr",
+ "date": "2026-11-12",
+ "source": "corpus/speeches/barr/20261112a.txt",
+ "claims": [
+  {
+   "dimension": "labor_concern",
+   "stance": 1,
+   "quote": "That said, we should be prepared for the possibility of serious short-term disruptions in the labor market that need to be managed effectively to ensure the benefits of AI are realized over the long term.",
+   "note": "Sees real risk of short-term AI-driven labor disruption requiring management"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "So far, there has been relatively little displacement of workers by AI and some significant evidence that the transition to AI is enhancing the productivity of some workers, increasing demand in some sectors, and even creating new occupations.",
+   "note": "Current AI labor effects so far modest; judges displacement not yet widespread"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The decline accelerated after the pandemic and has been especially steep in the past year, reaching a record low of 52.8 percent in the second quarter of 2026.",
+   "note": "Labor share at record low; signals distributional concern about labor income"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "The concentration of market power may help drive a widening of inequality that would strain the American Dream.",
+   "note": "Concerned that market concentration, including from AI, will widen inequality"
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "In my judgment, now is the time for society to begin to consider how to address these potential challenges",
+   "note": "Favors early policy attention to AI-related inequality challenges"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
