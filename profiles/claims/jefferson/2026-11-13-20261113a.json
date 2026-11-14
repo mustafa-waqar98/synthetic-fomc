@@ -1,0 +1,51 @@
+{
+ "member": "jefferson",
+ "date": "2026-11-13",
+ "source": "corpus/speeches/jefferson/20261113a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Turning to the price-stability side of our dual mandate, inflation remains notably above the Federal Open Market Committee's (FOMC) 2 percent target.",
+   "note": "Inflation well above target is a clear concern, though not framed as urgent."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 1,
+   "quote": "I remain concerned about the risk of higher energy prices leading to a persistent rise in inflation more broadly.",
+   "note": "Worries energy shocks could become persistent inflation, rather than looking through them."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 1,
+   "quote": "Accordingly, I see the trajectory of inflation as providing the more important signal for determining the appropriate stance of monetary policy.",
+   "note": "Leans toward inflation-driven tightening, though no explicit hike call."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 0,
+   "quote": "I joined the majority of my colleagues in voting to hold the federal funds rate steady",
+   "note": "Supports holding the policy rate at the latest meeting."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "I expect the unemployment rate to stay around its current level in the near term\u2014a level I view as consistent with maximum employment.",
+   "note": "Sees labor market as roughly at maximum employment, not a worry."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "A broad range of recent data from the labor market shows conditions have stabilized.",
+   "note": "Labor market seen as stabilized, with payroll gains broadening."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Both of those developments should ease the upward pressure on prices we see today.",
+   "note": "Expects productivity gains and chip supply catch-up to ease price pressures over time."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
