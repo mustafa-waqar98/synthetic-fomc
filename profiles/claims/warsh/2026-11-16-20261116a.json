@@ -1,0 +1,39 @@
+{
+ "member": "warsh",
+ "date": "2026-11-16",
+ "source": "corpus/speeches/warsh/20261116a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We can't know the future and ought not to pretend otherwise.",
+   "note": "Rejects confident forecasting; signals humility about the outlook for policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our responsibility is to recognize that the widespread adoption of this technology will have significant impact on the economy, with important implications for monetary policy down the road.",
+   "note": "Sees AI as a future monetary policy consideration, not a current driver."
+  },
+  {
+   "dimension": "other",
+   "stance": 1,
+   "quote": "If idea generation broadens, growth could be sustained at a level substantially higher than the long-run average.",
+   "note": "Conditionally optimistic that AI could lift trend growth; hedged."
+  },
+  {
+   "dimension": "other",
+   "stance": 0,
+   "quote": "Productivity growth has fluctuated, and in recent quarters, it's been reasonably strong. But it hasn't yet broken out definitively and structurally to the upside.",
+   "note": "Recent productivity is reasonably strong but not yet a confirmed structural upturn."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I expect much more clarity with the passing of time.",
+   "note": "Expects AI's economic effects to become clearer before acting on them."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

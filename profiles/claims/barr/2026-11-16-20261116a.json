@@ -1,0 +1,33 @@
+{
+ "member": "barr",
+ "date": "2026-11-16",
+ "source": "corpus/speeches/barr/20261116a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Given the still-limited amount of debt backing the current boom, I'm less concerned about direct losses.",
+   "note": "Sees limited near-term direct losses from an AI investment bust, given modest debt levels."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "a sharp reversal could lead to rapid deleveraging and, potentially, self-reinforcing fire sales.",
+   "note": "Flags deleveraging and fire-sale risk from leverage in hedge funds and equity strategies."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "AI agents may accelerate deposit outflows during stress periods.",
+   "note": "Sees AI agents as a potential accelerant of bank runs in stress periods."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "When that technology is still not fully understood, and, in fact, its development may be galloping ahead of our understanding, some caution is warranted.",
+   "note": "Argues for caution before integrating AI into trading and market infrastructure."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
