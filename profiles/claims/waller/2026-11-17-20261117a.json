@@ -1,0 +1,51 @@
+{
+ "member": "waller",
+ "date": "2026-11-17",
+ "source": "corpus/speeches/waller/20261117a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I am a firm believer in the free market and consider it the best testing ground for new, more efficient ways to deliver products and services, including through the introduction of new technologies.",
+   "note": "Strong preference for market competition as the main driver of payment innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I find it more likely that several different solutions will emerge to support different customers and use cases.",
+   "note": "Expects multiple tokenization models rather than one dominant market standard."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "central bank money need not be used in every transaction or on every platform, but its presence at the foundation of the system is essential.",
+   "note": "Views central bank money as essential foundation for payment system trust."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "It is hard to win and easy to lose.",
+   "note": "Emphasizes that trust in payment systems is fragile and must be earned."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "systemically important financial transactions may call for the most conservative designs.",
+   "note": "Favors more conservative, controlled designs for systemically important transactions."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Other settlement models, such as net settlement and batch settlement, where only net amounts need to be funded, will remain useful when saving liquidity is a priority, as in high-volume capital market activity.",
+   "note": "Does not see atomic settlement as the only acceptable settlement model."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Clear legal treatment of tokenized claims, settlement records, custody, insolvency, and resolution will be critical to mainstream institutional adoption",
+   "note": "Sees clear legal frameworks as critical prerequisites for tokenized finance adoption."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
