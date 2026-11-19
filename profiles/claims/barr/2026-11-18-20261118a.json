@@ -1,0 +1,33 @@
+{
+ "member": "barr",
+ "date": "2026-11-18",
+ "source": "corpus/speeches/barr/20261118a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "But inflation is too high, making it hard for American families to make ends meet.",
+   "note": "Explicitly calls inflation too high and a hardship for families."
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "If the economy evolves as I currently forecast, I expect it will be appropriate to raise rates further to achieve that goal on behalf of the American people.",
+   "note": "Conditionally favors further rate hikes to return inflation to target."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "Overall, the economy is strong, with low unemployment, solid consumer spending, and robust business investment.",
+   "note": "Sees national labor market as strong, not a current worry."
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": -1,
+   "quote": "Of course, I'll continue to monitor the incoming data, the evolving forecast, and the balance of risks in making that assessment.",
+   "note": "Signals data-dependent approach rather than explicit guidance on the path."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

@@ -1,0 +1,45 @@
+{
+ "member": "jefferson",
+ "date": "2026-11-19",
+ "source": "corpus/speeches/jefferson/20261119a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "If inflation expectations risk becoming unanchored, a stronger reaction to inflation is warranted.",
+   "note": "Would react more strongly to inflation if expectations risk unanchoring; inflation already above target."
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": -1,
+   "quote": "If price pressures are contained, it may be prudent to prioritize downside risks to employment.",
+   "note": "Conditionally willing to look through an energy shock and prioritize jobs."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "For the U.S. economy, my goal is to restore price stability while maintaining a solid labor market.",
+   "note": "Frames the current priority as restoring price stability, implying inflation is too high."
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 1,
+   "quote": "Currently, the AI buildout is exerting upward pressure on demand and inflation.",
+   "note": "Sees current AI-driven investment as adding to inflation pressure."
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": 0,
+   "quote": "AI could cause some job displacement, a meaningful challenge for affected households.",
+   "note": "Acknowledges displacement risk but sees no current labor weakness concern."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "In the future, advancements in productivity could exert downward pressure on inflation while continuing to support growth.",
+   "note": "Expects AI productivity gains to eventually ease inflation pressure."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
