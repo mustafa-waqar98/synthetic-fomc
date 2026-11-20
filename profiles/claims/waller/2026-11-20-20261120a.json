@@ -1,0 +1,15 @@
+{
+ "member": "waller",
+ "date": "2026-11-20",
+ "source": "corpus/speeches/waller/20261120a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "clear communication is essential because monetary policy works to a considerable extent by influencing the public's view of current and future economic and financial conditions.",
+   "note": "Views communication as a core policy transmission channel; no directional policy signal."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}

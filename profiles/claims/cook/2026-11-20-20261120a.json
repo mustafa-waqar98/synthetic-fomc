@@ -1,0 +1,69 @@
+{
+ "member": "cook",
+ "date": "2026-11-20",
+ "source": "corpus/speeches/cook/20261120a.txt",
+ "claims": [
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "inflation is well above the Fed's 2 percent target and has been for 67 months",
+   "note": "Speaker calls inflation unacceptably high and above target for years"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "I have called inflation unacceptably high. This remains my view.",
+   "note": "Explicitly reaffirms very high inflation concern"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "I preferred to raise the target range another 1/4 percentage point.",
+   "note": "Dissented in favor of a further hike; wants tightening now"
+  },
+  {
+   "dimension": "policy_bias",
+   "stance": 2,
+   "quote": "waiting longer to implement rate increases risks getting behind the curve.",
+   "note": "Urgency to tighten; sees waiting as costly"
+  },
+  {
+   "dimension": "policy_restrictiveness",
+   "stance": -2,
+   "quote": "in my view, financial conditions are too accommodative at a time when inflation remains stubbornly above target",
+   "note": "Views current policy and financial conditions as too loose"
+  },
+  {
+   "dimension": "labor_concern",
+   "stance": -1,
+   "quote": "The U.S. labor market is solid, with still-low unemployment and consistent, though modest, hiring.",
+   "note": "Sees labor market as solid; labor not a key worry"
+  },
+  {
+   "dimension": "supply_shock_response",
+   "stance": 2,
+   "quote": "a series of economic shocks over the past 18 months\u2014including significant changes to trade policy, geopolitical developments, and massive investment in technological infrastructure\u2014partially reversed that progress.",
+   "note": "Treats repeated shocks as having derailed disinflation; responsive stance"
+  },
+  {
+   "dimension": "inflation_concern",
+   "stance": 2,
+   "quote": "every additional day poses greater risk that price- and wage-setters will adjust their inflation expectations upward.",
+   "note": "Strong concern about expectations becoming unanchored"
+  },
+  {
+   "dimension": "guidance_preference",
+   "stance": 1,
+   "quote": "The number and magnitude of future adjustments should be informed by observations of the economy's reaction to our policy actions.",
+   "note": "Data-dependent approach to future rate path, not explicit guidance"
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "I worry deeply about our shared risks resulting from the technology, such as the specter of a painful labor market transition or cyber and financial-stability risks.",
+   "note": "Sees AI as major transition and financial-stability risk"
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
