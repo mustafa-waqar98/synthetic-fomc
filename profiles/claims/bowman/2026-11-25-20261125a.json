@@ -1,0 +1,45 @@
+{
+ "member": "bowman",
+ "date": "2026-11-25",
+ "source": "corpus/speeches/bowman/20261125a.txt",
+ "claims": [
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Supervisors must also have the authority, accountability, and judgment to act before those risks are realized.",
+   "note": "Supervisory speech: stresses acting before risks materialize, not monetary policy."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "We should not measure success by the number of examinations conducted, findings issued, and reports produced.",
+   "note": "Skeptical of process-heavy supervision; judges success by outcomes."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Excessive process can become a major obstacle to effective supervision.",
+   "note": "Views excessive procedure as impeding timely supervisory action."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Our goal must be to reach reasonably informed decisions in time to influence outcomes, rather than achieving perfect certainty after the opportunity to act has passed.",
+   "note": "Prefers timely decisions under uncertainty over perfect information."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Regulatory frameworks that are overly prescriptive or unnecessarily burdensome can discourage innovation, limit competition, and push financial activity outside the regulated banking system.",
+   "note": "Favors lighter, more tailored regulation to support innovation."
+  },
+  {
+   "dimension": "other",
+   "stance": null,
+   "quote": "Before such conclusions inform global policy, they should be tested against the evidence and confirmed across different jurisdictions and banking models.",
+   "note": "Wants post-failure lessons validated before shaping international standards."
+  }
+ ],
+ "dropped_unverified": 0,
+ "complete": true
+}
