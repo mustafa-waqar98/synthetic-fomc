@@ -157,6 +157,11 @@ v5h = fc["2026-12-09_v5b"]["history"]["result"]
 v5l = fc["2026-12-09_v5b"]["llm"]["result"]
 members = mem["meta"]["members"]
 latest = track[-1] if track else None
+try:
+    mkt = load("market_track")      # derived nightly from CME fed funds futures + FRED DFF (src/market_implied.py)
+except FileNotFoundError:
+    mkt = None
+mlast = mkt["rows"][-1] if mkt and mkt["rows"] else None
 top = max(ACTIONS, key=lambda a: v4["decision_probs"][a])
 
 # ------------------------------------------------------------------ header
@@ -319,6 +324,10 @@ with tabs[0]:
         kpi(c2, "Any hike · v4 · live", f"{hk(lv4):.0%}", "LLM committee, refreshed nightly", BLUE)
         kpi(c3, "Any hike · v5 · live", f"{hk(lv5):.0%}", "adds the 20-year model", ORANGE)
         kpi(c4, "Expected dissents · live", f"{latest['v4_dissents']:.1f}", f"v5 says {latest['v5_dissents']:.1f}", AQUA)
+        if mlast:
+            st.markdown(f"<div class='muted' style='margin-top:.6rem'><b>Market, {mlast['date']}</b> (derived from CME fed funds futures, never shown to the models): "
+                        f"25bp hike {mlast['hike_25']:.0%}, 50bp {mlast['hike_50']:.0%}, implied change {mlast['expected_bp']:.1f}bp. "
+                        f"Like for like, the model's 25bp hike is {lv4['hike_25']:.0%} (v4) and {lv5['hike_25']:.0%} (v5).</div>", unsafe_allow_html=True)
         st.markdown("<div class='muted' style='margin:.9rem 0 .3rem'><b>Locked on Nov 3, before the meeting.</b> "
                     "This is the forecast that gets scored on Dec 9. It never changes, so it is not the current estimate.</div>",
                     unsafe_allow_html=True)
@@ -377,13 +386,18 @@ with tabs[0]:
             fig.add_scatter(x=[t["date"] for t in track], y=[t[key]["hike_25"] + t[key]["hike_50"] for t in track],
                             mode="lines+markers", name=f"P(hike), {name}", line=dict(color=col, width=2), marker=dict(size=8, line=dict(color=BG, width=2)),
                             hovertemplate="%{x}: %{y:.0%}<extra>" + name + "</extra>")
+        if mkt and mkt["rows"]:
+            fig.add_scatter(x=[r["date"] for r in mkt["rows"]], y=[r["p_hike"] for r in mkt["rows"]], mode="lines", name="P(hike), market (futures-implied)",
+                            line=dict(color=MUTED, width=2, dash="dot"), hovertemplate="%{x}: %{y:.0%}<extra>market</extra>")
         fig.update_yaxes(tickformat=".0%", range=[0, 1])
         show(fig, 280)
+        st.markdown("<div class='muted'>Before 30 Nov the nightly run read stale inputs: a misnamed secret kept the data step from running, so numbers stayed at their Nov 3 values "
+                    "and only new Fed speeches changed. The step-up on 30 Nov is the data fix and the FOMC minutes, not the model changing its mind.</div>", unsafe_allow_html=True)
 
     st.markdown(f"<div class='note'><b>Reading it.</b> Both engines lean toward a hold with a meaningful chance of a 25bp hike. "
                 f"The likely dissenters are the same hawks who dissented in July and October, plus Cook. The 20-year model on its own, "
                 f"which has not read this month's data, says a hike ({v5h['p_hike']:.0%}), but it also said about 80% at every 2026 meeting, "
-                f"including the July and October holds, so it carries little signal by itself. The market, at about 80% for a hike, sits well "
+                f"including the July and October holds, so it carries little signal by itself. The market was at about 80% for a hike when this was registered and is near 94% for a 25bp hike now, so it sits well "
                 f"above both engines; the desk note tab shows the gap.</div>", unsafe_allow_html=True)
 
 # ------------------------------------------------------------------ The committee
@@ -680,7 +694,7 @@ with tabs[5]:
             st.markdown(table(["Wording", f"{sx['chair']['chair'].title()} P(hike)", "Committee P(hike)"], prow), unsafe_allow_html=True)
             lo, hi = pvx["range_committee"]
             st.markdown(f"<div class='note'><b>What this says.</b> Wording moves the committee number between {pct(lo)} and {pct(hi)}. "
-                        f"That is a real band of about {100 * (hi - lo):.0f} points, so the point forecast should be read with it, but no wording gets near the market's 79.5%. "
+                        f"That is a real band of about {100 * (hi - lo):.0f} points, so the point forecast should be read with it, but no wording got near the market's 79.5% at the time, or the roughly 94% it is now. "
                         "The gap to the market is not a prompt artifact. The largest shift came from the shorter, neutral system prompt, which drops the research-forecast framing.</div>", unsafe_allow_html=True)
         try:
             mm = load("macro_model")
@@ -697,7 +711,7 @@ with tabs[5]:
             except Exception:
                 pass
             rows_m = [[r["meeting"], "hike" if r["y"] == 1 else "hold", f"{r['p_hike']:.0%}", (f"{mk_[r['meeting']]:.0%}" if r["meeting"] in mk_ else "")] for r in mm["meetings_2026"][-3:]]
-            rows_m.append(["2026-12-09", "not yet known", f"{dc['p_hike']:.0%}", "about 77 to 80%"])
+            rows_m.append(["2026-12-09", "not yet known", f"{dc['p_hike']:.0%}", (f"{mlast['hike_25'] + mlast['hike_50']:.0%} (futures-implied, {mlast['date']})" if mlast else "about 77 to 80%")])
             st.markdown(table(["Meeting", "Outcome", "Macro model P(hike)", "Market P(hike)"], rows_m), unsafe_allow_html=True)
             st.markdown(f"<div class='note'><b>What this says.</b> Over {wf['n']} meetings since 2013 it beats a base-rate guess (log loss {wf['log_loss_model']:.2f} against {wf['log_loss_base_rate']:.2f}), "
                         f"but it gave only {wf['avg_p_hike_on_hikes']:.0%} on average to the {wf['n_hikes']} hikes, and it missed September 2026 ({[r['p_hike'] for r in mm['meetings_2026'] if r['meeting'] == '2026-09-16'][0]:.0%}). "

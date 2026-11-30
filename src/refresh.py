@@ -76,6 +76,7 @@ def main():
         track.write_text(json.dumps(sorted(rows, key=lambda r: r["date"]), indent=1))
     except FileNotFoundError as e:
         print("could not update the track:", e)
+    run(["src/market_implied.py", "--meeting", LIVE])   # market benchmark from futures, free; failure leaves the old file
     run(["src/export_results.py"])
 
 

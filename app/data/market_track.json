@@ -1,0 +1,250 @@
+{
+ "meeting": "2026-12-09",
+ "contract": "ZQZ26.CBT",
+ "method": "CME 30-day fed funds futures (Yahoo ZQ contract) and FRED DFF; expected change spread over the two nearest 25bp outcomes",
+ "updated": "2026-11-30 21:08 UTC",
+ "rows": [
+  {
+   "date": "2026-10-29",
+   "hold": 0.2109,
+   "hike_25": 0.7891,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 19.73,
+   "p_hike": 0.7891
+  },
+  {
+   "date": "2026-10-30",
+   "hold": 0.2955,
+   "hike_25": 0.7045,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 17.61,
+   "p_hike": 0.7045
+  },
+  {
+   "date": "2026-11-02",
+   "hold": 0.2673,
+   "hike_25": 0.7327,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 18.32,
+   "p_hike": 0.7327
+  },
+  {
+   "date": "2026-11-03",
+   "hold": 0.2109,
+   "hike_25": 0.7891,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 19.73,
+   "p_hike": 0.7891
+  },
+  {
+   "date": "2026-11-04",
+   "hold": 0.1827,
+   "hike_25": 0.8173,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 20.43,
+   "p_hike": 0.8173
+  },
+  {
+   "date": "2026-11-05",
+   "hold": 0.3518,
+   "hike_25": 0.6482,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 16.2,
+   "p_hike": 0.6482
+  },
+  {
+   "date": "2026-11-06",
+   "hold": 0.2391,
+   "hike_25": 0.7609,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 19.02,
+   "p_hike": 0.7609
+  },
+  {
+   "date": "2026-11-09",
+   "hold": 0.1827,
+   "hike_25": 0.8173,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 20.43,
+   "p_hike": 0.8173
+  },
+  {
+   "date": "2026-11-10",
+   "hold": 0.0,
+   "hike_25": 0.9009,
+   "hike_50": 0.0991,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 27.48,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-11",
+   "hold": 0.0,
+   "hike_25": 0.8446,
+   "hike_50": 0.1554,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 28.89,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-12",
+   "hold": 0.0,
+   "hike_25": 0.8164,
+   "hike_50": 0.1836,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 29.59,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-13",
+   "hold": 0.0,
+   "hike_25": 0.9009,
+   "hike_50": 0.0991,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 27.48,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-16",
+   "hold": 0.0,
+   "hike_25": 0.9573,
+   "hike_50": 0.0427,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 26.07,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-17",
+   "hold": 0.0,
+   "hike_25": 0.9573,
+   "hike_50": 0.0427,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 26.07,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-18",
+   "hold": 0.0,
+   "hike_25": 0.9291,
+   "hike_50": 0.0709,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 26.77,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-19",
+   "hold": 0.0,
+   "hike_25": 0.9009,
+   "hike_50": 0.0991,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 27.48,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-20",
+   "hold": 0.0982,
+   "hike_25": 0.9018,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 22.55,
+   "p_hike": 0.9018
+  },
+  {
+   "date": "2026-11-23",
+   "hold": 0.0,
+   "hike_25": 0.9573,
+   "hike_50": 0.0427,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 26.07,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-24",
+   "hold": 0.0,
+   "hike_25": 0.9855,
+   "hike_50": 0.0145,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 25.36,
+   "p_hike": 1.0
+  },
+  {
+   "date": "2026-11-25",
+   "hold": 0.0418,
+   "hike_25": 0.9582,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 23.95,
+   "p_hike": 0.9582
+  },
+  {
+   "date": "2026-11-27",
+   "hold": 0.0136,
+   "hike_25": 0.9864,
+   "hike_50": 0.0,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 24.66,
+   "p_hike": 0.9864
+  },
+  {
+   "date": "2026-11-30",
+   "hold": 0.0,
+   "hike_25": 0.9432,
+   "hike_50": 0.0568,
+   "cut_25": 0.0,
+   "cut_50": 0.0,
+   "expected_bp": 26.42,
+   "p_hike": 1.0
+  }
+ ],
+ "validation": [
+  {
+   "meeting": "2026-07-29",
+   "wirp": 0.315,
+   "derived": null,
+   "note": "ZQQ26.CBT not available on Yahoo for 2026-07-28"
+  },
+  {
+   "meeting": "2026-09-16",
+   "wirp": 0.915,
+   "derived": null,
+   "note": "ZQU26.CBT not available on Yahoo for 2026-09-15"
+  },
+  {
+   "meeting": "2026-10-28",
+   "pricing_date": "2026-10-27",
+   "wirp": 0.072,
+   "derived": 0.06,
+   "expected_bp": 1.5,
+   "contract": "ZQX26.CBT"
+  }
+ ]
+}
