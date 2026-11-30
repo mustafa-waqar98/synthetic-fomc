@@ -46,11 +46,18 @@ def observations(series, known_on, key, start="2024-01-01", session=requests, vi
 
 
 def yoy(obs):
-    d, v = obs[-1]
-    y, m, day = d.split("-")
-    prior = f"{int(y) - 1}-{m}-{day}"
-    base = dict(obs).get(prior)
-    return (d, (v / base - 1) * 100) if base else (d, None)
+    """Newest y/y that can be computed. Returns (reference_date, value); value is None if none can.
+
+    Walks back when the same month a year earlier is missing (the October 2025 CPI index was never
+    published, so October 2026 has no y/y), so a gap does not blank the whole line.
+    """
+    base = dict(obs)
+    for d, v in reversed(obs):
+        y, m, day = d.split("-")
+        b = base.get(f"{int(y) - 1}-{m}-{day}")
+        if b:
+            return d, (v / b - 1) * 100
+    return obs[-1][0], None
 
 
 def month_label(d):
@@ -68,8 +75,13 @@ def build(meeting, known_on, key, session=requests):
 
     def infl(series, name):
         def f():
-            d, v = yoy(observations(series, known_on, key, session=session))
-            return f"- {name} y/y: {v:.1f}% (reference month {month_label(d)})"
+            o = observations(series, known_on, key, session=session)
+            d, v = yoy(o)
+            last, mm = o[-1][0], (o[-1][1] / o[-2][1] - 1) * 100
+            out = f"- {name} y/y: {v:.1f}% (reference month {month_label(d)}); latest month {month_label(last)} {mm:+.2f}% m/m"
+            if d != last:
+                out += f". y/y for {month_label(last)} is unavailable: no index for the same month a year earlier"
+            return out
         return f
 
     lines.append("## Inflation")
@@ -77,6 +89,8 @@ def build(meeting, known_on, key, session=requests):
     add("Core CPI", infl("CPILFESL", "CPI core"))
     add("PCE", infl("PCEPI", "PCE price index"))
     add("Core PCE", infl("PCEPILFE", "PCE core"))
+    add("PPI", infl("PPIFIS", "PPI final demand"))
+    add("Core PPI", infl("PPIFES", "PPI final demand ex food and energy"))
 
     lines += ["", "## Labor"]
 
@@ -92,6 +106,7 @@ def build(meeting, known_on, key, session=requests):
         s = ", ".join(f"{month_label(d)}: {c:+,.0f}k" for d, c in ch)
         return f"- Payroll changes (vintage as known on {known_on}): {s}. 3-month average {avg:+,.0f}k"
     add("PAYEMS", payrolls)
+    add("Wages", infl("CES0500000003", "Average hourly earnings, private"))
 
     lines += ["", "## Growth"]
 
