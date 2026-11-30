@@ -166,7 +166,8 @@ st.markdown("<div class='lede'>One AI agent per FOMC voter, each grounded only i
             "words in the meeting room, combined with a 20-year Bayesian model of how every member since 2006 has actually behaved. "
             "The committee is simulated tens of thousands of times to get a distribution for the decision and for who dissents.</div>",
             unsafe_allow_html=True)
-st.markdown(f"<div class='pills'><span class='pill'>Information cutoff <b>{mem['meta']['cutoff']}</b></span>"
+st.markdown(f"<div class='pills'><span class='pill'>Live forecast as of <b>{latest['date'] if latest else mem['meta']['cutoff']}</b></span>"
+            f"<span class='pill'>Locked forecast registered <b>Nov 3</b></span>"
             f"<span class='pill'>Chair <b>{mem['meta']['chair'].title()}</b></span>"
             f"<span class='pill'>Forecast registered in git <b>before the meeting</b></span>"
             f"<span class='pill'>Data exported <b>{status['exported']}</b></span></div>", unsafe_allow_html=True)
@@ -303,24 +304,34 @@ with desk:
 
 # ------------------------------------------------------------------ December call
 with tabs[0]:
-    p_top = v4["decision_probs"][top]
-    st.markdown(f"<div class='verdict'><div class='big'>{LABEL[top]} · {p_top:.0%}</div><div class='txt'>"
-                f"Base case from the main engine. A hike of any size has a <b>{v4['p_hike']:.0%}</b> chance (v4) to <b>{v5['p_hike']:.0%}</b> "
-                f"(v5, which adds the 20-year model). Expect about <b>{v4['expected_dissents']:.1f}</b> dissent"
-                f"{'' if round(v4['expected_dissents']) == 1 else 's'}, most likely from "
-                f"{', '.join(mem['members'][m]['name'].split()[-1] for m in sorted(v4['dissent_rate'], key=lambda m: -v4['dissent_rate'][m])[:3])}."
-                f"</div></div>", unsafe_allow_html=True)
-
-    c1, c2, c3, c4 = st.columns(4)
-    kpi(c1, "Hold", f"{v4['decision_probs']['hold']:.0%}", f"90% range {v4['decision_ci90']['hold'][0]:.0%} to {v4['decision_ci90']['hold'][1]:.0%}", BLUE)
-    kpi(c2, "Any hike · v4", f"{v4['p_hike']:.0%}", "LLM committee, main engine", BLUE)
-    kpi(c3, "Any hike · v5", f"{v5['p_hike']:.0%}", "adds the 20-year model", ORANGE)
-    kpi(c4, "Expected dissents", f"{v4['expected_dissents']:.1f}", f"v5 says {v5['expected_dissents']:.1f}", AQUA)
+    def hk(d):
+        return d["hike_25"] + d["hike_50"]
     if latest:
-        lp = latest["v4"]["hike_25"] + latest["v4"]["hike_50"]
-        st.markdown(f"<div class='muted' style='margin-top:.5rem'>Latest nightly refresh ({latest['date']}): v4 hold "
-                    f"{latest['v4']['hold']:.0%}, any hike {lp:.0%}; v5 any hike {latest['v5']['hike_25'] + latest['v5']['hike_50']:.0%}. "
-                    f"The registered numbers above are frozen.</div>", unsafe_allow_html=True)
+        # the live nightly forecast leads; the registered 3 Nov forecast is shown below, labelled as locked
+        lv4, lv5 = latest["v4"], latest["v5"]
+        ltop = max(ACTIONS, key=lambda a_: lv4[a_])
+        st.markdown(f"<div class='verdict'><div class='big'>Live forecast, {latest['date']} · {LABEL[ltop]} {lv4[ltop]:.0%}</div><div class='txt'>"
+                    f"Re-run every night on the newest speeches, data and FOMC minutes. A hike of any size has a <b>{hk(lv4):.0%}</b> chance (v4) "
+                    f"to <b>{hk(lv5):.0%}</b> (v5, which adds the 20-year model). Expect about <b>{latest['v4_dissents']:.1f}</b> dissents."
+                    f"</div></div>", unsafe_allow_html=True)
+        c1, c2, c3, c4 = st.columns(4)
+        kpi(c1, "Hold · live", f"{lv4['hold']:.0%}", f"v4, {latest['date']}", BLUE)
+        kpi(c2, "Any hike · v4 · live", f"{hk(lv4):.0%}", "LLM committee, refreshed nightly", BLUE)
+        kpi(c3, "Any hike · v5 · live", f"{hk(lv5):.0%}", "adds the 20-year model", ORANGE)
+        kpi(c4, "Expected dissents · live", f"{latest['v4_dissents']:.1f}", f"v5 says {latest['v5_dissents']:.1f}", AQUA)
+        st.markdown("<div class='muted' style='margin:.9rem 0 .3rem'><b>Locked on Nov 3, before the meeting.</b> "
+                    "This is the forecast that gets scored on Dec 9. It never changes, so it is not the current estimate.</div>",
+                    unsafe_allow_html=True)
+    else:
+        p_top = v4["decision_probs"][top]
+        st.markdown(f"<div class='verdict'><div class='big'>{LABEL[top]} · {p_top:.0%}</div><div class='txt'>"
+                    f"Base case from the main engine. A hike of any size has a <b>{v4['p_hike']:.0%}</b> chance (v4) to <b>{v5['p_hike']:.0%}</b> "
+                    f"(v5). Expect about <b>{v4['expected_dissents']:.1f}</b> dissents.</div></div>", unsafe_allow_html=True)
+    c1, c2, c3, c4 = st.columns(4)
+    kpi(c1, "Hold · locked", f"{v4['decision_probs']['hold']:.0%}", f"90% range {v4['decision_ci90']['hold'][0]:.0%} to {v4['decision_ci90']['hold'][1]:.0%}", MUTED)
+    kpi(c2, "Any hike · v4 · locked", f"{v4['p_hike']:.0%}", "registered Nov 3", MUTED)
+    kpi(c3, "Any hike · v5 · locked", f"{v5['p_hike']:.0%}", "registered Nov 3", MUTED)
+    kpi(c4, "Expected dissents · locked", f"{v4['expected_dissents']:.1f}", f"v5 says {v5['expected_dissents']:.1f}", MUTED)
 
     left, right = st.columns([1.15, 1])
     with left:
