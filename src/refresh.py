@@ -6,7 +6,8 @@
 Steps
   1. download Board speeches from the last 30 days            (free)
   2. extract quote-verified claims from any new ones          (API, small)
-  3. refresh point-in-time numbers from FRED as of today      (free, needs FRED_API_KEY)
+  3. refresh point-in-time numbers from FRED as of today      (free, needs FRED_API_KEY),
+     then add the newest FOMC minutes once they are public     (free, market-priced sentences removed)
   4. ask each voter's agent again, with today as the cutoff   (API, about $0.06)
   5. committee Monte Carlo (v4), 20-year model fit + v5        (free)
   6. append today's numbers to the forecast track, export the dashboard data
@@ -48,6 +49,7 @@ def main():
     if not args.no_api:
         run(["src/extract_claims.py", "--workers", "6"])
     run(["src/build_pack_numbers.py", "--meeting", LIVE, "--known-on", today])
+    run(["src/build_pack_news.py", "--meeting", LIVE, "--known-on", today])   # newest minutes, once public
     if not args.no_api:
         ok = run(["src/elicit.py", "--asof", LIVE, "--known-on", today, "--no-hedge", "--samples", "6",
                   "--budget", str(args.budget)])
