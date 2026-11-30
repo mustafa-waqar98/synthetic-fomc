@@ -2,8 +2,6 @@
 
 A simulated Federal Reserve committee built from LLM agents, compared against what the market is pricing.
 
-Built for the TenGen Week 4 AI showcase (Nov 3 to Nov 8, 2026).
-
 **Live dashboard:** https://mustafa-waqar98.github.io/synthetic-fomc/
 
 It is the same page as the Streamlit app, exported to static HTML so it needs no server. GitHub Actions rebuilds and redeploys it after every nightly refresh. To build it yourself: `python src/build_site.py`, then open `site/index.html`. To run the Streamlit version: `streamlit run app/streamlit_app.py`.
