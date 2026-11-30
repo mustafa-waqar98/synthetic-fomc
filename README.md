@@ -4,6 +4,10 @@ A simulated Federal Reserve committee built from LLM agents, compared against wh
 
 Built for the TenGen Week 4 AI showcase (Nov 3 to Nov 8, 2026).
 
+**Live dashboard:** https://mustafa-waqar98.github.io/synthetic-fomc/
+
+It is the same page as the Streamlit app, exported to static HTML so it needs no server. GitHub Actions rebuilds and redeploys it after every nightly refresh. To build it yourself: `python src/build_site.py`, then open `site/index.html`. To run the Streamlit version: `streamlit run app/streamlit_app.py`.
+
 ## The question
 
 If you give an LLM agent a Fed voter's real public statements and ask it to vote on the next meeting, and you do that for the whole committee hundreds of times, does the resulting distribution of outcomes differ from what fed funds futures and rate options are pricing? Where it does, what is the cheapest option structure that expresses the difference?
@@ -56,12 +60,12 @@ Hard cap of $5 on API spend. Heavy reasoning work (profile design, code) happens
 corpus/            Fed texts, dated
 profiles/          extracted voter profiles with verified quotes
 src/               ingest, profiles, simulate, market, trades
-app/               Streamlit dashboard
+app/               dashboard (Streamlit app; src/build_site.py exports the same page as static HTML)
 data/processed/    derived market data (committed)
 data/bloomberg_raw terminal exports (not committed)
 docs/              methodology, Bloomberg pull list
 outputs/           simulation results
-.github/workflows/ nightly refresh
+.github/workflows/ nightly refresh, and the GitHub Pages deploy
 ```
 
 ## Status

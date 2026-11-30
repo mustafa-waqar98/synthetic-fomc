@@ -1,0 +1,49 @@
+name: dashboard (GitHub Pages)
+
+# Builds the static dashboard from app/data and publishes it. Runs on every change to the app,
+# after each nightly refresh (so the page follows the forecast), and by hand from the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths: ["app/**", "src/build_site.py", ".github/workflows/pages.yml"]
+  workflow_run:
+    workflows: ["nightly refresh"]
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main                    # after a nightly run, the newest commit holds the fresh app/data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy plotly  # the build needs nothing else: no streamlit, no API keys
+      - run: python src/build_site.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
