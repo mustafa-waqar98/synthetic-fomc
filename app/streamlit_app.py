@@ -11,6 +11,9 @@ import numpy as np
 import plotly.graph_objects as go
 import streamlit as st
 
+# True when src/build_site.py runs this file against a stand-in for streamlit, to make the GitHub Pages version.
+STATIC = hasattr(st, "IS_STATIC")
+
 DATA = Path(__file__).parent / "data"
 ACTIONS = ["cut_50", "cut_25", "hold", "hike_25", "hike_50"]
 LABEL = {"cut_50": "Cut 50", "cut_25": "Cut 25", "hold": "Hold", "hike_25": "Hike 25", "hike_50": "Hike 50"}
@@ -398,60 +401,66 @@ with tabs[1]:
         st.caption("Dissent probability (v4).")
 
     section("Voter profile")
-    pick = st.selectbox("Voter", members, format_func=lambda m: f"{mem['members'][m]['name']} ({mem['members'][m]['role']})", label_visibility="collapsed")
-    info = mem["members"][pick]
-    a, b = st.columns([1, 1.2])
-    with a:
-        st.markdown(f"<div style='font-size:1.4rem;font-weight:650;color:{TEXT}'>{info['name']}</div><span class='tag'>{info['role']}</span>"
-                    f"<span class='tag'>{info['samples']} independent readings</span>", unsafe_allow_html=True)
-        fig = go.Figure(go.Bar(x=[LABEL[x] for x in ACTIONS], y=[info["pref_probs"][x] for x in ACTIONS], marker_color=BLUE,
-                               marker_line_width=0, text=[f"{info['pref_probs'][x]:.0%}" for x in ACTIONS], textposition="outside",
-                               textfont=dict(color=TEXT2), hovertemplate="%{x}: %{y:.0%}<extra></extra>"))
-        fig.update_yaxes(tickformat=".0%", range=[0, 1.1])
-        st.markdown("<div class='sub' style='margin-top:.8rem'>What they want in December, per the AI reading of their record and the data pack</div>", unsafe_allow_html=True)
-        show(fig, 230, legend=False)
-        evq = re.sub(r"\s*\(\d{4}-\d{2}-\d{2}\)\s*$", "", info["evidence"]).strip().strip('"“”').strip()
-        badge = "<span class='tag ok'>quote verified word for word</span>" if info["evidence_verified"] else "<span class='tag'>quote not verified</span>"
-        st.markdown(f"<div class='quote'>“{evq}”</div>{badge}", unsafe_allow_html=True)
-        st.markdown(f"<p class='muted' style='margin-top:.6rem'>{info['rationale']}</p>", unsafe_allow_html=True)
-        d4, d5 = v4["dissent_rate"].get(pick, 0), v5["dissent_rate"].get(pick, 0)
-        st.markdown(f"Dissent probability in December: **{d4:.0%}** (v4), **{d5:.0%}** (v5)")
-    with b:
-        im = ideal["members"].get(pick)
-        if im:
-            st.markdown("<div class='sub'>Hawkishness relative to the committee, 2006 to now (posterior mean and 90% band, in 25bp steps)</div>", unsafe_allow_html=True)
-            mt = ideal["meetings"]
-            obs = set(im["observed"])
-            mean = [im["path_mean"][i] if i in obs else None for i in range(len(mt))]
-            lo = [im["path_mean"][i] - 1.645 * im["path_sd"][i] for i in range(len(mt))]
-            hi = [im["path_mean"][i] + 1.645 * im["path_sd"][i] for i in range(len(mt))]
-            fig = go.Figure()
-            segs, cur = [], []
-            for i in sorted(obs):
-                if cur and i != cur[-1] + 1:
+    def voter_panel(pick):
+        info = mem["members"][pick]
+        a, b = st.columns([1, 1.2])
+        with a:
+            st.markdown(f"<div style='font-size:1.4rem;font-weight:650;color:{TEXT}'>{info['name']}</div><span class='tag'>{info['role']}</span>"
+                        f"<span class='tag'>{info['samples']} independent readings</span>", unsafe_allow_html=True)
+            fig = go.Figure(go.Bar(x=[LABEL[x] for x in ACTIONS], y=[info["pref_probs"][x] for x in ACTIONS], marker_color=BLUE,
+                                   marker_line_width=0, text=[f"{info['pref_probs'][x]:.0%}" for x in ACTIONS], textposition="outside",
+                                   textfont=dict(color=TEXT2), hovertemplate="%{x}: %{y:.0%}<extra></extra>"))
+            fig.update_yaxes(tickformat=".0%", range=[0, 1.1])
+            st.markdown("<div class='sub' style='margin-top:.8rem'>What they want in December, per the AI reading of their record and the data pack</div>", unsafe_allow_html=True)
+            show(fig, 230, legend=False)
+            evq = re.sub(r"\s*\(\d{4}-\d{2}-\d{2}\)\s*$", "", info["evidence"]).strip().strip('"“”').strip()
+            badge = "<span class='tag ok'>quote verified word for word</span>" if info["evidence_verified"] else "<span class='tag'>quote not verified</span>"
+            st.markdown(f"<div class='quote'>“{evq}”</div>{badge}", unsafe_allow_html=True)
+            st.markdown(f"<p class='muted' style='margin-top:.6rem'>{info['rationale']}</p>", unsafe_allow_html=True)
+            d4, d5 = v4["dissent_rate"].get(pick, 0), v5["dissent_rate"].get(pick, 0)
+            st.markdown(f"Dissent probability in December: **{d4:.0%}** (v4), **{d5:.0%}** (v5)")
+        with b:
+            im = ideal["members"].get(pick)
+            if im:
+                st.markdown("<div class='sub'>Hawkishness relative to the committee, 2006 to now (posterior mean and 90% band, in 25bp steps)</div>", unsafe_allow_html=True)
+                mt = ideal["meetings"]
+                obs = set(im["observed"])
+                mean = [im["path_mean"][i] if i in obs else None for i in range(len(mt))]
+                lo = [im["path_mean"][i] - 1.645 * im["path_sd"][i] for i in range(len(mt))]
+                hi = [im["path_mean"][i] + 1.645 * im["path_sd"][i] for i in range(len(mt))]
+                fig = go.Figure()
+                segs, cur = [], []
+                for i in sorted(obs):
+                    if cur and i != cur[-1] + 1:
+                        segs.append(cur)
+                        cur = []
+                    cur.append(i)
+                if cur:
                     segs.append(cur)
-                    cur = []
-                cur.append(i)
-            if cur:
-                segs.append(cur)
-            for sg in segs:
-                xs = [mt[i] for i in sg]
-                fig.add_scatter(x=xs + xs[::-1], y=[hi[i] for i in sg] + [lo[i] for i in sg][::-1], fill="toself", mode="lines",
-                                fillcolor="rgba(57,135,229,0.18)", line=dict(width=0), hoverinfo="skip", showlegend=False)
-            fig.add_scatter(x=mt, y=mean, mode="lines", line=dict(color=BLUE, width=2), name="hawkishness", connectgaps=False,
-                            hovertemplate="%{x}: %{y:+.2f} steps<extra></extra>")
-            fig.add_hline(y=0, line_color=MUTED, line_width=1)
-            show(fig, 260, legend=False)
-            t = im["tau_steps"]
-            st.markdown(f"Dissent threshold: **{t[0]:.1f}** (90% range {t[1]:.1f} to {t[2]:.1f}), in 25bp steps. Lower means quicker to dissent. "
-                        f"Past dissents on record: **{im['dissents']}**.")
-        hl = trans.get(pick, [])
-        if hl:
-            st.markdown("<div class='sub' style='margin-top:.8rem'>In the meeting room (FOMC transcripts, released with a 5-year lag)</div>", unsafe_allow_html=True)
-            for h in hl[-4:]:
-                lean = {-2: "argued for much easier policy", -1: "leaned easier", 1: "leaned tighter", 2: "argued for much tighter policy"}.get(h["stance"], "supported")
-                st.markdown(f"<div class='quote'>“{h['quote']}”</div><span class='muted'>{h['date']} · {lean}"
-                            f"{' · voiced disagreement' if h['disagreed'] else ''}</span>", unsafe_allow_html=True)
+                for sg in segs:
+                    xs = [mt[i] for i in sg]
+                    fig.add_scatter(x=xs + xs[::-1], y=[hi[i] for i in sg] + [lo[i] for i in sg][::-1], fill="toself", mode="lines",
+                                    fillcolor="rgba(57,135,229,0.18)", line=dict(width=0), hoverinfo="skip", showlegend=False)
+                fig.add_scatter(x=mt, y=mean, mode="lines", line=dict(color=BLUE, width=2), name="hawkishness", connectgaps=False,
+                                hovertemplate="%{x}: %{y:+.2f} steps<extra></extra>")
+                fig.add_hline(y=0, line_color=MUTED, line_width=1)
+                show(fig, 260, legend=False)
+                t = im["tau_steps"]
+                st.markdown(f"Dissent threshold: **{t[0]:.1f}** (90% range {t[1]:.1f} to {t[2]:.1f}), in 25bp steps. Lower means quicker to dissent. "
+                            f"Past dissents on record: **{im['dissents']}**.")
+            hl = trans.get(pick, [])
+            if hl:
+                st.markdown("<div class='sub' style='margin-top:.8rem'>In the meeting room (FOMC transcripts, released with a 5-year lag)</div>", unsafe_allow_html=True)
+                for h in hl[-4:]:
+                    lean = {-2: "argued for much easier policy", -1: "leaned easier", 1: "leaned tighter", 2: "argued for much tighter policy"}.get(h["stance"], "supported")
+                    st.markdown(f"<div class='quote'>“{h['quote']}”</div><span class='muted'>{h['date']} · {lean}"
+                                f"{' · voiced disagreement' if h['disagreed'] else ''}</span>", unsafe_allow_html=True)
+
+    voter_label = lambda m: f"{mem['members'][m]['name']} ({mem['members'][m]['role']})"  # noqa: E731
+    if STATIC:  # a static page cannot re-run on a click, so draw every voter and switch between them in the browser
+        st.switch([(m, voter_label(m), (lambda m=m: voter_panel(m))) for m in members])
+    else:
+        voter_panel(st.selectbox("Voter", members, format_func=voter_label, label_visibility="collapsed"))
 
 # ------------------------------------------------------------------ Twenty years
 with tabs[2]:
@@ -468,14 +477,18 @@ with tabs[2]:
             "by a Bayesian dynamic ideal-point model (the Martin-Quinn method used for Supreme Court justices)")
     choices = sorted(ideal["members"], key=lambda m: -ideal["members"][m]["n_obs"])
     default = [m for m in ["warsh", "powell", "hoenig", "hammack", "bowman"] if m in ideal["members"]]
-    sel = st.multiselect("Members (up to 6)", choices, default=default, max_selections=6, label_visibility="collapsed")
+    if STATIC:  # start with the default few; click a name in the legend to show or hide the others
+        sel = (default + [m for m in choices if m not in default])[:24]
+    else:
+        sel = st.multiselect("Members (up to 6)", choices, default=default, max_selections=6, label_visibility="collapsed")
     fig = go.Figure()
     mt = ideal["meetings"]
     for k, m in enumerate(sel):
         im = ideal["members"][m]
         obs = set(im["observed"])
         y = [im["path_mean"][i] if i in obs else None for i in range(len(mt))]
-        fig.add_scatter(x=mt, y=y, name=m.title(), mode="lines", line=dict(color=SERIES[k], width=2.2), connectgaps=False,
+        fig.add_scatter(x=mt, y=y, name=m.title(), mode="lines", line=dict(color=SERIES[k % len(SERIES)], width=2.2), connectgaps=False,
+                        visible=True if (not STATIC or m in default) else "legendonly",
                         hovertemplate=m.title() + " %{x}: %{y:+.2f}<extra></extra>")
     fig.add_hline(y=0, line_color=MUTED, line_width=1)
     fig.update_yaxes(title="hawkish up · dovish down (25bp steps vs committee)")
@@ -555,31 +568,35 @@ with tabs[4]:
                 "December, the gap can be expressed with a defined-risk structure. A 25bp-wide put spread on the fed funds future that settles on "
                 "the post-meeting average rate pays about 25bp if the Committee hikes 25 and nothing if it holds. Its fair price is roughly "
                 "P(hike) times 25bp, so its value under the model versus its cost at market pricing is the edge, if the model is right.</div>", unsafe_allow_html=True)
-    c1, c2, c3 = st.columns(3)
-    mkt = c1.slider("Market P(hike in December)", 0.0, 1.0, 0.30, 0.01, help="Enter from Bloomberg WIRP or fed funds futures on the day.")
-    eng = c2.radio("Model", ["v4", "v5 fused"], horizontal=True)
-    r = v4 if eng == "v4" else v5
-    width = c3.number_input("Spread width (bp)", 5, 50, 25, 5)
-    p25, p50 = r["decision_probs"]["hike_25"], r["decision_probs"]["hike_50"]
-    model_val = (p25 + p50) * width
-    cost = mkt * width
-    edge = model_val - cost
-    a, b, c, d = st.columns(4)
-    kpi(a, "Value under the model", f"{model_val:.1f} bp", f"P(hike) {p25 + p50:.0%}", BLUE)
-    kpi(b, "Cost at market pricing", f"{cost:.1f} bp", f"P(hike) {mkt:.0%}", ORANGE)
-    kpi(c, "Edge per spread", f"{edge:+.1f} bp", "positive: model says buy the hike spread", AQUA if edge >= 0 else RED)
-    kpi(d, "Chance the spread pays", f"{p25 + p50:.0%}", f"worth buying only if P(hike) is above {mkt:.0%}", YELLOW)
-    scen = ["Cut 25", "Hold", "Hike 25", "Hike 50"]
-    pay = [0, 0, width, width]
-    probs = [r["decision_probs"]["cut_25"], r["decision_probs"]["hold"], p25, p50]
-    section("Payoff at expiry", "Long the hike spread, in bp per spread, with the model's probability of each outcome")
-    fig = go.Figure()
-    fig.add_bar(x=scen, y=[p - cost for p in pay], marker_color=[RED if p - cost < 0 else AQUA for p in pay], marker_line_width=0,
-                text=[f"{p - cost:+.1f}bp<br>model prob {q:.0%}" for p, q in zip(pay, probs)], textposition="outside",
-                textfont=dict(color=TEXT2), hovertemplate="%{x}: P&L %{y:+.1f}bp<extra></extra>")
-    fig.add_hline(y=0, line_color=MUTED, line_width=1)
-    fig.update_yaxes(title="P&L, bp per spread")
-    show(fig, 320, legend=False)
+    if STATIC:  # the sliders become a small script in the page; same arithmetic as below
+        st.spread_calculator(v4["decision_probs"], v5["decision_probs"], dict(BLUE=BLUE, ORANGE=ORANGE, AQUA=AQUA, YELLOW=YELLOW, RED=RED, MUTED=MUTED, TEXT2=TEXT2),
+                             json.loads(style(go.Figure(), 320, False).to_json())["layout"])
+    else:
+        c1, c2, c3 = st.columns(3)
+        mkt = c1.slider("Market P(hike in December)", 0.0, 1.0, 0.30, 0.01, help="Enter from Bloomberg WIRP or fed funds futures on the day.")
+        eng = c2.radio("Model", ["v4", "v5 fused"], horizontal=True)
+        r = v4 if eng == "v4" else v5
+        width = c3.number_input("Spread width (bp)", 5, 50, 25, 5)
+        p25, p50 = r["decision_probs"]["hike_25"], r["decision_probs"]["hike_50"]
+        model_val = (p25 + p50) * width
+        cost = mkt * width
+        edge = model_val - cost
+        a, b, c, d = st.columns(4)
+        kpi(a, "Value under the model", f"{model_val:.1f} bp", f"P(hike) {p25 + p50:.0%}", BLUE)
+        kpi(b, "Cost at market pricing", f"{cost:.1f} bp", f"P(hike) {mkt:.0%}", ORANGE)
+        kpi(c, "Edge per spread", f"{edge:+.1f} bp", "positive: model says buy the hike spread", AQUA if edge >= 0 else RED)
+        kpi(d, "Chance the spread pays", f"{p25 + p50:.0%}", f"worth buying only if P(hike) is above {mkt:.0%}", YELLOW)
+        scen = ["Cut 25", "Hold", "Hike 25", "Hike 50"]
+        pay = [0, 0, width, width]
+        probs = [r["decision_probs"]["cut_25"], r["decision_probs"]["hold"], p25, p50]
+        section("Payoff at expiry", "Long the hike spread, in bp per spread, with the model's probability of each outcome")
+        fig = go.Figure()
+        fig.add_bar(x=scen, y=[p - cost for p in pay], marker_color=[RED if p - cost < 0 else AQUA for p in pay], marker_line_width=0,
+                    text=[f"{p - cost:+.1f}bp<br>model prob {q:.0%}" for p, q in zip(pay, probs)], textposition="outside",
+                    textfont=dict(color=TEXT2), hovertemplate="%{x}: P&L %{y:+.1f}bp<extra></extra>")
+        fig.add_hline(y=0, line_color=MUTED, line_width=1)
+        fig.update_yaxes(title="P&L, bp per spread")
+        show(fig, 320, legend=False)
     st.markdown(f"<div class='note'><b>A second idea: the size of the split.</b> The model expects {v4['expected_dissents']:.1f} dissents in "
                 "December (v4). A visibly split vote tends to come with a less predictable statement and press conference, which argues against "
                 "selling short-dated rates volatility into the meeting even if the decision itself looks priced.</div>", unsafe_allow_html=True)

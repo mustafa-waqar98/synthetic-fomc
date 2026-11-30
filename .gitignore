@@ -22,3 +22,6 @@ data/events/es_minutes/
 
 # typed-in Bloomberg numbers for the desk note (the example file is committed)
 data/desk_inputs.json
+
+# static dashboard built by src/build_site.py (deployed by .github/workflows/pages.yml)
+site/
