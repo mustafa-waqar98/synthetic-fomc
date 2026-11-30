@@ -716,4 +716,10 @@ with tabs[5]:
             st.markdown(f"<div class='note'><b>What this says.</b> Over {wf['n']} meetings since 2013 it beats a base-rate guess (log loss {wf['log_loss_model']:.2f} against {wf['log_loss_base_rate']:.2f}), "
                         f"but it gave only {wf['avg_p_hike_on_hikes']:.0%} on average to the {wf['n_hikes']} hikes, and it missed September 2026 ({[r['p_hike'] for r in mm['meetings_2026'] if r['meeting'] == '2026-09-16'][0]:.0%}). "
                         f"For December it says {dc['p_hike']:.0%}, below the AI committee. Macro data alone do not explain why the market prices a hike. The likely missing piece is what the Committee has signaled, "
-                        "which a macro rule cannot read. Latest data vintage, about 25 hikes in 20 years, so wide error bars. It is not fused into any forecast.</div>", unsafe_allow_html=True)
+                        "which a macro rule cannot read. About 25 hikes in 20 years, so wide error bars. It is not fused into any forecast.</div>", unsafe_allow_html=True)
+            if mm.get("point_in_time"):
+                wl = mm["walk_forward_latest_vintage"]
+                st.markdown(f"<div class='muted'><b>Point in time.</b> Core PCE, unemployment, payrolls, the CBO natural rate and the financial conditions index are revised after release, "
+                            f"so each meeting here sees them as they stood the day before, from ALFRED vintages, not today's revised values. Log loss {wf['log_loss_model']:.3f} point in time "
+                            f"against {wl['log_loss_model']:.3f} on latest-vintage data: revision leakage does not drive the result. The natural rate and the financial conditions index only have vintages from 2011, "
+                            f"so earlier meetings use their earliest vintage. The December figure uses data known {dc['asof']}.</div>", unsafe_allow_html=True)
