@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "asof": "2026-12-09",
+  "cutoff": "2026-12-05",
+  "chair": "warsh",
+  "members": [
+   "warsh",
+   "williams",
+   "barr",
+   "bowman",
+   "jefferson",
+   "kashkari",
+   "logan",
+   "paulson",
+   "powell",
+   "waller",
+   "cook",
+   "hammack"
+  ],
+  "model": "claude-haiku-5-5",
+  "fingerprint": "c3c6222e43",
+  "dissent_prior": true,
+  "with_market": false,
+  "pack": "data/packs/2026-12-09.md",
+  "created": "2026-12-05 18:02:08"
+ },
+ "members": {
+  "warsh": [],
+  "williams": [],
+  "barr": [],
+  "bowman": [],
+  "jefferson": [],
+  "kashkari": [],
+  "logan": [],
+  "paulson": [],
+  "powell": [],
+  "waller": [],
+  "cook": [],
+  "hammack": []
+ },
+ "rejected": {
+  "warsh": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "williams": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "barr": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "bowman": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "jefferson": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "kashkari": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "logan": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "paulson": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "powell": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "waller": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "cook": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ],
+  "hammack": [
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object",
+   "not a JSON object"
+  ]
+ }
+}
